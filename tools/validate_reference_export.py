@@ -76,7 +76,7 @@ def main():
 
     registry = [record for group in reference['dairas'].values() for record in group]
     assert len(reference['dairas']) == 69 and len(registry) == 550
-    assert len({(r['wilaya'], r['daira_fr']) for r in registry}) == 550
+    assert len({(wilaya, record['daira_fr']) for wilaya, records in reference['dairas'].items() for record in records}) == 550
     assert sum(1 for r in registry if not r.get('communes')) == 1
     assert any(r.get('daira_fr') == 'Silet Abalessa' and not r.get('communes')
                for r in reference['dairas']['11'])
