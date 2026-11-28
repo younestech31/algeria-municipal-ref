@@ -1,0 +1,56 @@
+{
+  "disclaimer": "إعادة بناء من الجريدة الرسمية حتى التقسيم الإداري المؤرّخ 05/05/2026 (ج.ر 58). ليست نشراً حكومياً موحّداً. الحقول من الدرجة secondary ليست تسمية رسمية.",
+  "sources": {
+    "A1985044.pdf": {
+      "file": "data/raw/1985/A1985044.pdf",
+      "sha256": "a90f0306f236fea45956377b8eb5944c07f7e3b995db971edaf35fd6bff4bc59",
+      "url": "https://www.joradp.dz/FTP/jo-arabe/1985/A1985044.pdf"
+    },
+    "A1998023.pdf": {
+      "file": "data/raw/1998/A1998023.pdf",
+      "sha256": "50fb657098ac30e1ddc939483140b94fbb3a96413629898d871452d26d230362",
+      "url": "https://www.joradp.dz/FTP/jo-arabe/1998/A1998023.pdf"
+    },
+    "A2021079.pdf": {
+      "file": "data/raw/2021/A2021079.pdf",
+      "sha256": "288ea0da7013d8c18530a5b03c22a91cb25f40d9fe7ea7c356ecc0fc2b4433da",
+      "url": "https://www.joradp.dz/FTP/jo-arabe/2021/A2021079.pdf"
+    },
+    "A2026058.pdf": {
+      "file": "data/raw/2026/A2026058.pdf",
+      "sha256": "b1f68aa2794b751b8234a8ff5f9c2dfc1479b996dced2620e9b6f254cf6a889c",
+      "url": "https://www.joradp.dz/FTP/jo-arabe/2026/A2026058.pdf"
+    },
+    "F1985044.pdf": {
+      "file": "data/raw/1985/F1985044.pdf",
+      "sha256": "bc9f42cbf3d7bb1fc576383ea8d7194d6ae7a06945003b5ede31581e9a48daf2",
+      "url": "https://www.joradp.dz/FTP/jo-francais/1985/F1985044.pdf"
+    },
+    "F1998023.pdf": {
+      "file": "data/raw/1998/F1998023.pdf",
+      "sha256": "e618f876aca7d27e7b60e0efe650343942c2b80e9c51e6425d4e223513ef5c8c",
+      "url": "https://www.joradp.dz/FTP/jo-francais/1998/F1998023.pdf"
+    },
+    "F2021038.pdf": {
+      "file": "data/raw/2021/F2021038.pdf",
+      "sha256": "87bb51e23bc027b16155c8682c425c8b26ceaf411f34c2d8ba6c4716b3068e6c",
+      "url": "https://www.joradp.dz/FTP/jo-francais/2021/F2021038.pdf"
+    },
+    "F2021079.pdf": {
+      "file": "data/raw/2021/F2021079.pdf",
+      "sha256": "7ca010b9856fea63d4bd8c90cadaa088bbe0e9194d1e0f8edb64e507c57a984e",
+      "url": "https://www.joradp.dz/FTP/jo-francais/2021/F2021079.pdf"
+    },
+    "F2026052.pdf": {
+      "file": "data/raw/2026/F2026052.pdf",
+      "sha256": "438d83be0a5b82d646a1ba1035f2ec13cbcb6b92e300e08f4887c4f4ee78d268",
+      "url": "https://www.joradp.dz/FTP/jo-francais/2026/F2026052.pdf"
+    },
+    "F2026058.pdf": {
+      "file": "data/raw/2026/F2026058.pdf",
+      "sha256": "6a1e59f7c0e8396115657c6376dabeb3fa07543ac8a7036ee3003af6a415aad6",
+      "url": "https://www.joradp.dz/FTP/jo-francais/2026/F2026058.pdf"
+    }
+  },
+  "version": "2026.1"
+}

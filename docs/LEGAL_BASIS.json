@@ -1,0 +1,85 @@
+{
+  "scope": "Selected legal instruments relevant to the municipal reference, not an inventory of all gazettes. PDF page numbers are one-based. Excerpts are transcriptions for navigation, not replacement legal texts.",
+  "sources": [
+    {
+      "id": "law-84-09",
+      "instrument": "Loi 84-09 du 4 février 1984",
+      "issue": 6,
+      "year": 1984,
+      "publication_date": "1984-02-07",
+      "file": "data/raw/external/algerie-decoupage/sources/jo/1984-02-07_JO006_loi_84-09.pdf",
+      "pages": [],
+      "verification": "Source inventory only; no article-level transcription of this scanned PDF in this analysis. Title and date are also cited in law 19-12, PDF page 12, and law 26-06, PDF page 4.",
+      "role_ar": "القانون الأساس للتنظيم الإقليمي؛ يعدّل ويتمّم، وليس مؤشراً رقمياً موحداً حتى 2026. لا يثبت هذا التحليل تقدير نحو 1540 في 1984."
+    },
+    {
+      "id": "law-19-12",
+      "instrument": "Loi 19-12 du 11 décembre 2019",
+      "issue": 78,
+      "year": 2019,
+      "publication_date": "2019-12-18",
+      "file": "data/raw/2019/F2019078.pdf",
+      "pages": [12],
+      "verification": "PDF text inspected locally with pypdf; excerpt whitespace normalized.",
+      "article": "Article 2 replacing article 3 of law 84-09",
+      "excerpt": "La nouvelle organisation territoriale du pays comprend cinquante-huit (58) wilayas et mille cinq cent quarante-et-une (1541) communes.",
+      "role_ar": "أساس تعديل عدد الولايات إلى 58؛ قرار مؤشر 2021 يترجم هذا التعديل إلى رموز وصفوف ولا يستحدث الولايات بمفرده."
+    },
+    {
+      "id": "law-26-06-counts",
+      "instrument": "Loi 26-06 du 4 avril 2026",
+      "issue": 25,
+      "year": 2026,
+      "publication_date": "2026-04-05",
+      "file": "data/raw/2026/F2026025.pdf",
+      "text_file": "data/raw/2026/F2026025.txt",
+      "pages": [4, 8, 9],
+      "verification": "Local text layer inspected, split by form feed into one-based PDF pages; excerpt whitespace normalized.",
+      "article": "Article 2 replacing article 3; article 3 adding articles 52 bis 10 to 52 bis 20",
+      "excerpt": "Le nouveau découpage territorial du pays comprend soixante-neuf (69) wilayas et mille cinq cent quarante-et-une (1541) communes.",
+      "role_ar": "أساس الهيكل 69/1541 وقوائم بلديات الولايات المستحدثة. قرار مؤشر مايو لا ينشئ هذه الولايات بمفرده."
+    },
+    {
+      "id": "law-26-06-transition",
+      "instrument": "Loi 26-06 du 4 avril 2026",
+      "issue": 25,
+      "year": 2026,
+      "publication_date": "2026-04-05",
+      "file": "data/raw/2026/F2026025.pdf",
+      "text_file": "data/raw/2026/F2026025.txt",
+      "pages": [9],
+      "verification": "Local text layer inspected; excerpt whitespace normalized.",
+      "article": "Article 4 replacing articles 54, 55 and 57 of law 84-09",
+      "excerpt": "Les walis des wilayas mères transfèrent progressivement, au plus tard, le 31 décembre 2026, à ceux des wilayas nouvellement créées, les prérogatives et obligations prévues à l'alinéa ci-dessus.",
+      "role_ar": "أجل نقل الصلاحيات والالتزامات 31/12/2026؛ المادة 55 لتسيير ميزانيات 2026 والمادة 57 لاعتمادات التسيير. لا نص مقتبس هنا يجعل 01/01/2027 تاريخاً آلياً لسريان كل رمز أو لكل عملية."
+    },
+    {
+      "id": "decree-26-206",
+      "instrument": "Décret présidentiel 26-206 du 25 mai 2026",
+      "issue": 40,
+      "year": 2026,
+      "publication_date": "2026-06-03",
+      "file": "data/raw/2026/F2026040.pdf",
+      "text_file": "data/raw/2026/F2026040.txt",
+      "pages": [5],
+      "verification": "Local text layer inspected; excerpt whitespace normalized.",
+      "article": "Article 1 completing article 1 of decree 84-79 du 3 avril 1984",
+      "excerpt": "Les dispositions de l'article 1er du décret n° 84-79 du 3 avril 1984 fixant les noms et les chefs-lieux des wilayas, sont complétées par les noms et les chefs-lieux des nouvelles wilayas créées par la loi n° 26-06",
+      "role_ar": "يسرد 59–69 وأسماء الولايات ومقارها؛ مكمّل لمرسوم 84-79، وليس لقانون 84-09 مباشرة ولا جدولاً وطنياً لكل البلديات."
+    },
+    {
+      "id": "order-2026-index",
+      "instrument": "Arrêté interministériel du 5 mai 2026",
+      "issue": 58,
+      "year": 2026,
+      "publication_date": "2026-08-12",
+      "file": "data/raw/2026/F2026058.pdf",
+      "text_file": "data/raw/2026/F2026058.txt",
+      "pages": [8],
+      "verification": "Local text layer inspected; excerpt whitespace normalized.",
+      "article": "Article 1 modifying and completing the annex to the order of 22 June 1985",
+      "excerpt": "est modifiée et complétée, conformément à l’annexe jointe au présent arrêté.",
+      "role_ar": "يحدّث ملحق المؤشر المؤسس بمقتضى مرسوم 85-20؛ القرار مؤرخ في مايو ونشر في أغسطس. ج.ر 44/1985 يُستعمل لقرار المؤشر، وليس ادعاءً بأن مرسوم 85-20 صدر في العدد نفسه."
+    }
+  ]
+}
