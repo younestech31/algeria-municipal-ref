@@ -1,0 +1,616 @@
+{
+  "schema_version": 1,
+  "matching_method": "Normalize seat_fr and compare against member commune historical name or alias_fr_2026; exact unique matches only. No fuzzy or inferred mappings.",
+  "totals": {
+    "wilayas": 69,
+    "dairas": 550,
+    "dairas_with_members": 549,
+    "dairas_without_members": 1,
+    "commune_assignments": 1541,
+    "unique_assigned_communes": 1541,
+    "duplicate_commune_memberships": 0,
+    "seat_communes_marked": 504,
+    "matched_historical_names": 471,
+    "matched_2026_alias_names": 33,
+    "unresolved_daira_seats": 46,
+    "unresolved_nonblank_seat_names": 44,
+    "blank_seat_names": 2,
+    "explicit_source_notes_nonmember": 6,
+    "ambiguous_seat_matches": 0
+  },
+  "unresolved": [
+    {
+      "wilaya": "10",
+      "daira_fr": "Bordj Okhriss",
+      "seat_fr": "Bordj Oukhris",
+      "source": "algerie-decoupage (مدقق JO، وضع 2026)",
+      "reason": "NO_EXACT_MEMBER_NAME_MATCH",
+      "member_codes": [
+        "1028",
+        "1018",
+        "1042",
+        "1011"
+      ],
+      "seat_note": null
+    },
+    {
+      "wilaya": "11",
+      "daira_fr": "Silet Abalessa",
+      "seat_fr": "Silet Abalessa",
+      "source": "DE 21-198 (JO n°38/2021)",
+      "reason": "NO_EXACT_MEMBER_NAME_MATCH",
+      "member_codes": [],
+      "seat_note": "مقعد الدائرة غير مطابق لاسم بلدية بالقسم — كما في نص JO"
+    },
+    {
+      "wilaya": "15",
+      "daira_fr": "Tizi-Ghenif",
+      "seat_fr": "Tizi Ghenif",
+      "source": "algerie-decoupage (مدقق JO، وضع 2026)",
+      "reason": "NO_EXACT_MEMBER_NAME_MATCH",
+      "member_codes": [
+        "1526",
+        "1511"
+      ],
+      "seat_note": null
+    },
+    {
+      "wilaya": "15",
+      "daira_fr": "Azeffoun",
+      "seat_fr": "Azeffoun",
+      "source": "algerie-decoupage (مدقق JO، وضع 2026)",
+      "reason": "NO_EXACT_MEMBER_NAME_MATCH",
+      "member_codes": [
+        "1537",
+        "1553",
+        "1513",
+        "1544"
+      ],
+      "seat_note": null
+    },
+    {
+      "wilaya": "15",
+      "daira_fr": "Draa Ben Khedda",
+      "seat_fr": "Draa Ben Khedda",
+      "source": "algerie-decoupage (مدقق JO، وضع 2026)",
+      "reason": "NO_EXACT_MEMBER_NAME_MATCH",
+      "member_codes": [
+        "1547",
+        "1559",
+        "1564",
+        "1543"
+      ],
+      "seat_note": null
+    },
+    {
+      "wilaya": "18",
+      "daira_fr": "Texenna",
+      "seat_fr": "Texenna",
+      "source": "algerie-decoupage (مدقق JO، وضع 2026)",
+      "reason": "NO_EXACT_MEMBER_NAME_MATCH",
+      "member_codes": [
+        "1814",
+        "1824"
+      ],
+      "seat_note": null
+    },
+    {
+      "wilaya": "18",
+      "daira_fr": "Ziamah Mansouriah",
+      "seat_fr": "Ziama Mansouriah",
+      "source": "algerie-decoupage (مدقق JO، وضع 2026)",
+      "reason": "NO_EXACT_MEMBER_NAME_MATCH",
+      "member_codes": [
+        "1804",
+        "1802"
+      ],
+      "seat_note": null
+    },
+    {
+      "wilaya": "18",
+      "daira_fr": "Djimla",
+      "seat_fr": "Djimla",
+      "source": "algerie-decoupage (مدقق JO، وضع 2026)",
+      "reason": "NO_EXACT_MEMBER_NAME_MATCH",
+      "member_codes": [
+        "1817",
+        "1822"
+      ],
+      "seat_note": null
+    },
+    {
+      "wilaya": "18",
+      "daira_fr": "El Milia",
+      "seat_fr": "El Milia",
+      "source": "algerie-decoupage (مدقق JO، وضع 2026)",
+      "reason": "NO_EXACT_MEMBER_NAME_MATCH",
+      "member_codes": [
+        "1809",
+        "1821"
+      ],
+      "seat_note": null
+    },
+    {
+      "wilaya": "19",
+      "daira_fr": "Maoklane",
+      "seat_fr": "Maoklane",
+      "source": "algerie-decoupage (مدقق JO، وضع 2026)",
+      "reason": "NO_EXACT_MEMBER_NAME_MATCH",
+      "member_codes": [
+        "1955",
+        "1942"
+      ],
+      "seat_note": null
+    },
+    {
+      "wilaya": "20",
+      "daira_fr": "El Hassasna",
+      "seat_fr": "El Hessasna",
+      "source": "algerie-decoupage (مدقق JO، وضع 2026)",
+      "reason": "NO_EXACT_MEMBER_NAME_MATCH",
+      "member_codes": [
+        "2010",
+        "2013",
+        "2011"
+      ],
+      "seat_note": null
+    },
+    {
+      "wilaya": "21",
+      "daira_fr": "Collo",
+      "seat_fr": "Collo",
+      "source": "algerie-decoupage (مدقق JO، وضع 2026)",
+      "reason": "NO_EXACT_MEMBER_NAME_MATCH",
+      "member_codes": [
+        "2131",
+        "2110",
+        "2111"
+      ],
+      "seat_note": null
+    },
+    {
+      "wilaya": "21",
+      "daira_fr": "El Harrouch",
+      "seat_fr": "El Harrouche",
+      "source": "algerie-decoupage (مدقق JO، وضع 2026)",
+      "reason": "NO_EXACT_MEMBER_NAME_MATCH",
+      "member_codes": [
+        "2116",
+        "2120",
+        "2118",
+        "2125",
+        "2117"
+      ],
+      "seat_note": null
+    },
+    {
+      "wilaya": "22",
+      "daira_fr": "Sfisef",
+      "seat_fr": "Sfisef",
+      "source": "algerie-decoupage (مدقق JO، وضع 2026)",
+      "reason": "NO_EXACT_MEMBER_NAME_MATCH",
+      "member_codes": [
+        "2229",
+        "2238",
+        "2226",
+        "2230"
+      ],
+      "seat_note": null
+    },
+    {
+      "wilaya": "22",
+      "daira_fr": "Sidi Ali Ben Youb",
+      "seat_fr": "Sidi Ali Benyoub",
+      "source": "algerie-decoupage (مدقق JO، وضع 2026)",
+      "reason": "NO_EXACT_MEMBER_NAME_MATCH",
+      "member_codes": [
+        "2246",
+        "2207",
+        "2221"
+      ],
+      "seat_note": null
+    },
+    {
+      "wilaya": "23",
+      "daira_fr": "Berrahal",
+      "seat_fr": "Berrahal",
+      "source": "algerie-decoupage (مدقق JO، وضع 2026)",
+      "reason": "NO_EXACT_MEMBER_NAME_MATCH",
+      "member_codes": [
+        "2306",
+        "2312",
+        "2302"
+      ],
+      "seat_note": null
+    },
+    {
+      "wilaya": "24",
+      "daira_fr": "Ain Hessainia",
+      "seat_fr": "",
+      "source": "algerie-decoupage (مدقق JO، وضع 2026)",
+      "reason": "BLANK_SEAT_NAME",
+      "member_codes": [
+        "2427",
+        "2424",
+        "2408",
+        "2429"
+      ],
+      "seat_note": null
+    },
+    {
+      "wilaya": "24",
+      "daira_fr": "Hammam N'bails",
+      "seat_fr": "Hammam Nbail",
+      "source": "algerie-decoupage (مدقق JO، وضع 2026)",
+      "reason": "NO_EXACT_MEMBER_NAME_MATCH",
+      "member_codes": [
+        "2422",
+        "2409",
+        "2433"
+      ],
+      "seat_note": null
+    },
+    {
+      "wilaya": "26",
+      "daira_fr": "El Azizia",
+      "seat_fr": "El Azizia",
+      "source": "DE 26-253 (JO n°52/2026)",
+      "reason": "NO_EXACT_MEMBER_NAME_MATCH",
+      "member_codes": [
+        "2634",
+        "2645",
+        "2662",
+        "2636"
+      ],
+      "seat_note": "مقعد الدائرة غير مطابق لاسم بلدية بالقسم — كما في نص JO"
+    },
+    {
+      "wilaya": "27",
+      "daira_fr": "Ain Tedeles",
+      "seat_fr": "Aïn Tedles",
+      "source": "algerie-decoupage (مدقق JO، وضع 2026)",
+      "reason": "NO_EXACT_MEMBER_NAME_MATCH",
+      "member_codes": [
+        "2710",
+        "2708",
+        "2707",
+        "2709"
+      ],
+      "seat_note": null
+    },
+    {
+      "wilaya": "27",
+      "daira_fr": "Hassi Mameche",
+      "seat_fr": "Hassi Mameche",
+      "source": "algerie-decoupage (مدقق JO، وضع 2026)",
+      "reason": "NO_EXACT_MEMBER_NAME_MATCH",
+      "member_codes": [
+        "2706",
+        "2727",
+        "2704"
+      ],
+      "seat_note": null
+    },
+    {
+      "wilaya": "31",
+      "daira_fr": "Oued Tlelat",
+      "seat_fr": "Oued Tlelat",
+      "source": "algerie-decoupage (مدقق JO، وضع 2026)",
+      "reason": "NO_EXACT_MEMBER_NAME_MATCH",
+      "member_codes": [
+        "3118",
+        "3112",
+        "3111",
+        "3114"
+      ],
+      "seat_note": null
+    },
+    {
+      "wilaya": "32",
+      "daira_fr": "Bougtoub",
+      "seat_fr": "Bougtoub",
+      "source": "DE 26-253 (JO n°52/2026)",
+      "reason": "NO_EXACT_MEMBER_NAME_MATCH",
+      "member_codes": [
+        "3210"
+      ],
+      "seat_note": "مقعد الدائرة غير مطابق لاسم بلدية بالقسم — كما في نص JO"
+    },
+    {
+      "wilaya": "34",
+      "daira_fr": "El Hamadia",
+      "seat_fr": "El Hammadia",
+      "source": "algerie-decoupage (مدقق JO، وضع 2026)",
+      "reason": "NO_EXACT_MEMBER_NAME_MATCH",
+      "member_codes": [
+        "3411",
+        "3427",
+        "3422",
+        "3433"
+      ],
+      "seat_note": null
+    },
+    {
+      "wilaya": "34",
+      "daira_fr": "Mansourah",
+      "seat_fr": "",
+      "source": "algerie-decoupage (مدقق JO، وضع 2026)",
+      "reason": "BLANK_SEAT_NAME",
+      "member_codes": [
+        "3405",
+        "3434",
+        "3404",
+        "3406",
+        "3423"
+      ],
+      "seat_note": null
+    },
+    {
+      "wilaya": "34",
+      "daira_fr": "Bordj Ghedir",
+      "seat_fr": "Bordj Ghedir",
+      "source": "algerie-decoupage (مدقق JO، وضع 2026)",
+      "reason": "NO_EXACT_MEMBER_NAME_MATCH",
+      "member_codes": [
+        "3409",
+        "3412",
+        "3428",
+        "3432",
+        "3421"
+      ],
+      "seat_note": null
+    },
+    {
+      "wilaya": "35",
+      "daira_fr": "Bordj Menaiel",
+      "seat_fr": "Bordj Menaiel",
+      "source": "algerie-decoupage (مدقق JO، وضع 2026)",
+      "reason": "NO_EXACT_MEMBER_NAME_MATCH",
+      "member_codes": [
+        "3505",
+        "3509",
+        "3535",
+        "3511"
+      ],
+      "seat_note": null
+    },
+    {
+      "wilaya": "39",
+      "daira_fr": "Mih Ouansa",
+      "seat_fr": "Mih Ouansa",
+      "source": "DE 21-198 (JO n°38/2021)",
+      "reason": "NO_EXACT_MEMBER_NAME_MATCH",
+      "member_codes": [
+        "3909",
+        "3926",
+        "3903"
+      ],
+      "seat_note": "مقعد الدائرة غير مطابق لاسم بلدية بالقسم — كما في نص JO"
+    },
+    {
+      "wilaya": "40",
+      "daira_fr": "El Hamma",
+      "seat_fr": "El Hamma",
+      "source": "algerie-decoupage (مدقق JO، وضع 2026)",
+      "reason": "NO_EXACT_MEMBER_NAME_MATCH",
+      "member_codes": [
+        "4005",
+        "4004",
+        "4015",
+        "4014"
+      ],
+      "seat_note": null
+    },
+    {
+      "wilaya": "41",
+      "daira_fr": "M'daourouche",
+      "seat_fr": "M'daourouch",
+      "source": "algerie-decoupage (مدقق JO، وضع 2026)",
+      "reason": "NO_EXACT_MEMBER_NAME_MATCH",
+      "member_codes": [
+        "4122",
+        "4115",
+        "4106"
+      ],
+      "seat_note": null
+    },
+    {
+      "wilaya": "44",
+      "daira_fr": "Khemis",
+      "seat_fr": "Khemis Milana",
+      "source": "algerie-decoupage (مدقق JO، وضع 2026)",
+      "reason": "NO_EXACT_MEMBER_NAME_MATCH",
+      "member_codes": [
+        "4404",
+        "4424"
+      ],
+      "seat_note": null
+    },
+    {
+      "wilaya": "45",
+      "daira_fr": "Ain Sefra",
+      "seat_fr": "Aïn Sefra",
+      "source": "algerie-decoupage (مدقق JO، وضع 2026)",
+      "reason": "NO_EXACT_MEMBER_NAME_MATCH",
+      "member_codes": [
+        "4504",
+        "4503"
+      ],
+      "seat_note": null
+    },
+    {
+      "wilaya": "45",
+      "daira_fr": "Mecheria",
+      "seat_fr": "Méchria",
+      "source": "algerie-decoupage (مدقق JO، وضع 2026)",
+      "reason": "NO_EXACT_MEMBER_NAME_MATCH",
+      "member_codes": [
+        "4502",
+        "4509",
+        "4512"
+      ],
+      "seat_note": null
+    },
+    {
+      "wilaya": "45",
+      "daira_fr": "Mekmen Ben Amar",
+      "seat_fr": "Makman Ben Ammar",
+      "source": "algerie-decoupage (مدقق JO، وضع 2026)",
+      "reason": "NO_EXACT_MEMBER_NAME_MATCH",
+      "member_codes": [
+        "4510",
+        "4511"
+      ],
+      "seat_note": null
+    },
+    {
+      "wilaya": "46",
+      "daira_fr": "El Maleh",
+      "seat_fr": "El Mallah",
+      "source": "algerie-decoupage (مدقق JO، وضع 2026)",
+      "reason": "NO_EXACT_MEMBER_NAME_MATCH",
+      "member_codes": [
+        "4614",
+        "4602",
+        "4622",
+        "4608"
+      ],
+      "seat_note": null
+    },
+    {
+      "wilaya": "48",
+      "daira_fr": "Djidiouia",
+      "seat_fr": "Djdiouia",
+      "source": "algerie-decoupage (مدقق JO، وضع 2026)",
+      "reason": "NO_EXACT_MEMBER_NAME_MATCH",
+      "member_codes": [
+        "4814",
+        "4816",
+        "4838"
+      ],
+      "seat_note": null
+    },
+    {
+      "wilaya": "48",
+      "daira_fr": "Zemmoura",
+      "seat_fr": "Zemmora",
+      "source": "algerie-decoupage (مدقق JO، وضع 2026)",
+      "reason": "NO_EXACT_MEMBER_NAME_MATCH",
+      "member_codes": [
+        "4812",
+        "4813",
+        "4832"
+      ],
+      "seat_note": null
+    },
+    {
+      "wilaya": "55",
+      "daira_fr": "Temacine",
+      "seat_fr": "Temacine",
+      "source": "DE 21-198 (JO n°38/2021)",
+      "reason": "NO_EXACT_MEMBER_NAME_MATCH",
+      "member_codes": [
+        "5506",
+        "5509"
+      ],
+      "seat_note": "مقعد الدائرة غير مطابق لاسم بلدية بالقسم — كما في نص JO"
+    },
+    {
+      "wilaya": "01",
+      "daira_fr": "Fenoghil",
+      "seat_fr": "Fenoghil",
+      "source": "DE 21-198 (JO n°38/2021)",
+      "reason": "NO_EXACT_MEMBER_NAME_MATCH",
+      "member_codes": [
+        "0122",
+        "0121",
+        "0115"
+      ],
+      "seat_note": "مقعد الدائرة غير مطابق لاسم بلدية بالقسم — كما في نص JO"
+    },
+    {
+      "wilaya": "02",
+      "daira_fr": "Abou El Hassane",
+      "seat_fr": "Abou El Hassen",
+      "source": "algerie-decoupage (مدقق JO، وضع 2026)",
+      "reason": "NO_EXACT_MEMBER_NAME_MATCH",
+      "member_codes": [
+        "0222",
+        "0205",
+        "0214"
+      ],
+      "seat_note": null
+    },
+    {
+      "wilaya": "04",
+      "daira_fr": "Dhalaa",
+      "seat_fr": "Dhalaa",
+      "source": "algerie-decoupage (مدقق JO، وضع 2026)",
+      "reason": "NO_EXACT_MEMBER_NAME_MATCH",
+      "member_codes": [
+        "0411",
+        "0414"
+      ],
+      "seat_note": null
+    },
+    {
+      "wilaya": "06",
+      "daira_fr": "Beni Maouche",
+      "seat_fr": "Beni Maouche",
+      "source": "algerie-decoupage (مدقق JO، وضع 2026)",
+      "reason": "NO_EXACT_MEMBER_NAME_MATCH",
+      "member_codes": [
+        "0650"
+      ],
+      "seat_note": null
+    },
+    {
+      "wilaya": "06",
+      "daira_fr": "Ifri Ouzellaguene",
+      "seat_fr": "Ouzellaguen",
+      "source": "algerie-decoupage (مدقق JO، وضع 2026)",
+      "reason": "NO_EXACT_MEMBER_NAME_MATCH",
+      "member_codes": [
+        "0636"
+      ],
+      "seat_note": null
+    },
+    {
+      "wilaya": "06",
+      "daira_fr": "Tichy",
+      "seat_fr": "Tichy",
+      "source": "algerie-decoupage (مدقق JO، وضع 2026)",
+      "reason": "NO_EXACT_MEMBER_NAME_MATCH",
+      "member_codes": [
+        "0611",
+        "0648",
+        "0633"
+      ],
+      "seat_note": null
+    },
+    {
+      "wilaya": "06",
+      "daira_fr": "Timezrit",
+      "seat_fr": "Timezrit",
+      "source": "algerie-decoupage (مدقق JO، وضع 2026)",
+      "reason": "NO_EXACT_MEMBER_NAME_MATCH",
+      "member_codes": [
+        "0607"
+      ],
+      "seat_note": null
+    },
+    {
+      "wilaya": "09",
+      "daira_fr": "Oued El Alleug",
+      "seat_fr": "Oued Alleug",
+      "source": "algerie-decoupage (مدقق JO، وضع 2026)",
+      "reason": "NO_EXACT_MEMBER_NAME_MATCH",
+      "member_codes": [
+        "0923",
+        "0913",
+        "0904"
+      ],
+      "seat_note": null
+    }
+  ]
+}

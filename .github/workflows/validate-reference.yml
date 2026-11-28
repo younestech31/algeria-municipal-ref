@@ -1,0 +1,50 @@
+name: Validate national reference export
+
+on:
+  pull_request:
+    paths:
+      - "extraction/**"
+      - "output/**"
+      - "tools/export_reference.py"
+      - "tools/validate_reference_export.py"
+      - "validation/**"
+      - ".github/workflows/validate-reference.yml"
+  push:
+    branches: ["main"]
+    paths:
+      - "extraction/**"
+      - "output/**"
+      - "tools/export_reference.py"
+      - "tools/validate_reference_export.py"
+      - "validation/**"
+      - ".github/workflows/validate-reference.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate-reference:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Regenerate reference exports
+        run: python tools/export_reference.py
+      - name: Validate reference and seat assignments
+        run: python tools/validate_reference_export.py
+      - name: Ensure generated exports are committed
+        run: |
+          git diff --exit-code -- \
+            output/reference_national_v3.csv \
+            output/reference_national_sheets.csv \
+            output/reference_national_no_code.csv \
+            output/reference_national_v3_chunks.json \
+            output/push_chunk_0.json \
+            output/push_chunk_1.json \
+            output/push_chunk_2.json \
+            output/push_chunk_3.json \
+            validation/seat_assignment_report.json
