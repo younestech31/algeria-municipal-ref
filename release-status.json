@@ -1,0 +1,39 @@
+{
+  "affected_fields": [
+    "daira"
+  ],
+  "details": "validation/daira-review/REPORT.md",
+  "disclaimer": "إعادة بناء من الجريدة الرسمية حتى التقسيم الإداري المؤرّخ 05/05/2026 (ج.ر 58). ليست نشراً حكومياً موحّداً. الحقول من الدرجة secondary ليست تسمية رسمية.",
+  "issues": [
+    {
+      "cause": "Legacy seat_match started blocks at the previous search cursor instead of the actual current-seat index.",
+      "confirmed_codes": [
+        "0102",
+        "0106",
+        "0113",
+        "0114",
+        "0118",
+        "0119",
+        "0121",
+        "0122",
+        "0126"
+      ],
+      "confirmed_count": 9,
+      "fix_scope": "Parser regression corrected for candidate generation; no frozen extraction or release artifact regenerated.",
+      "id": "DAIRA-2026.1-001",
+      "mitigation": "Do not serve 2026.1 daira fields as production-validated; do not tag or publish this release as ready. Preserve frozen files and issue a reviewed successor.",
+      "potential_scope": "All 539 non-null daira assignments from the same extraction pipeline require cell-level re-audit; not all are asserted wrong.",
+      "severity": "critical",
+      "source": "extraction/reviewed_dairas/adrar_2021_fr.json",
+      "state": "open",
+      "title": "Seat-anchor grouping shifts commune assignments despite correct counts"
+    }
+  ],
+  "other_fields": "Not invalidated by this advisory, but no independent blanket certification is implied.",
+  "policy": "This is an out-of-band status advisory. It does not alter immutable release bytes or grant new legal grades.",
+  "production_readiness": "blocked",
+  "reference_sha256": "61b1a10909dcd51134fc1ff0d0389d7854fc5ef8e45f1f1f302f41f55396add7",
+  "schema_version": "1.0",
+  "updated": "2026-11-28",
+  "version": "2026.1"
+}

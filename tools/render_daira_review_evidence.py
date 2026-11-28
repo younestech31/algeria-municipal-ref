@@ -1,0 +1,40 @@
+#!/usr/bin/env python3
+"""Render the exact review pages/crop. Optional dependency: requirements-evidence.txt."""
+import argparse
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+RECIPES = [
+    ('data/raw/1991/F1991041.pdf', 3, 2.0, None, 'evidence/dairas/oran-1991/F1991041-p03.png'),
+    ('data/raw/1991/F1991041.pdf', 21, 1.5, None, 'evidence/dairas/oran-1991/F1991041-p21.png'),
+    ('data/raw/1991/F1991041.pdf', 21, 4.0, (18, 450, 285, 510), 'evidence/dairas/oran-1991/boutlelis-detail.png'),
+    ('data/raw/2021/F2021038.pdf', 8, 1.7, None, 'evidence/dairas/adrar-2021/F2021038-p08.png'),
+]
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--check', action='store_true')
+    args = parser.parse_args()
+    try:
+        import pymupdf
+    except ImportError:
+        parser.error('Install requirements-evidence.txt in your virtual environment to render evidence.')
+    for source, page, scale, clip, output in RECIPES:
+        with pymupdf.open(ROOT / source) as doc:
+            data = doc[page - 1].get_pixmap(matrix=pymupdf.Matrix(scale, scale),
+                                           clip=pymupdf.Rect(clip) if clip else None).tobytes('png')
+        dest = ROOT / output
+        if dest.exists():
+            if dest.read_bytes() != data:
+                raise SystemExit(f'Existing evidence differs: {output}. Review a new evidence filename rather than overwrite it.')
+        elif args.check:
+            raise SystemExit(f'Missing evidence: {output}')
+        else:
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            dest.write_bytes(data)
+        print(f'OK {output}')
+
+
+if __name__ == '__main__':
+    main()

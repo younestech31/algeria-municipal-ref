@@ -1,0 +1,221 @@
+{
+  "schema_version": "1.0",
+  "packet_id": "oran_1991_fr",
+  "wilaya_code": "31",
+  "scope": "historical_annex_transcription_only",
+  "current_assignment_grade": null,
+  "review_method": "agent_visual_transcription_of_horizontal_table_cells",
+  "independent_review_pending": true,
+  "source": {
+    "kind": "gazette",
+    "language": "fr",
+    "edition": "translation",
+    "year": 1991,
+    "issue": 41,
+    "decree": "91-306",
+    "instrument_date": "1991-08-24",
+    "publication_date": "1991-09-04",
+    "file": "data/raw/1991/F1991041.pdf",
+    "pdf_page": 21,
+    "printed_page": 1311,
+    "evidence_image": "evidence/dairas/oran-1991/F1991041-p21.png",
+    "locator": "wilaya:31/left-column",
+    "additional_evidence_images": [
+      "evidence/dairas/oran-1991/F1991041-p03.png",
+      "evidence/dairas/oran-1991/boutlelis-detail.png"
+    ]
+  },
+  "continuity_status": "pending_later_amendment_search",
+  "binding_note": "The annex prints names, not these commune codes. The explicit code crosswalk is a reconstruction and needs independent review; no fuzzy or secondary alias automatically establishes a legal identity.",
+  "notes": [
+    "The seat appears as BOUTLETIS in the scan while its commune is printed Boutlelis; retain both readings. Do not silently normalize the seat.",
+    "1991 is not proof of uninterrupted validity through 2026.",
+    "Sidi Chahmi, Aïn El Karma, Mersa El Hadjadj and other printed spellings remain distinct from release/OCR/secondary spellings."
+  ],
+  "groups": [
+    {
+      "table_row": 1,
+      "seat_printed": "ES SENIA",
+      "communes": [
+        {
+          "code": "3105",
+          "name_printed": "Es Senia",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code"
+        },
+        {
+          "code": "3117",
+          "name_printed": "El Kerma",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code"
+        },
+        {
+          "code": "3113",
+          "name_printed": "Sidi Chahmi",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code"
+        }
+      ]
+    },
+    {
+      "table_row": 2,
+      "seat_printed": "AIN TURK",
+      "communes": [
+        {
+          "code": "3109",
+          "name_printed": "Aïn Turk",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code"
+        },
+        {
+          "code": "3115",
+          "name_printed": "Mers El Kebir",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code"
+        },
+        {
+          "code": "3116",
+          "name_printed": "Bousfer",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code"
+        },
+        {
+          "code": "3110",
+          "name_printed": "El Ançar",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code"
+        }
+      ]
+    },
+    {
+      "table_row": 3,
+      "seat_printed": "ARZEW",
+      "communes": [
+        {
+          "code": "3106",
+          "name_printed": "Arzew",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code"
+        },
+        {
+          "code": "3122",
+          "name_printed": "Sidi Benyebka",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code"
+        }
+      ]
+    },
+    {
+      "table_row": 4,
+      "seat_printed": "BOUTLETIS",
+      "communes": [
+        {
+          "code": "3124",
+          "name_printed": "Boutlelis",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code"
+        },
+        {
+          "code": "3125",
+          "name_printed": "Aïn El Karma",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code"
+        },
+        {
+          "code": "3123",
+          "name_printed": "Misserghin",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code"
+        }
+      ]
+    },
+    {
+      "table_row": 5,
+      "seat_printed": "BETHIOUA",
+      "communes": [
+        {
+          "code": "3107",
+          "name_printed": "Bethioua",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code"
+        },
+        {
+          "code": "3108",
+          "name_printed": "Mersa El Hadjadj",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code"
+        },
+        {
+          "code": "3126",
+          "name_printed": "Aïn Biya",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code"
+        }
+      ]
+    },
+    {
+      "table_row": 6,
+      "seat_printed": "GDYEL",
+      "communes": [
+        {
+          "code": "3102",
+          "name_printed": "Gdyel",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code"
+        },
+        {
+          "code": "3121",
+          "name_printed": "Hassi Mefsoukh",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code"
+        },
+        {
+          "code": "3120",
+          "name_printed": "Ben Freha",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code"
+        }
+      ]
+    },
+    {
+      "table_row": 7,
+      "seat_printed": "OUED TLELAT",
+      "communes": [
+        {
+          "code": "3111",
+          "name_printed": "Oued Tlelat",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code"
+        },
+        {
+          "code": "3112",
+          "name_printed": "Tafraoui",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code"
+        },
+        {
+          "code": "3118",
+          "name_printed": "El Braya",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code"
+        },
+        {
+          "code": "3114",
+          "name_printed": "Boufatis",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code"
+        }
+      ]
+    },
+    {
+      "table_row": 8,
+      "seat_printed": "BIR EL DJIR",
+      "communes": [
+        {
+          "code": "3103",
+          "name_printed": "Bir El Djir",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code"
+        },
+        {
+          "code": "3104",
+          "name_printed": "Hassi Bounif",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code"
+        },
+        {
+          "code": "3119",
+          "name_printed": "Hassi Benokba",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code"
+        }
+      ]
+    },
+    {
+      "table_row": 9,
+      "seat_printed": "ORAN",
+      "communes": [
+        {
+          "code": "3101",
+          "name_printed": "Oran",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code"
+        }
+      ]
+    }
+  ]
+}

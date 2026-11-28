@@ -1,0 +1,193 @@
+import copy
+import csv
+import hashlib
+import importlib.util
+import io
+import json
+import subprocess
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+from jsonschema import Draft202012Validator
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def module(name):
+    spec = importlib.util.spec_from_file_location(name, ROOT / 'tools' / f'{name}.py')
+    loaded = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(loaded)
+    return loaded
+
+
+review = module('validate_daira_reviews')
+parser = module('parse_dairas_decrees')
+readiness = module('check_release_readiness')
+
+
+class DairaReviewTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.report, cls.advisory, cls.files = review.build()
+        cls.reference = json.loads((ROOT / 'releases/2026.1/reference.json').read_text())
+        cls.legacy = json.loads((ROOT / 'extraction/reference_state_v3.json').read_text())
+        cls.packets = [json.loads((ROOT / p).read_text()) for p in review.PACKETS]
+
+    def test_packet_schema_and_complete_unique_membership(self):
+        schema = json.loads((ROOT / 'schemas/daira-review.schema.json').read_text())
+        Draft202012Validator.check_schema(schema)
+        for packet in self.packets:
+            Draft202012Validator(schema).validate(packet)
+            rows = review.validate_packet(packet, self.reference, self.legacy)
+            expected = 16 if packet['wilaya_code'] == '01' else 26
+            self.assertEqual(len(rows), expected)
+            self.assertEqual(len({r['code'] for r in rows}), expected)
+            self.assertTrue(all(r['current_assignment_grade'] is None for r in rows))
+            self.assertTrue(packet['independent_review_pending'])
+            self.assertEqual(packet['continuity_status'], 'pending_later_amendment_search')
+
+    def test_nine_confirmed_conflicts_are_explicit_not_silently_fixed(self):
+        issue = self.advisory['issues'][0]
+        expected = {'0102', '0106', '0113', '0114', '0118', '0119', '0121', '0122', '0126'}
+        self.assertEqual(set(issue['confirmed_codes']), expected)
+        self.assertEqual(issue['confirmed_count'], 9)
+        self.assertEqual(self.reference['communes']['0122']['daira']['value'], 'Fenoghil')
+        row = next(r for r in self.report['comparisons'] if r['code'] == '0122')
+        self.assertEqual(row['reviewed_seat'], 'Adrar')
+        self.assertEqual(row['pdf_page'], 8)
+        self.assertEqual(row['outcome'], 'assignment_conflict')
+        self.assertEqual(self.advisory['affected_fields'], ['daira'])
+        self.assertEqual(self.advisory['production_readiness'], 'blocked')
+        self.assertEqual(self.report['current_grade_promotions'], 0)
+
+    def test_oran_is_historical_only_even_when_memberships_agree(self):
+        summary = next(p for p in self.report['packets'] if p['wilaya_code'] == '31')
+        self.assertEqual((summary['dairas'], summary['communes']), (9, 26))
+        self.assertEqual(summary['historical_membership_sets_matching_legacy'], 26)
+        self.assertEqual(summary['assignment_conflicts'], 0)
+        packet = next(p for p in self.packets if p['wilaya_code'] == '31')
+        self.assertEqual((packet['source']['pdf_page'], packet['source']['printed_page']), (21, 1311))
+        group = packet['groups'][3]
+        self.assertEqual(group['seat_printed'], 'BOUTLETIS')
+        self.assertEqual(group['communes'][0]['name_printed'], 'Boutlelis')
+        for code, commune in self.reference['communes'].items():
+            if code.startswith('31'):
+                self.assertIsNone(commune['daira'])
+
+    def test_seat_anchor_regression_preserves_actual_group_boundaries_not_only_counts(self):
+        section = {'seats': ['A', 'B', 'C'], 'communes': ['A', 'Child A', 'B', 'Child B', 'C']}
+        original = copy.deepcopy(section)
+        groups, errors = parser.seat_match(section)
+        self.assertFalse(errors)
+        self.assertEqual([g['communes'] for g in groups], [['A', 'Child A'], ['B', 'Child B'], ['C']])
+        self.assertEqual(section, original)
+        # The formerly shifted result has the same total and unique coverage.
+        wrong = [['A'], ['Child A', 'B'], ['Child B', 'C']]
+        self.assertEqual(sum(map(len, wrong)), sum(len(g['communes']) for g in groups))
+        self.assertEqual({c for g in wrong for c in g}, set(section['communes']))
+        self.assertNotEqual(wrong, [g['communes'] for g in groups])
+
+    def test_adrar_parser_candidate_matches_visually_read_cells(self):
+        packet = next(p for p in self.packets if p['wilaya_code'] == '01')
+        section = {'seats': [g['seat_printed'] for g in packet['groups']],
+                   'communes': [c['name_printed'] for g in packet['groups'] for c in g['communes']]}
+        groups, errors = parser.seat_match(section)
+        self.assertEqual(errors, [])
+        self.assertEqual(len(groups), 6)
+        for candidate, expected in zip(groups, packet['groups']):
+            self.assertEqual(candidate['communes'], [c['name_printed'] for c in expected['communes']])
+
+    def test_anchor_parser_rejects_missing_ambiguous_and_uncovered_rows(self):
+        sections = [
+            {'seats': ['Missing'], 'communes': ['A', 'B']},
+            {'seats': ['A'], 'communes': ['A', 'B', 'A']},
+            {'seats': ['A'], 'communes': ['Unassigned', 'A']},
+            {'seats': ['A', 'Missing', 'B'], 'communes': ['A', 'Child', 'B']},
+        ]
+        for section in sections:
+            with self.subTest(section=section):
+                groups, errors = parser.seat_match(section)
+                self.assertEqual(groups, [])
+                self.assertTrue(errors)
+        # The actual historical Boutletis/Boutlelis difference must not be guessed.
+        groups, errors = parser.seat_match({'seats': ['BOUTLETIS'], 'communes': ['Boutlelis', 'Aïn El Karma', 'Misserghin']})
+        self.assertEqual(groups, [])
+        self.assertTrue(errors)
+
+    def test_review_rejects_duplicate_foreign_codes_and_unsupported_promotion(self):
+        packet = self.packets[0]
+        for mutate in (
+            lambda p: p['groups'][0]['communes'].append(copy.deepcopy(p['groups'][0]['communes'][0])),
+            lambda p: p['groups'][0]['communes'][0].update(code='3101'),
+            lambda p: p.update(current_assignment_grade='jo'),
+            lambda p: p.update(independent_review_pending=False),
+        ):
+            invalid = copy.deepcopy(packet)
+            mutate(invalid)
+            with self.assertRaises(ValueError):
+                review.validate_packet(invalid, self.reference, self.legacy)
+
+    def test_readiness_gate_blocks_production_but_ci_can_assert_the_block(self):
+        result = readiness.assess()
+        self.assertEqual(result['production_readiness'], 'blocked')
+        command = [sys.executable, str(ROOT / 'tools/check_release_readiness.py')]
+        production = subprocess.run(command, capture_output=True, text=True, cwd=ROOT)
+        self.assertEqual(production.returncode, 2)
+        self.assertEqual(json.loads(production.stdout)['issues'][0]['confirmed_count'], 9)
+        ci = subprocess.run(command + ['--expect-blocked'], capture_output=True, text=True, cwd=ROOT)
+        self.assertEqual(ci.returncode, 0)
+        self.assertEqual(json.loads(ci.stdout)['production_readiness'], 'blocked')
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            release = root / 'releases/2026.1'
+            release.mkdir(parents=True)
+            (release / 'reference.json').write_text('{}')
+            (release / 'manifest.json').write_text(json.dumps({'reference_sha256': self.advisory['reference_sha256']}))
+            (root / 'release-status.json').write_text(json.dumps(self.advisory))
+            with self.assertRaisesRegex(ValueError, 'checksum'):
+                readiness.assess(root)
+
+    def test_candidate_cli_requires_explicit_separate_output_and_preserves_sources(self):
+        command = [sys.executable, str(ROOT / 'tools/parse_dairas_decrees.py')]
+        missing = subprocess.run(command, capture_output=True, cwd=ROOT)
+        self.assertEqual(missing.returncode, 2)
+        forbidden = subprocess.run(command + ['--output-dir', str(ROOT / 'extraction')], capture_output=True, cwd=ROOT)
+        self.assertEqual(forbidden.returncode, 2)
+        forbidden = subprocess.run(command + ['--output-dir', str(ROOT / 'releases/2026.1')], capture_output=True, cwd=ROOT)
+        self.assertEqual(forbidden.returncode, 2)
+        paths = [ROOT / f'extraction/dairas_{year}.json' for year in (2021, 2025, 2026)]
+        before = {p: p.read_bytes() for p in paths}
+        with tempfile.TemporaryDirectory() as tmp:
+            candidate = subprocess.run(command + ['--output-dir', tmp], capture_output=True, text=True, cwd=ROOT)
+            self.assertEqual(candidate.returncode, 0, candidate.stderr)
+            for path in Path(tmp).glob('*.json'):
+                doc = json.loads(path.read_text())
+                self.assertEqual(doc['meta']['status'], 'unreviewed_candidate')
+                self.assertFalse(doc['meta']['release_eligible'])
+            partial = json.loads((Path(tmp) / 'dairas_2025.json').read_text())
+            self.assertTrue(partial['wilayas']['13']['problems'])
+            repeated = subprocess.run(command + ['--output-dir', tmp], capture_output=True, cwd=ROOT)
+            self.assertNotEqual(repeated.returncode, 0)
+        self.assertEqual(before, {p: p.read_bytes() for p in paths})
+
+    def test_checksums_reproduction_and_csv_are_bound_to_immutable_reference(self):
+        for path, expected in self.report['inputs'].items():
+            self.assertEqual(hashlib.sha256((ROOT / path).read_bytes()).hexdigest(), expected)
+        self.assertEqual(review.build(), (self.report, self.advisory, self.files))
+        self.assertEqual((ROOT / 'release-status.json').read_bytes(), review.encode(self.advisory))
+        for name, data in self.files.items():
+            self.assertEqual((ROOT / review.DEST / name).read_bytes(), data)
+        for line in self.files['SHA256SUMS'].decode().splitlines():
+            expected, name = line.split('  ')
+            self.assertEqual(hashlib.sha256(self.files[name]).hexdigest(), expected)
+        rows = list(csv.DictReader(io.StringIO(self.files['comparisons.csv'].decode())))
+        self.assertEqual(len(rows), 42)
+        self.assertTrue(all(r['disclaimer'] == self.reference['disclaimer'] for r in rows))
+        self.assertEqual(hashlib.sha256((ROOT / 'releases/2026.1/reference.json').read_bytes()).hexdigest(),
+                         self.report['reference_sha256'])
+
+
+if __name__ == '__main__':
+    unittest.main()

@@ -1,0 +1,2 @@
+# Optional: deterministic rendering of the newly reviewed PDF pages/crop.
+PyMuPDF==1.28.2
