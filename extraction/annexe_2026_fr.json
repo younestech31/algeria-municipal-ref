@@ -1,0 +1,2728 @@
+{
+ "meta": {
+  "document": "Arrêté interministériel du 17 Dhou El Kaâda 1447 correspondant au 5 mai 2026 modifiant et complétant l'arrêté interministériel du 22 juin 1985 fixant le répertoire des collectivités territoriales, institué par les dispositions de l'article 1er du décret n° 85-20 du 2 février 1985",
+  "jo": "Journal officiel n° 58 du 12 août 2026, pages 8-25",
+  "pdf": "https://www.joradp.dz/FTP/jo-francais/2026/F2026058.pdf",
+  "signataires": "Saïd SAYOUD (Intérieur, collectivités locales, transports); Abdelkrim BOUZRED (Finances)"
+ },
+ "lang": "fr",
+ "pages_total": 28,
+ "wilayas_new": [
+  {
+   "code": 59,
+   "name": "Aflou",
+   "page": 9
+  },
+  {
+   "code": 60,
+   "name": "Barika",
+   "page": 9
+  },
+  {
+   "code": 61,
+   "name": "El Kantara",
+   "page": 9
+  },
+  {
+   "code": 62,
+   "name": "Bir El Ater",
+   "page": 9
+  },
+  {
+   "code": 63,
+   "name": "El Aricha",
+   "page": 9
+  },
+  {
+   "code": 64,
+   "name": "Ksar Chellala",
+   "page": 9
+  },
+  {
+   "code": 65,
+   "name": "Aïn Ouessara",
+   "page": 9
+  },
+  {
+   "code": 66,
+   "name": "Messaad",
+   "page": 9
+  },
+  {
+   "code": 67,
+   "name": "Ksar El Boukhari",
+   "page": 9
+  },
+  {
+   "code": 68,
+   "name": "Bou Saada",
+   "page": 9
+  },
+  {
+   "code": 69,
+   "name": "El Abiodh Sidi Cheikh",
+   "page": 9
+  }
+ ],
+ "sections": [
+  {
+   "type": "unchanged",
+   "page": 8,
+   "text": "...  (sans changement)  ..."
+  },
+  {
+   "type": "unchanged",
+   "page": 10,
+   "text": "Les wilayas d’Adrar et de Chlef :  ...  (sans changement)  ..."
+  },
+  {
+   "type": "wilaya",
+   "page": 10,
+   "wilaya_name": "Laghouat",
+   "wilaya_code": "03",
+   "commune_count": 12,
+   "communes": [
+    {
+     "code": "0301",
+     "name": "Laghouat",
+     "seat": "Laghouat",
+     "page": 10
+    },
+    {
+     "code": "0302",
+     "name": "Ksar El Hirane",
+     "seat": "Ksar El Hirane",
+     "page": 10
+    },
+    {
+     "code": "0303",
+     "name": "Benacer Benchohra",
+     "seat": "Benacer Benchohra",
+     "page": 10
+    },
+    {
+     "code": "0304",
+     "name": "Sidi Makhlouf",
+     "seat": "Sidi Makhlouf",
+     "page": 10
+    },
+    {
+     "code": "0305",
+     "name": "Hassi Delaa",
+     "seat": "Hassi Delaa",
+     "page": 10
+    },
+    {
+     "code": "0306",
+     "name": "Hassi R’Mel",
+     "seat": "Hassi R’Mel",
+     "page": 10
+    },
+    {
+     "code": "0307",
+     "name": "Aïn Madhi",
+     "seat": "Aïn Madhi",
+     "page": 10
+    },
+    {
+     "code": "0308",
+     "name": "Tadjemout",
+     "seat": "Tadjemout",
+     "page": 10
+    },
+    {
+     "code": "0309",
+     "name": "Kheneg",
+     "seat": "Kheneg",
+     "page": 10
+    },
+    {
+     "code": "0318",
+     "name": "Tadjrouna",
+     "seat": "Tadjrouna",
+     "page": 10
+    },
+    {
+     "code": "0320",
+     "name": "El Assafia",
+     "seat": "El Assafia Gharbia",
+     "page": 10
+    },
+    {
+     "code": "0323",
+     "name": "El Haouita",
+     "seat": "El Haouita",
+     "page": 10
+    }
+   ]
+  },
+  {
+   "type": "unchanged",
+   "page": 11,
+   "text": "Wilaya d’Oum El Bouaghi :  ...  (sans changement)  ..."
+  },
+  {
+   "type": "wilaya",
+   "page": 11,
+   "wilaya_name": "Batna",
+   "wilaya_code": "05",
+   "commune_count": 53,
+   "communes": [
+    {
+     "code": "0501",
+     "name": "Batna",
+     "seat": "Batna",
+     "page": 11
+    },
+    {
+     "code": "0502",
+     "name": "Ghassira",
+     "seat": "Ouled Abed",
+     "page": 11
+    },
+    {
+     "code": "0503",
+     "name": "Maafa",
+     "seat": "Barbat",
+     "page": 11
+    },
+    {
+     "code": "0504",
+     "name": "Merouana",
+     "seat": "Merouana",
+     "page": 11
+    },
+    {
+     "code": "0505",
+     "name": "Seriana",
+     "seat": "Seriana",
+     "page": 11
+    },
+    {
+     "code": "0506",
+     "name": "Menaa",
+     "seat": "Menaa",
+     "page": 11
+    },
+    {
+     "code": "0507",
+     "name": "Elmadher",
+     "seat": "Elmadher",
+     "page": 11
+    },
+    {
+     "code": "0508",
+     "name": "Tazoult",
+     "seat": "Tazoult",
+     "page": 11
+    },
+    {
+     "code": "0509",
+     "name": "N’Gaous",
+     "seat": "N’Gaous",
+     "page": 11
+    },
+    {
+     "code": "0510",
+     "name": "Guigba",
+     "seat": "Guigba",
+     "page": 11
+    },
+    {
+     "code": "0511",
+     "name": "Inoughissene",
+     "seat": "Inoughissene",
+     "page": 11
+    },
+    {
+     "code": "0512",
+     "name": "Ouyoun El Assafir",
+     "seat": "Sidi Mansar",
+     "page": 11
+    },
+    {
+     "code": "0513",
+     "name": "Djerma",
+     "seat": "Sidi Khiar",
+     "page": 11
+    },
+    {
+     "code": "0516",
+     "name": "Arris",
+     "seat": "Arris",
+     "page": 11
+    },
+    {
+     "code": "0517",
+     "name": "Kimmel",
+     "seat": "Abbassa",
+     "page": 11
+    },
+    {
+     "code": "0519",
+     "name": "Aïn Djasser",
+     "seat": "Aïn Djasser",
+     "page": 11
+    },
+    {
+     "code": "0520",
+     "name": "Ouled Sellem",
+     "seat": "M’Cil",
+     "page": 11
+    },
+    {
+     "code": "0521",
+     "name": "Tigherghar",
+     "seat": "Tigherghar",
+     "page": 11
+    },
+    {
+     "code": "0522",
+     "name": "Aïn Yagout",
+     "seat": "Aïn Yagout",
+     "page": 11
+    },
+    {
+     "code": "0523",
+     "name": "Fesdis",
+     "seat": "Feidj Eddis Quessaya",
+     "page": 11
+    },
+    {
+     "code": "0524",
+     "name": "Sefiane",
+     "seat": "Sefiane",
+     "page": 11
+    },
+    {
+     "code": "0525",
+     "name": "Rahbat",
+     "seat": "Ouled Driss",
+     "page": 11
+    },
+    {
+     "code": "0526",
+     "name": "Tighanimine",
+     "seat": "Boussalah",
+     "page": 11
+    },
+    {
+     "code": "0527",
+     "name": "Lemsane",
+     "seat": "Koudiat M’Sara",
+     "page": 11
+    },
+    {
+     "code": "0528",
+     "name": "Ksar Belezma",
+     "seat": "El Ksar",
+     "page": 11
+    },
+    {
+     "code": "0530",
+     "name": "Ichmoul",
+     "seat": "Medina",
+     "page": 11
+    },
+    {
+     "code": "0531",
+     "name": "Foum Toub",
+     "seat": "Foum Toub",
+     "page": 11
+    },
+    {
+     "code": "0532",
+     "name": "Béni Fedhala El Hakania",
+     "seat": "Akkar",
+     "page": 12
+    },
+    {
+     "code": "0533",
+     "name": "Oued El Ma",
+     "seat": "Oued El Ma",
+     "page": 12
+    },
+    {
+     "code": "0534",
+     "name": "Talkhamt",
+     "seat": "M’Sara",
+     "page": 12
+    },
+    {
+     "code": "0535",
+     "name": "Bouzina",
+     "seat": "Aourir",
+     "page": 12
+    },
+    {
+     "code": "0536",
+     "name": "Chemora",
+     "seat": "Chemora",
+     "page": 12
+    },
+    {
+     "code": "0537",
+     "name": "Oued Chaaba",
+     "seat": "Lamberidi",
+     "page": 12
+    },
+    {
+     "code": "0538",
+     "name": "Taxlent",
+     "seat": "Taxlent",
+     "page": 12
+    },
+    {
+     "code": "0539",
+     "name": "Gosbat",
+     "seat": "Taref",
+     "page": 12
+    },
+    {
+     "code": "0540",
+     "name": "Ouled Aouf",
+     "seat": "Tamasaghit",
+     "page": 12
+    },
+    {
+     "code": "0541",
+     "name": "Boumagueur",
+     "seat": "Hassoune",
+     "page": 12
+    },
+    {
+     "code": "0544",
+     "name": "T’Kout",
+     "seat": "T’Kout",
+     "page": 12
+    },
+    {
+     "code": "0545",
+     "name": "Aïn Touta",
+     "seat": "Aïn Touta",
+     "page": 12
+    },
+    {
+     "code": "0546",
+     "name": "Hidoussa",
+     "seat": "Nafla",
+     "page": 12
+    },
+    {
+     "code": "0547",
+     "name": "Teniet El Abed",
+     "seat": "Teniet El Abed",
+     "page": 12
+    },
+    {
+     "code": "0548",
+     "name": "Oued Taga",
+     "seat": "Bouhmar",
+     "page": 12
+    },
+    {
+     "code": "0549",
+     "name": "Ouled Fadel",
+     "seat": "Touffana",
+     "page": 12
+    },
+    {
+     "code": "0550",
+     "name": "Timgad",
+     "seat": "Timgad",
+     "page": 12
+    },
+    {
+     "code": "0551",
+     "name": "Ras El Aïoun",
+     "seat": "Ras El Aïoun",
+     "page": 12
+    },
+    {
+     "code": "0552",
+     "name": "Chir",
+     "seat": "Chir",
+     "page": 12
+    },
+    {
+     "code": "0553",
+     "name": "Ouled Si Slimane",
+     "seat": "Ouled Si Slimane",
+     "page": 12
+    },
+    {
+     "code": "0554",
+     "name": "Zana El Beïda",
+     "seat": "Aïn El Beïda",
+     "page": 12
+    },
+    {
+     "code": "0557",
+     "name": "El Hassi",
+     "seat": "Tamahrit",
+     "page": 12
+    },
+    {
+     "code": "0558",
+     "name": "Lazrou",
+     "seat": "Lazrou",
+     "page": 12
+    },
+    {
+     "code": "0559",
+     "name": "Boumia",
+     "seat": "Aïn Roumane",
+     "page": 12
+    },
+    {
+     "code": "0560",
+     "name": "Boulhilat",
+     "seat": "Boulhilat",
+     "page": 12
+    },
+    {
+     "code": "0561",
+     "name": "Larbaa",
+     "seat": "Bouyakakène",
+     "page": 12
+    }
+   ]
+  },
+  {
+   "type": "unchanged",
+   "page": 13,
+   "text": "Wilaya de Béjaïa :  ...  (sans changement)  ..."
+  },
+  {
+   "type": "wilaya",
+   "page": 13,
+   "wilaya_name": "Biskra",
+   "wilaya_code": "07",
+   "commune_count": 22,
+   "communes": [
+    {
+     "code": "0701",
+     "name": "Biskra",
+     "seat": "Biskra",
+     "page": 13
+    },
+    {
+     "code": "0702",
+     "name": "Oumache",
+     "seat": "Oumache",
+     "page": 13
+    },
+    {
+     "code": "0704",
+     "name": "Chetma",
+     "seat": "Chetma",
+     "page": 13
+    },
+    {
+     "code": "0711",
+     "name": "Sidi Okba",
+     "seat": "Sidi Okba",
+     "page": 13
+    },
+    {
+     "code": "0712",
+     "name": "M’Chounèche",
+     "seat": "M’Chounèche",
+     "page": 13
+    },
+    {
+     "code": "0713",
+     "name": "El Haouch",
+     "seat": "El Haouch",
+     "page": 13
+    },
+    {
+     "code": "0714",
+     "name": "Aïn Naga",
+     "seat": "Aïn Naga",
+     "page": 13
+    },
+    {
+     "code": "0715",
+     "name": "Zeribet El Oued",
+     "seat": "Zeribet El Oued",
+     "page": 13
+    },
+    {
+     "code": "0716",
+     "name": "El Feïdh",
+     "seat": "El Feïdh",
+     "page": 13
+    },
+    {
+     "code": "0721",
+     "name": "Tolga",
+     "seat": "Tolga",
+     "page": 13
+    },
+    {
+     "code": "0722",
+     "name": "Lioua",
+     "seat": "Lioua",
+     "page": 13
+    },
+    {
+     "code": "0723",
+     "name": "Lichana",
+     "seat": "Lichana",
+     "page": 13
+    },
+    {
+     "code": "0724",
+     "name": "Ourlal",
+     "seat": "Ourlal",
+     "page": 13
+    },
+    {
+     "code": "0725",
+     "name": "M’Lili",
+     "seat": "M’Lili",
+     "page": 13
+    },
+    {
+     "code": "0726",
+     "name": "Foughala",
+     "seat": "Foughala",
+     "page": 13
+    },
+    {
+     "code": "0727",
+     "name": "Bordj Ben Azzouz",
+     "seat": "Bordj Ben Azzouz",
+     "page": 13
+    },
+    {
+     "code": "0728",
+     "name": "Meziraa",
+     "seat": "Meziraa",
+     "page": 13
+    },
+    {
+     "code": "0729",
+     "name": "Bouchagroun",
+     "seat": "Bouchagroun",
+     "page": 13
+    },
+    {
+     "code": "0730",
+     "name": "Mekhadma",
+     "seat": "Mekhadma",
+     "page": 13
+    },
+    {
+     "code": "0731",
+     "name": "El Ghrous",
+     "seat": "El Ghrous",
+     "page": 13
+    },
+    {
+     "code": "0732",
+     "name": "El Hadjeb",
+     "seat": "El Hadjeb",
+     "page": 13
+    },
+    {
+     "code": "0733",
+     "name": "Khangat Sidi Nadji",
+     "seat": "Khangat Sidi Nadji",
+     "page": 13
+    }
+   ]
+  },
+  {
+   "type": "unchanged",
+   "page": 14,
+   "text": "De la wilaya de Béchar à la wilaya de Tamenghasset :  ...  (sans changement)  ..."
+  },
+  {
+   "type": "wilaya",
+   "page": 14,
+   "wilaya_name": "Tébessa",
+   "wilaya_code": "12",
+   "commune_count": 24,
+   "communes": [
+    {
+     "code": "1201",
+     "name": "Tébessa",
+     "seat": "Tébessa",
+     "page": 14
+    },
+    {
+     "code": "1203",
+     "name": "Cheria",
+     "seat": "Cheria",
+     "page": 14
+    },
+    {
+     "code": "1204",
+     "name": "Stah Guentis",
+     "seat": "Stah Guentis",
+     "page": 14
+    },
+    {
+     "code": "1205",
+     "name": "El Aouinet",
+     "seat": "El Aouinet",
+     "page": 14
+    },
+    {
+     "code": "1206",
+     "name": "Lahouidjbet",
+     "seat": "Lahouidjbet",
+     "page": 14
+    },
+    {
+     "code": "1207",
+     "name": "Safsaf El Ouesra",
+     "seat": "Bir El Ouesra",
+     "page": 14
+    },
+    {
+     "code": "1208",
+     "name": "Hammamet",
+     "seat": "Hammamet",
+     "page": 14
+    },
+    {
+     "code": "1210",
+     "name": "Bir Mokkadem",
+     "seat": "Bir Mokkadem",
+     "page": 14
+    },
+    {
+     "code": "1211",
+     "name": "El Kouif",
+     "seat": "El Kouif",
+     "page": 14
+    },
+    {
+     "code": "1212",
+     "name": "Morsott",
+     "seat": "Morsott",
+     "page": 14
+    },
+    {
+     "code": "1213",
+     "name": "El Ogla",
+     "seat": "El Ogla",
+     "page": 14
+    },
+    {
+     "code": "1214",
+     "name": "Bir Dheheb",
+     "seat": "Bir Dheheb",
+     "page": 14
+    },
+    {
+     "code": "1216",
+     "name": "Gourrigueur",
+     "seat": "Satha",
+     "page": 14
+    },
+    {
+     "code": "1217",
+     "name": "Bekkaria",
+     "seat": "Bekkaria",
+     "page": 14
+    },
+    {
+     "code": "1218",
+     "name": "Boukhadra",
+     "seat": "Boukhadra",
+     "page": 14
+    },
+    {
+     "code": "1219",
+     "name": "Ouenza",
+     "seat": "Ouenza",
+     "page": 14
+    },
+    {
+     "code": "1220",
+     "name": "El Ma Labiod",
+     "seat": "El Ma Labiod",
+     "page": 14
+    },
+    {
+     "code": "1221",
+     "name": "Oum Ali",
+     "seat": "Oum Ali",
+     "page": 14
+    },
+    {
+     "code": "1222",
+     "name": "Thlidjene",
+     "seat": "Thlidjene",
+     "page": 14
+    },
+    {
+     "code": "1223",
+     "name": "Ain Zerga",
+     "seat": "Ain Zerga",
+     "page": 14
+    },
+    {
+     "code": "1224",
+     "name": "El Meridj",
+     "seat": "El Meridj",
+     "page": 14
+    },
+    {
+     "code": "1225",
+     "name": "Boulhaf Dyr",
+     "seat": "Boulhaf",
+     "page": 14
+    },
+    {
+     "code": "1226",
+     "name": "Bedjene",
+     "seat": "Bedjene",
+     "page": 14
+    },
+    {
+     "code": "1227",
+     "name": "El Mezeraa",
+     "seat": "Brighitha",
+     "page": 14
+    }
+   ]
+  },
+  {
+   "type": "wilaya",
+   "page": 15,
+   "wilaya_name": "Tlemcen",
+   "wilaya_code": "13",
+   "commune_count": 49,
+   "communes": [
+    {
+     "code": "1301",
+     "name": "Tlemcen",
+     "seat": "Tlemcen",
+     "page": 15
+    },
+    {
+     "code": "1302",
+     "name": "Béni Mester",
+     "seat": "Béni Mester",
+     "page": 15
+    },
+    {
+     "code": "1303",
+     "name": "Aïn Tallout",
+     "seat": "Aïn Tallout",
+     "page": 15
+    },
+    {
+     "code": "1304",
+     "name": "Remchi",
+     "seat": "Remchi",
+     "page": 15
+    },
+    {
+     "code": "1305",
+     "name": "El Fehoul",
+     "seat": "El Fehoul",
+     "page": 15
+    },
+    {
+     "code": "1306",
+     "name": "Sabra",
+     "seat": "Sabra",
+     "page": 15
+    },
+    {
+     "code": "1307",
+     "name": "Ghazaouet",
+     "seat": "Ghazaouet",
+     "page": 15
+    },
+    {
+     "code": "1308",
+     "name": "Souani",
+     "seat": "Sidi Boudjenane",
+     "page": 15
+    },
+    {
+     "code": "1309",
+     "name": "Djebala",
+     "seat": "Houanet",
+     "page": 15
+    },
+    {
+     "code": "1311",
+     "name": "Oued Lakhdar",
+     "seat": "Oued Lakhdar",
+     "page": 15
+    },
+    {
+     "code": "1312",
+     "name": "Aïn Fezza",
+     "seat": "Aïn Fezza",
+     "page": 15
+    },
+    {
+     "code": "1313",
+     "name": "Ouled Mimoun",
+     "seat": "Ouled Mimoun",
+     "page": 15
+    },
+    {
+     "code": "1314",
+     "name": "Amieur",
+     "seat": "Amieur",
+     "page": 15
+    },
+    {
+     "code": "1315",
+     "name": "Aïn Youcef",
+     "seat": "Aïn Youcef",
+     "page": 15
+    },
+    {
+     "code": "1316",
+     "name": "Zenata",
+     "seat": "Zenata",
+     "page": 15
+    },
+    {
+     "code": "1317",
+     "name": "Béni Snous",
+     "seat": "Khemis",
+     "page": 15
+    },
+    {
+     "code": "1318",
+     "name": "Bab El Assa",
+     "seat": "Bab El Assa",
+     "page": 15
+    },
+    {
+     "code": "1319",
+     "name": "Dar Yaghmouracène",
+     "seat": "El Bor",
+     "page": 15
+    },
+    {
+     "code": "1320",
+     "name": "Fellaoucène",
+     "seat": "Mahrez",
+     "page": 15
+    },
+    {
+     "code": "1321",
+     "name": "Azaïls",
+     "seat": "Tleta",
+     "page": 15
+    },
+    {
+     "code": "1322",
+     "name": "Sebaa Chioukh",
+     "seat": "Sebaa Chioukh",
+     "page": 15
+    },
+    {
+     "code": "1323",
+     "name": "Tirni Béni Hediel",
+     "seat": "Tirni",
+     "page": 15
+    },
+    {
+     "code": "1324",
+     "name": "Bensekrane",
+     "seat": "Bensekrane",
+     "page": 15
+    },
+    {
+     "code": "1325",
+     "name": "Aïn Nehala",
+     "seat": "Aïn Nekrouf",
+     "page": 15
+    },
+    {
+     "code": "1326",
+     "name": "Hennaya",
+     "seat": "Hennaya",
+     "page": 15
+    },
+    {
+     "code": "1327",
+     "name": "Maghnia",
+     "seat": "Maghnia",
+     "page": 16
+    },
+    {
+     "code": "1328",
+     "name": "Hammam Boughrara",
+     "seat": "Hammam Boughrara",
+     "page": 16
+    },
+    {
+     "code": "1329",
+     "name": "Souahlia",
+     "seat": "Tounane",
+     "page": 16
+    },
+    {
+     "code": "1330",
+     "name": "Msirda Fouaga",
+     "seat": "Arbouz",
+     "page": 16
+    },
+    {
+     "code": "1331",
+     "name": "Aïn Fetah",
+     "seat": "Aïn Fetah",
+     "page": 16
+    },
+    {
+     "code": "1333",
+     "name": "Souk Thlata",
+     "seat": "Souk Thlata",
+     "page": 16
+    },
+    {
+     "code": "1334",
+     "name": "Sidi Abdelli",
+     "seat": "Sidi Abdelli",
+     "page": 16
+    },
+    {
+     "code": "1335",
+     "name": "Sebdou",
+     "seat": "Sebdou",
+     "page": 16
+    },
+    {
+     "code": "1336",
+     "name": "Béni Ouarsous",
+     "seat": "Bordj Arima",
+     "page": 16
+    },
+    {
+     "code": "1337",
+     "name": "Sidi Medjahed",
+     "seat": "Sidi Medjahed",
+     "page": 16
+    },
+    {
+     "code": "1338",
+     "name": "Béni Boussaïd",
+     "seat": "Zouia",
+     "page": 16
+    },
+    {
+     "code": "1339",
+     "name": "Marsa Ben M’Hidi",
+     "seat": "Marsa Ben M’Hidi",
+     "page": 16
+    },
+    {
+     "code": "1340",
+     "name": "Nédroma",
+     "seat": "Nédroma",
+     "page": 16
+    },
+    {
+     "code": "1342",
+     "name": "Béni Bahdel",
+     "seat": "Béni Bahdel",
+     "page": 16
+    },
+    {
+     "code": "1344",
+     "name": "Honaïne",
+     "seat": "Honaïne",
+     "page": 16
+    },
+    {
+     "code": "1345",
+     "name": "Tianet",
+     "seat": "Tianet",
+     "page": 16
+    },
+    {
+     "code": "1346",
+     "name": "Ouled Riyah",
+     "seat": "Beni Yakoub",
+     "page": 16
+    },
+    {
+     "code": "1347",
+     "name": "Bouhlou",
+     "seat": "Bouhlou",
+     "page": 16
+    },
+    {
+     "code": "1348",
+     "name": "Béni Khellad",
+     "seat": "Béni Khellad",
+     "page": 16
+    },
+    {
+     "code": "1349",
+     "name": "Aïn Ghoraba",
+     "seat": "Aïn Ghoraba",
+     "page": 16
+    },
+    {
+     "code": "1350",
+     "name": "Chetouane",
+     "seat": "Chetouane",
+     "page": 16
+    },
+    {
+     "code": "1351",
+     "name": "Mansourah",
+     "seat": "Mansourah",
+     "page": 16
+    },
+    {
+     "code": "1352",
+     "name": "Béni Semiel",
+     "seat": "Aïn Isser",
+     "page": 16
+    },
+    {
+     "code": "1353",
+     "name": "Ain Kebira",
+     "seat": "Ain Kebira",
+     "page": 16
+    }
+   ]
+  },
+  {
+   "type": "wilaya",
+   "page": 17,
+   "wilaya_name": "Tiaret",
+   "wilaya_code": "14",
+   "commune_count": 36,
+   "communes": [
+    {
+     "code": "1401",
+     "name": "Tiaret",
+     "seat": "Tiaret",
+     "page": 17
+    },
+    {
+     "code": "1402",
+     "name": "Medroussa",
+     "seat": "Medroussa",
+     "page": 17
+    },
+    {
+     "code": "1403",
+     "name": "Aïn Bouchekif",
+     "seat": "Aïn Bouchekif",
+     "page": 17
+    },
+    {
+     "code": "1404",
+     "name": "Sidi Ali Mellal",
+     "seat": "Sidi Ali Mellal",
+     "page": 17
+    },
+    {
+     "code": "1405",
+     "name": "Aïn Dzarit",
+     "seat": "Aïn Dzarit",
+     "page": 17
+    },
+    {
+     "code": "1406",
+     "name": "Aïn Deheb",
+     "seat": "Aïn Deheb",
+     "page": 17
+    },
+    {
+     "code": "1407",
+     "name": "Sidi Bakhti",
+     "seat": "Sidi Bakhti",
+     "page": 17
+    },
+    {
+     "code": "1408",
+     "name": "Médrissa",
+     "seat": "Médrissa",
+     "page": 17
+    },
+    {
+     "code": "1410",
+     "name": "Madna",
+     "seat": "Madna",
+     "page": 17
+    },
+    {
+     "code": "1411",
+     "name": "Sebt",
+     "seat": "Sebt",
+     "page": 17
+    },
+    {
+     "code": "1412",
+     "name": "Mellakou",
+     "seat": "Mellakou",
+     "page": 17
+    },
+    {
+     "code": "1413",
+     "name": "Dahmouni",
+     "seat": "Dahmouni",
+     "page": 17
+    },
+    {
+     "code": "1414",
+     "name": "Rahouia",
+     "seat": "Rahouia",
+     "page": 17
+    },
+    {
+     "code": "1415",
+     "name": "Mahdia",
+     "seat": "Mahdia",
+     "page": 17
+    },
+    {
+     "code": "1416",
+     "name": "Sougueur",
+     "seat": "Sougueur",
+     "page": 17
+    },
+    {
+     "code": "1417",
+     "name": "Sidi Abdelghani",
+     "seat": "Sidi Abdelghani",
+     "page": 17
+    },
+    {
+     "code": "1418",
+     "name": "Aïn El Hadid",
+     "seat": "Aïn El Hadid",
+     "page": 17
+    },
+    {
+     "code": "1419",
+     "name": "Djebilet Rosfa",
+     "seat": "Djebilet Rosfa",
+     "page": 17
+    },
+    {
+     "code": "1420",
+     "name": "Naïma",
+     "seat": "Naïma",
+     "page": 17
+    },
+    {
+     "code": "1421",
+     "name": "Meghila",
+     "seat": "Meghila",
+     "page": 17
+    },
+    {
+     "code": "1422",
+     "name": "Guertoufa",
+     "seat": "Guertoufa",
+     "page": 17
+    },
+    {
+     "code": "1423",
+     "name": "Sidi Hosni",
+     "seat": "Sidi Hosni",
+     "page": 17
+    },
+    {
+     "code": "1424",
+     "name": "Djileli Ben Amar",
+     "seat": "Djileli Ben Amar",
+     "page": 17
+    },
+    {
+     "code": "1425",
+     "name": "Sebaïne",
+     "seat": "Sebaïne",
+     "page": 17
+    },
+    {
+     "code": "1426",
+     "name": "Tousnina",
+     "seat": "Tousnina",
+     "page": 17
+    },
+    {
+     "code": "1427",
+     "name": "Frenda",
+     "seat": "Frenda",
+     "page": 17
+    },
+    {
+     "code": "1428",
+     "name": "Aïn Kermes",
+     "seat": "Aïn Kermes",
+     "page": 17
+    },
+    {
+     "code": "1431",
+     "name": "Nadorah",
+     "seat": "Nadorah",
+     "page": 17
+    },
+    {
+     "code": "1432",
+     "name": "Tagdemt",
+     "seat": "Tagdemt",
+     "page": 18
+    },
+    {
+     "code": "1433",
+     "name": "Oued Lili",
+     "seat": "Oued Lili",
+     "page": 18
+    },
+    {
+     "code": "1434",
+     "name": "Mechraa Sfa",
+     "seat": "Mechraa Sfa",
+     "page": 18
+    },
+    {
+     "code": "1436",
+     "name": "Chehaïma",
+     "seat": "Chehaïma",
+     "page": 18
+    },
+    {
+     "code": "1437",
+     "name": "Takhemaret",
+     "seat": "Takhemaret",
+     "page": 18
+    },
+    {
+     "code": "1438",
+     "name": "Sidi Abderrahmane",
+     "seat": "Sidi Abderrahmane",
+     "page": 18
+    },
+    {
+     "code": "1441",
+     "name": "Faïdja",
+     "seat": "Faïdja",
+     "page": 18
+    },
+    {
+     "code": "1442",
+     "name": "Tidda",
+     "seat": "Tidda",
+     "page": 18
+    }
+   ]
+  },
+  {
+   "type": "unchanged",
+   "page": 18,
+   "text": "Wilaya de Tizi Ouzou et wilaya d’Alger :  ...  (sans changement)  ..."
+  },
+  {
+   "type": "wilaya",
+   "page": 18,
+   "wilaya_name": "Djelfa",
+   "wilaya_code": "17",
+   "commune_count": 18,
+   "communes": [
+    {
+     "code": "1701",
+     "name": "Djelfa",
+     "seat": "Djelfa",
+     "page": 18
+    },
+    {
+     "code": "1702",
+     "name": "Moudjbara",
+     "seat": "Moudjbara",
+     "page": 18
+    },
+    {
+     "code": "1703",
+     "name": "El Gueddid",
+     "seat": "El Gueddid",
+     "page": 18
+    },
+    {
+     "code": "1704",
+     "name": "Hassi Bahbah",
+     "seat": "Hassi Bahbah",
+     "page": 18
+    },
+    {
+     "code": "1705",
+     "name": "Aïn Maabed",
+     "seat": "Aïn Maabed",
+     "page": 18
+    },
+    {
+     "code": "1710",
+     "name": "Zaccar",
+     "seat": "Zaccar",
+     "page": 18
+    },
+    {
+     "code": "1712",
+     "name": "Sidi Baïzid",
+     "seat": "Sidi Baïzid",
+     "page": 18
+    },
+    {
+     "code": "1713",
+     "name": "M’Liliha",
+     "seat": "M’Liliha",
+     "page": 18
+    },
+    {
+     "code": "1714",
+     "name": "El Idrissia",
+     "seat": "El Idrissia",
+     "page": 18
+    },
+    {
+     "code": "1715",
+     "name": "Douis",
+     "seat": "Douis",
+     "page": 18
+    },
+    {
+     "code": "1716",
+     "name": "Hassi El Euch",
+     "seat": "Hassi El Euch",
+     "page": 18
+    },
+    {
+     "code": "1723",
+     "name": "Aïn Chouhada",
+     "seat": "Aïn Chouhada",
+     "page": 18
+    },
+    {
+     "code": "1725",
+     "name": "Dar Chioukh",
+     "seat": "Dar Chioukh",
+     "page": 18
+    },
+    {
+     "code": "1726",
+     "name": "Charef",
+     "seat": "Charef",
+     "page": 18
+    },
+    {
+     "code": "1727",
+     "name": "Ben Yaagoub",
+     "seat": "Ben Yaagoub",
+     "page": 18
+    },
+    {
+     "code": "1728",
+     "name": "Zaafrane",
+     "seat": "Zaafrane",
+     "page": 18
+    },
+    {
+     "code": "1730",
+     "name": "Aïn El Ibel",
+     "seat": "Aïn El Ibel",
+     "page": 18
+    },
+    {
+     "code": "1736",
+     "name": "Tadmit",
+     "seat": "Tadmit",
+     "page": 18
+    }
+   ]
+  },
+  {
+   "type": "unchanged",
+   "page": 19,
+   "text": "De la wilaya de Jijel à la wilaya de Constantine :  ...  (sans changement)  ..."
+  },
+  {
+   "type": "wilaya",
+   "page": 19,
+   "wilaya_name": "Médéa",
+   "wilaya_code": "26",
+   "commune_count": 43,
+   "communes": [
+    {
+     "code": "2601",
+     "name": "Médéa",
+     "seat": "Médéa",
+     "page": 19
+    },
+    {
+     "code": "2602",
+     "name": "Ouzera",
+     "seat": "Ouzera",
+     "page": 19
+    },
+    {
+     "code": "2605",
+     "name": "Aïssaouia",
+     "seat": "Zaouia",
+     "page": 19
+    },
+    {
+     "code": "2606",
+     "name": "Ouled Deïde",
+     "seat": "Djebel Sebagh Sidi Nadji",
+     "page": 19
+    },
+    {
+     "code": "2607",
+     "name": "El Omaria",
+     "seat": "El Omaria",
+     "page": 19
+    },
+    {
+     "code": "2609",
+     "name": "El Guelb El Kebir",
+     "seat": "El Guelb El Kebir",
+     "page": 19
+    },
+    {
+     "code": "2611",
+     "name": "Mezghenna",
+     "seat": "Mezghenna",
+     "page": 19
+    },
+    {
+     "code": "2612",
+     "name": "Ouled Brahim",
+     "seat": "Ouled Brahim",
+     "page": 19
+    },
+    {
+     "code": "2613",
+     "name": "Tizi Mahdi",
+     "seat": "Tizi Mahdi",
+     "page": 19
+    },
+    {
+     "code": "2614",
+     "name": "Sidi Ziane",
+     "seat": "Sidi Ziane",
+     "page": 19
+    },
+    {
+     "code": "2615",
+     "name": "Tamezguida",
+     "seat": "Tamezguida",
+     "page": 19
+    },
+    {
+     "code": "2616",
+     "name": "El Hamdania",
+     "seat": "El Hamdania",
+     "page": 19
+    },
+    {
+     "code": "2619",
+     "name": "Bouskène",
+     "seat": "Bouskène",
+     "page": 19
+    },
+    {
+     "code": "2620",
+     "name": "Rebaïa",
+     "seat": "Rebaïa",
+     "page": 19
+    },
+    {
+     "code": "2621",
+     "name": "Bouchrahil",
+     "seat": "Bouchrahil",
+     "page": 19
+    },
+    {
+     "code": "2624",
+     "name": "Baata",
+     "seat": "Baata",
+     "page": 19
+    },
+    {
+     "code": "2626",
+     "name": "Sidi Naamane",
+     "seat": "Sidi Naamane",
+     "page": 19
+    },
+    {
+     "code": "2627",
+     "name": "Ouled Bouachra",
+     "seat": "Ouled Bouachra",
+     "page": 19
+    },
+    {
+     "code": "2628",
+     "name": "Sidi Zahar",
+     "seat": "Sidi Zahar",
+     "page": 19
+    },
+    {
+     "code": "2629",
+     "name": "Oued Harbil",
+     "seat": "Oued Harbil",
+     "page": 19
+    },
+    {
+     "code": "2630",
+     "name": "Benchicao",
+     "seat": "Benchicao",
+     "page": 19
+    },
+    {
+     "code": "2633",
+     "name": "Souagui",
+     "seat": "Souagui",
+     "page": 19
+    },
+    {
+     "code": "2634",
+     "name": "Zoubiria",
+     "seat": "Zoubiria",
+     "page": 19
+    },
+    {
+     "code": "2636",
+     "name": "Al Azizia",
+     "seat": "Al Azizia",
+     "page": 19
+    },
+    {
+     "code": "2637",
+     "name": "Djouab",
+     "seat": "Nacerddine",
+     "page": 19
+    },
+    {
+     "code": "2639",
+     "name": "Meghraoua",
+     "seat": "Meghraoua",
+     "page": 19
+    },
+    {
+     "code": "2643",
+     "name": "Ouamri",
+     "seat": "Ouamri",
+     "page": 19
+    },
+    {
+     "code": "2644",
+     "name": "Si Mahdjoub",
+     "seat": "Si Mahdjoub",
+     "page": 19
+    },
+    {
+     "code": "2645",
+     "name": "Eddouair",
+     "seat": "Eddouair",
+     "page": 19
+    },
+    {
+     "code": "2646",
+     "name": "Béni Slimane",
+     "seat": "Béni Slimane",
+     "page": 19
+    },
+    {
+     "code": "2647",
+     "name": "Berrouaghia",
+     "seat": "Berrouaghia",
+     "page": 19
+    },
+    {
+     "code": "2648",
+     "name": "Seghouane",
+     "seat": "Seghouane",
+     "page": 20
+    },
+    {
+     "code": "2650",
+     "name": "Mihoub",
+     "seat": "Aïn Gueblia",
+     "page": 20
+    },
+    {
+     "code": "2652",
+     "name": "Tablat",
+     "seat": "Tablat",
+     "page": 20
+    },
+    {
+     "code": "2653",
+     "name": "Deux Bassins",
+     "seat": "Deux Bassins",
+     "page": 20
+    },
+    {
+     "code": "2654",
+     "name": "Draa Essamar",
+     "seat": "Draa Essamar",
+     "page": 20
+    },
+    {
+     "code": "2655",
+     "name": "Sidi Errabie",
+     "seat": "Si Lakhdar",
+     "page": 20
+    },
+    {
+     "code": "2656",
+     "name": "Bir Ben Abed",
+     "seat": "Zoudj El Beïda",
+     "page": 20
+    },
+    {
+     "code": "2659",
+     "name": "Bouaïchoune",
+     "seat": "Bouaïchoune",
+     "page": 20
+    },
+    {
+     "code": "2660",
+     "name": "Hannacha",
+     "seat": "Hannacha",
+     "page": 20
+    },
+    {
+     "code": "2661",
+     "name": "Sedraïa",
+     "seat": "Sedraïa",
+     "page": 20
+    },
+    {
+     "code": "2662",
+     "name": "Medjebar",
+     "seat": "Medjebar",
+     "page": 20
+    },
+    {
+     "code": "2663",
+     "name": "Khamsa Djoumaa",
+     "seat": "Khamsa Djoumaa",
+     "page": 20
+    }
+   ]
+  },
+  {
+   "type": "unchanged",
+   "page": 20,
+   "text": "Wilaya de Mostaganem :  ...  (sans changement)  ..."
+  },
+  {
+   "type": "wilaya",
+   "page": 20,
+   "wilaya_name": "M’Sila",
+   "wilaya_code": "28",
+   "commune_count": 24,
+   "communes": [
+    {
+     "code": "2801",
+     "name": "M’Sila",
+     "seat": "M’Sila",
+     "page": 20
+    },
+    {
+     "code": "2802",
+     "name": "Maadid",
+     "seat": "Maadid",
+     "page": 20
+    },
+    {
+     "code": "2803",
+     "name": "Hammam Dhalaa",
+     "seat": "Hammam Dhalaa",
+     "page": 20
+    },
+    {
+     "code": "2804",
+     "name": "Ouled Derradj",
+     "seat": "Ouled Derradj",
+     "page": 20
+    },
+    {
+     "code": "2805",
+     "name": "Tarmount",
+     "seat": "Tarmount",
+     "page": 20
+    },
+    {
+     "code": "2806",
+     "name": "M’Tarfa",
+     "seat": "Dialem",
+     "page": 20
+    },
+    {
+     "code": "2809",
+     "name": "Chellal",
+     "seat": "Chellal",
+     "page": 20
+    },
+    {
+     "code": "2810",
+     "name": "Ouled Madhi",
+     "seat": "Ouled Madhi",
+     "page": 20
+    },
+    {
+     "code": "2811",
+     "name": "Magra",
+     "seat": "Magra",
+     "page": 20
+    },
+    {
+     "code": "2812",
+     "name": "Berhoum",
+     "seat": "Berhoum",
+     "page": 20
+    },
+    {
+     "code": "2813",
+     "name": "Aïn Khadra",
+     "seat": "Aïn Khadra",
+     "page": 20
+    },
+    {
+     "code": "2814",
+     "name": "Ouled Addi Guebala",
+     "seat": "Ouled Addi Guebala",
+     "page": 20
+    },
+    {
+     "code": "2815",
+     "name": "Belaïba",
+     "seat": "Belaïba",
+     "page": 20
+    },
+    {
+     "code": "2816",
+     "name": "Sidi Aïssa",
+     "seat": "Sidi Aïssa",
+     "page": 20
+    },
+    {
+     "code": "2817",
+     "name": "Aïn El Hadjel",
+     "seat": "Aïn El Hadjel",
+     "page": 20
+    },
+    {
+     "code": "2818",
+     "name": "Sidi Hadjeres",
+     "seat": "Sidi Hadjeres",
+     "page": 20
+    },
+    {
+     "code": "2819",
+     "name": "Ouanougha",
+     "seat": "Méloiza",
+     "page": 20
+    },
+    {
+     "code": "2828",
+     "name": "Ouled Mansour",
+     "seat": "Ouled Moussa",
+     "page": 20
+    },
+    {
+     "code": "2829",
+     "name": "Maarif",
+     "seat": "Maarif",
+     "page": 20
+    },
+    {
+     "code": "2830",
+     "name": "Dehahna",
+     "seat": "Dehahna",
+     "page": 20
+    },
+    {
+     "code": "2831",
+     "name": "Bouti Sayah",
+     "seat": "Berarda",
+     "page": 20
+    },
+    {
+     "code": "2832",
+     "name": "Khetouti Sed El Djir",
+     "seat": "Khetouti Sed El Djir",
+     "page": 20
+    },
+    {
+     "code": "2840",
+     "name": "Souamaa",
+     "seat": "Oued Rekhail",
+     "page": 20
+    },
+    {
+     "code": "2845",
+     "name": "Béni Ilmane",
+     "seat": "Béni Ilmane",
+     "page": 20
+    }
+   ]
+  },
+  {
+   "type": "unchanged",
+   "page": 21,
+   "text": "De la wilaya de Mascara à la wilaya de d’Oran :  ...  (sans changement)  ..."
+  },
+  {
+   "type": "wilaya",
+   "page": 21,
+   "wilaya_name": "El Bayadh",
+   "wilaya_code": "32",
+   "commune_count": 15,
+   "communes": [
+    {
+     "code": "3201",
+     "name": "El Bayadh",
+     "seat": "El Bayadh",
+     "page": 21
+    },
+    {
+     "code": "3202",
+     "name": "Rogassa",
+     "seat": "Rogassa",
+     "page": 21
+    },
+    {
+     "code": "3203",
+     "name": "Stitten",
+     "seat": "Stitten",
+     "page": 21
+    },
+    {
+     "code": "3204",
+     "name": "Brézina",
+     "seat": "Brézina",
+     "page": 21
+    },
+    {
+     "code": "3205",
+     "name": "Ghassoul",
+     "seat": "Ghassoul",
+     "page": 21
+    },
+    {
+     "code": "3206",
+     "name": "Boualem",
+     "seat": "Boualem",
+     "page": 21
+    },
+    {
+     "code": "3210",
+     "name": "Bougtob",
+     "seat": "Bougtob",
+     "page": 21
+    },
+    {
+     "code": "3211",
+     "name": "El Kheïther",
+     "seat": "El Kheïther",
+     "page": 21
+    },
+    {
+     "code": "3212",
+     "name": "Kef El Ahmar",
+     "seat": "Kef El Ahmar",
+     "page": 21
+    },
+    {
+     "code": "3215",
+     "name": "Krakda",
+     "seat": "Krakda",
+     "page": 21
+    },
+    {
+     "code": "3217",
+     "name": "Cheguig",
+     "seat": "Cheguig",
+     "page": 21
+    },
+    {
+     "code": "3218",
+     "name": "Sidi Amar",
+     "seat": "Sidi Amar",
+     "page": 21
+    },
+    {
+     "code": "3220",
+     "name": "Tousmouline",
+     "seat": "Tousmouline",
+     "page": 21
+    },
+    {
+     "code": "3221",
+     "name": "Sidi Slimane",
+     "seat": "Sidi Slimane",
+     "page": 21
+    },
+    {
+     "code": "3222",
+     "name": "Sidi Tifour",
+     "seat": "Sidi Tifour",
+     "page": 21
+    }
+   ]
+  },
+  {
+   "type": "wilaya",
+   "page": 21,
+   "wilaya_name": "Aflou",
+   "wilaya_code": "59",
+   "commune_count": 12,
+   "communes": [
+    {
+     "code": "5901",
+     "name": "Aflou",
+     "seat": "Aflou",
+     "page": 21
+    },
+    {
+     "code": "5902",
+     "name": "Gueltat Sidi Saad",
+     "seat": "Gueltat Sidi Saad",
+     "page": 21
+    },
+    {
+     "code": "5903",
+     "name": "Aïn Sidi Ali",
+     "seat": "Aïn Sidi Ali",
+     "page": 21
+    },
+    {
+     "code": "5904",
+     "name": "El Beïdha",
+     "seat": "El Beïdha",
+     "page": 21
+    },
+    {
+     "code": "5905",
+     "name": "Brida",
+     "seat": "Brida",
+     "page": 21
+    },
+    {
+     "code": "5906",
+     "name": "El Ghicha",
+     "seat": "El Ghicha",
+     "page": 21
+    },
+    {
+     "code": "5907",
+     "name": "Hadj Mechri",
+     "seat": "Hadj Mechri",
+     "page": 21
+    },
+    {
+     "code": "5908",
+     "name": "Sebgag",
+     "seat": "Sebgag",
+     "page": 21
+    },
+    {
+     "code": "5909",
+     "name": "Taouiala",
+     "seat": "Taouiala",
+     "page": 21
+    },
+    {
+     "code": "5910",
+     "name": "Oued Morra",
+     "seat": "Oued Morra",
+     "page": 21
+    },
+    {
+     "code": "5911",
+     "name": "Oued M’Zi",
+     "seat": "Madna El Grada",
+     "page": 21
+    },
+    {
+     "code": "5912",
+     "name": "Sidi Bouzid",
+     "seat": "Sidi Bouzid",
+     "page": 21
+    }
+   ]
+  },
+  {
+   "type": "wilaya",
+   "page": 22,
+   "wilaya_name": "Barika",
+   "wilaya_code": "60",
+   "commune_count": 8,
+   "communes": [
+    {
+     "code": "6001",
+     "name": "Barika",
+     "seat": "Barika",
+     "page": 22
+    },
+    {
+     "code": "6002",
+     "name": "Bitam",
+     "seat": "Bitam",
+     "page": 22
+    },
+    {
+     "code": "6003",
+     "name": "Abdelkader Azil",
+     "seat": "Layadate",
+     "page": 22
+    },
+    {
+     "code": "6004",
+     "name": "Tilatou",
+     "seat": "Legridet",
+     "page": 22
+    },
+    {
+     "code": "6005",
+     "name": "Seggana",
+     "seat": "Seggana",
+     "page": 22
+    },
+    {
+     "code": "6006",
+     "name": "Djezzar",
+     "seat": "Merabtine",
+     "page": 22
+    },
+    {
+     "code": "6007",
+     "name": "M’Doukal",
+     "seat": "M’Doukal",
+     "page": 22
+    },
+    {
+     "code": "6008",
+     "name": "Ouled Ammar",
+     "seat": "Ouled Ammar",
+     "page": 22
+    }
+   ]
+  },
+  {
+   "type": "wilaya",
+   "page": 22,
+   "wilaya_name": "El Kantara",
+   "wilaya_code": "61",
+   "commune_count": 5,
+   "communes": [
+    {
+     "code": "6101",
+     "name": "El Kantara",
+     "seat": "El Kantara",
+     "page": 22
+    },
+    {
+     "code": "6102",
+     "name": "Aïn Zaatout",
+     "seat": "Aïn Zaatout",
+     "page": 22
+    },
+    {
+     "code": "6103",
+     "name": "Branis",
+     "seat": "Branis",
+     "page": 22
+    },
+    {
+     "code": "6104",
+     "name": "El Outaya",
+     "seat": "El Outaya",
+     "page": 22
+    },
+    {
+     "code": "6105",
+     "name": "Djemourah",
+     "seat": "Djemourah",
+     "page": 22
+    }
+   ]
+  },
+  {
+   "type": "wilaya",
+   "page": 22,
+   "wilaya_name": "Bir El Ater",
+   "wilaya_code": "62",
+   "commune_count": 4,
+   "communes": [
+    {
+     "code": "6201",
+     "name": "Bir El Ater",
+     "seat": "Bir El Ater",
+     "page": 22
+    },
+    {
+     "code": "6202",
+     "name": "Negrine",
+     "seat": "Negrine",
+     "page": 22
+    },
+    {
+     "code": "6203",
+     "name": "El Ogla El Melha",
+     "seat": "Ain Zeguig",
+     "page": 22
+    },
+    {
+     "code": "6204",
+     "name": "Ferkane",
+     "seat": "Ferkane",
+     "page": 22
+    }
+   ]
+  },
+  {
+   "type": "wilaya",
+   "page": 22,
+   "wilaya_name": "El Aricha",
+   "wilaya_code": "63",
+   "commune_count": 4,
+   "communes": [
+    {
+     "code": "6301",
+     "name": "El Aricha",
+     "seat": "El Aricha",
+     "page": 22
+    },
+    {
+     "code": "6302",
+     "name": "El Gor",
+     "seat": "El Gor",
+     "page": 22
+    },
+    {
+     "code": "6303",
+     "name": "Sidi Djillali",
+     "seat": "Sidi Djillali",
+     "page": 22
+    },
+    {
+     "code": "6304",
+     "name": "El Bouihi",
+     "seat": "El Bouihi",
+     "page": 22
+    }
+   ]
+  },
+  {
+   "type": "wilaya",
+   "page": 23,
+   "wilaya_name": "Ksar Chellala",
+   "wilaya_code": "64",
+   "commune_count": 6,
+   "communes": [
+    {
+     "code": "6401",
+     "name": "Ksar Chellala",
+     "seat": "Ksar Chellala",
+     "page": 23
+    },
+    {
+     "code": "6402",
+     "name": "Zmalet El Emir Abdelkader",
+     "seat": "Zmalet El Emir Abdelkader",
+     "page": 23
+    },
+    {
+     "code": "6403",
+     "name": "Rechaiga",
+     "seat": "Rechaiga",
+     "page": 23
+    },
+    {
+     "code": "6404",
+     "name": "Hamadia",
+     "seat": "Hamadia",
+     "page": 23
+    },
+    {
+     "code": "6405",
+     "name": "Serguine",
+     "seat": "Serguine",
+     "page": 23
+    },
+    {
+     "code": "6406",
+     "name": "Bougara",
+     "seat": "Bougara",
+     "page": 23
+    }
+   ]
+  },
+  {
+   "type": "wilaya",
+   "page": 23,
+   "wilaya_name": "Aïn Ouessara",
+   "wilaya_code": "65",
+   "commune_count": 10,
+   "communes": [
+    {
+     "code": "6501",
+     "name": "Aïn Ouessara",
+     "seat": "Aïn Ouessara",
+     "page": 23
+    },
+    {
+     "code": "6502",
+     "name": "Birine",
+     "seat": "Birine",
+     "page": 23
+    },
+    {
+     "code": "6503",
+     "name": "Bouira Lahdab",
+     "seat": "Bouira Lahdab",
+     "page": 23
+    },
+    {
+     "code": "6504",
+     "name": "El Khemis",
+     "seat": "El Khemis",
+     "page": 23
+    },
+    {
+     "code": "6505",
+     "name": "Sidi Ladjel",
+     "seat": "Sidi Ladjel",
+     "page": 23
+    },
+    {
+     "code": "6506",
+     "name": "Had Sahary",
+     "seat": "Had Sahary",
+     "page": 23
+    },
+    {
+     "code": "6507",
+     "name": "Guernini",
+     "seat": "Guernini",
+     "page": 23
+    },
+    {
+     "code": "6508",
+     "name": "Benhar",
+     "seat": "Benhar",
+     "page": 23
+    },
+    {
+     "code": "6509",
+     "name": "Hassi Fedoul",
+     "seat": "Hassi Fedoul",
+     "page": 23
+    },
+    {
+     "code": "6510",
+     "name": "Aïn Fekka",
+     "seat": "Aïn Fekka",
+     "page": 23
+    }
+   ]
+  },
+  {
+   "type": "wilaya",
+   "page": 23,
+   "wilaya_name": "Messaad",
+   "wilaya_code": "66",
+   "commune_count": 8,
+   "communes": [
+    {
+     "code": "6601",
+     "name": "Messaad",
+     "seat": "Messaad",
+     "page": 23
+    },
+    {
+     "code": "6602",
+     "name": "Sed Rahal",
+     "seat": "Sed Rahal",
+     "page": 23
+    },
+    {
+     "code": "6603",
+     "name": "Faïdh El Botma",
+     "seat": "Faïdh El Botma",
+     "page": 23
+    },
+    {
+     "code": "6604",
+     "name": "Guettara",
+     "seat": "Guettara",
+     "page": 23
+    },
+    {
+     "code": "6605",
+     "name": "Selmana",
+     "seat": "Selmana",
+     "page": 23
+    },
+    {
+     "code": "6606",
+     "name": "Oum Laadham",
+     "seat": "Oum Laadham",
+     "page": 23
+    },
+    {
+     "code": "6607",
+     "name": "Deldoul",
+     "seat": "Deldoul",
+     "page": 23
+    },
+    {
+     "code": "6608",
+     "name": "Amourah",
+     "seat": "Amourah",
+     "page": 23
+    }
+   ]
+  },
+  {
+   "type": "wilaya",
+   "page": 24,
+   "wilaya_name": "Ksar El Boukhari",
+   "wilaya_code": "67",
+   "commune_count": 21,
+   "communes": [
+    {
+     "code": "6701",
+     "name": "Ksar El Boukhari",
+     "seat": "Ksar El Boukhari",
+     "page": 24
+    },
+    {
+     "code": "6702",
+     "name": "Ouled Maaref",
+     "seat": "Ouled Maaref",
+     "page": 24
+    },
+    {
+     "code": "6703",
+     "name": "Aïn Boucif",
+     "seat": "Aïn Boucif",
+     "page": 24
+    },
+    {
+     "code": "6704",
+     "name": "Derrag",
+     "seat": "Derrag",
+     "page": 24
+    },
+    {
+     "code": "6705",
+     "name": "Bouaiche",
+     "seat": "Bouaiche",
+     "page": 24
+    },
+    {
+     "code": "6706",
+     "name": "Kef Lakhdar",
+     "seat": "Kef Lakhdar",
+     "page": 24
+    },
+    {
+     "code": "6707",
+     "name": "Chelalet El Adhaoura",
+     "seat": "Chelalet El Adhaoura",
+     "page": 24
+    },
+    {
+     "code": "6708",
+     "name": "Ouled Hellal",
+     "seat": "Kermat Chiha",
+     "page": 24
+    },
+    {
+     "code": "6709",
+     "name": "Tafraout",
+     "seat": "Tafraout",
+     "page": 24
+    },
+    {
+     "code": "6710",
+     "name": "Boghar",
+     "seat": "Boghar",
+     "page": 24
+    },
+    {
+     "code": "6711",
+     "name": "Sidi Damed",
+     "seat": "Sidi Damed",
+     "page": 24
+    },
+    {
+     "code": "6712",
+     "name": "Aziz",
+     "seat": "Aziz",
+     "page": 24
+    },
+    {
+     "code": "6713",
+     "name": "Chahbounia",
+     "seat": "Chahbounia",
+     "page": 24
+    },
+    {
+     "code": "6714",
+     "name": "Cheniguel",
+     "seat": "Cheniguel",
+     "page": 24
+    },
+    {
+     "code": "6715",
+     "name": "Aïn Ouksir",
+     "seat": "Aïn Ouksir",
+     "page": 24
+    },
+    {
+     "code": "6716",
+     "name": "Oum El Djallil",
+     "seat": "Mahdi Ben Barka",
+     "page": 24
+    },
+    {
+     "code": "6717",
+     "name": "M’Fatha",
+     "seat": "M’Fatha",
+     "page": 24
+    },
+    {
+     "code": "6718",
+     "name": "Boughezoul",
+     "seat": "Boughezoul",
+     "page": 24
+    },
+    {
+     "code": "6719",
+     "name": "El Ouinet",
+     "seat": "El Ouinet",
+     "page": 24
+    },
+    {
+     "code": "6720",
+     "name": "Ouled Antar",
+     "seat": "Ouled Antar",
+     "page": 24
+    },
+    {
+     "code": "6721",
+     "name": "Saneg",
+     "seat": "Mustapha Sayed El Ouali",
+     "page": 24
+    }
+   ]
+  },
+  {
+   "type": "wilaya",
+   "page": 25,
+   "wilaya_name": "Bou Saada",
+   "wilaya_code": "68",
+   "commune_count": 23,
+   "communes": [
+    {
+     "code": "6801",
+     "name": "Bou Saada",
+     "seat": "Bou Saada",
+     "page": 25
+    },
+    {
+     "code": "6802",
+     "name": "Khoubana",
+     "seat": "Bir Henni",
+     "page": 25
+    },
+    {
+     "code": "6803",
+     "name": "M’Cif",
+     "seat": "Bir Huellalia",
+     "page": 25
+    },
+    {
+     "code": "6804",
+     "name": "Ouled Sidi Brahim",
+     "seat": "Eddis",
+     "page": 25
+    },
+    {
+     "code": "6805",
+     "name": "Sidi Ameur",
+     "seat": "Sidi Ameur",
+     "page": 25
+    },
+    {
+     "code": "6806",
+     "name": "Tamsa",
+     "seat": "Tamsa",
+     "page": 25
+    },
+    {
+     "code": "6807",
+     "name": "Ben Srour",
+     "seat": "Ben Srour",
+     "page": 25
+    },
+    {
+     "code": "6808",
+     "name": "Ouled Slimane",
+     "seat": "Ouled Slimane",
+     "page": 25
+    },
+    {
+     "code": "6809",
+     "name": "El Houamed",
+     "seat": "Roumana",
+     "page": 25
+    },
+    {
+     "code": "6810",
+     "name": "El Hamel",
+     "seat": "El Hamel",
+     "page": 25
+    },
+    {
+     "code": "6811",
+     "name": "Zarzour",
+     "seat": "Zarzour",
+     "page": 25
+    },
+    {
+     "code": "6812",
+     "name": "Mouhamed Boudiaf",
+     "seat": "Mouhamed Boudiaf",
+     "page": 25
+    },
+    {
+     "code": "6813",
+     "name": "Benzouh",
+     "seat": "Benzouh",
+     "page": 25
+    },
+    {
+     "code": "6814",
+     "name": "Bir Foda",
+     "seat": "Bir Foda",
+     "page": 25
+    },
+    {
+     "code": "6815",
+     "name": "Aïn Farès",
+     "seat": "Aïn Farès",
+     "page": 25
+    },
+    {
+     "code": "6816",
+     "name": "Sidi M’Hamed",
+     "seat": "Bordj Belkhrif",
+     "page": 25
+    },
+    {
+     "code": "6817",
+     "name": "Menaâ",
+     "seat": "Menaâ",
+     "page": 25
+    },
+    {
+     "code": "6818",
+     "name": "Aïn El Meleh",
+     "seat": "Aïn El Meleh",
+     "page": 25
+    },
+    {
+     "code": "6819",
+     "name": "Medjedel",
+     "seat": "Medjedel",
+     "page": 25
+    },
+    {
+     "code": "6820",
+     "name": "Slim",
+     "seat": "Slim",
+     "page": 25
+    },
+    {
+     "code": "6821",
+     "name": "Aïn Errich",
+     "seat": "Aïn Errich",
+     "page": 25
+    },
+    {
+     "code": "6822",
+     "name": "Oultem",
+     "seat": "El Allig",
+     "page": 25
+    },
+    {
+     "code": "6823",
+     "name": "Djebel Messaad",
+     "seat": "Ain Oghrab",
+     "page": 25
+    }
+   ]
+  },
+  {
+   "type": "wilaya",
+   "page": 25,
+   "wilaya_name": "El Abiodh Sidi Cheikh",
+   "wilaya_code": "69",
+   "commune_count": 7,
+   "communes": [
+    {
+     "code": "6901",
+     "name": "El Abiodh Sidi Cheikh",
+     "seat": "El Abiodh Sidi Cheikh",
+     "page": 25
+    },
+    {
+     "code": "6902",
+     "name": "Aïn El Orak",
+     "seat": "Aïn El Orak",
+     "page": 25
+    },
+    {
+     "code": "6903",
+     "name": "Arbaouat",
+     "seat": "Arba fougani",
+     "page": 25
+    },
+    {
+     "code": "6904",
+     "name": "Boussemghoun",
+     "seat": "Boussemghoun",
+     "page": 25
+    },
+    {
+     "code": "6905",
+     "name": "Chellala",
+     "seat": "Chellala Dahrania",
+     "page": 25
+    },
+    {
+     "code": "6906",
+     "name": "El Bnoud",
+     "seat": "El Bnoud",
+     "page": 25
+    },
+    {
+     "code": "6907",
+     "name": "El Meharra",
+     "seat": "El Meharra",
+     "page": 25
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

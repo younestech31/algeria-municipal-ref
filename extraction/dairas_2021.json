@@ -1,0 +1,765 @@
+{
+ "meta": {
+  "decree": "DE 21-198 du 11 mai 2021",
+  "jo": "JO n° 38/2021 du 20 mai 2021",
+  "wilayas_affected": [
+   "01",
+   "07",
+   "08",
+   "11",
+   "30",
+   "33",
+   "39",
+   "47",
+   "49",
+   "50",
+   "51",
+   "52",
+   "53",
+   "54",
+   "55",
+   "56",
+   "57",
+   "58"
+  ],
+  "n_dairas": 78,
+  "n_communes": 162
+ },
+ "wilayas": {
+  "01": {
+   "name": "ADRAR",
+   "dairas": [
+    {
+     "seat": "Adrar",
+     "communes": [
+      "Adrar"
+     ]
+    },
+    {
+     "seat": "Fenoghil",
+     "communes": [
+      "Bouda",
+      "Ouled Ahmed Timmi",
+      "Fenoghil"
+     ]
+    },
+    {
+     "seat": "Reggane",
+     "communes": [
+      "Tamast",
+      "Tamantit",
+      "Reggane"
+     ]
+    },
+    {
+     "seat": "Aoulef",
+     "communes": [
+      "Sali",
+      "Aoulef"
+     ]
+    },
+    {
+     "seat": "Tsabit",
+     "communes": [
+      "Timekten",
+      "Tit",
+      "Akabli",
+      "Tsabit"
+     ]
+    },
+    {
+     "seat": "Zaouiet Kounta",
+     "communes": [
+      "Sebaâ",
+      "Zaouiet Kounta",
+      "In Zghmir"
+     ]
+    }
+   ],
+   "sans": [
+    "Sans changement de la wilaya de Chlef",
+    "à la wilaya de Béjaïa"
+   ],
+   "problems": [],
+   "expected_communes": 16,
+   "count_check": "✓"
+  },
+  "07": {
+   "name": "BISKRA",
+   "dairas": [
+    {
+     "seat": "Biskra",
+     "communes": [
+      "Biskra"
+     ]
+    },
+    {
+     "seat": "El Outaya",
+     "communes": [
+      "El Hadjeb",
+      "El Outaya"
+     ]
+    },
+    {
+     "seat": "Sidi Okba",
+     "communes": [
+      "Sidi Okba"
+     ]
+    },
+    {
+     "seat": "Tolga",
+     "communes": [
+      "El Haouch",
+      "Chetma",
+      "Aïn Naga",
+      "Tolga"
+     ]
+    },
+    {
+     "seat": "Ourlal",
+     "communes": [
+      "Bouchagroun",
+      "Lichana",
+      "Bordj Ben Azzouz",
+      "Ourlal"
+     ]
+    },
+    {
+     "seat": "Zeribet El Oued",
+     "communes": [
+      "Oumach",
+      "Lioua",
+      "M’Lili",
+      "Mekhadma",
+      "Zeribet El Oued",
+      "El Feïdh",
+      "Khenguet Sidi Nadji",
+      "Meziraâ"
+     ]
+    },
+    {
+     "seat": "El Kantara",
+     "communes": [
+      "El Kantara"
+     ]
+    },
+    {
+     "seat": "Foughala",
+     "communes": [
+      "Aïn Zaatout",
+      "Foughala"
+     ]
+    },
+    {
+     "seat": "M’Chounèche",
+     "communes": [
+      "El Ghrous",
+      "M’Chounèche"
+     ]
+    },
+    {
+     "seat": "Djemourah",
+     "communes": [
+      "Djemourah",
+      "Branis"
+     ]
+    }
+   ],
+   "sans": [],
+   "problems": [],
+   "expected_communes": 27,
+   "count_check": "✓"
+  },
+  "08": {
+   "name": "BECHAR",
+   "dairas": [
+    {
+     "seat": "Béchar",
+     "communes": [
+      "Béchar"
+     ]
+    },
+    {
+     "seat": "Béni Ounif",
+     "communes": [
+      "Béni Ounif"
+     ]
+    },
+    {
+     "seat": "Kenadsa",
+     "communes": [
+      "Kenadsa"
+     ]
+    },
+    {
+     "seat": "Abadla",
+     "communes": [
+      "Meridja",
+      "Abadla"
+     ]
+    },
+    {
+     "seat": "Lahmar",
+     "communes": [
+      "Mechraâ Houari Boumediène",
+      "Erg Ferradj",
+      "Lahmar"
+     ]
+    },
+    {
+     "seat": "Taghit",
+     "communes": [
+      "Boukaïs",
+      "Mogheul",
+      "Taghit"
+     ]
+    }
+   ],
+   "sans": [
+    "Sans changement de la wilaya de Blida",
+    "à la wilaya de Bouira"
+   ],
+   "problems": [],
+   "expected_communes": 11,
+   "count_check": "✓"
+  },
+  "11": {
+   "name": "TAMENGHASSET",
+   "dairas": [
+    {
+     "seat": "Tamenghasset",
+     "communes": [
+      "Tamenghasset"
+     ]
+    },
+    {
+     "seat": "Tazrouk",
+     "communes": [
+      "In Amguel",
+      "Tazrouk",
+      "Idelès",
+      "Abalessa"
+     ]
+    },
+    {
+     "seat": "Silet Abalessa",
+     "communes": [],
+     "flag": "no_match"
+    }
+   ],
+   "sans": [
+    "Sans changement de la wilaya de Tébessa",
+    "à la wilaya de Mascara"
+   ],
+   "problems": [],
+   "expected_communes": 5,
+   "count_check": "✓",
+   "seat_note": "مقعد دائرة 'Silet Abalessa' كما في نص JO 21-198 حرفياً (البلدية: Abalessa) — موثق لا مصلح"
+  },
+  "30": {
+   "name": "OUARGLA",
+   "dairas": [
+    {
+     "seat": "Ouargla",
+     "communes": [
+      "Ouargla"
+     ]
+    },
+    {
+     "seat": "Hassi Messaoud",
+     "communes": [
+      "Rouissat",
+      "Hassi Messaoud"
+     ]
+    },
+    {
+     "seat": "Sidi Khouiled",
+     "communes": [
+      "Sidi Khouiled"
+     ]
+    },
+    {
+     "seat": "N’Goussa",
+     "communes": [
+      "Aïn Beida",
+      "Hassi Ben Abdellah",
+      "N’Goussa"
+     ]
+    },
+    {
+     "seat": "El Borma",
+     "communes": [
+      "El Borma"
+     ]
+    }
+   ],
+   "sans": [
+    "Sans changement de la wilaya d’Oran",
+    "à la wilaya d’El Bayadh"
+   ],
+   "problems": [],
+   "expected_communes": 8,
+   "count_check": "✓"
+  },
+  "33": {
+   "name": "ILLIZI",
+   "dairas": [
+    {
+     "seat": "Illizi",
+     "communes": [
+      "Illizi"
+     ]
+    },
+    {
+     "seat": "Bordj Omar Driss",
+     "communes": [
+      "Bordj Omar Driss"
+     ]
+    },
+    {
+     "seat": "In Amenas",
+     "communes": [
+      "In Amenas"
+     ]
+    },
+    {
+     "seat": "Deb Deb",
+     "communes": [
+      "Deb Deb"
+     ]
+    }
+   ],
+   "sans": [
+    "Sans changement de la wilaya de Bordj Bou Arréridj",
+    "à la wilaya de Tissemsilt"
+   ],
+   "problems": [],
+   "expected_communes": 4,
+   "count_check": "✓"
+  },
+  "39": {
+   "name": "EL OUED",
+   "dairas": [
+    {
+     "seat": "El Oued",
+     "communes": [
+      "El Oued"
+     ]
+    },
+    {
+     "seat": "Taleb Larbi",
+     "communes": [
+      "Kouinine",
+      "Taleb Larbi"
+     ]
+    },
+    {
+     "seat": "Debila",
+     "communes": [
+      "Douar El Ma",
+      "Beni Guecha",
+      "Debila"
+     ]
+    },
+    {
+     "seat": "Guemar",
+     "communes": [
+      "Hassani Abdelkrim",
+      "Guemar"
+     ]
+    },
+    {
+     "seat": "Robbah",
+     "communes": [
+      "Taghzout",
+      "Ourmas",
+      "Robbah",
+      "El Ogla",
+      "Nakhla"
+     ]
+    },
+    {
+     "seat": "Hassi Khelifa",
+     "communes": [
+      "Hassi Khelifa"
+     ]
+    },
+    {
+     "seat": "Magrane",
+     "communes": [
+      "Trifaoui",
+      "Magrane"
+     ]
+    },
+    {
+     "seat": "Bayadha",
+     "communes": [
+      "Sidi Aoun",
+      "Bayadha"
+     ]
+    },
+    {
+     "seat": "Réguiba",
+     "communes": [
+      "Réguiba"
+     ]
+    },
+    {
+     "seat": "Mih Ouansa",
+     "communes": [
+      "Hamraia",
+      "Mih Ouansa",
+      "Oued El Alenda"
+     ]
+    }
+   ],
+   "sans": [
+    "Sans changement de la wilaya de Khenchela",
+    "à la wilaya de Aïn Témouchent"
+   ],
+   "problems": [],
+   "expected_communes": 22,
+   "count_check": "✓"
+  },
+  "47": {
+   "name": "GHARDAIA",
+   "dairas": [
+    {
+     "seat": "Ghardaïa",
+     "communes": [
+      "Ghardaïa"
+     ]
+    },
+    {
+     "seat": "Metlili",
+     "communes": [
+      "Metlili"
+     ]
+    },
+    {
+     "seat": "Berriane",
+     "communes": [
+      "Sebseb",
+      "Berriane"
+     ]
+    },
+    {
+     "seat": "El Guerrera",
+     "communes": [
+      "El Guerrera"
+     ]
+    },
+    {
+     "seat": "Zelfana",
+     "communes": [
+      "Zelfana"
+     ]
+    },
+    {
+     "seat": "Bounoura",
+     "communes": [
+      "Bounoura"
+     ]
+    },
+    {
+     "seat": "Dhayet Bendhahoua",
+     "communes": [
+      "El Atteuf",
+      "Dhayet Bendhahoua"
+     ]
+    },
+    {
+     "seat": "Mansoura",
+     "communes": [
+      "Mansoura"
+     ]
+    }
+   ],
+   "sans": [
+    "La wilaya de Relizane sans changement"
+   ],
+   "problems": [],
+   "expected_communes": 10,
+   "count_check": "✓"
+  },
+  "49": {
+   "name": "TIMIMOUN",
+   "dairas": [
+    {
+     "seat": "Timimoun",
+     "communes": [
+      "Timimoun"
+     ]
+    },
+    {
+     "seat": "Aougrout",
+     "communes": [
+      "Ouled Saïd",
+      "Aougrout"
+     ]
+    },
+    {
+     "seat": "Tinerkouk",
+     "communes": [
+      "Deldoul",
+      "Metarfa",
+      "Tinerkouk"
+     ]
+    },
+    {
+     "seat": "Charouine",
+     "communes": [
+      "Ksar Kaddour",
+      "Charouine",
+      "Talmine",
+      "Ouled Aïssa"
+     ]
+    }
+   ],
+   "sans": [],
+   "problems": [],
+   "expected_communes": 10,
+   "count_check": "✓"
+  },
+  "50": {
+   "name": "BORDJ BADJI MOKHTAR",
+   "dairas": [
+    {
+     "seat": "Bordj Badji Mokhtar",
+     "communes": [
+      "Bordj Badji Mokhtar",
+      "Timiaouine"
+     ]
+    }
+   ],
+   "sans": [],
+   "problems": [],
+   "expected_communes": 2,
+   "count_check": "✓"
+  },
+  "51": {
+   "name": "OULED DJELLAL",
+   "dairas": [
+    {
+     "seat": "Ouled Djellal",
+     "communes": [
+      "Ouled Djellal"
+     ]
+    },
+    {
+     "seat": "Sidi Khaled",
+     "communes": [
+      "Doucen",
+      "Chaïba",
+      "Sidi Khaled",
+      "Besbes",
+      "Ras El Miaad"
+     ]
+    }
+   ],
+   "sans": [],
+   "problems": [],
+   "expected_communes": 6,
+   "count_check": "✓"
+  },
+  "52": {
+   "name": "BENI ABBES",
+   "dairas": [
+    {
+     "seat": "Beni Abbès",
+     "communes": [
+      "Beni Abbès"
+     ]
+    },
+    {
+     "seat": "Kerzaz",
+     "communes": [
+      "Tamter",
+      "Kerzaz"
+     ]
+    },
+    {
+     "seat": "Igli",
+     "communes": [
+      "Timoudi",
+      "Igli"
+     ]
+    },
+    {
+     "seat": "El Ouata",
+     "communes": [
+      "El Ouata"
+     ]
+    },
+    {
+     "seat": "Ouled Khodeir",
+     "communes": [
+      "Béni Ikhlef",
+      "Ouled Khodeir"
+     ]
+    },
+    {
+     "seat": "Tabelbala",
+     "communes": [
+      "Ksabi",
+      "Tabelbala"
+     ]
+    }
+   ],
+   "sans": [],
+   "problems": [],
+   "expected_communes": 10,
+   "count_check": "✓"
+  },
+  "53": {
+   "name": "IN SALAH",
+   "dairas": [
+    {
+     "seat": "In Salah",
+     "communes": [
+      "In Salah"
+     ]
+    },
+    {
+     "seat": "In Ghar",
+     "communes": [
+      "Fouggaret Ezzaouia",
+      "In Ghar"
+     ]
+    }
+   ],
+   "sans": [],
+   "problems": [],
+   "expected_communes": 3,
+   "count_check": "✓"
+  },
+  "54": {
+   "name": "IN GUEZZAM",
+   "dairas": [
+    {
+     "seat": "In Guezzam",
+     "communes": [
+      "In Guezzam"
+     ]
+    },
+    {
+     "seat": "Tin Zaouatine",
+     "communes": [
+      "Tin Zaouatine"
+     ]
+    }
+   ],
+   "sans": [],
+   "problems": [],
+   "expected_communes": 2,
+   "count_check": "✓"
+  },
+  "55": {
+   "name": "TOUGGOURT",
+   "dairas": [
+    {
+     "seat": "Touggourt",
+     "communes": [
+      "Touggourt"
+     ]
+    },
+    {
+     "seat": "Taibet",
+     "communes": [
+      "Nezla",
+      "Tebesbest",
+      "Zaouia El Abidia",
+      "Taibet"
+     ]
+    },
+    {
+     "seat": "Megarine",
+     "communes": [
+      "M’Naguar",
+      "Benaceur",
+      "Megarine"
+     ]
+    },
+    {
+     "seat": "Temacine",
+     "communes": [
+      "Sidi Slimane",
+      "Temacine"
+     ]
+    },
+    {
+     "seat": "El Hadjira",
+     "communes": [
+      "Blidat Ameur",
+      "El Hadjira",
+      "El Allia"
+     ]
+    }
+   ],
+   "sans": [],
+   "problems": [],
+   "expected_communes": 13,
+   "count_check": "✓"
+  },
+  "56": {
+   "name": "DJANET",
+   "dairas": [
+    {
+     "seat": "Djanet",
+     "communes": [
+      "Djanet",
+      "Bordj El Houasse"
+     ]
+    }
+   ],
+   "sans": [],
+   "problems": [],
+   "expected_communes": 2,
+   "count_check": "✓"
+  },
+  "57": {
+   "name": "EL MEGAIER",
+   "dairas": [
+    {
+     "seat": "El Meghaier",
+     "communes": [
+      "El Meghaier"
+     ]
+    },
+    {
+     "seat": "Djamaâ",
+     "communes": [
+      "Sidi Khelil",
+      "Oum Touyour",
+      "Still",
+      "Djamaâ",
+      "Sidi Amrane",
+      "Tendla",
+      "M’Rara"
+     ]
+    }
+   ],
+   "sans": [],
+   "problems": [],
+   "expected_communes": 8,
+   "count_check": "✓"
+  },
+  "58": {
+   "name": "EL MENIAA",
+   "dairas": [
+    {
+     "seat": "El Meniaâ",
+     "communes": [
+      "El Meniaâ",
+      "Hassi Gara",
+      "Hassi Fehal"
+     ]
+    }
+   ],
+   "sans": [],
+   "problems": [],
+   "expected_communes": 3,
+   "count_check": "✓"
+  }
+ }
+}

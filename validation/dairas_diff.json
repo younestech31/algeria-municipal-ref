@@ -1,0 +1,437 @@
+{
+ "per_wilaya": [],
+ "jo_vs_repo": [
+  {
+   "wilaya": "30",
+   "jo": 5,
+   "repo": 4,
+   "jo_dairas": [
+    "Ouargla",
+    "Hassi Messaoud",
+    "Sidi Khouiled",
+    "N’Goussa",
+    "El Borma"
+   ],
+   "repo_dairas": [
+    "Hassi Messaoud",
+    "N'goussa",
+    "Ouargla",
+    "Sidi Khouiled"
+   ]
+  },
+  {
+   "wilaya": "33",
+   "jo": 4,
+   "repo": 2,
+   "jo_dairas": [
+    "Illizi",
+    "Bordj Omar Driss",
+    "In Amenas",
+    "Deb Deb"
+   ],
+   "repo_dairas": [
+    "Illizi",
+    "In Amenas"
+   ]
+  },
+  {
+   "wilaya": "55",
+   "jo": 5,
+   "repo": 6,
+   "jo_dairas": [
+    "Touggourt",
+    "Taibet",
+    "Megarine",
+    "Temacine",
+    "El Hadjira"
+   ],
+   "repo_dairas": [
+    "El Borma",
+    "El-Hadjira",
+    "Megarine",
+    "Taibet",
+    "Temacine",
+    "Touggourt"
+   ]
+  },
+  {
+   "wilaya": "58",
+   "jo": 1,
+   "repo": 2,
+   "jo_dairas": [
+    "El Meniaâ"
+   ],
+   "repo_dairas": [
+    "El Menia",
+    "Mansourah"
+   ]
+  }
+ ],
+ "unmatched": [],
+ "ar_missing": [],
+ "seat_not_commune": [
+  [
+   "01",
+   "Fenoghil",
+   "dairas_2021.json"
+  ],
+  [
+   "11",
+   "Silet Abalessa",
+   "dairas_2021.json"
+  ],
+  [
+   "26",
+   "El Azizia",
+   "dairas_2026.json"
+  ],
+  [
+   "32",
+   "Bougtoub",
+   "dairas_2026.json"
+  ],
+  [
+   "39",
+   "Mih Ouansa",
+   "dairas_2021.json"
+  ],
+  [
+   "55",
+   "Temacine",
+   "dairas_2021.json"
+  ]
+ ],
+ "ar_seat_variants": [
+  {
+   "wilaya": "05",
+   "seat_fr": "Arris",
+   "annex_ar": "آريس",
+   "fallback_ar": "أريس",
+   "fallback_src": "repo2026"
+  },
+  {
+   "wilaya": "05",
+   "seat_fr": "Ichmoul",
+   "annex_ar": "إيشمول",
+   "fallback_ar": "إشمول",
+   "fallback_src": "repo2026"
+  },
+  {
+   "wilaya": "08",
+   "seat_fr": "Kenadsa",
+   "annex_ar": "قنادسة",
+   "fallback_ar": "القنادسة",
+   "fallback_src": "repo2026"
+  },
+  {
+   "wilaya": "08",
+   "seat_fr": "Lahmar",
+   "annex_ar": "الاحمر",
+   "fallback_ar": "لحمر",
+   "fallback_src": "repo2026"
+  },
+  {
+   "wilaya": "12",
+   "seat_fr": "El Ma Labiod",
+   "annex_ar": "الماء الأبيض",
+   "fallback_ar": "الماء الابيض",
+   "fallback_src": "repo2026"
+  },
+  {
+   "wilaya": "13",
+   "seat_fr": "Mansourah",
+   "annex_ar": "المنصورة",
+   "fallback_ar": "منصورة",
+   "fallback_src": "repo2026"
+  },
+  {
+   "wilaya": "14",
+   "seat_fr": "Dahmouni",
+   "annex_ar": "الدحموني",
+   "fallback_ar": "دحموني",
+   "fallback_src": "repo2026"
+  },
+  {
+   "wilaya": "14",
+   "seat_fr": "Rahouia",
+   "annex_ar": "الرحوية",
+   "fallback_ar": "رحوية",
+   "fallback_src": "repo2026"
+  },
+  {
+   "wilaya": "17",
+   "seat_fr": "El Idrissia",
+   "annex_ar": "الإدريسية",
+   "fallback_ar": "الادريسية",
+   "fallback_src": "repo2026"
+  },
+  {
+   "wilaya": "17",
+   "seat_fr": "Aïn El Ibel",
+   "annex_ar": "عين الابل",
+   "fallback_ar": "عين الإبل",
+   "fallback_src": "repo2026"
+  },
+  {
+   "wilaya": "26",
+   "seat_fr": "Souagui",
+   "annex_ar": "السواقي",
+   "fallback_ar": "سيق",
+   "fallback_src": "repo2026"
+  },
+  {
+   "wilaya": "26",
+   "seat_fr": "Ouamri",
+   "annex_ar": "وامري",
+   "fallback_ar": "عوامري",
+   "fallback_src": "repo2026"
+  },
+  {
+   "wilaya": "28",
+   "seat_fr": "Chellal",
+   "annex_ar": "الشلال",
+   "fallback_ar": "شلال",
+   "fallback_src": "repo2026"
+  },
+  {
+   "wilaya": "30",
+   "seat_fr": "N’Goussa",
+   "annex_ar": "نقوسة",
+   "fallback_ar": "انقوسة",
+   "fallback_src": "repo2026"
+  },
+  {
+   "wilaya": "32",
+   "seat_fr": "Rogassa",
+   "annex_ar": "روقاصة",
+   "fallback_ar": "رقاصة",
+   "fallback_src": "repo2026"
+  },
+  {
+   "wilaya": "33",
+   "seat_fr": "In Amenas",
+   "annex_ar": "إن أميناس",
+   "fallback_ar": "إن أمناس",
+   "fallback_src": "repo2026"
+  },
+  {
+   "wilaya": "39",
+   "seat_fr": "Taleb Larbi",
+   "annex_ar": "طالب العربي",
+   "fallback_ar": "الطالب العربي",
+   "fallback_src": "repo2026"
+  },
+  {
+   "wilaya": "39",
+   "seat_fr": "Robbah",
+   "annex_ar": "رباح",
+   "fallback_ar": "الرباح",
+   "fallback_src": "repo2026"
+  },
+  {
+   "wilaya": "39",
+   "seat_fr": "Mih Ouansa",
+   "annex_ar": "ميه ونسى",
+   "fallback_ar": "اميه وانسة",
+   "fallback_src": "repo2026"
+  },
+  {
+   "wilaya": "49",
+   "seat_fr": "Tinerkouk",
+   "annex_ar": "تينركوك",
+   "fallback_ar": "تنركوك",
+   "fallback_src": "repo2026"
+  },
+  {
+   "wilaya": "51",
+   "seat_fr": "Sidi Khaled",
+   "annex_ar": "سيدي خالد",
+   "fallback_ar": "سيدي  خالد",
+   "fallback_src": "repo2026"
+  },
+  {
+   "wilaya": "52",
+   "seat_fr": "Igli",
+   "annex_ar": "أقلي",
+   "fallback_ar": "إقلي",
+   "fallback_src": "repo2026"
+  },
+  {
+   "wilaya": "52",
+   "seat_fr": "El Ouata",
+   "annex_ar": "الوطاء",
+   "fallback_ar": "الواتة",
+   "fallback_src": "repo2026"
+  },
+  {
+   "wilaya": "53",
+   "seat_fr": "In Salah",
+   "annex_ar": "إن صالح",
+   "fallback_ar": "عين صالح",
+   "fallback_src": "repo2026"
+  },
+  {
+   "wilaya": "53",
+   "seat_fr": "In Ghar",
+   "annex_ar": "إن غار",
+   "fallback_ar": "إينغر",
+   "fallback_src": "repo2026"
+  },
+  {
+   "wilaya": "54",
+   "seat_fr": "In Guezzam",
+   "annex_ar": "إن قزام",
+   "fallback_ar": "عين قزام",
+   "fallback_src": "repo2026"
+  },
+  {
+   "wilaya": "54",
+   "seat_fr": "Tin Zaouatine",
+   "annex_ar": "تين زاوتين",
+   "fallback_ar": "تين زواتين",
+   "fallback_src": "repo2026"
+  },
+  {
+   "wilaya": "55",
+   "seat_fr": "Touggourt",
+   "annex_ar": "توقرت",
+   "fallback_ar": "تقرت",
+   "fallback_src": "repo2026"
+  },
+  {
+   "wilaya": "59",
+   "seat_fr": "Aflou",
+   "annex_ar": "آفلو",
+   "fallback_ar": "أفلو",
+   "fallback_src": "repo2026"
+  },
+  {
+   "wilaya": "59",
+   "seat_fr": "Gueltat Sidi Saad",
+   "annex_ar": "قلتة سيدي سعد",
+   "fallback_ar": "قتلة سيدي سعيد",
+   "fallback_src": "repo2026"
+  },
+  {
+   "wilaya": "65",
+   "seat_fr": "Birine",
+   "annex_ar": "البيرين",
+   "fallback_ar": "بيرين",
+   "fallback_src": "repo2026"
+  },
+  {
+   "wilaya": "68",
+   "seat_fr": "Khoubana",
+   "annex_ar": "الخبانة",
+   "fallback_ar": "خبانة",
+   "fallback_src": "repo2026"
+  },
+  {
+   "wilaya": "68",
+   "seat_fr": "Ouled Sidi Brahim",
+   "annex_ar": "أولاد سيدي إبراهيم",
+   "fallback_ar": "أولاد سيدي ابراهيم",
+   "fallback_src": "repo2026"
+  },
+  {
+   "wilaya": "69",
+   "seat_fr": "Chellala",
+   "annex_ar": "الشلالة",
+   "fallback_ar": "شلالة",
+   "fallback_src": "repo2026"
+  }
+ ],
+ "commune_ar_variants": [
+  {
+   "wilaya": "07",
+   "code": "0727",
+   "annex_ar": "برج بن عزوز",
+   "ref_ar": "برج بن عزور"
+  },
+  {
+   "wilaya": "13",
+   "code": "1336",
+   "annex_ar": "بنى ورسوس",
+   "ref_ar": "بني ورسوس"
+  },
+  {
+   "wilaya": "13",
+   "code": "1337",
+   "annex_ar": "سيدي مجاهد",
+   "ref_ar": "سيدى مجاهد"
+  },
+  {
+   "wilaya": "13",
+   "code": "1339",
+   "annex_ar": "مرسى بن مهيدي",
+   "ref_ar": "مرسى بن مهيدى"
+  },
+  {
+   "wilaya": "14",
+   "code": "1438",
+   "annex_ar": "سيدي عبد الرحمن",
+   "ref_ar": "سيدي عبد الرحمان"
+  },
+  {
+   "wilaya": "14",
+   "code": "1433",
+   "annex_ar": "وادي ليلي",
+   "ref_ar": "وادى ليلي"
+  },
+  {
+   "wilaya": "14",
+   "code": "1407",
+   "annex_ar": "سيدي بختي",
+   "ref_ar": "سيدى بختي"
+  },
+  {
+   "wilaya": "51",
+   "code": "5103",
+   "annex_ar": "بسباس",
+   "ref_ar": "البسباس"
+  },
+  {
+   "wilaya": "52",
+   "code": "5206",
+   "annex_ar": "تبلبالة",
+   "ref_ar": "تبلبلة"
+  },
+  {
+   "wilaya": "53",
+   "code": "5303",
+   "annex_ar": "فقارت الزاوية",
+   "ref_ar": "فقارة الزاوية"
+  },
+  {
+   "wilaya": "55",
+   "code": "5504",
+   "annex_ar": "النزلة",
+   "ref_ar": "نزلة"
+  },
+  {
+   "wilaya": "55",
+   "code": "5505",
+   "annex_ar": "زاوية العابدية",
+   "ref_ar": "الزاوية العابدية"
+  },
+  {
+   "wilaya": "59",
+   "code": "5901",
+   "annex_ar": "أفلو",
+   "ref_ar": "آفلو"
+  }
+ ],
+ "meta": {
+  "total_communes": 1541,
+  "unique_assigned": 1541,
+  "duplicates": [],
+  "missing_assignment": [],
+  "phantom_codes": [],
+  "total_dairas": 550,
+  "per_source": {
+   "DE 26-253 (JO n°52/2026)": 142,
+   "DE 21-198 (JO n°38/2021)": 68,
+   "algerie-decoupage (مدقق JO، وضع 2026)": 340
+  }
+ }
+}

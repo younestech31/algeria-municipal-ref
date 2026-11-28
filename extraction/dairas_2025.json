@@ -1,0 +1,42 @@
+{
+ "meta": {
+  "decree": "DE 25-87 du 24 février 2025",
+  "jo": "JO n° 15/2025 du 6 mars 2025",
+  "wilayas_affected": [
+   "13"
+  ],
+  "n_dairas": 3,
+  "n_communes": 6
+ },
+ "wilayas": {
+  "13": {
+   "name": "Tlemcen",
+   "dairas": [
+    {
+     "seat": "Sebdou",
+     "communes": [
+      "..................... (sans",
+      "Sebdou"
+     ]
+    },
+    {
+     "seat": "El Aricha",
+     "communes": [
+      "El Aricha",
+      "El Gor",
+      "..................... (sans",
+      "............... (le reste"
+     ]
+    },
+    {
+     "seat": "Bab El Assa",
+     "communes": [],
+     "flag": "no_match"
+    }
+   ],
+   "sans": [],
+   "problems": [],
+   "seat_note": "ملحق 25-87 مختزل؛ سطر Bab El Assa كسطر رأس قسم في الـJO — موثق لا مصلح"
+  }
+ }
+}

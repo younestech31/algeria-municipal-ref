@@ -1,0 +1,8836 @@
+{
+ "meta": {
+  "source": "ONS Armature urbaine RGPH 2008 (web.archive.org de www.ons.dz/IMG/pdf/armature_urbaine_2008.pdf)",
+  "nature": "مصدر إحصائي رسمي — تدقيق متقاطع فقط، ليس مصدراً قانونياً"
+ },
+ "communes": {
+  "0101": {
+   "name": "Adrar",
+   "wilaya": "01",
+   "seq": 1,
+   "ons_page": 150
+  },
+  "0102": {
+   "name": "Tamest",
+   "wilaya": "01",
+   "seq": 2,
+   "ons_page": 150
+  },
+  "0103": {
+   "name": "Gharouine",
+   "wilaya": "01",
+   "seq": 3,
+   "ons_page": 150
+  },
+  "0104": {
+   "name": "Reggane",
+   "wilaya": "01",
+   "seq": 4,
+   "ons_page": 150
+  },
+  "0107": {
+   "name": "Ksar Kaddour",
+   "wilaya": "01",
+   "seq": 7,
+   "ons_page": 150
+  },
+  "0108": {
+   "name": "Tsabit",
+   "wilaya": "01",
+   "seq": 8,
+   "ons_page": 150
+  },
+  "0109": {
+   "name": "Timimoun",
+   "wilaya": "01",
+   "seq": 9,
+   "ons_page": 150
+  },
+  "0110": {
+   "name": "Ouled Said",
+   "wilaya": "01",
+   "seq": 10,
+   "ons_page": 150
+  },
+  "0111": {
+   "name": "Zaouiet Kounta",
+   "wilaya": "01",
+   "seq": 11,
+   "ons_page": 150
+  },
+  "0112": {
+   "name": "Aoulef",
+   "wilaya": "01",
+   "seq": 12,
+   "ons_page": 150
+  },
+  "0113": {
+   "name": "Timokten",
+   "wilaya": "01",
+   "seq": 13,
+   "ons_page": 150
+  },
+  "0114": {
+   "name": "Tamentit",
+   "wilaya": "01",
+   "seq": 14,
+   "ons_page": 150
+  },
+  "0115": {
+   "name": "Fenoughil",
+   "wilaya": "01",
+   "seq": 15,
+   "ons_page": 150
+  },
+  "0116": {
+   "name": "Tinerkouk",
+   "wilaya": "01",
+   "seq": 16,
+   "ons_page": 150
+  },
+  "0117": {
+   "name": "Deldoul",
+   "wilaya": "01",
+   "seq": 17,
+   "ons_page": 150
+  },
+  "0118": {
+   "name": "Sali",
+   "wilaya": "01",
+   "seq": 18,
+   "ons_page": 150
+  },
+  "0119": {
+   "name": "Akabili",
+   "wilaya": "01",
+   "seq": 19,
+   "ons_page": 150
+  },
+  "0120": {
+   "name": "Metarfa",
+   "wilaya": "01",
+   "seq": 20,
+   "ons_page": 150
+  },
+  "0121": {
+   "name": "Ouled Ahmed Timi",
+   "wilaya": "01",
+   "seq": 21,
+   "ons_page": 150
+  },
+  "0122": {
+   "name": "Bouda",
+   "wilaya": "01",
+   "seq": 22,
+   "ons_page": 150
+  },
+  "0123": {
+   "name": "Aougrout",
+   "wilaya": "01",
+   "seq": 23,
+   "ons_page": 150
+  },
+  "0124": {
+   "name": "Talmine",
+   "wilaya": "01",
+   "seq": 24,
+   "ons_page": 150
+  },
+  "0125": {
+   "name": "Bordj Badji Mokhtar",
+   "wilaya": "01",
+   "seq": 25,
+   "ons_page": 150
+  },
+  "0126": {
+   "name": "Sebaa",
+   "wilaya": "01",
+   "seq": 26,
+   "ons_page": 150
+  },
+  "0127": {
+   "name": "Ouled Aissa",
+   "wilaya": "01",
+   "seq": 27,
+   "ons_page": 150
+  },
+  "0128": {
+   "name": "Timiaouine",
+   "wilaya": "01",
+   "seq": 28,
+   "ons_page": 150
+  },
+  "0201": {
+   "name": "Chlef",
+   "wilaya": "02",
+   "seq": 1,
+   "ons_page": 150
+  },
+  "0202": {
+   "name": "Tenes",
+   "wilaya": "02",
+   "seq": 2,
+   "ons_page": 150
+  },
+  "0203": {
+   "name": "Benairia",
+   "wilaya": "02",
+   "seq": 3,
+   "ons_page": 150
+  },
+  "0204": {
+   "name": "El Karimia",
+   "wilaya": "02",
+   "seq": 4,
+   "ons_page": 150
+  },
+  "0205": {
+   "name": "Tadjena",
+   "wilaya": "02",
+   "seq": 5,
+   "ons_page": 150
+  },
+  "0206": {
+   "name": "Taougrite",
+   "wilaya": "02",
+   "seq": 6,
+   "ons_page": 150
+  },
+  "0207": {
+   "name": "Beni Haoua",
+   "wilaya": "02",
+   "seq": 7,
+   "ons_page": 150
+  },
+  "0208": {
+   "name": "Sobha",
+   "wilaya": "02",
+   "seq": 8,
+   "ons_page": 150
+  },
+  "0209": {
+   "name": "Harchoun",
+   "wilaya": "02",
+   "seq": 9,
+   "ons_page": 150
+  },
+  "0210": {
+   "name": "Ouled Fares",
+   "wilaya": "02",
+   "seq": 10,
+   "ons_page": 150
+  },
+  "0211": {
+   "name": "Sidi Akkacha",
+   "wilaya": "02",
+   "seq": 11,
+   "ons_page": 150
+  },
+  "0212": {
+   "name": "Boukadir",
+   "wilaya": "02",
+   "seq": 12,
+   "ons_page": 150
+  },
+  "0213": {
+   "name": "Beni Rached",
+   "wilaya": "02",
+   "seq": 13,
+   "ons_page": 150
+  },
+  "0214": {
+   "name": "Talassa",
+   "wilaya": "02",
+   "seq": 14,
+   "ons_page": 150
+  },
+  "0215": {
+   "name": "Harenfa",
+   "wilaya": "02",
+   "seq": 15,
+   "ons_page": 150
+  },
+  "0216": {
+   "name": "Oued Goussine",
+   "wilaya": "02",
+   "seq": 16,
+   "ons_page": 150
+  },
+  "0217": {
+   "name": "Dahra",
+   "wilaya": "02",
+   "seq": 17,
+   "ons_page": 151
+  },
+  "0218": {
+   "name": "Ouled Abbes",
+   "wilaya": "02",
+   "seq": 18,
+   "ons_page": 151
+  },
+  "0219": {
+   "name": "Sendjas",
+   "wilaya": "02",
+   "seq": 19,
+   "ons_page": 151
+  },
+  "0220": {
+   "name": "Zeboudja",
+   "wilaya": "02",
+   "seq": 20,
+   "ons_page": 151
+  },
+  "0221": {
+   "name": "Oued Sly",
+   "wilaya": "02",
+   "seq": 21,
+   "ons_page": 151
+  },
+  "0222": {
+   "name": "Abou El Hassen",
+   "wilaya": "02",
+   "seq": 22,
+   "ons_page": 151
+  },
+  "0223": {
+   "name": "El Marsa",
+   "wilaya": "02",
+   "seq": 23,
+   "ons_page": 151
+  },
+  "0224": {
+   "name": "Chettia",
+   "wilaya": "02",
+   "seq": 24,
+   "ons_page": 151
+  },
+  "0225": {
+   "name": "Sidi Abderrahmane",
+   "wilaya": "02",
+   "seq": 25,
+   "ons_page": 151
+  },
+  "0226": {
+   "name": "Moussadek",
+   "wilaya": "02",
+   "seq": 26,
+   "ons_page": 151
+  },
+  "0227": {
+   "name": "El Hadjadj",
+   "wilaya": "02",
+   "seq": 27,
+   "ons_page": 151
+  },
+  "0228": {
+   "name": "Labiodh Medjadja",
+   "wilaya": "02",
+   "seq": 28,
+   "ons_page": 151
+  },
+  "0229": {
+   "name": "Oued Fodda",
+   "wilaya": "02",
+   "seq": 29,
+   "ons_page": 151
+  },
+  "0230": {
+   "name": "Ouled Ben Abdelkader",
+   "wilaya": "02",
+   "seq": 30,
+   "ons_page": 151
+  },
+  "0231": {
+   "name": "Bouzeghaia",
+   "wilaya": "02",
+   "seq": 31,
+   "ons_page": 151
+  },
+  "0232": {
+   "name": "Ain Merane",
+   "wilaya": "02",
+   "seq": 32,
+   "ons_page": 151
+  },
+  "0233": {
+   "name": "Oum Drou",
+   "wilaya": "02",
+   "seq": 33,
+   "ons_page": 151
+  },
+  "0234": {
+   "name": "Breira",
+   "wilaya": "02",
+   "seq": 34,
+   "ons_page": 151
+  },
+  "0235": {
+   "name": "Beni Bouattab",
+   "wilaya": "02",
+   "seq": 35,
+   "ons_page": 151
+  },
+  "0301": {
+   "name": "Laghouat",
+   "wilaya": "03",
+   "seq": 1,
+   "ons_page": 151
+  },
+  "0302": {
+   "name": "Ksar El Hirane",
+   "wilaya": "03",
+   "seq": 2,
+   "ons_page": 151
+  },
+  "0303": {
+   "name": "Benacer Benchohra",
+   "wilaya": "03",
+   "seq": 3,
+   "ons_page": 151
+  },
+  "0304": {
+   "name": "Sidi Makhlouf",
+   "wilaya": "03",
+   "seq": 4,
+   "ons_page": 151
+  },
+  "0305": {
+   "name": "Hassi Dhelaa",
+   "wilaya": "03",
+   "seq": 5,
+   "ons_page": 151
+  },
+  "0306": {
+   "name": "Hassi R'Mel",
+   "wilaya": "03",
+   "seq": 6,
+   "ons_page": 151
+  },
+  "0307": {
+   "name": "Ain Madhi",
+   "wilaya": "03",
+   "seq": 7,
+   "ons_page": 151
+  },
+  "0308": {
+   "name": "Tadjemout",
+   "wilaya": "03",
+   "seq": 8,
+   "ons_page": 151
+  },
+  "0309": {
+   "name": "Kheneg",
+   "wilaya": "03",
+   "seq": 9,
+   "ons_page": 151
+  },
+  "0310": {
+   "name": "Gueltat Sidi Saad",
+   "wilaya": "03",
+   "seq": 10,
+   "ons_page": 151
+  },
+  "0311": {
+   "name": "Ain Sidi Ali",
+   "wilaya": "03",
+   "seq": 11,
+   "ons_page": 151
+  },
+  "0312": {
+   "name": "Beidha",
+   "wilaya": "03",
+   "seq": 12,
+   "ons_page": 151
+  },
+  "0313": {
+   "name": "Brida",
+   "wilaya": "03",
+   "seq": 13,
+   "ons_page": 151
+  },
+  "0314": {
+   "name": "El Ghicha",
+   "wilaya": "03",
+   "seq": 14,
+   "ons_page": 151
+  },
+  "0315": {
+   "name": "Hadj Mechri",
+   "wilaya": "03",
+   "seq": 15,
+   "ons_page": 151
+  },
+  "0316": {
+   "name": "Sebgag",
+   "wilaya": "03",
+   "seq": 16,
+   "ons_page": 151
+  },
+  "0317": {
+   "name": "Taouila",
+   "wilaya": "03",
+   "seq": 17,
+   "ons_page": 151
+  },
+  "0318": {
+   "name": "Tadjrouna",
+   "wilaya": "03",
+   "seq": 18,
+   "ons_page": 151
+  },
+  "0319": {
+   "name": "Aflou",
+   "wilaya": "03",
+   "seq": 19,
+   "ons_page": 151
+  },
+  "0320": {
+   "name": "El Assafia",
+   "wilaya": "03",
+   "seq": 20,
+   "ons_page": 151
+  },
+  "0321": {
+   "name": "Oued Morra",
+   "wilaya": "03",
+   "seq": 21,
+   "ons_page": 151
+  },
+  "0322": {
+   "name": "Oued M'Zi",
+   "wilaya": "03",
+   "seq": 22,
+   "ons_page": 151
+  },
+  "0323": {
+   "name": "El Haouaita",
+   "wilaya": "03",
+   "seq": 23,
+   "ons_page": 151
+  },
+  "0324": {
+   "name": "Sidi Bouzid",
+   "wilaya": "03",
+   "seq": 24,
+   "ons_page": 151
+  },
+  "0401": {
+   "name": "Oum El Bouaghi",
+   "wilaya": "04",
+   "seq": 1,
+   "ons_page": 152
+  },
+  "0402": {
+   "name": "Ain Beida",
+   "wilaya": "04",
+   "seq": 2,
+   "ons_page": 152
+  },
+  "0403": {
+   "name": "Ain M'Lila",
+   "wilaya": "04",
+   "seq": 3,
+   "ons_page": 152
+  },
+  "0404": {
+   "name": "Behir Chergui",
+   "wilaya": "04",
+   "seq": 4,
+   "ons_page": 152
+  },
+  "0405": {
+   "name": "El Amiria",
+   "wilaya": "04",
+   "seq": 5,
+   "ons_page": 152
+  },
+  "0406": {
+   "name": "Sigus",
+   "wilaya": "04",
+   "seq": 6,
+   "ons_page": 152
+  },
+  "0407": {
+   "name": "El Belala",
+   "wilaya": "04",
+   "seq": 7,
+   "ons_page": 152
+  },
+  "0408": {
+   "name": "Ain Babouche",
+   "wilaya": "04",
+   "seq": 8,
+   "ons_page": 152
+  },
+  "0409": {
+   "name": "Berriche",
+   "wilaya": "04",
+   "seq": 9,
+   "ons_page": 152
+  },
+  "0410": {
+   "name": "Ouled Hamla",
+   "wilaya": "04",
+   "seq": 10,
+   "ons_page": 152
+  },
+  "0411": {
+   "name": "Dhalaa",
+   "wilaya": "04",
+   "seq": 11,
+   "ons_page": 152
+  },
+  "0412": {
+   "name": "Ain Kercha",
+   "wilaya": "04",
+   "seq": 12,
+   "ons_page": 152
+  },
+  "0413": {
+   "name": "Hanchir Toumghani",
+   "wilaya": "04",
+   "seq": 13,
+   "ons_page": 152
+  },
+  "0414": {
+   "name": "El Djezia",
+   "wilaya": "04",
+   "seq": 14,
+   "ons_page": 152
+  },
+  "0415": {
+   "name": "Ain Diss",
+   "wilaya": "04",
+   "seq": 15,
+   "ons_page": 152
+  },
+  "0416": {
+   "name": "Fkirina",
+   "wilaya": "04",
+   "seq": 16,
+   "ons_page": 152
+  },
+  "0417": {
+   "name": "Souk Naamane",
+   "wilaya": "04",
+   "seq": 17,
+   "ons_page": 152
+  },
+  "0418": {
+   "name": "El Zorg",
+   "wilaya": "04",
+   "seq": 18,
+   "ons_page": 152
+  },
+  "0419": {
+   "name": "El Fedjoudj",
+   "wilaya": "04",
+   "seq": 19,
+   "ons_page": 152
+  },
+  "0420": {
+   "name": "Ouled Zouai",
+   "wilaya": "04",
+   "seq": 20,
+   "ons_page": 152
+  },
+  "0421": {
+   "name": "Bir Chouhada",
+   "wilaya": "04",
+   "seq": 21,
+   "ons_page": 152
+  },
+  "0422": {
+   "name": "Ksar Sbahi",
+   "wilaya": "04",
+   "seq": 22,
+   "ons_page": 152
+  },
+  "0423": {
+   "name": "Oued Nini",
+   "wilaya": "04",
+   "seq": 23,
+   "ons_page": 152
+  },
+  "0424": {
+   "name": "Meskiana",
+   "wilaya": "04",
+   "seq": 24,
+   "ons_page": 152
+  },
+  "0425": {
+   "name": "Ain Fakroun",
+   "wilaya": "04",
+   "seq": 25,
+   "ons_page": 152
+  },
+  "0426": {
+   "name": "Rehia",
+   "wilaya": "04",
+   "seq": 26,
+   "ons_page": 152
+  },
+  "0427": {
+   "name": "Ain Zitoun",
+   "wilaya": "04",
+   "seq": 27,
+   "ons_page": 152
+  },
+  "0428": {
+   "name": "Ouled Gacem",
+   "wilaya": "04",
+   "seq": 28,
+   "ons_page": 152
+  },
+  "0429": {
+   "name": "El Harmilia",
+   "wilaya": "04",
+   "seq": 29,
+   "ons_page": 152
+  },
+  "0501": {
+   "name": "Batna",
+   "wilaya": "05",
+   "seq": 1,
+   "ons_page": 152
+  },
+  "0502": {
+   "name": "Ghassira",
+   "wilaya": "05",
+   "seq": 2,
+   "ons_page": 152
+  },
+  "0503": {
+   "name": "Maafa",
+   "wilaya": "05",
+   "seq": 3,
+   "ons_page": 152
+  },
+  "0504": {
+   "name": "Merouana",
+   "wilaya": "05",
+   "seq": 4,
+   "ons_page": 152
+  },
+  "0505": {
+   "name": "Seriana",
+   "wilaya": "05",
+   "seq": 5,
+   "ons_page": 152
+  },
+  "0506": {
+   "name": "Menaa",
+   "wilaya": "05",
+   "seq": 6,
+   "ons_page": 152
+  },
+  "0507": {
+   "name": "El Madher",
+   "wilaya": "05",
+   "seq": 7,
+   "ons_page": 152
+  },
+  "0508": {
+   "name": "Tazoult",
+   "wilaya": "05",
+   "seq": 8,
+   "ons_page": 152
+  },
+  "0509": {
+   "name": "N'Gaous",
+   "wilaya": "05",
+   "seq": 9,
+   "ons_page": 152
+  },
+  "0510": {
+   "name": "Guigba",
+   "wilaya": "05",
+   "seq": 10,
+   "ons_page": 152
+  },
+  "0512": {
+   "name": "Ouyoun El Assafir",
+   "wilaya": "05",
+   "seq": 12,
+   "ons_page": 152
+  },
+  "0513": {
+   "name": "Djerma",
+   "wilaya": "05",
+   "seq": 13,
+   "ons_page": 152
+  },
+  "0514": {
+   "name": "Bitam",
+   "wilaya": "05",
+   "seq": 14,
+   "ons_page": 152
+  },
+  "0515": {
+   "name": "Metkaouak",
+   "wilaya": "05",
+   "seq": 15,
+   "ons_page": 153
+  },
+  "0516": {
+   "name": "Arris",
+   "wilaya": "05",
+   "seq": 16,
+   "ons_page": 153
+  },
+  "0517": {
+   "name": "Kimmel",
+   "wilaya": "05",
+   "seq": 17,
+   "ons_page": 153
+  },
+  "0518": {
+   "name": "Tilatou",
+   "wilaya": "05",
+   "seq": 18,
+   "ons_page": 153
+  },
+  "0519": {
+   "name": "Ain Djasser",
+   "wilaya": "05",
+   "seq": 19,
+   "ons_page": 153
+  },
+  "0520": {
+   "name": "Ouled Sellam",
+   "wilaya": "05",
+   "seq": 20,
+   "ons_page": 153
+  },
+  "0521": {
+   "name": "Tigharghar",
+   "wilaya": "05",
+   "seq": 21,
+   "ons_page": 153
+  },
+  "0522": {
+   "name": "Ain Yagout",
+   "wilaya": "05",
+   "seq": 22,
+   "ons_page": 153
+  },
+  "0523": {
+   "name": "Fesdis",
+   "wilaya": "05",
+   "seq": 23,
+   "ons_page": 153
+  },
+  "0524": {
+   "name": "Sefiane",
+   "wilaya": "05",
+   "seq": 24,
+   "ons_page": 153
+  },
+  "0525": {
+   "name": "Rahbat",
+   "wilaya": "05",
+   "seq": 25,
+   "ons_page": 153
+  },
+  "0526": {
+   "name": "Tighanimine",
+   "wilaya": "05",
+   "seq": 26,
+   "ons_page": 153
+  },
+  "0527": {
+   "name": "Lemcen",
+   "wilaya": "05",
+   "seq": 27,
+   "ons_page": 153
+  },
+  "0528": {
+   "name": "Ksar Belezma",
+   "wilaya": "05",
+   "seq": 28,
+   "ons_page": 153
+  },
+  "0529": {
+   "name": "Seggana",
+   "wilaya": "05",
+   "seq": 29,
+   "ons_page": 153
+  },
+  "0531": {
+   "name": "Foum Toub",
+   "wilaya": "05",
+   "seq": 31,
+   "ons_page": 153
+  },
+  "0532": {
+   "name": "Beni Foudhala El",
+   "wilaya": "05",
+   "seq": 32,
+   "ons_page": 153
+  },
+  "0533": {
+   "name": "Oued El Ma",
+   "wilaya": "05",
+   "seq": 33,
+   "ons_page": 153
+  },
+  "0534": {
+   "name": "Talkhemt",
+   "wilaya": "05",
+   "seq": 34,
+   "ons_page": 153
+  },
+  "0535": {
+   "name": "Bouzina",
+   "wilaya": "05",
+   "seq": 35,
+   "ons_page": 153
+  },
+  "0536": {
+   "name": "Chemora",
+   "wilaya": "05",
+   "seq": 36,
+   "ons_page": 153
+  },
+  "0537": {
+   "name": "Oued Chaaba",
+   "wilaya": "05",
+   "seq": 37,
+   "ons_page": 153
+  },
+  "0538": {
+   "name": "Taxlent",
+   "wilaya": "05",
+   "seq": 38,
+   "ons_page": 153
+  },
+  "0539": {
+   "name": "Gosbat",
+   "wilaya": "05",
+   "seq": 39,
+   "ons_page": 153
+  },
+  "0540": {
+   "name": "Ouled Aouf",
+   "wilaya": "05",
+   "seq": 40,
+   "ons_page": 153
+  },
+  "0541": {
+   "name": "Boumaguer",
+   "wilaya": "05",
+   "seq": 41,
+   "ons_page": 153
+  },
+  "0542": {
+   "name": "Barika",
+   "wilaya": "05",
+   "seq": 42,
+   "ons_page": 153
+  },
+  "0544": {
+   "name": "T'Kout",
+   "wilaya": "05",
+   "seq": 44,
+   "ons_page": 153
+  },
+  "0545": {
+   "name": "Ain Touta",
+   "wilaya": "05",
+   "seq": 45,
+   "ons_page": 153
+  },
+  "0546": {
+   "name": "Hidoussa",
+   "wilaya": "05",
+   "seq": 46,
+   "ons_page": 153
+  },
+  "0547": {
+   "name": "Theniet El Abed",
+   "wilaya": "05",
+   "seq": 47,
+   "ons_page": 153
+  },
+  "0548": {
+   "name": "Oued Taga",
+   "wilaya": "05",
+   "seq": 48,
+   "ons_page": 153
+  },
+  "0549": {
+   "name": "Ouled Fadel",
+   "wilaya": "05",
+   "seq": 49,
+   "ons_page": 153
+  },
+  "0550": {
+   "name": "Timgad",
+   "wilaya": "05",
+   "seq": 50,
+   "ons_page": 153
+  },
+  "0551": {
+   "name": "Ras El Aioun",
+   "wilaya": "05",
+   "seq": 51,
+   "ons_page": 153
+  },
+  "0552": {
+   "name": "Chir",
+   "wilaya": "05",
+   "seq": 52,
+   "ons_page": 153
+  },
+  "0553": {
+   "name": "Ouled Si Slimane",
+   "wilaya": "05",
+   "seq": 53,
+   "ons_page": 153
+  },
+  "0554": {
+   "name": "Zana El Beida",
+   "wilaya": "05",
+   "seq": 54,
+   "ons_page": 153
+  },
+  "0555": {
+   "name": "M'Doukal",
+   "wilaya": "05",
+   "seq": 55,
+   "ons_page": 153
+  },
+  "0556": {
+   "name": "Ouled Ammar",
+   "wilaya": "05",
+   "seq": 56,
+   "ons_page": 153
+  },
+  "0557": {
+   "name": "El Hassi",
+   "wilaya": "05",
+   "seq": 57,
+   "ons_page": 153
+  },
+  "0558": {
+   "name": "Lazrou",
+   "wilaya": "05",
+   "seq": 58,
+   "ons_page": 153
+  },
+  "0559": {
+   "name": "Boumia",
+   "wilaya": "05",
+   "seq": 59,
+   "ons_page": 153
+  },
+  "0560": {
+   "name": "Boulehilet",
+   "wilaya": "05",
+   "seq": 60,
+   "ons_page": 153
+  },
+  "0561": {
+   "name": "Larbaa",
+   "wilaya": "05",
+   "seq": 61,
+   "ons_page": 153
+  },
+  "0601": {
+   "name": "Bejaia",
+   "wilaya": "06",
+   "seq": 1,
+   "ons_page": 154
+  },
+  "0602": {
+   "name": "Amizour",
+   "wilaya": "06",
+   "seq": 2,
+   "ons_page": 154
+  },
+  "0603": {
+   "name": "Ferraoun",
+   "wilaya": "06",
+   "seq": 3,
+   "ons_page": 154
+  },
+  "0604": {
+   "name": "Taourirt Ighil",
+   "wilaya": "06",
+   "seq": 4,
+   "ons_page": 154
+  },
+  "0605": {
+   "name": "Chelata",
+   "wilaya": "06",
+   "seq": 5,
+   "ons_page": 154
+  },
+  "0606": {
+   "name": "Tamokra",
+   "wilaya": "06",
+   "seq": 6,
+   "ons_page": 154
+  },
+  "0607": {
+   "name": "Timzrit",
+   "wilaya": "06",
+   "seq": 7,
+   "ons_page": 154
+  },
+  "0608": {
+   "name": "Souk El Thenine",
+   "wilaya": "06",
+   "seq": 8,
+   "ons_page": 154
+  },
+  "0609": {
+   "name": "Sidi Said",
+   "wilaya": "06",
+   "seq": 9,
+   "ons_page": 154
+  },
+  "0610": {
+   "name": "Tinebdar",
+   "wilaya": "06",
+   "seq": 10,
+   "ons_page": 154
+  },
+  "0611": {
+   "name": "Tichi",
+   "wilaya": "06",
+   "seq": 11,
+   "ons_page": 154
+  },
+  "0612": {
+   "name": "Semaoune",
+   "wilaya": "06",
+   "seq": 12,
+   "ons_page": 154
+  },
+  "0613": {
+   "name": "Kendira",
+   "wilaya": "06",
+   "seq": 13,
+   "ons_page": 154
+  },
+  "0614": {
+   "name": "Tifra",
+   "wilaya": "06",
+   "seq": 14,
+   "ons_page": 154
+  },
+  "0616": {
+   "name": "Amalou",
+   "wilaya": "06",
+   "seq": 16,
+   "ons_page": 154
+  },
+  "0619": {
+   "name": "Toudja",
+   "wilaya": "06",
+   "seq": 19,
+   "ons_page": 154
+  },
+  "0620": {
+   "name": "Darguina",
+   "wilaya": "06",
+   "seq": 20,
+   "ons_page": 154
+  },
+  "0621": {
+   "name": "Sidi Ayad",
+   "wilaya": "06",
+   "seq": 21,
+   "ons_page": 154
+  },
+  "0622": {
+   "name": "Aokas",
+   "wilaya": "06",
+   "seq": 22,
+   "ons_page": 154
+  },
+  "0623": {
+   "name": "Beni Djellil",
+   "wilaya": "06",
+   "seq": 23,
+   "ons_page": 154
+  },
+  "0624": {
+   "name": "Adekar",
+   "wilaya": "06",
+   "seq": 24,
+   "ons_page": 154
+  },
+  "0625": {
+   "name": "Akbou",
+   "wilaya": "06",
+   "seq": 25,
+   "ons_page": 154
+  },
+  "0626": {
+   "name": "Seddouk",
+   "wilaya": "06",
+   "seq": 26,
+   "ons_page": 154
+  },
+  "0627": {
+   "name": "Tazmalt",
+   "wilaya": "06",
+   "seq": 27,
+   "ons_page": 154
+  },
+  "0629": {
+   "name": "Chemini",
+   "wilaya": "06",
+   "seq": 29,
+   "ons_page": 154
+  },
+  "0630": {
+   "name": "Souk Oufella",
+   "wilaya": "06",
+   "seq": 30,
+   "ons_page": 154
+  },
+  "0631": {
+   "name": "Taskriout",
+   "wilaya": "06",
+   "seq": 31,
+   "ons_page": 154
+  },
+  "0632": {
+   "name": "Tibane",
+   "wilaya": "06",
+   "seq": 32,
+   "ons_page": 154
+  },
+  "0633": {
+   "name": "Tala Hamza",
+   "wilaya": "06",
+   "seq": 33,
+   "ons_page": 154
+  },
+  "0634": {
+   "name": "Barbacha",
+   "wilaya": "06",
+   "seq": 34,
+   "ons_page": 154
+  },
+  "0635": {
+   "name": "Beni Ksila",
+   "wilaya": "06",
+   "seq": 35,
+   "ons_page": 154
+  },
+  "0636": {
+   "name": "Ouzellaguen",
+   "wilaya": "06",
+   "seq": 36,
+   "ons_page": 154
+  },
+  "0637": {
+   "name": "Bouhamza",
+   "wilaya": "06",
+   "seq": 37,
+   "ons_page": 154
+  },
+  "0638": {
+   "name": "Beni Melikech",
+   "wilaya": "06",
+   "seq": 38,
+   "ons_page": 154
+  },
+  "0639": {
+   "name": "Sidi Aich",
+   "wilaya": "06",
+   "seq": 39,
+   "ons_page": 154
+  },
+  "0640": {
+   "name": "El Kseur",
+   "wilaya": "06",
+   "seq": 40,
+   "ons_page": 154
+  },
+  "0641": {
+   "name": "Melbou",
+   "wilaya": "06",
+   "seq": 41,
+   "ons_page": 154
+  },
+  "0642": {
+   "name": "Akfadou",
+   "wilaya": "06",
+   "seq": 42,
+   "ons_page": 154
+  },
+  "0643": {
+   "name": "Leflaye",
+   "wilaya": "06",
+   "seq": 43,
+   "ons_page": 154
+  },
+  "0644": {
+   "name": "Kherrata",
+   "wilaya": "06",
+   "seq": 44,
+   "ons_page": 154
+  },
+  "0645": {
+   "name": "Draa El Kaid",
+   "wilaya": "06",
+   "seq": 45,
+   "ons_page": 154
+  },
+  "0646": {
+   "name": "Tamridjet",
+   "wilaya": "06",
+   "seq": 46,
+   "ons_page": 154
+  },
+  "0647": {
+   "name": "Ait Smail",
+   "wilaya": "06",
+   "seq": 47,
+   "ons_page": 154
+  },
+  "0648": {
+   "name": "Boukhelifa",
+   "wilaya": "06",
+   "seq": 48,
+   "ons_page": 154
+  },
+  "0649": {
+   "name": "Tizi N'Berber",
+   "wilaya": "06",
+   "seq": 49,
+   "ons_page": 154
+  },
+  "0650": {
+   "name": "Beni Maouche",
+   "wilaya": "06",
+   "seq": 50,
+   "ons_page": 154
+  },
+  "0651": {
+   "name": "Oued Ghir",
+   "wilaya": "06",
+   "seq": 51,
+   "ons_page": 154
+  },
+  "0652": {
+   "name": "Boudjellil",
+   "wilaya": "06",
+   "seq": 52,
+   "ons_page": 154
+  },
+  "0701": {
+   "name": "Biskra",
+   "wilaya": "07",
+   "seq": 1,
+   "ons_page": 155
+  },
+  "0702": {
+   "name": "Oumache",
+   "wilaya": "07",
+   "seq": 2,
+   "ons_page": 155
+  },
+  "0703": {
+   "name": "Branis",
+   "wilaya": "07",
+   "seq": 3,
+   "ons_page": 155
+  },
+  "0704": {
+   "name": "Chetma",
+   "wilaya": "07",
+   "seq": 4,
+   "ons_page": 155
+  },
+  "0705": {
+   "name": "Ouled Djellal",
+   "wilaya": "07",
+   "seq": 5,
+   "ons_page": 155
+  },
+  "0706": {
+   "name": "Ras El Miaad",
+   "wilaya": "07",
+   "seq": 6,
+   "ons_page": 155
+  },
+  "0707": {
+   "name": "Besbes",
+   "wilaya": "07",
+   "seq": 7,
+   "ons_page": 155
+  },
+  "0708": {
+   "name": "Sidi Khaled",
+   "wilaya": "07",
+   "seq": 8,
+   "ons_page": 155
+  },
+  "0709": {
+   "name": "Doucen",
+   "wilaya": "07",
+   "seq": 9,
+   "ons_page": 155
+  },
+  "0710": {
+   "name": "Ech Chaiba",
+   "wilaya": "07",
+   "seq": 10,
+   "ons_page": 155
+  },
+  "0711": {
+   "name": "Sidi Okba",
+   "wilaya": "07",
+   "seq": 11,
+   "ons_page": 155
+  },
+  "0713": {
+   "name": "El Haouch",
+   "wilaya": "07",
+   "seq": 13,
+   "ons_page": 155
+  },
+  "0714": {
+   "name": "Ain Naga",
+   "wilaya": "07",
+   "seq": 14,
+   "ons_page": 155
+  },
+  "0715": {
+   "name": "Zeribet El Oued",
+   "wilaya": "07",
+   "seq": 15,
+   "ons_page": 155
+  },
+  "0716": {
+   "name": "El Feidh",
+   "wilaya": "07",
+   "seq": 16,
+   "ons_page": 155
+  },
+  "0717": {
+   "name": "El Kantara",
+   "wilaya": "07",
+   "seq": 17,
+   "ons_page": 155
+  },
+  "0718": {
+   "name": "Ain Zaatout",
+   "wilaya": "07",
+   "seq": 18,
+   "ons_page": 155
+  },
+  "0719": {
+   "name": "El Outaya",
+   "wilaya": "07",
+   "seq": 19,
+   "ons_page": 155
+  },
+  "0720": {
+   "name": "Djemorah",
+   "wilaya": "07",
+   "seq": 20,
+   "ons_page": 155
+  },
+  "0721": {
+   "name": "Tolga",
+   "wilaya": "07",
+   "seq": 21,
+   "ons_page": 155
+  },
+  "0722": {
+   "name": "Lioua",
+   "wilaya": "07",
+   "seq": 22,
+   "ons_page": 155
+  },
+  "0723": {
+   "name": "Lichana",
+   "wilaya": "07",
+   "seq": 23,
+   "ons_page": 155
+  },
+  "0724": {
+   "name": "Oughlal",
+   "wilaya": "07",
+   "seq": 24,
+   "ons_page": 155
+  },
+  "0725": {
+   "name": "Mlili",
+   "wilaya": "07",
+   "seq": 25,
+   "ons_page": 155
+  },
+  "0726": {
+   "name": "Foughala",
+   "wilaya": "07",
+   "seq": 26,
+   "ons_page": 155
+  },
+  "0727": {
+   "name": "Bordj Ben Azzouz",
+   "wilaya": "07",
+   "seq": 27,
+   "ons_page": 155
+  },
+  "0729": {
+   "name": "Bouchagroun",
+   "wilaya": "07",
+   "seq": 29,
+   "ons_page": 155
+  },
+  "0730": {
+   "name": "Mekhadma",
+   "wilaya": "07",
+   "seq": 30,
+   "ons_page": 155
+  },
+  "0731": {
+   "name": "El Ghrous",
+   "wilaya": "07",
+   "seq": 31,
+   "ons_page": 155
+  },
+  "0732": {
+   "name": "El Hadjeb",
+   "wilaya": "07",
+   "seq": 32,
+   "ons_page": 155
+  },
+  "0733": {
+   "name": "Khangat Sidi",
+   "wilaya": "07",
+   "seq": 33,
+   "ons_page": 155
+  },
+  "0801": {
+   "name": "Bechar",
+   "wilaya": "08",
+   "seq": 1,
+   "ons_page": 155
+  },
+  "0802": {
+   "name": "Erg Ferradj",
+   "wilaya": "08",
+   "seq": 2,
+   "ons_page": 155
+  },
+  "0803": {
+   "name": "Ouled Khoudir",
+   "wilaya": "08",
+   "seq": 3,
+   "ons_page": 155
+  },
+  "0804": {
+   "name": "Meridja",
+   "wilaya": "08",
+   "seq": 4,
+   "ons_page": 155
+  },
+  "0805": {
+   "name": "Timmoudi",
+   "wilaya": "08",
+   "seq": 5,
+   "ons_page": 155
+  },
+  "0806": {
+   "name": "Lahmar",
+   "wilaya": "08",
+   "seq": 6,
+   "ons_page": 155
+  },
+  "0807": {
+   "name": "Beni Abbes",
+   "wilaya": "08",
+   "seq": 7,
+   "ons_page": 155
+  },
+  "0808": {
+   "name": "Beni Ikhlef",
+   "wilaya": "08",
+   "seq": 8,
+   "ons_page": 155
+  },
+  "0809": {
+   "name": "Mechraa H.Boumediene",
+   "wilaya": "08",
+   "seq": 9,
+   "ons_page": 155
+  },
+  "0810": {
+   "name": "Kenadsa",
+   "wilaya": "08",
+   "seq": 10,
+   "ons_page": 155
+  },
+  "0812": {
+   "name": "Tabelbala",
+   "wilaya": "08",
+   "seq": 12,
+   "ons_page": 156
+  },
+  "0813": {
+   "name": "Taghit",
+   "wilaya": "08",
+   "seq": 13,
+   "ons_page": 156
+  },
+  "0814": {
+   "name": "El Ouata",
+   "wilaya": "08",
+   "seq": 14,
+   "ons_page": 156
+  },
+  "0815": {
+   "name": "Boukais",
+   "wilaya": "08",
+   "seq": 15,
+   "ons_page": 156
+  },
+  "0816": {
+   "name": "Mougheul",
+   "wilaya": "08",
+   "seq": 16,
+   "ons_page": 156
+  },
+  "0817": {
+   "name": "Abadla",
+   "wilaya": "08",
+   "seq": 17,
+   "ons_page": 156
+  },
+  "0818": {
+   "name": "Kerzaz",
+   "wilaya": "08",
+   "seq": 18,
+   "ons_page": 156
+  },
+  "0819": {
+   "name": "Ksabi",
+   "wilaya": "08",
+   "seq": 19,
+   "ons_page": 156
+  },
+  "0820": {
+   "name": "Tamert",
+   "wilaya": "08",
+   "seq": 20,
+   "ons_page": 156
+  },
+  "0821": {
+   "name": "Beni Ounif",
+   "wilaya": "08",
+   "seq": 21,
+   "ons_page": 156
+  },
+  "0901": {
+   "name": "Blida",
+   "wilaya": "09",
+   "seq": 1,
+   "ons_page": 156
+  },
+  "0902": {
+   "name": "Chebli",
+   "wilaya": "09",
+   "seq": 2,
+   "ons_page": 156
+  },
+  "0903": {
+   "name": "Bouinan",
+   "wilaya": "09",
+   "seq": 3,
+   "ons_page": 156
+  },
+  "0904": {
+   "name": "Oued El Alleug",
+   "wilaya": "09",
+   "seq": 4,
+   "ons_page": 156
+  },
+  "0907": {
+   "name": "Ouled Yaich",
+   "wilaya": "09",
+   "seq": 7,
+   "ons_page": 156
+  },
+  "0908": {
+   "name": "Chrea",
+   "wilaya": "09",
+   "seq": 8,
+   "ons_page": 156
+  },
+  "0910": {
+   "name": "El Affroun",
+   "wilaya": "09",
+   "seq": 10,
+   "ons_page": 156
+  },
+  "0911": {
+   "name": "Chiffa",
+   "wilaya": "09",
+   "seq": 11,
+   "ons_page": 156
+  },
+  "0912": {
+   "name": "Hammam Melouane",
+   "wilaya": "09",
+   "seq": 12,
+   "ons_page": 156
+  },
+  "0913": {
+   "name": "Ben Khelil",
+   "wilaya": "09",
+   "seq": 13,
+   "ons_page": 156
+  },
+  "0914": {
+   "name": "Soumaa",
+   "wilaya": "09",
+   "seq": 14,
+   "ons_page": 156
+  },
+  "0916": {
+   "name": "Mouzaia",
+   "wilaya": "09",
+   "seq": 16,
+   "ons_page": 156
+  },
+  "0917": {
+   "name": "Souhane",
+   "wilaya": "09",
+   "seq": 17,
+   "ons_page": 156
+  },
+  "0918": {
+   "name": "Meftah",
+   "wilaya": "09",
+   "seq": 18,
+   "ons_page": 156
+  },
+  "0919": {
+   "name": "Ouled Slama",
+   "wilaya": "09",
+   "seq": 19,
+   "ons_page": 156
+  },
+  "0920": {
+   "name": "Boufarik",
+   "wilaya": "09",
+   "seq": 20,
+   "ons_page": 156
+  },
+  "0921": {
+   "name": "Oued Djer",
+   "wilaya": "09",
+   "seq": 21,
+   "ons_page": 156
+  },
+  "0922": {
+   "name": "Beni Tamou",
+   "wilaya": "09",
+   "seq": 22,
+   "ons_page": 156
+  },
+  "0923": {
+   "name": "Bouarfa",
+   "wilaya": "09",
+   "seq": 23,
+   "ons_page": 156
+  },
+  "0924": {
+   "name": "Beni Mered",
+   "wilaya": "09",
+   "seq": 24,
+   "ons_page": 156
+  },
+  "0925": {
+   "name": "Bougara",
+   "wilaya": "09",
+   "seq": 25,
+   "ons_page": 156
+  },
+  "0926": {
+   "name": "Guerrouaou",
+   "wilaya": "09",
+   "seq": 26,
+   "ons_page": 156
+  },
+  "0927": {
+   "name": "Ain Romana",
+   "wilaya": "09",
+   "seq": 27,
+   "ons_page": 156
+  },
+  "0928": {
+   "name": "Djebabra",
+   "wilaya": "09",
+   "seq": 28,
+   "ons_page": 156
+  },
+  "0929": {
+   "name": "Blida",
+   "wilaya": "09",
+   "seq": 29,
+   "ons_page": 156
+  },
+  "1001": {
+   "name": "Bouira",
+   "wilaya": "10",
+   "seq": 1,
+   "ons_page": 157
+  },
+  "1002": {
+   "name": "El Asnam",
+   "wilaya": "10",
+   "seq": 2,
+   "ons_page": 157
+  },
+  "1003": {
+   "name": "Guerrouma",
+   "wilaya": "10",
+   "seq": 3,
+   "ons_page": 157
+  },
+  "1004": {
+   "name": "Souk El Khemis",
+   "wilaya": "10",
+   "seq": 4,
+   "ons_page": 157
+  },
+  "1005": {
+   "name": "Kadiria",
+   "wilaya": "10",
+   "seq": 5,
+   "ons_page": 157
+  },
+  "1006": {
+   "name": "Hanif",
+   "wilaya": "10",
+   "seq": 6,
+   "ons_page": 157
+  },
+  "1007": {
+   "name": "Dirah",
+   "wilaya": "10",
+   "seq": 7,
+   "ons_page": 157
+  },
+  "1008": {
+   "name": "Ait Laaziz",
+   "wilaya": "10",
+   "seq": 8,
+   "ons_page": 157
+  },
+  "1009": {
+   "name": "Taghzout",
+   "wilaya": "10",
+   "seq": 9,
+   "ons_page": 157
+  },
+  "1010": {
+   "name": "Raouraoua",
+   "wilaya": "10",
+   "seq": 10,
+   "ons_page": 157
+  },
+  "1011": {
+   "name": "Mezdour",
+   "wilaya": "10",
+   "seq": 11,
+   "ons_page": 157
+  },
+  "1012": {
+   "name": "Haizer",
+   "wilaya": "10",
+   "seq": 12,
+   "ons_page": 157
+  },
+  "1013": {
+   "name": "Lakhdaria",
+   "wilaya": "10",
+   "seq": 13,
+   "ons_page": 157
+  },
+  "1014": {
+   "name": "Maala",
+   "wilaya": "10",
+   "seq": 14,
+   "ons_page": 157
+  },
+  "1015": {
+   "name": "El Hachimia",
+   "wilaya": "10",
+   "seq": 15,
+   "ons_page": 157
+  },
+  "1016": {
+   "name": "Aomar",
+   "wilaya": "10",
+   "seq": 16,
+   "ons_page": 157
+  },
+  "1017": {
+   "name": "Chorfa",
+   "wilaya": "10",
+   "seq": 17,
+   "ons_page": 157
+  },
+  "1018": {
+   "name": "Bordj Oukhriss",
+   "wilaya": "10",
+   "seq": 18,
+   "ons_page": 157
+  },
+  "1019": {
+   "name": "El Adjiba",
+   "wilaya": "10",
+   "seq": 19,
+   "ons_page": 157
+  },
+  "1020": {
+   "name": "El Hakimia",
+   "wilaya": "10",
+   "seq": 20,
+   "ons_page": 157
+  },
+  "1021": {
+   "name": "El Khabouzia",
+   "wilaya": "10",
+   "seq": 21,
+   "ons_page": 157
+  },
+  "1022": {
+   "name": "Ahl El Ksar",
+   "wilaya": "10",
+   "seq": 22,
+   "ons_page": 157
+  },
+  "1023": {
+   "name": "Bouderbala",
+   "wilaya": "10",
+   "seq": 23,
+   "ons_page": 157
+  },
+  "1024": {
+   "name": "Zbarbar",
+   "wilaya": "10",
+   "seq": 24,
+   "ons_page": 157
+  },
+  "1025": {
+   "name": "Ain El Hadjar",
+   "wilaya": "10",
+   "seq": 25,
+   "ons_page": 157
+  },
+  "1026": {
+   "name": "Djebahia",
+   "wilaya": "10",
+   "seq": 26,
+   "ons_page": 157
+  },
+  "1027": {
+   "name": "Aghbalou",
+   "wilaya": "10",
+   "seq": 27,
+   "ons_page": 157
+  },
+  "1028": {
+   "name": "Taguedit",
+   "wilaya": "10",
+   "seq": 28,
+   "ons_page": 157
+  },
+  "1029": {
+   "name": "Ain Turk",
+   "wilaya": "10",
+   "seq": 29,
+   "ons_page": 157
+  },
+  "1030": {
+   "name": "Saharidj",
+   "wilaya": "10",
+   "seq": 30,
+   "ons_page": 157
+  },
+  "1031": {
+   "name": "Dechmia",
+   "wilaya": "10",
+   "seq": 31,
+   "ons_page": 157
+  },
+  "1032": {
+   "name": "Ridane",
+   "wilaya": "10",
+   "seq": 32,
+   "ons_page": 157
+  },
+  "1033": {
+   "name": "Bechloul",
+   "wilaya": "10",
+   "seq": 33,
+   "ons_page": 157
+  },
+  "1034": {
+   "name": "Boukram",
+   "wilaya": "10",
+   "seq": 34,
+   "ons_page": 157
+  },
+  "1035": {
+   "name": "Ain Bessam",
+   "wilaya": "10",
+   "seq": 35,
+   "ons_page": 157
+  },
+  "1036": {
+   "name": "Bir Ghbalou",
+   "wilaya": "10",
+   "seq": 36,
+   "ons_page": 157
+  },
+  "1037": {
+   "name": "M'Chedallah",
+   "wilaya": "10",
+   "seq": 37,
+   "ons_page": 157
+  },
+  "1038": {
+   "name": "Sour Elghozlane",
+   "wilaya": "10",
+   "seq": 38,
+   "ons_page": 157
+  },
+  "1039": {
+   "name": "Maamora",
+   "wilaya": "10",
+   "seq": 39,
+   "ons_page": 157
+  },
+  "1040": {
+   "name": "Ouled Rached",
+   "wilaya": "10",
+   "seq": 40,
+   "ons_page": 157
+  },
+  "1041": {
+   "name": "Ain Laloui",
+   "wilaya": "10",
+   "seq": 41,
+   "ons_page": 157
+  },
+  "1042": {
+   "name": "Hadjera Zerga",
+   "wilaya": "10",
+   "seq": 42,
+   "ons_page": 157
+  },
+  "1043": {
+   "name": "Ath Mansour",
+   "wilaya": "10",
+   "seq": 43,
+   "ons_page": 157
+  },
+  "1044": {
+   "name": "El Mokrani",
+   "wilaya": "10",
+   "seq": 44,
+   "ons_page": 157
+  },
+  "1045": {
+   "name": "Oued El Berdi",
+   "wilaya": "10",
+   "seq": 45,
+   "ons_page": 157
+  },
+  "1101": {
+   "name": "Tamanrasset",
+   "wilaya": "11",
+   "seq": 1,
+   "ons_page": 158
+  },
+  "1102": {
+   "name": "Abalessa",
+   "wilaya": "11",
+   "seq": 2,
+   "ons_page": 158
+  },
+  "1106": {
+   "name": "Tazrouk",
+   "wilaya": "11",
+   "seq": 6,
+   "ons_page": 158
+  },
+  "1107": {
+   "name": "Tin Zaouatine",
+   "wilaya": "11",
+   "seq": 7,
+   "ons_page": 158
+  },
+  "1110": {
+   "name": "Fouggarat Ez Zouaia",
+   "wilaya": "11",
+   "seq": 10,
+   "ons_page": 158
+  },
+  "1201": {
+   "name": "Tebessa",
+   "wilaya": "12",
+   "seq": 1,
+   "ons_page": 158
+  },
+  "1202": {
+   "name": "Bir El Ater",
+   "wilaya": "12",
+   "seq": 2,
+   "ons_page": 158
+  },
+  "1203": {
+   "name": "Cheria",
+   "wilaya": "12",
+   "seq": 3,
+   "ons_page": 158
+  },
+  "1204": {
+   "name": "Stah Guentis",
+   "wilaya": "12",
+   "seq": 4,
+   "ons_page": 158
+  },
+  "1205": {
+   "name": "El Aouinet",
+   "wilaya": "12",
+   "seq": 5,
+   "ons_page": 158
+  },
+  "1206": {
+   "name": "El Houidjbet",
+   "wilaya": "12",
+   "seq": 6,
+   "ons_page": 158
+  },
+  "1207": {
+   "name": "Safsaf El Ouesra",
+   "wilaya": "12",
+   "seq": 7,
+   "ons_page": 158
+  },
+  "1208": {
+   "name": "Hammamet",
+   "wilaya": "12",
+   "seq": 8,
+   "ons_page": 158
+  },
+  "1209": {
+   "name": "Negrine",
+   "wilaya": "12",
+   "seq": 9,
+   "ons_page": 158
+  },
+  "1210": {
+   "name": "Bir Mokadem",
+   "wilaya": "12",
+   "seq": 10,
+   "ons_page": 158
+  },
+  "1211": {
+   "name": "El Kouif",
+   "wilaya": "12",
+   "seq": 11,
+   "ons_page": 158
+  },
+  "1212": {
+   "name": "Morsot",
+   "wilaya": "12",
+   "seq": 12,
+   "ons_page": 158
+  },
+  "1213": {
+   "name": "El Ogla",
+   "wilaya": "12",
+   "seq": 13,
+   "ons_page": 158
+  },
+  "1214": {
+   "name": "Bir Dheheb",
+   "wilaya": "12",
+   "seq": 14,
+   "ons_page": 158
+  },
+  "1215": {
+   "name": "El Ogla El Malha",
+   "wilaya": "12",
+   "seq": 15,
+   "ons_page": 158
+  },
+  "1216": {
+   "name": "Gourigueur",
+   "wilaya": "12",
+   "seq": 16,
+   "ons_page": 158
+  },
+  "1217": {
+   "name": "Bekkaria",
+   "wilaya": "12",
+   "seq": 17,
+   "ons_page": 158
+  },
+  "1218": {
+   "name": "Boukhadra",
+   "wilaya": "12",
+   "seq": 18,
+   "ons_page": 158
+  },
+  "1219": {
+   "name": "El Ouenza",
+   "wilaya": "12",
+   "seq": 19,
+   "ons_page": 158
+  },
+  "1220": {
+   "name": "El Ma Labiod",
+   "wilaya": "12",
+   "seq": 20,
+   "ons_page": 158
+  },
+  "1221": {
+   "name": "Oum Ali",
+   "wilaya": "12",
+   "seq": 21,
+   "ons_page": 158
+  },
+  "1222": {
+   "name": "Thlidjene",
+   "wilaya": "12",
+   "seq": 22,
+   "ons_page": 158
+  },
+  "1223": {
+   "name": "Ain Zerga",
+   "wilaya": "12",
+   "seq": 23,
+   "ons_page": 158
+  },
+  "1224": {
+   "name": "El Meridj",
+   "wilaya": "12",
+   "seq": 24,
+   "ons_page": 158
+  },
+  "1225": {
+   "name": "Boulhaf Dyr",
+   "wilaya": "12",
+   "seq": 25,
+   "ons_page": 158
+  },
+  "1226": {
+   "name": "Bedjene",
+   "wilaya": "12",
+   "seq": 26,
+   "ons_page": 158
+  },
+  "1227": {
+   "name": "El Mazeraa",
+   "wilaya": "12",
+   "seq": 27,
+   "ons_page": 158
+  },
+  "1228": {
+   "name": "Ferkane",
+   "wilaya": "12",
+   "seq": 28,
+   "ons_page": 158
+  },
+  "1301": {
+   "name": "Tlemcen",
+   "wilaya": "13",
+   "seq": 1,
+   "ons_page": 159
+  },
+  "1302": {
+   "name": "Beni Mester",
+   "wilaya": "13",
+   "seq": 2,
+   "ons_page": 159
+  },
+  "1303": {
+   "name": "Ain Tallout",
+   "wilaya": "13",
+   "seq": 3,
+   "ons_page": 159
+  },
+  "1304": {
+   "name": "Remchi",
+   "wilaya": "13",
+   "seq": 4,
+   "ons_page": 159
+  },
+  "1305": {
+   "name": "El Fehoul",
+   "wilaya": "13",
+   "seq": 5,
+   "ons_page": 159
+  },
+  "1306": {
+   "name": "Sabra",
+   "wilaya": "13",
+   "seq": 6,
+   "ons_page": 159
+  },
+  "1307": {
+   "name": "Ghazaouet",
+   "wilaya": "13",
+   "seq": 7,
+   "ons_page": 159
+  },
+  "1308": {
+   "name": "Souani",
+   "wilaya": "13",
+   "seq": 8,
+   "ons_page": 159
+  },
+  "1309": {
+   "name": "Djebala",
+   "wilaya": "13",
+   "seq": 9,
+   "ons_page": 159
+  },
+  "1310": {
+   "name": "El Gor",
+   "wilaya": "13",
+   "seq": 10,
+   "ons_page": 159
+  },
+  "1311": {
+   "name": "Oued Chouly",
+   "wilaya": "13",
+   "seq": 11,
+   "ons_page": 159
+  },
+  "1312": {
+   "name": "Ain Fezza",
+   "wilaya": "13",
+   "seq": 12,
+   "ons_page": 159
+  },
+  "1313": {
+   "name": "Ouled Mimoun",
+   "wilaya": "13",
+   "seq": 13,
+   "ons_page": 159
+  },
+  "1314": {
+   "name": "Amieur",
+   "wilaya": "13",
+   "seq": 14,
+   "ons_page": 159
+  },
+  "1315": {
+   "name": "Ain Youcef",
+   "wilaya": "13",
+   "seq": 15,
+   "ons_page": 159
+  },
+  "1316": {
+   "name": "Zenata",
+   "wilaya": "13",
+   "seq": 16,
+   "ons_page": 159
+  },
+  "1317": {
+   "name": "Beni Snous",
+   "wilaya": "13",
+   "seq": 17,
+   "ons_page": 159
+  },
+  "1318": {
+   "name": "Bab El Assa",
+   "wilaya": "13",
+   "seq": 18,
+   "ons_page": 159
+  },
+  "1320": {
+   "name": "Fellaoucene",
+   "wilaya": "13",
+   "seq": 20,
+   "ons_page": 159
+  },
+  "1321": {
+   "name": "Azails",
+   "wilaya": "13",
+   "seq": 21,
+   "ons_page": 159
+  },
+  "1322": {
+   "name": "Sebaa Chioukh",
+   "wilaya": "13",
+   "seq": 22,
+   "ons_page": 159
+  },
+  "1323": {
+   "name": "Terni Beni Hediel",
+   "wilaya": "13",
+   "seq": 23,
+   "ons_page": 159
+  },
+  "1324": {
+   "name": "Bensekrane",
+   "wilaya": "13",
+   "seq": 24,
+   "ons_page": 159
+  },
+  "1325": {
+   "name": "Ain Nehala",
+   "wilaya": "13",
+   "seq": 25,
+   "ons_page": 159
+  },
+  "1326": {
+   "name": "Henaya",
+   "wilaya": "13",
+   "seq": 26,
+   "ons_page": 159
+  },
+  "1327": {
+   "name": "Maghnia",
+   "wilaya": "13",
+   "seq": 27,
+   "ons_page": 159
+  },
+  "1328": {
+   "name": "Hammam Boughrara",
+   "wilaya": "13",
+   "seq": 28,
+   "ons_page": 159
+  },
+  "1329": {
+   "name": "Souahlia",
+   "wilaya": "13",
+   "seq": 29,
+   "ons_page": 159
+  },
+  "1330": {
+   "name": "M'Sirda Fouaga",
+   "wilaya": "13",
+   "seq": 30,
+   "ons_page": 159
+  },
+  "1331": {
+   "name": "Ain Fetah",
+   "wilaya": "13",
+   "seq": 31,
+   "ons_page": 159
+  },
+  "1332": {
+   "name": "El Aricha",
+   "wilaya": "13",
+   "seq": 32,
+   "ons_page": 159
+  },
+  "1333": {
+   "name": "Souk Thlata",
+   "wilaya": "13",
+   "seq": 33,
+   "ons_page": 159
+  },
+  "1334": {
+   "name": "Sidi Abdelli",
+   "wilaya": "13",
+   "seq": 34,
+   "ons_page": 159
+  },
+  "1335": {
+   "name": "Sebdou",
+   "wilaya": "13",
+   "seq": 35,
+   "ons_page": 159
+  },
+  "1336": {
+   "name": "Beni Ouarsous",
+   "wilaya": "13",
+   "seq": 36,
+   "ons_page": 159
+  },
+  "1337": {
+   "name": "Sidi Medjahed",
+   "wilaya": "13",
+   "seq": 37,
+   "ons_page": 159
+  },
+  "1338": {
+   "name": "Beni Boussaid",
+   "wilaya": "13",
+   "seq": 38,
+   "ons_page": 159
+  },
+  "1339": {
+   "name": "Mersa Ben M'Hidi",
+   "wilaya": "13",
+   "seq": 39,
+   "ons_page": 159
+  },
+  "1340": {
+   "name": "Nedroma",
+   "wilaya": "13",
+   "seq": 40,
+   "ons_page": 159
+  },
+  "1341": {
+   "name": "Sidi Djillali",
+   "wilaya": "13",
+   "seq": 41,
+   "ons_page": 159
+  },
+  "1342": {
+   "name": "Beni Bahdel",
+   "wilaya": "13",
+   "seq": 42,
+   "ons_page": 159
+  },
+  "1343": {
+   "name": "El Bouihi",
+   "wilaya": "13",
+   "seq": 43,
+   "ons_page": 159
+  },
+  "1344": {
+   "name": "Honaine",
+   "wilaya": "13",
+   "seq": 44,
+   "ons_page": 159
+  },
+  "1345": {
+   "name": "Tienet",
+   "wilaya": "13",
+   "seq": 45,
+   "ons_page": 159
+  },
+  "1346": {
+   "name": "Ouled Riah",
+   "wilaya": "13",
+   "seq": 46,
+   "ons_page": 159
+  },
+  "1347": {
+   "name": "Bouhlou",
+   "wilaya": "13",
+   "seq": 47,
+   "ons_page": 159
+  },
+  "1348": {
+   "name": "Beni Rached",
+   "wilaya": "13",
+   "seq": 48,
+   "ons_page": 159
+  },
+  "1349": {
+   "name": "Ain Ghoraba",
+   "wilaya": "13",
+   "seq": 49,
+   "ons_page": 159
+  },
+  "1350": {
+   "name": "Chetouane",
+   "wilaya": "13",
+   "seq": 50,
+   "ons_page": 159
+  },
+  "1351": {
+   "name": "Mansourah",
+   "wilaya": "13",
+   "seq": 51,
+   "ons_page": 159
+  },
+  "1352": {
+   "name": "Beni Semiel",
+   "wilaya": "13",
+   "seq": 52,
+   "ons_page": 159
+  },
+  "1353": {
+   "name": "Ain Kebira",
+   "wilaya": "13",
+   "seq": 53,
+   "ons_page": 159
+  },
+  "1401": {
+   "name": "Tiaret",
+   "wilaya": "14",
+   "seq": 1,
+   "ons_page": 160
+  },
+  "1402": {
+   "name": "Medroussa",
+   "wilaya": "14",
+   "seq": 2,
+   "ons_page": 160
+  },
+  "1403": {
+   "name": "Ain Bouchekif",
+   "wilaya": "14",
+   "seq": 3,
+   "ons_page": 160
+  },
+  "1404": {
+   "name": "Sidi Ali Mellal",
+   "wilaya": "14",
+   "seq": 4,
+   "ons_page": 160
+  },
+  "1405": {
+   "name": "Ain Zarit",
+   "wilaya": "14",
+   "seq": 5,
+   "ons_page": 160
+  },
+  "1406": {
+   "name": "Ain Deheb",
+   "wilaya": "14",
+   "seq": 6,
+   "ons_page": 160
+  },
+  "1407": {
+   "name": "Sidi Bakhti",
+   "wilaya": "14",
+   "seq": 7,
+   "ons_page": 160
+  },
+  "1408": {
+   "name": "Medrissa",
+   "wilaya": "14",
+   "seq": 8,
+   "ons_page": 160
+  },
+  "1409": {
+   "name": "Zmalet Emir A.E.K",
+   "wilaya": "14",
+   "seq": 9,
+   "ons_page": 160
+  },
+  "1410": {
+   "name": "Madna",
+   "wilaya": "14",
+   "seq": 10,
+   "ons_page": 160
+  },
+  "1411": {
+   "name": "Sebt",
+   "wilaya": "14",
+   "seq": 11,
+   "ons_page": 160
+  },
+  "1412": {
+   "name": "Mellakou",
+   "wilaya": "14",
+   "seq": 12,
+   "ons_page": 160
+  },
+  "1413": {
+   "name": "Dahmouni",
+   "wilaya": "14",
+   "seq": 13,
+   "ons_page": 160
+  },
+  "1414": {
+   "name": "Rahouia",
+   "wilaya": "14",
+   "seq": 14,
+   "ons_page": 160
+  },
+  "1415": {
+   "name": "Mahdia",
+   "wilaya": "14",
+   "seq": 15,
+   "ons_page": 160
+  },
+  "1416": {
+   "name": "Sougueur",
+   "wilaya": "14",
+   "seq": 16,
+   "ons_page": 160
+  },
+  "1417": {
+   "name": "Sidi Abdelghani",
+   "wilaya": "14",
+   "seq": 17,
+   "ons_page": 160
+  },
+  "1418": {
+   "name": "Ain El Hadid",
+   "wilaya": "14",
+   "seq": 18,
+   "ons_page": 160
+  },
+  "1419": {
+   "name": "Djebilet Rosfa",
+   "wilaya": "14",
+   "seq": 19,
+   "ons_page": 160
+  },
+  "1420": {
+   "name": "Naima",
+   "wilaya": "14",
+   "seq": 20,
+   "ons_page": 160
+  },
+  "1421": {
+   "name": "Meghila",
+   "wilaya": "14",
+   "seq": 21,
+   "ons_page": 160
+  },
+  "1422": {
+   "name": "Guertoufa",
+   "wilaya": "14",
+   "seq": 22,
+   "ons_page": 160
+  },
+  "1423": {
+   "name": "Sidi Hosni",
+   "wilaya": "14",
+   "seq": 23,
+   "ons_page": 160
+  },
+  "1424": {
+   "name": "Djillali Ben Amar",
+   "wilaya": "14",
+   "seq": 24,
+   "ons_page": 160
+  },
+  "1425": {
+   "name": "Sebaine",
+   "wilaya": "14",
+   "seq": 25,
+   "ons_page": 160
+  },
+  "1426": {
+   "name": "Tousnina",
+   "wilaya": "14",
+   "seq": 26,
+   "ons_page": 160
+  },
+  "1427": {
+   "name": "Frenda",
+   "wilaya": "14",
+   "seq": 27,
+   "ons_page": 160
+  },
+  "1428": {
+   "name": "Ain Kermes",
+   "wilaya": "14",
+   "seq": 28,
+   "ons_page": 160
+  },
+  "1429": {
+   "name": "Ksar Chellala",
+   "wilaya": "14",
+   "seq": 29,
+   "ons_page": 160
+  },
+  "1430": {
+   "name": "Rechaiga",
+   "wilaya": "14",
+   "seq": 30,
+   "ons_page": 160
+  },
+  "1431": {
+   "name": "Nadorah",
+   "wilaya": "14",
+   "seq": 31,
+   "ons_page": 160
+  },
+  "1432": {
+   "name": "Tagdemt",
+   "wilaya": "14",
+   "seq": 32,
+   "ons_page": 160
+  },
+  "1433": {
+   "name": "Oued Lilli",
+   "wilaya": "14",
+   "seq": 33,
+   "ons_page": 160
+  },
+  "1434": {
+   "name": "Machraa Sfa",
+   "wilaya": "14",
+   "seq": 34,
+   "ons_page": 160
+  },
+  "1435": {
+   "name": "Hamadia",
+   "wilaya": "14",
+   "seq": 35,
+   "ons_page": 160
+  },
+  "1436": {
+   "name": "Chehaima",
+   "wilaya": "14",
+   "seq": 36,
+   "ons_page": 160
+  },
+  "1437": {
+   "name": "Takhmaret",
+   "wilaya": "14",
+   "seq": 37,
+   "ons_page": 160
+  },
+  "1438": {
+   "name": "Sidi",
+   "wilaya": "14",
+   "seq": 38,
+   "ons_page": 160
+  },
+  "1439": {
+   "name": "Serghine",
+   "wilaya": "14",
+   "seq": 39,
+   "ons_page": 160
+  },
+  "1440": {
+   "name": "Bougara",
+   "wilaya": "14",
+   "seq": 40,
+   "ons_page": 160
+  },
+  "1441": {
+   "name": "Faidja",
+   "wilaya": "14",
+   "seq": 41,
+   "ons_page": 160
+  },
+  "1442": {
+   "name": "Tidda",
+   "wilaya": "14",
+   "seq": 42,
+   "ons_page": 160
+  },
+  "1501": {
+   "name": "Tizi Ouzou",
+   "wilaya": "15",
+   "seq": 1,
+   "ons_page": 161
+  },
+  "1502": {
+   "name": "Ain El Hammam",
+   "wilaya": "15",
+   "seq": 2,
+   "ons_page": 161
+  },
+  "1503": {
+   "name": "Akbil",
+   "wilaya": "15",
+   "seq": 3,
+   "ons_page": 161
+  },
+  "1504": {
+   "name": "Freha",
+   "wilaya": "15",
+   "seq": 4,
+   "ons_page": 161
+  },
+  "1505": {
+   "name": "Souamaa",
+   "wilaya": "15",
+   "seq": 5,
+   "ons_page": 161
+  },
+  "1506": {
+   "name": "Mechtrass",
+   "wilaya": "15",
+   "seq": 6,
+   "ons_page": 161
+  },
+  "1508": {
+   "name": "Timizart",
+   "wilaya": "15",
+   "seq": 8,
+   "ons_page": 161
+  },
+  "1509": {
+   "name": "Makouda",
+   "wilaya": "15",
+   "seq": 9,
+   "ons_page": 161
+  },
+  "1510": {
+   "name": "Draa El Mizan",
+   "wilaya": "15",
+   "seq": 10,
+   "ons_page": 161
+  },
+  "1511": {
+   "name": "Tizi Ghenif",
+   "wilaya": "15",
+   "seq": 11,
+   "ons_page": 161
+  },
+  "1512": {
+   "name": "Bounouh",
+   "wilaya": "15",
+   "seq": 12,
+   "ons_page": 161
+  },
+  "1513": {
+   "name": "Ait Chaffaa",
+   "wilaya": "15",
+   "seq": 13,
+   "ons_page": 161
+  },
+  "1514": {
+   "name": "Frikat",
+   "wilaya": "15",
+   "seq": 14,
+   "ons_page": 161
+  },
+  "1515": {
+   "name": "Beni Aissi",
+   "wilaya": "15",
+   "seq": 15,
+   "ons_page": 161
+  },
+  "1516": {
+   "name": "Beni Zmenzer",
+   "wilaya": "15",
+   "seq": 16,
+   "ons_page": 161
+  },
+  "1518": {
+   "name": "Azazga",
+   "wilaya": "15",
+   "seq": 18,
+   "ons_page": 161
+  },
+  "1520": {
+   "name": "Yakouren",
+   "wilaya": "15",
+   "seq": 20,
+   "ons_page": 161
+  },
+  "1521": {
+   "name": "Larba Nait Irathen",
+   "wilaya": "15",
+   "seq": 21,
+   "ons_page": 161
+  },
+  "1522": {
+   "name": "Tizi Rached",
+   "wilaya": "15",
+   "seq": 22,
+   "ons_page": 161
+  },
+  "1523": {
+   "name": "Zekri",
+   "wilaya": "15",
+   "seq": 23,
+   "ons_page": 161
+  },
+  "1524": {
+   "name": "Ouaguenoun",
+   "wilaya": "15",
+   "seq": 24,
+   "ons_page": 161
+  },
+  "1525": {
+   "name": "Ain Zaouia",
+   "wilaya": "15",
+   "seq": 25,
+   "ons_page": 161
+  },
+  "1526": {
+   "name": "M'Kira",
+   "wilaya": "15",
+   "seq": 26,
+   "ons_page": 161
+  },
+  "1527": {
+   "name": "Ait Yahia",
+   "wilaya": "15",
+   "seq": 27,
+   "ons_page": 161
+  },
+  "1528": {
+   "name": "Ait Mahmoud",
+   "wilaya": "15",
+   "seq": 28,
+   "ons_page": 161
+  },
+  "1529": {
+   "name": "Maatka",
+   "wilaya": "15",
+   "seq": 29,
+   "ons_page": 161
+  },
+  "1530": {
+   "name": "Ait Boumahdi",
+   "wilaya": "15",
+   "seq": 30,
+   "ons_page": 161
+  },
+  "1531": {
+   "name": "Abi Youcef",
+   "wilaya": "15",
+   "seq": 31,
+   "ons_page": 161
+  },
+  "1532": {
+   "name": "Beni Douala",
+   "wilaya": "15",
+   "seq": 32,
+   "ons_page": 161
+  },
+  "1534": {
+   "name": "Bouzguen",
+   "wilaya": "15",
+   "seq": 34,
+   "ons_page": 161
+  },
+  "1535": {
+   "name": "Ait Aggouacha",
+   "wilaya": "15",
+   "seq": 35,
+   "ons_page": 161
+  },
+  "1536": {
+   "name": "Ouadhia",
+   "wilaya": "15",
+   "seq": 36,
+   "ons_page": 161
+  },
+  "1537": {
+   "name": "Azeffoun",
+   "wilaya": "15",
+   "seq": 37,
+   "ons_page": 161
+  },
+  "1538": {
+   "name": "Tigzirt",
+   "wilaya": "15",
+   "seq": 38,
+   "ons_page": 161
+  },
+  "1539": {
+   "name": "Ait Aissa Mimoun",
+   "wilaya": "15",
+   "seq": 39,
+   "ons_page": 161
+  },
+  "1540": {
+   "name": "Boghni",
+   "wilaya": "15",
+   "seq": 40,
+   "ons_page": 161
+  },
+  "1542": {
+   "name": "Ait Oumalou",
+   "wilaya": "15",
+   "seq": 42,
+   "ons_page": 161
+  },
+  "1543": {
+   "name": "Tirmitine",
+   "wilaya": "15",
+   "seq": 43,
+   "ons_page": 161
+  },
+  "1544": {
+   "name": "Akerrou",
+   "wilaya": "15",
+   "seq": 44,
+   "ons_page": 161
+  },
+  "1545": {
+   "name": "Yatafen",
+   "wilaya": "15",
+   "seq": 45,
+   "ons_page": 161
+  },
+  "1546": {
+   "name": "Beni Ziki",
+   "wilaya": "15",
+   "seq": 46,
+   "ons_page": 161
+  },
+  "1547": {
+   "name": "Draa Ben Khedda",
+   "wilaya": "15",
+   "seq": 47,
+   "ons_page": 161
+  },
+  "1548": {
+   "name": "Ouacif",
+   "wilaya": "15",
+   "seq": 48,
+   "ons_page": 161
+  },
+  "1550": {
+   "name": "Mekla",
+   "wilaya": "15",
+   "seq": 50,
+   "ons_page": 161
+  },
+  "1551": {
+   "name": "Tizi N'Thleta",
+   "wilaya": "15",
+   "seq": 51,
+   "ons_page": 161
+  },
+  "1552": {
+   "name": "Beni Yenni",
+   "wilaya": "15",
+   "seq": 52,
+   "ons_page": 161
+  },
+  "1553": {
+   "name": "Aghrib",
+   "wilaya": "15",
+   "seq": 53,
+   "ons_page": 161
+  },
+  "1555": {
+   "name": "Boudjima",
+   "wilaya": "15",
+   "seq": 55,
+   "ons_page": 162
+  },
+  "1556": {
+   "name": "Ait Yahia Moussa",
+   "wilaya": "15",
+   "seq": 56,
+   "ons_page": 162
+  },
+  "1557": {
+   "name": "Souk El Tenine",
+   "wilaya": "15",
+   "seq": 57,
+   "ons_page": 162
+  },
+  "1558": {
+   "name": "Ait Khelili",
+   "wilaya": "15",
+   "seq": 58,
+   "ons_page": 162
+  },
+  "1559": {
+   "name": "Sidi Naamane",
+   "wilaya": "15",
+   "seq": 59,
+   "ons_page": 162
+  },
+  "1561": {
+   "name": "Aghni Goughran",
+   "wilaya": "15",
+   "seq": 61,
+   "ons_page": 162
+  },
+  "1562": {
+   "name": "Mizrana",
+   "wilaya": "15",
+   "seq": 62,
+   "ons_page": 162
+  },
+  "1564": {
+   "name": "Tadmait",
+   "wilaya": "15",
+   "seq": 64,
+   "ons_page": 162
+  },
+  "1565": {
+   "name": "Ait Bouadou",
+   "wilaya": "15",
+   "seq": 65,
+   "ons_page": 162
+  },
+  "1566": {
+   "name": "Assi Youcef",
+   "wilaya": "15",
+   "seq": 66,
+   "ons_page": 162
+  },
+  "1567": {
+   "name": "Ait Toudert",
+   "wilaya": "15",
+   "seq": 67,
+   "ons_page": 162
+  },
+  "1601": {
+   "name": "Alger Centre",
+   "wilaya": "16",
+   "seq": 1,
+   "ons_page": 162
+  },
+  "1602": {
+   "name": "Sidi M'Hamed",
+   "wilaya": "16",
+   "seq": 2,
+   "ons_page": 162
+  },
+  "1603": {
+   "name": "El Madania",
+   "wilaya": "16",
+   "seq": 3,
+   "ons_page": 162
+  },
+  "1604": {
+   "name": "Hamma Anassers",
+   "wilaya": "16",
+   "seq": 4,
+   "ons_page": 162
+  },
+  "1605": {
+   "name": "Bab El Oued",
+   "wilaya": "16",
+   "seq": 5,
+   "ons_page": 162
+  },
+  "1606": {
+   "name": "Bologhine",
+   "wilaya": "16",
+   "seq": 6,
+   "ons_page": 162
+  },
+  "1607": {
+   "name": "Casbah",
+   "wilaya": "16",
+   "seq": 7,
+   "ons_page": 162
+  },
+  "1608": {
+   "name": "Oued Koriche",
+   "wilaya": "16",
+   "seq": 8,
+   "ons_page": 162
+  },
+  "1609": {
+   "name": "Bir Mourad Rais",
+   "wilaya": "16",
+   "seq": 9,
+   "ons_page": 162
+  },
+  "1610": {
+   "name": "El Biar",
+   "wilaya": "16",
+   "seq": 10,
+   "ons_page": 162
+  },
+  "1611": {
+   "name": "Bouzareah",
+   "wilaya": "16",
+   "seq": 11,
+   "ons_page": 162
+  },
+  "1612": {
+   "name": "Bir Khadem",
+   "wilaya": "16",
+   "seq": 12,
+   "ons_page": 162
+  },
+  "1613": {
+   "name": "El Harrach",
+   "wilaya": "16",
+   "seq": 13,
+   "ons_page": 162
+  },
+  "1614": {
+   "name": "Baraki",
+   "wilaya": "16",
+   "seq": 14,
+   "ons_page": 162
+  },
+  "1615": {
+   "name": "Oued Smar",
+   "wilaya": "16",
+   "seq": 15,
+   "ons_page": 162
+  },
+  "1616": {
+   "name": "Bourouba",
+   "wilaya": "16",
+   "seq": 16,
+   "ons_page": 162
+  },
+  "1617": {
+   "name": "Hussein Dey",
+   "wilaya": "16",
+   "seq": 17,
+   "ons_page": 162
+  },
+  "1618": {
+   "name": "Kouba",
+   "wilaya": "16",
+   "seq": 18,
+   "ons_page": 162
+  },
+  "1619": {
+   "name": "Bach Djerrah",
+   "wilaya": "16",
+   "seq": 19,
+   "ons_page": 162
+  },
+  "1620": {
+   "name": "Dar El Beida",
+   "wilaya": "16",
+   "seq": 20,
+   "ons_page": 162
+  },
+  "1621": {
+   "name": "Beb Ezzouar",
+   "wilaya": "16",
+   "seq": 21,
+   "ons_page": 162
+  },
+  "1622": {
+   "name": "Ben Aknoun",
+   "wilaya": "16",
+   "seq": 22,
+   "ons_page": 162
+  },
+  "1623": {
+   "name": "Dely Brahim",
+   "wilaya": "16",
+   "seq": 23,
+   "ons_page": 162
+  },
+  "1624": {
+   "name": "Hammamet",
+   "wilaya": "16",
+   "seq": 24,
+   "ons_page": 162
+  },
+  "1625": {
+   "name": "Rais Hamidou",
+   "wilaya": "16",
+   "seq": 25,
+   "ons_page": 162
+  },
+  "1626": {
+   "name": "Djisr Ksentina",
+   "wilaya": "16",
+   "seq": 26,
+   "ons_page": 162
+  },
+  "1627": {
+   "name": "El Mouradia",
+   "wilaya": "16",
+   "seq": 27,
+   "ons_page": 162
+  },
+  "1628": {
+   "name": "Hydra",
+   "wilaya": "16",
+   "seq": 28,
+   "ons_page": 162
+  },
+  "1629": {
+   "name": "Mohammadia",
+   "wilaya": "16",
+   "seq": 29,
+   "ons_page": 162
+  },
+  "1630": {
+   "name": "Bordj El Kiffan",
+   "wilaya": "16",
+   "seq": 30,
+   "ons_page": 162
+  },
+  "1631": {
+   "name": "El Magharia",
+   "wilaya": "16",
+   "seq": 31,
+   "ons_page": 162
+  },
+  "1632": {
+   "name": "Beni Messous",
+   "wilaya": "16",
+   "seq": 32,
+   "ons_page": 162
+  },
+  "1633": {
+   "name": "Les Eucalyptus",
+   "wilaya": "16",
+   "seq": 33,
+   "ons_page": 163
+  },
+  "1634": {
+   "name": "Birtouta",
+   "wilaya": "16",
+   "seq": 34,
+   "ons_page": 163
+  },
+  "1635": {
+   "name": "Tassala El Merdja",
+   "wilaya": "16",
+   "seq": 35,
+   "ons_page": 163
+  },
+  "1636": {
+   "name": "Ouled Chebel",
+   "wilaya": "16",
+   "seq": 36,
+   "ons_page": 163
+  },
+  "1637": {
+   "name": "Sidi Moussa",
+   "wilaya": "16",
+   "seq": 37,
+   "ons_page": 163
+  },
+  "1638": {
+   "name": "Ain Taya",
+   "wilaya": "16",
+   "seq": 38,
+   "ons_page": 163
+  },
+  "1639": {
+   "name": "Bordj El Bahri",
+   "wilaya": "16",
+   "seq": 39,
+   "ons_page": 163
+  },
+  "1640": {
+   "name": "El Marsa",
+   "wilaya": "16",
+   "seq": 40,
+   "ons_page": 163
+  },
+  "1641": {
+   "name": "Haraoua",
+   "wilaya": "16",
+   "seq": 41,
+   "ons_page": 163
+  },
+  "1642": {
+   "name": "Rouiba",
+   "wilaya": "16",
+   "seq": 42,
+   "ons_page": 163
+  },
+  "1643": {
+   "name": "Reghaia",
+   "wilaya": "16",
+   "seq": 43,
+   "ons_page": 163
+  },
+  "1644": {
+   "name": "Ain Benian",
+   "wilaya": "16",
+   "seq": 44,
+   "ons_page": 163
+  },
+  "1645": {
+   "name": "Staoueli",
+   "wilaya": "16",
+   "seq": 45,
+   "ons_page": 163
+  },
+  "1646": {
+   "name": "Zeralda",
+   "wilaya": "16",
+   "seq": 46,
+   "ons_page": 163
+  },
+  "1647": {
+   "name": "Mahelma",
+   "wilaya": "16",
+   "seq": 47,
+   "ons_page": 163
+  },
+  "1648": {
+   "name": "Rahmania",
+   "wilaya": "16",
+   "seq": 48,
+   "ons_page": 163
+  },
+  "1649": {
+   "name": "Souidania",
+   "wilaya": "16",
+   "seq": 49,
+   "ons_page": 163
+  },
+  "1650": {
+   "name": "Cheraga",
+   "wilaya": "16",
+   "seq": 50,
+   "ons_page": 163
+  },
+  "1651": {
+   "name": "Ouled Fayet",
+   "wilaya": "16",
+   "seq": 51,
+   "ons_page": 163
+  },
+  "1652": {
+   "name": "El Achour",
+   "wilaya": "16",
+   "seq": 52,
+   "ons_page": 163
+  },
+  "1653": {
+   "name": "Draria",
+   "wilaya": "16",
+   "seq": 53,
+   "ons_page": 163
+  },
+  "1654": {
+   "name": "Douera",
+   "wilaya": "16",
+   "seq": 54,
+   "ons_page": 163
+  },
+  "1655": {
+   "name": "Baba Hassen",
+   "wilaya": "16",
+   "seq": 55,
+   "ons_page": 163
+  },
+  "1656": {
+   "name": "Khraissia",
+   "wilaya": "16",
+   "seq": 56,
+   "ons_page": 163
+  },
+  "1657": {
+   "name": "Saoula",
+   "wilaya": "16",
+   "seq": 57,
+   "ons_page": 163
+  },
+  "1701": {
+   "name": "Djelfa",
+   "wilaya": "17",
+   "seq": 1,
+   "ons_page": 163
+  },
+  "1702": {
+   "name": "Mouadjebar",
+   "wilaya": "17",
+   "seq": 2,
+   "ons_page": 163
+  },
+  "1703": {
+   "name": "El Gueddid",
+   "wilaya": "17",
+   "seq": 3,
+   "ons_page": 163
+  },
+  "1704": {
+   "name": "Hassi Bahbah",
+   "wilaya": "17",
+   "seq": 4,
+   "ons_page": 163
+  },
+  "1705": {
+   "name": "Ain Maabed",
+   "wilaya": "17",
+   "seq": 5,
+   "ons_page": 163
+  },
+  "1706": {
+   "name": "Sed Rahal",
+   "wilaya": "17",
+   "seq": 6,
+   "ons_page": 163
+  },
+  "1707": {
+   "name": "Feidh El Botma",
+   "wilaya": "17",
+   "seq": 7,
+   "ons_page": 163
+  },
+  "1708": {
+   "name": "Birine",
+   "wilaya": "17",
+   "seq": 8,
+   "ons_page": 163
+  },
+  "1709": {
+   "name": "Bouira Lahdab",
+   "wilaya": "17",
+   "seq": 9,
+   "ons_page": 163
+  },
+  "1710": {
+   "name": "Zakkar",
+   "wilaya": "17",
+   "seq": 10,
+   "ons_page": 163
+  },
+  "1711": {
+   "name": "El Khemis",
+   "wilaya": "17",
+   "seq": 11,
+   "ons_page": 163
+  },
+  "1712": {
+   "name": "Sidi Baizid",
+   "wilaya": "17",
+   "seq": 12,
+   "ons_page": 163
+  },
+  "1713": {
+   "name": "Mliliha",
+   "wilaya": "17",
+   "seq": 13,
+   "ons_page": 163
+  },
+  "1714": {
+   "name": "El Idrissia",
+   "wilaya": "17",
+   "seq": 14,
+   "ons_page": 163
+  },
+  "1715": {
+   "name": "Douis",
+   "wilaya": "17",
+   "seq": 15,
+   "ons_page": 163
+  },
+  "1716": {
+   "name": "Hassi El Euch",
+   "wilaya": "17",
+   "seq": 16,
+   "ons_page": 163
+  },
+  "1717": {
+   "name": "Messaad",
+   "wilaya": "17",
+   "seq": 17,
+   "ons_page": 163
+  },
+  "1718": {
+   "name": "Guettara",
+   "wilaya": "17",
+   "seq": 18,
+   "ons_page": 163
+  },
+  "1719": {
+   "name": "Sidi Laadjel",
+   "wilaya": "17",
+   "seq": 19,
+   "ons_page": 163
+  },
+  "1720": {
+   "name": "Had Sahary",
+   "wilaya": "17",
+   "seq": 20,
+   "ons_page": 164
+  },
+  "1721": {
+   "name": "Guernini",
+   "wilaya": "17",
+   "seq": 21,
+   "ons_page": 164
+  },
+  "1722": {
+   "name": "Selmana",
+   "wilaya": "17",
+   "seq": 22,
+   "ons_page": 164
+  },
+  "1723": {
+   "name": "Ain Chouhada",
+   "wilaya": "17",
+   "seq": 23,
+   "ons_page": 164
+  },
+  "1724": {
+   "name": "Oum Laadham",
+   "wilaya": "17",
+   "seq": 24,
+   "ons_page": 164
+  },
+  "1725": {
+   "name": "Dar Chioukh",
+   "wilaya": "17",
+   "seq": 25,
+   "ons_page": 164
+  },
+  "1726": {
+   "name": "Charef",
+   "wilaya": "17",
+   "seq": 26,
+   "ons_page": 164
+  },
+  "1727": {
+   "name": "Beni Yagoub",
+   "wilaya": "17",
+   "seq": 27,
+   "ons_page": 164
+  },
+  "1728": {
+   "name": "Zaafrane",
+   "wilaya": "17",
+   "seq": 28,
+   "ons_page": 164
+  },
+  "1729": {
+   "name": "Deldoul",
+   "wilaya": "17",
+   "seq": 29,
+   "ons_page": 164
+  },
+  "1730": {
+   "name": "Ain El Ibel",
+   "wilaya": "17",
+   "seq": 30,
+   "ons_page": 164
+  },
+  "1731": {
+   "name": "Ain Ouessara",
+   "wilaya": "17",
+   "seq": 31,
+   "ons_page": 164
+  },
+  "1732": {
+   "name": "Benhar",
+   "wilaya": "17",
+   "seq": 32,
+   "ons_page": 164
+  },
+  "1733": {
+   "name": "Hassi Fdoul",
+   "wilaya": "17",
+   "seq": 33,
+   "ons_page": 164
+  },
+  "1734": {
+   "name": "Amoura",
+   "wilaya": "17",
+   "seq": 34,
+   "ons_page": 164
+  },
+  "1735": {
+   "name": "Ain Fekka",
+   "wilaya": "17",
+   "seq": 35,
+   "ons_page": 164
+  },
+  "1736": {
+   "name": "Tadmit",
+   "wilaya": "17",
+   "seq": 36,
+   "ons_page": 164
+  },
+  "1801": {
+   "name": "Jijel",
+   "wilaya": "18",
+   "seq": 1,
+   "ons_page": 164
+  },
+  "1802": {
+   "name": "Erraguene",
+   "wilaya": "18",
+   "seq": 2,
+   "ons_page": 164
+  },
+  "1803": {
+   "name": "El Aouana",
+   "wilaya": "18",
+   "seq": 3,
+   "ons_page": 164
+  },
+  "1804": {
+   "name": "Ziama Mansouria",
+   "wilaya": "18",
+   "seq": 4,
+   "ons_page": 164
+  },
+  "1805": {
+   "name": "Taher",
+   "wilaya": "18",
+   "seq": 5,
+   "ons_page": 164
+  },
+  "1806": {
+   "name": "Emir Abd Elkader",
+   "wilaya": "18",
+   "seq": 6,
+   "ons_page": 164
+  },
+  "1807": {
+   "name": "Chekfa",
+   "wilaya": "18",
+   "seq": 7,
+   "ons_page": 164
+  },
+  "1808": {
+   "name": "Chahna",
+   "wilaya": "18",
+   "seq": 8,
+   "ons_page": 164
+  },
+  "1809": {
+   "name": "El Milia",
+   "wilaya": "18",
+   "seq": 9,
+   "ons_page": 164
+  },
+  "1810": {
+   "name": "Sidi Maarouf",
+   "wilaya": "18",
+   "seq": 10,
+   "ons_page": 164
+  },
+  "1811": {
+   "name": "Settara",
+   "wilaya": "18",
+   "seq": 11,
+   "ons_page": 164
+  },
+  "1812": {
+   "name": "El Ancer",
+   "wilaya": "18",
+   "seq": 12,
+   "ons_page": 164
+  },
+  "1813": {
+   "name": "Sidi Abdelaziz",
+   "wilaya": "18",
+   "seq": 13,
+   "ons_page": 164
+  },
+  "1814": {
+   "name": "Kaous",
+   "wilaya": "18",
+   "seq": 14,
+   "ons_page": 164
+  },
+  "1815": {
+   "name": "Chebbala Milat",
+   "wilaya": "18",
+   "seq": 15,
+   "ons_page": 164
+  },
+  "1816": {
+   "name": "Bouraoui Belhadef",
+   "wilaya": "18",
+   "seq": 16,
+   "ons_page": 164
+  },
+  "1817": {
+   "name": "Djmila",
+   "wilaya": "18",
+   "seq": 17,
+   "ons_page": 164
+  },
+  "1818": {
+   "name": "Selma Ben Ziada",
+   "wilaya": "18",
+   "seq": 18,
+   "ons_page": 164
+  },
+  "1819": {
+   "name": "Boussif Ouled",
+   "wilaya": "18",
+   "seq": 19,
+   "ons_page": 164
+  },
+  "1820": {
+   "name": "El Kennar Nouchfi",
+   "wilaya": "18",
+   "seq": 20,
+   "ons_page": 164
+  },
+  "1821": {
+   "name": "Ouled Yahia",
+   "wilaya": "18",
+   "seq": 21,
+   "ons_page": 164
+  },
+  "1822": {
+   "name": "Boudria Beni Yadjis",
+   "wilaya": "18",
+   "seq": 22,
+   "ons_page": 164
+  },
+  "1823": {
+   "name": "Kiri Oued Adjoul",
+   "wilaya": "18",
+   "seq": 23,
+   "ons_page": 164
+  },
+  "1824": {
+   "name": "Texenna",
+   "wilaya": "18",
+   "seq": 24,
+   "ons_page": 164
+  },
+  "1825": {
+   "name": "Djemaa Beni Habibi",
+   "wilaya": "18",
+   "seq": 25,
+   "ons_page": 164
+  },
+  "1826": {
+   "name": "Bordj Taher",
+   "wilaya": "18",
+   "seq": 26,
+   "ons_page": 164
+  },
+  "1827": {
+   "name": "Ouled Rabah",
+   "wilaya": "18",
+   "seq": 27,
+   "ons_page": 164
+  },
+  "1828": {
+   "name": "Oudjana",
+   "wilaya": "18",
+   "seq": 28,
+   "ons_page": 164
+  },
+  "1901": {
+   "name": "Setif",
+   "wilaya": "19",
+   "seq": 1,
+   "ons_page": 165
+  },
+  "1902": {
+   "name": "Ain El Kebira",
+   "wilaya": "19",
+   "seq": 2,
+   "ons_page": 165
+  },
+  "1903": {
+   "name": "Beni Aziz",
+   "wilaya": "19",
+   "seq": 3,
+   "ons_page": 165
+  },
+  "1904": {
+   "name": "Ouled Sidi Ahmed",
+   "wilaya": "19",
+   "seq": 4,
+   "ons_page": 165
+  },
+  "1905": {
+   "name": "Boutaleb",
+   "wilaya": "19",
+   "seq": 5,
+   "ons_page": 165
+  },
+  "1906": {
+   "name": "Ain Roua",
+   "wilaya": "19",
+   "seq": 6,
+   "ons_page": 165
+  },
+  "1907": {
+   "name": "Draa Kebila",
+   "wilaya": "19",
+   "seq": 7,
+   "ons_page": 165
+  },
+  "1908": {
+   "name": "Bir El Arch",
+   "wilaya": "19",
+   "seq": 8,
+   "ons_page": 165
+  },
+  "1909": {
+   "name": "Beni Chebana",
+   "wilaya": "19",
+   "seq": 9,
+   "ons_page": 165
+  },
+  "1910": {
+   "name": "Ouled Tebben",
+   "wilaya": "19",
+   "seq": 10,
+   "ons_page": 165
+  },
+  "1911": {
+   "name": "Hamma",
+   "wilaya": "19",
+   "seq": 11,
+   "ons_page": 165
+  },
+  "1912": {
+   "name": "Maaouia",
+   "wilaya": "19",
+   "seq": 12,
+   "ons_page": 165
+  },
+  "1913": {
+   "name": "Ain Lagradj",
+   "wilaya": "19",
+   "seq": 13,
+   "ons_page": 165
+  },
+  "1914": {
+   "name": "Ain Abessa",
+   "wilaya": "19",
+   "seq": 14,
+   "ons_page": 165
+  },
+  "1915": {
+   "name": "Dehamcha",
+   "wilaya": "19",
+   "seq": 15,
+   "ons_page": 165
+  },
+  "1916": {
+   "name": "Babor",
+   "wilaya": "19",
+   "seq": 16,
+   "ons_page": 165
+  },
+  "1917": {
+   "name": "Guidjel",
+   "wilaya": "19",
+   "seq": 17,
+   "ons_page": 165
+  },
+  "1918": {
+   "name": "Ain Lahdjar",
+   "wilaya": "19",
+   "seq": 18,
+   "ons_page": 165
+  },
+  "1919": {
+   "name": "Bousselam",
+   "wilaya": "19",
+   "seq": 19,
+   "ons_page": 165
+  },
+  "1920": {
+   "name": "El Eulma",
+   "wilaya": "19",
+   "seq": 20,
+   "ons_page": 165
+  },
+  "1921": {
+   "name": "Djemila",
+   "wilaya": "19",
+   "seq": 21,
+   "ons_page": 165
+  },
+  "1922": {
+   "name": "Beni Ouartilane",
+   "wilaya": "19",
+   "seq": 22,
+   "ons_page": 165
+  },
+  "1923": {
+   "name": "Rosfa",
+   "wilaya": "19",
+   "seq": 23,
+   "ons_page": 165
+  },
+  "1924": {
+   "name": "Ouled Addouane",
+   "wilaya": "19",
+   "seq": 24,
+   "ons_page": 165
+  },
+  "1925": {
+   "name": "Bellaa",
+   "wilaya": "19",
+   "seq": 25,
+   "ons_page": 165
+  },
+  "1926": {
+   "name": "Ain Arnat",
+   "wilaya": "19",
+   "seq": 26,
+   "ons_page": 165
+  },
+  "1927": {
+   "name": "Amoucha",
+   "wilaya": "19",
+   "seq": 27,
+   "ons_page": 165
+  },
+  "1928": {
+   "name": "Ain Oulmane",
+   "wilaya": "19",
+   "seq": 28,
+   "ons_page": 165
+  },
+  "1929": {
+   "name": "Beidha Bordj",
+   "wilaya": "19",
+   "seq": 29,
+   "ons_page": 165
+  },
+  "1930": {
+   "name": "Bouandas",
+   "wilaya": "19",
+   "seq": 30,
+   "ons_page": 165
+  },
+  "1931": {
+   "name": "Bazer Sakra",
+   "wilaya": "19",
+   "seq": 31,
+   "ons_page": 165
+  },
+  "1932": {
+   "name": "Hammam Skhouna",
+   "wilaya": "19",
+   "seq": 32,
+   "ons_page": 165
+  },
+  "1933": {
+   "name": "Mezloug",
+   "wilaya": "19",
+   "seq": 33,
+   "ons_page": 165
+  },
+  "1934": {
+   "name": "Bir Haddada",
+   "wilaya": "19",
+   "seq": 34,
+   "ons_page": 165
+  },
+  "1935": {
+   "name": "Serdj El Ghoul",
+   "wilaya": "19",
+   "seq": 35,
+   "ons_page": 165
+  },
+  "1936": {
+   "name": "Harbil",
+   "wilaya": "19",
+   "seq": 36,
+   "ons_page": 165
+  },
+  "1937": {
+   "name": "El Ouricia",
+   "wilaya": "19",
+   "seq": 37,
+   "ons_page": 165
+  },
+  "1938": {
+   "name": "Tizi N'Bechar",
+   "wilaya": "19",
+   "seq": 38,
+   "ons_page": 165
+  },
+  "1939": {
+   "name": "Salah Bey",
+   "wilaya": "19",
+   "seq": 39,
+   "ons_page": 165
+  },
+  "1940": {
+   "name": "Ain Azal",
+   "wilaya": "19",
+   "seq": 40,
+   "ons_page": 165
+  },
+  "1941": {
+   "name": "Guenzet",
+   "wilaya": "19",
+   "seq": 41,
+   "ons_page": 165
+  },
+  "1942": {
+   "name": "Tala Ifacene",
+   "wilaya": "19",
+   "seq": 42,
+   "ons_page": 165
+  },
+  "1943": {
+   "name": "Bougaa",
+   "wilaya": "19",
+   "seq": 43,
+   "ons_page": 165
+  },
+  "1944": {
+   "name": "Beni Fouda",
+   "wilaya": "19",
+   "seq": 44,
+   "ons_page": 165
+  },
+  "1945": {
+   "name": "Tachouda",
+   "wilaya": "19",
+   "seq": 45,
+   "ons_page": 165
+  },
+  "1946": {
+   "name": "Beni Mouhli",
+   "wilaya": "19",
+   "seq": 46,
+   "ons_page": 165
+  },
+  "1947": {
+   "name": "Ouled Sabor",
+   "wilaya": "19",
+   "seq": 47,
+   "ons_page": 165
+  },
+  "1948": {
+   "name": "Guellal",
+   "wilaya": "19",
+   "seq": 48,
+   "ons_page": 165
+  },
+  "1949": {
+   "name": "Ain Sebt",
+   "wilaya": "19",
+   "seq": 49,
+   "ons_page": 165
+  },
+  "1950": {
+   "name": "Hammam Guergour",
+   "wilaya": "19",
+   "seq": 50,
+   "ons_page": 165
+  },
+  "1951": {
+   "name": "M'Zada",
+   "wilaya": "19",
+   "seq": 51,
+   "ons_page": 165
+  },
+  "1952": {
+   "name": "Ksar El Abtal",
+   "wilaya": "19",
+   "seq": 52,
+   "ons_page": 165
+  },
+  "1953": {
+   "name": "Beni Hocine",
+   "wilaya": "19",
+   "seq": 53,
+   "ons_page": 165
+  },
+  "1954": {
+   "name": "Ait Tizi",
+   "wilaya": "19",
+   "seq": 54,
+   "ons_page": 165
+  },
+  "1955": {
+   "name": "Maouklane",
+   "wilaya": "19",
+   "seq": 55,
+   "ons_page": 166
+  },
+  "1956": {
+   "name": "Guelta Zerga",
+   "wilaya": "19",
+   "seq": 56,
+   "ons_page": 166
+  },
+  "1957": {
+   "name": "Oued El Bared",
+   "wilaya": "19",
+   "seq": 57,
+   "ons_page": 166
+  },
+  "1958": {
+   "name": "Taya",
+   "wilaya": "19",
+   "seq": 58,
+   "ons_page": 166
+  },
+  "1959": {
+   "name": "El Oueldja",
+   "wilaya": "19",
+   "seq": 59,
+   "ons_page": 166
+  },
+  "1960": {
+   "name": "Tella",
+   "wilaya": "19",
+   "seq": 60,
+   "ons_page": 166
+  },
+  "2001": {
+   "name": "Saida",
+   "wilaya": "20",
+   "seq": 1,
+   "ons_page": 166
+  },
+  "2002": {
+   "name": "Doui Thabet",
+   "wilaya": "20",
+   "seq": 2,
+   "ons_page": 166
+  },
+  "2003": {
+   "name": "Ain El Hadjar",
+   "wilaya": "20",
+   "seq": 3,
+   "ons_page": 166
+  },
+  "2004": {
+   "name": "Ouled Khaled",
+   "wilaya": "20",
+   "seq": 4,
+   "ons_page": 166
+  },
+  "2005": {
+   "name": "Moulay Larbi",
+   "wilaya": "20",
+   "seq": 5,
+   "ons_page": 166
+  },
+  "2006": {
+   "name": "Youb",
+   "wilaya": "20",
+   "seq": 6,
+   "ons_page": 166
+  },
+  "2007": {
+   "name": "Hounet",
+   "wilaya": "20",
+   "seq": 7,
+   "ons_page": 166
+  },
+  "2008": {
+   "name": "Sidi Amar",
+   "wilaya": "20",
+   "seq": 8,
+   "ons_page": 166
+  },
+  "2009": {
+   "name": "Sidi Boubekeur",
+   "wilaya": "20",
+   "seq": 9,
+   "ons_page": 166
+  },
+  "2010": {
+   "name": "El Hassasna",
+   "wilaya": "20",
+   "seq": 10,
+   "ons_page": 166
+  },
+  "2011": {
+   "name": "Maamora",
+   "wilaya": "20",
+   "seq": 11,
+   "ons_page": 166
+  },
+  "2012": {
+   "name": "Sidi Ahmed",
+   "wilaya": "20",
+   "seq": 12,
+   "ons_page": 166
+  },
+  "2013": {
+   "name": "Ain Skhouna",
+   "wilaya": "20",
+   "seq": 13,
+   "ons_page": 166
+  },
+  "2014": {
+   "name": "Ouled Brahim",
+   "wilaya": "20",
+   "seq": 14,
+   "ons_page": 166
+  },
+  "2015": {
+   "name": "Tircine",
+   "wilaya": "20",
+   "seq": 15,
+   "ons_page": 166
+  },
+  "2016": {
+   "name": "Ain Soltane",
+   "wilaya": "20",
+   "seq": 16,
+   "ons_page": 166
+  },
+  "2101": {
+   "name": "Skikda",
+   "wilaya": "21",
+   "seq": 1,
+   "ons_page": 166
+  },
+  "2103": {
+   "name": "El Hadaiek",
+   "wilaya": "21",
+   "seq": 3,
+   "ons_page": 166
+  },
+  "2104": {
+   "name": "Azzaba",
+   "wilaya": "21",
+   "seq": 4,
+   "ons_page": 166
+  },
+  "2105": {
+   "name": "Djendel Saadi",
+   "wilaya": "21",
+   "seq": 5,
+   "ons_page": 166
+  },
+  "2106": {
+   "name": "Ain Cherchar",
+   "wilaya": "21",
+   "seq": 6,
+   "ons_page": 166
+  },
+  "2107": {
+   "name": "Bekkouche",
+   "wilaya": "21",
+   "seq": 7,
+   "ons_page": 166
+  },
+  "2108": {
+   "name": "Ben Azzouz",
+   "wilaya": "21",
+   "seq": 8,
+   "ons_page": 166
+  },
+  "2109": {
+   "name": "Es Sebt",
+   "wilaya": "21",
+   "seq": 9,
+   "ons_page": 166
+  },
+  "2110": {
+   "name": "Collo",
+   "wilaya": "21",
+   "seq": 10,
+   "ons_page": 166
+  },
+  "2111": {
+   "name": "Beni Zid",
+   "wilaya": "21",
+   "seq": 11,
+   "ons_page": 166
+  },
+  "2112": {
+   "name": "Kerkera",
+   "wilaya": "21",
+   "seq": 12,
+   "ons_page": 166
+  },
+  "2113": {
+   "name": "Ouled Attia",
+   "wilaya": "21",
+   "seq": 13,
+   "ons_page": 166
+  },
+  "2114": {
+   "name": "Oued Zhour",
+   "wilaya": "21",
+   "seq": 14,
+   "ons_page": 166
+  },
+  "2115": {
+   "name": "Zitouna",
+   "wilaya": "21",
+   "seq": 15,
+   "ons_page": 167
+  },
+  "2116": {
+   "name": "El Harrouch",
+   "wilaya": "21",
+   "seq": 16,
+   "ons_page": 167
+  },
+  "2117": {
+   "name": "Zerdezas",
+   "wilaya": "21",
+   "seq": 17,
+   "ons_page": 167
+  },
+  "2118": {
+   "name": "Ouled Hebaba",
+   "wilaya": "21",
+   "seq": 18,
+   "ons_page": 167
+  },
+  "2119": {
+   "name": "Sidi Mezghiche",
+   "wilaya": "21",
+   "seq": 19,
+   "ons_page": 167
+  },
+  "2120": {
+   "name": "Emdjez Edchich",
+   "wilaya": "21",
+   "seq": 20,
+   "ons_page": 167
+  },
+  "2121": {
+   "name": "Beni Oulbane",
+   "wilaya": "21",
+   "seq": 21,
+   "ons_page": 167
+  },
+  "2122": {
+   "name": "Ain Bouziane",
+   "wilaya": "21",
+   "seq": 22,
+   "ons_page": 167
+  },
+  "2123": {
+   "name": "Ramdane Djamel",
+   "wilaya": "21",
+   "seq": 23,
+   "ons_page": 167
+  },
+  "2124": {
+   "name": "Beni Bachir",
+   "wilaya": "21",
+   "seq": 24,
+   "ons_page": 167
+  },
+  "2125": {
+   "name": "Salah Bouchaour",
+   "wilaya": "21",
+   "seq": 25,
+   "ons_page": 167
+  },
+  "2127": {
+   "name": "Ain Kechra",
+   "wilaya": "21",
+   "seq": 27,
+   "ons_page": 167
+  },
+  "2128": {
+   "name": "Oum Toub",
+   "wilaya": "21",
+   "seq": 28,
+   "ons_page": 167
+  },
+  "2129": {
+   "name": "Bir El Ouiden",
+   "wilaya": "21",
+   "seq": 29,
+   "ons_page": 167
+  },
+  "2130": {
+   "name": "Fil Fila",
+   "wilaya": "21",
+   "seq": 30,
+   "ons_page": 167
+  },
+  "2131": {
+   "name": "Cheraia",
+   "wilaya": "21",
+   "seq": 31,
+   "ons_page": 167
+  },
+  "2132": {
+   "name": "Kanoua",
+   "wilaya": "21",
+   "seq": 32,
+   "ons_page": 167
+  },
+  "2133": {
+   "name": "El Ghedir",
+   "wilaya": "21",
+   "seq": 33,
+   "ons_page": 167
+  },
+  "2134": {
+   "name": "Bouchtata",
+   "wilaya": "21",
+   "seq": 34,
+   "ons_page": 167
+  },
+  "2135": {
+   "name": "Ouldja",
+   "wilaya": "21",
+   "seq": 35,
+   "ons_page": 167
+  },
+  "2136": {
+   "name": "Kheng Mayoum",
+   "wilaya": "21",
+   "seq": 36,
+   "ons_page": 167
+  },
+  "2137": {
+   "name": "Hamadi Krouma",
+   "wilaya": "21",
+   "seq": 37,
+   "ons_page": 167
+  },
+  "2201": {
+   "name": "Sidi Bel Abbes",
+   "wilaya": "22",
+   "seq": 1,
+   "ons_page": 167
+  },
+  "2202": {
+   "name": "Tessala",
+   "wilaya": "22",
+   "seq": 2,
+   "ons_page": 167
+  },
+  "2203": {
+   "name": "Sidi Brahim",
+   "wilaya": "22",
+   "seq": 3,
+   "ons_page": 167
+  },
+  "2204": {
+   "name": "Mostefa Ben Brahim",
+   "wilaya": "22",
+   "seq": 4,
+   "ons_page": 167
+  },
+  "2205": {
+   "name": "Telagh",
+   "wilaya": "22",
+   "seq": 5,
+   "ons_page": 167
+  },
+  "2206": {
+   "name": "Mezaourou",
+   "wilaya": "22",
+   "seq": 6,
+   "ons_page": 167
+  },
+  "2207": {
+   "name": "Boukanefis",
+   "wilaya": "22",
+   "seq": 7,
+   "ons_page": 167
+  },
+  "2208": {
+   "name": "Sidi Ali Boussidi",
+   "wilaya": "22",
+   "seq": 8,
+   "ons_page": 167
+  },
+  "2209": {
+   "name": "Bedrabine Elmokrani",
+   "wilaya": "22",
+   "seq": 9,
+   "ons_page": 167
+  },
+  "2210": {
+   "name": "Marhoum",
+   "wilaya": "22",
+   "seq": 10,
+   "ons_page": 167
+  },
+  "2211": {
+   "name": "Tafissour",
+   "wilaya": "22",
+   "seq": 11,
+   "ons_page": 167
+  },
+  "2212": {
+   "name": "Amarnas",
+   "wilaya": "22",
+   "seq": 12,
+   "ons_page": 167
+  },
+  "2213": {
+   "name": "Tilmouni",
+   "wilaya": "22",
+   "seq": 13,
+   "ons_page": 167
+  },
+  "2214": {
+   "name": "Sidi Lahcene",
+   "wilaya": "22",
+   "seq": 14,
+   "ons_page": 167
+  },
+  "2215": {
+   "name": "Ain Thrid",
+   "wilaya": "22",
+   "seq": 15,
+   "ons_page": 167
+  },
+  "2216": {
+   "name": "Makedra",
+   "wilaya": "22",
+   "seq": 16,
+   "ons_page": 167
+  },
+  "2217": {
+   "name": "Tenira",
+   "wilaya": "22",
+   "seq": 17,
+   "ons_page": 167
+  },
+  "2218": {
+   "name": "Moulay Slissen",
+   "wilaya": "22",
+   "seq": 18,
+   "ons_page": 167
+  },
+  "2219": {
+   "name": "El Hacaiba",
+   "wilaya": "22",
+   "seq": 19,
+   "ons_page": 167
+  },
+  "2220": {
+   "name": "Hassi Zahana",
+   "wilaya": "22",
+   "seq": 20,
+   "ons_page": 167
+  },
+  "2221": {
+   "name": "Tabia",
+   "wilaya": "22",
+   "seq": 21,
+   "ons_page": 168
+  },
+  "2222": {
+   "name": "Merine",
+   "wilaya": "22",
+   "seq": 22,
+   "ons_page": 168
+  },
+  "2223": {
+   "name": "Ras El Ma",
+   "wilaya": "22",
+   "seq": 23,
+   "ons_page": 168
+  },
+  "2224": {
+   "name": "Ain Tindamine",
+   "wilaya": "22",
+   "seq": 24,
+   "ons_page": 168
+  },
+  "2225": {
+   "name": "Ain Kada",
+   "wilaya": "22",
+   "seq": 25,
+   "ons_page": 168
+  },
+  "2226": {
+   "name": "M'Cid",
+   "wilaya": "22",
+   "seq": 26,
+   "ons_page": 168
+  },
+  "2227": {
+   "name": "Sidi Khaled",
+   "wilaya": "22",
+   "seq": 27,
+   "ons_page": 168
+  },
+  "2228": {
+   "name": "Ain El Berd",
+   "wilaya": "22",
+   "seq": 28,
+   "ons_page": 168
+  },
+  "2229": {
+   "name": "Sfisef",
+   "wilaya": "22",
+   "seq": 29,
+   "ons_page": 168
+  },
+  "2230": {
+   "name": "Ain Adden",
+   "wilaya": "22",
+   "seq": 30,
+   "ons_page": 168
+  },
+  "2231": {
+   "name": "Oued Taourira",
+   "wilaya": "22",
+   "seq": 31,
+   "ons_page": 168
+  },
+  "2232": {
+   "name": "Dhaya",
+   "wilaya": "22",
+   "seq": 32,
+   "ons_page": 168
+  },
+  "2233": {
+   "name": "Zerouala",
+   "wilaya": "22",
+   "seq": 33,
+   "ons_page": 168
+  },
+  "2234": {
+   "name": "Lamtar",
+   "wilaya": "22",
+   "seq": 34,
+   "ons_page": 168
+  },
+  "2235": {
+   "name": "Sidi Chaib",
+   "wilaya": "22",
+   "seq": 35,
+   "ons_page": 168
+  },
+  "2236": {
+   "name": "Sidi Daho",
+   "wilaya": "22",
+   "seq": 36,
+   "ons_page": 168
+  },
+  "2237": {
+   "name": "Oued Sbaa",
+   "wilaya": "22",
+   "seq": 37,
+   "ons_page": 168
+  },
+  "2238": {
+   "name": "Boudjebaa El Bordj",
+   "wilaya": "22",
+   "seq": 38,
+   "ons_page": 168
+  },
+  "2239": {
+   "name": "Sehala Thaoura",
+   "wilaya": "22",
+   "seq": 39,
+   "ons_page": 168
+  },
+  "2240": {
+   "name": "Sidi Yacoub",
+   "wilaya": "22",
+   "seq": 40,
+   "ons_page": 168
+  },
+  "2241": {
+   "name": "Sidi Hamadouche",
+   "wilaya": "22",
+   "seq": 41,
+   "ons_page": 168
+  },
+  "2242": {
+   "name": "Belarbi",
+   "wilaya": "22",
+   "seq": 42,
+   "ons_page": 168
+  },
+  "2243": {
+   "name": "Oued Sefioun",
+   "wilaya": "22",
+   "seq": 43,
+   "ons_page": 168
+  },
+  "2244": {
+   "name": "Teghalimet",
+   "wilaya": "22",
+   "seq": 44,
+   "ons_page": 168
+  },
+  "2245": {
+   "name": "Ben Badis",
+   "wilaya": "22",
+   "seq": 45,
+   "ons_page": 168
+  },
+  "2246": {
+   "name": "Sidi Ali Benyoub",
+   "wilaya": "22",
+   "seq": 46,
+   "ons_page": 168
+  },
+  "2247": {
+   "name": "Chetouane Belaila",
+   "wilaya": "22",
+   "seq": 47,
+   "ons_page": 168
+  },
+  "2248": {
+   "name": "Bir El H'Mam",
+   "wilaya": "22",
+   "seq": 48,
+   "ons_page": 168
+  },
+  "2249": {
+   "name": "Taoudmout",
+   "wilaya": "22",
+   "seq": 49,
+   "ons_page": 168
+  },
+  "2250": {
+   "name": "Redjem Demmouche",
+   "wilaya": "22",
+   "seq": 50,
+   "ons_page": 168
+  },
+  "2251": {
+   "name": "Benachiba Chelia",
+   "wilaya": "22",
+   "seq": 51,
+   "ons_page": 168
+  },
+  "2252": {
+   "name": "Hassi Daho",
+   "wilaya": "22",
+   "seq": 52,
+   "ons_page": 168
+  },
+  "2301": {
+   "name": "Annaba",
+   "wilaya": "23",
+   "seq": 1,
+   "ons_page": 168
+  },
+  "2302": {
+   "name": "Berrahel",
+   "wilaya": "23",
+   "seq": 2,
+   "ons_page": 168
+  },
+  "2303": {
+   "name": "El Hadjar",
+   "wilaya": "23",
+   "seq": 3,
+   "ons_page": 168
+  },
+  "2304": {
+   "name": "Eulma",
+   "wilaya": "23",
+   "seq": 4,
+   "ons_page": 168
+  },
+  "2305": {
+   "name": "El Bouni",
+   "wilaya": "23",
+   "seq": 5,
+   "ons_page": 168
+  },
+  "2306": {
+   "name": "Oued El Aneb",
+   "wilaya": "23",
+   "seq": 6,
+   "ons_page": 168
+  },
+  "2307": {
+   "name": "Cheurfa",
+   "wilaya": "23",
+   "seq": 7,
+   "ons_page": 168
+  },
+  "2308": {
+   "name": "Seraidi",
+   "wilaya": "23",
+   "seq": 8,
+   "ons_page": 168
+  },
+  "2309": {
+   "name": "Ain Berda",
+   "wilaya": "23",
+   "seq": 9,
+   "ons_page": 168
+  },
+  "2310": {
+   "name": "Chetaibi",
+   "wilaya": "23",
+   "seq": 10,
+   "ons_page": 168
+  },
+  "2311": {
+   "name": "Sidi Amer",
+   "wilaya": "23",
+   "seq": 11,
+   "ons_page": 168
+  },
+  "2312": {
+   "name": "Treat",
+   "wilaya": "23",
+   "seq": 12,
+   "ons_page": 168
+  },
+  "2401": {
+   "name": "Guelma",
+   "wilaya": "24",
+   "seq": 1,
+   "ons_page": 169
+  },
+  "2402": {
+   "name": "Nechmaya",
+   "wilaya": "24",
+   "seq": 2,
+   "ons_page": 169
+  },
+  "2403": {
+   "name": "Bouati Mahmoud",
+   "wilaya": "24",
+   "seq": 3,
+   "ons_page": 169
+  },
+  "2404": {
+   "name": "Oued Zenati",
+   "wilaya": "24",
+   "seq": 4,
+   "ons_page": 169
+  },
+  "2405": {
+   "name": "Tamlouka",
+   "wilaya": "24",
+   "seq": 5,
+   "ons_page": 169
+  },
+  "2406": {
+   "name": "Oued Fragha",
+   "wilaya": "24",
+   "seq": 6,
+   "ons_page": 169
+  },
+  "2407": {
+   "name": "Ain Sandel",
+   "wilaya": "24",
+   "seq": 7,
+   "ons_page": 169
+  },
+  "2408": {
+   "name": "Ras El Agba",
+   "wilaya": "24",
+   "seq": 8,
+   "ons_page": 169
+  },
+  "2409": {
+   "name": "Dahouara",
+   "wilaya": "24",
+   "seq": 9,
+   "ons_page": 169
+  },
+  "2410": {
+   "name": "Belkheir",
+   "wilaya": "24",
+   "seq": 10,
+   "ons_page": 169
+  },
+  "2411": {
+   "name": "Bendjerrah",
+   "wilaya": "24",
+   "seq": 11,
+   "ons_page": 169
+  },
+  "2412": {
+   "name": "Bouhamdane",
+   "wilaya": "24",
+   "seq": 12,
+   "ons_page": 169
+  },
+  "2413": {
+   "name": "Ain Makhlouf",
+   "wilaya": "24",
+   "seq": 13,
+   "ons_page": 169
+  },
+  "2414": {
+   "name": "Ain Ben Beida",
+   "wilaya": "24",
+   "seq": 14,
+   "ons_page": 169
+  },
+  "2415": {
+   "name": "Khezara",
+   "wilaya": "24",
+   "seq": 15,
+   "ons_page": 169
+  },
+  "2416": {
+   "name": "Beni Mezline",
+   "wilaya": "24",
+   "seq": 16,
+   "ons_page": 169
+  },
+  "2417": {
+   "name": "Bouhachana",
+   "wilaya": "24",
+   "seq": 17,
+   "ons_page": 169
+  },
+  "2418": {
+   "name": "Guelaat Bousbaa",
+   "wilaya": "24",
+   "seq": 18,
+   "ons_page": 169
+  },
+  "2419": {
+   "name": "Hammam Debagh",
+   "wilaya": "24",
+   "seq": 19,
+   "ons_page": 169
+  },
+  "2420": {
+   "name": "El Fedjoudj",
+   "wilaya": "24",
+   "seq": 20,
+   "ons_page": 169
+  },
+  "2421": {
+   "name": "Bordj Sabath",
+   "wilaya": "24",
+   "seq": 21,
+   "ons_page": 169
+  },
+  "2422": {
+   "name": "Hammam N'Bail",
+   "wilaya": "24",
+   "seq": 22,
+   "ons_page": 169
+  },
+  "2423": {
+   "name": "Ain Larbi",
+   "wilaya": "24",
+   "seq": 23,
+   "ons_page": 169
+  },
+  "2424": {
+   "name": "Medjez Amar",
+   "wilaya": "24",
+   "seq": 24,
+   "ons_page": 169
+  },
+  "2425": {
+   "name": "Bouchegouf",
+   "wilaya": "24",
+   "seq": 25,
+   "ons_page": 169
+  },
+  "2426": {
+   "name": "Heliopolis",
+   "wilaya": "24",
+   "seq": 26,
+   "ons_page": 169
+  },
+  "2427": {
+   "name": "Houari Boumediene",
+   "wilaya": "24",
+   "seq": 27,
+   "ons_page": 169
+  },
+  "2428": {
+   "name": "Roknia",
+   "wilaya": "24",
+   "seq": 28,
+   "ons_page": 169
+  },
+  "2429": {
+   "name": "Seliaoua Announa",
+   "wilaya": "24",
+   "seq": 29,
+   "ons_page": 169
+  },
+  "2430": {
+   "name": "Medjez Sfa",
+   "wilaya": "24",
+   "seq": 30,
+   "ons_page": 169
+  },
+  "2431": {
+   "name": "Boumahra Ahmed",
+   "wilaya": "24",
+   "seq": 31,
+   "ons_page": 169
+  },
+  "2432": {
+   "name": "Ain Reggada",
+   "wilaya": "24",
+   "seq": 32,
+   "ons_page": 169
+  },
+  "2433": {
+   "name": "Oued Cheham",
+   "wilaya": "24",
+   "seq": 33,
+   "ons_page": 169
+  },
+  "2434": {
+   "name": "Djeballah Khemissi",
+   "wilaya": "24",
+   "seq": 34,
+   "ons_page": 169
+  },
+  "2501": {
+   "name": "Constantine",
+   "wilaya": "25",
+   "seq": 1,
+   "ons_page": 169
+  },
+  "2502": {
+   "name": "Hamma Bouziane",
+   "wilaya": "25",
+   "seq": 2,
+   "ons_page": 169
+  },
+  "2503": {
+   "name": "Ben Badis",
+   "wilaya": "25",
+   "seq": 3,
+   "ons_page": 169
+  },
+  "2504": {
+   "name": "Zighoud Youcef",
+   "wilaya": "25",
+   "seq": 4,
+   "ons_page": 169
+  },
+  "2505": {
+   "name": "Didouche Mourad",
+   "wilaya": "25",
+   "seq": 5,
+   "ons_page": 169
+  },
+  "2506": {
+   "name": "El Khroub",
+   "wilaya": "25",
+   "seq": 6,
+   "ons_page": 169
+  },
+  "2507": {
+   "name": "Ain Abid",
+   "wilaya": "25",
+   "seq": 7,
+   "ons_page": 169
+  },
+  "2508": {
+   "name": "Beni Hamidene",
+   "wilaya": "25",
+   "seq": 8,
+   "ons_page": 169
+  },
+  "2509": {
+   "name": "Ouled Rahmoun",
+   "wilaya": "25",
+   "seq": 9,
+   "ons_page": 169
+  },
+  "2510": {
+   "name": "Ain Smara",
+   "wilaya": "25",
+   "seq": 10,
+   "ons_page": 169
+  },
+  "2511": {
+   "name": "Mesaoud Boudjeriou",
+   "wilaya": "25",
+   "seq": 11,
+   "ons_page": 169
+  },
+  "2601": {
+   "name": "Medea",
+   "wilaya": "26",
+   "seq": 1,
+   "ons_page": 170
+  },
+  "2602": {
+   "name": "Ouzera",
+   "wilaya": "26",
+   "seq": 2,
+   "ons_page": 170
+  },
+  "2603": {
+   "name": "Ouled Maaref",
+   "wilaya": "26",
+   "seq": 3,
+   "ons_page": 170
+  },
+  "2604": {
+   "name": "Ain Boucif",
+   "wilaya": "26",
+   "seq": 4,
+   "ons_page": 170
+  },
+  "2605": {
+   "name": "Aissaouia",
+   "wilaya": "26",
+   "seq": 5,
+   "ons_page": 170
+  },
+  "2606": {
+   "name": "Ouled Deide",
+   "wilaya": "26",
+   "seq": 6,
+   "ons_page": 170
+  },
+  "2607": {
+   "name": "El Omaria",
+   "wilaya": "26",
+   "seq": 7,
+   "ons_page": 170
+  },
+  "2608": {
+   "name": "Derrag",
+   "wilaya": "26",
+   "seq": 8,
+   "ons_page": 170
+  },
+  "2609": {
+   "name": "El Guelbelkebir",
+   "wilaya": "26",
+   "seq": 9,
+   "ons_page": 170
+  },
+  "2610": {
+   "name": "Bouaiche",
+   "wilaya": "26",
+   "seq": 10,
+   "ons_page": 170
+  },
+  "2611": {
+   "name": "Mezrenna",
+   "wilaya": "26",
+   "seq": 11,
+   "ons_page": 170
+  },
+  "2612": {
+   "name": "Ouled Brahim",
+   "wilaya": "26",
+   "seq": 12,
+   "ons_page": 170
+  },
+  "2613": {
+   "name": "Tizi Mahdi",
+   "wilaya": "26",
+   "seq": 13,
+   "ons_page": 170
+  },
+  "2614": {
+   "name": "Sidi Ziane",
+   "wilaya": "26",
+   "seq": 14,
+   "ons_page": 170
+  },
+  "2615": {
+   "name": "Tamesguida",
+   "wilaya": "26",
+   "seq": 15,
+   "ons_page": 170
+  },
+  "2616": {
+   "name": "El Hamdania",
+   "wilaya": "26",
+   "seq": 16,
+   "ons_page": 170
+  },
+  "2617": {
+   "name": "Kef Lakhdar",
+   "wilaya": "26",
+   "seq": 17,
+   "ons_page": 170
+  },
+  "2618": {
+   "name": "Chellalat Ladhaoura",
+   "wilaya": "26",
+   "seq": 18,
+   "ons_page": 170
+  },
+  "2619": {
+   "name": "Bouskene",
+   "wilaya": "26",
+   "seq": 19,
+   "ons_page": 170
+  },
+  "2620": {
+   "name": "Rebaia",
+   "wilaya": "26",
+   "seq": 20,
+   "ons_page": 170
+  },
+  "2621": {
+   "name": "Bouchrahil",
+   "wilaya": "26",
+   "seq": 21,
+   "ons_page": 170
+  },
+  "2622": {
+   "name": "Ouled Hellal",
+   "wilaya": "26",
+   "seq": 22,
+   "ons_page": 170
+  },
+  "2623": {
+   "name": "Tafraout",
+   "wilaya": "26",
+   "seq": 23,
+   "ons_page": 170
+  },
+  "2624": {
+   "name": "Baata",
+   "wilaya": "26",
+   "seq": 24,
+   "ons_page": 170
+  },
+  "2625": {
+   "name": "Boghar",
+   "wilaya": "26",
+   "seq": 25,
+   "ons_page": 170
+  },
+  "2626": {
+   "name": "Sidi Naamane",
+   "wilaya": "26",
+   "seq": 26,
+   "ons_page": 170
+  },
+  "2627": {
+   "name": "Ouled Bouachra",
+   "wilaya": "26",
+   "seq": 27,
+   "ons_page": 170
+  },
+  "2628": {
+   "name": "Sidi Zahar",
+   "wilaya": "26",
+   "seq": 28,
+   "ons_page": 170
+  },
+  "2629": {
+   "name": "Oued Harbil",
+   "wilaya": "26",
+   "seq": 29,
+   "ons_page": 170
+  },
+  "2630": {
+   "name": "Ben Chicao",
+   "wilaya": "26",
+   "seq": 30,
+   "ons_page": 170
+  },
+  "2631": {
+   "name": "Sidi Damed",
+   "wilaya": "26",
+   "seq": 31,
+   "ons_page": 170
+  },
+  "2632": {
+   "name": "Aziz",
+   "wilaya": "26",
+   "seq": 32,
+   "ons_page": 170
+  },
+  "2633": {
+   "name": "Souagui",
+   "wilaya": "26",
+   "seq": 33,
+   "ons_page": 170
+  },
+  "2634": {
+   "name": "Zoubiria",
+   "wilaya": "26",
+   "seq": 34,
+   "ons_page": 170
+  },
+  "2635": {
+   "name": "Ksar El Boukhari",
+   "wilaya": "26",
+   "seq": 35,
+   "ons_page": 170
+  },
+  "2636": {
+   "name": "El Azizia",
+   "wilaya": "26",
+   "seq": 36,
+   "ons_page": 170
+  },
+  "2637": {
+   "name": "Djouab",
+   "wilaya": "26",
+   "seq": 37,
+   "ons_page": 170
+  },
+  "2638": {
+   "name": "Chahbounia",
+   "wilaya": "26",
+   "seq": 38,
+   "ons_page": 170
+  },
+  "2639": {
+   "name": "Maghraoua",
+   "wilaya": "26",
+   "seq": 39,
+   "ons_page": 170
+  },
+  "2640": {
+   "name": "Cheniguel",
+   "wilaya": "26",
+   "seq": 40,
+   "ons_page": 170
+  },
+  "2641": {
+   "name": "Ain Ouksir",
+   "wilaya": "26",
+   "seq": 41,
+   "ons_page": 170
+  },
+  "2642": {
+   "name": "Oum El Djalil",
+   "wilaya": "26",
+   "seq": 42,
+   "ons_page": 170
+  },
+  "2643": {
+   "name": "Ouamri",
+   "wilaya": "26",
+   "seq": 43,
+   "ons_page": 170
+  },
+  "2644": {
+   "name": "Si Mahdjoub",
+   "wilaya": "26",
+   "seq": 44,
+   "ons_page": 170
+  },
+  "2645": {
+   "name": "Tlatet Ed Douair",
+   "wilaya": "26",
+   "seq": 45,
+   "ons_page": 170
+  },
+  "2646": {
+   "name": "Beni Slimane",
+   "wilaya": "26",
+   "seq": 46,
+   "ons_page": 170
+  },
+  "2647": {
+   "name": "Berrouaghia",
+   "wilaya": "26",
+   "seq": 47,
+   "ons_page": 170
+  },
+  "2648": {
+   "name": "Seghouane",
+   "wilaya": "26",
+   "seq": 48,
+   "ons_page": 170
+  },
+  "2649": {
+   "name": "M'Fatha",
+   "wilaya": "26",
+   "seq": 49,
+   "ons_page": 170
+  },
+  "2650": {
+   "name": "Mihoub",
+   "wilaya": "26",
+   "seq": 50,
+   "ons_page": 170
+  },
+  "2651": {
+   "name": "Boughzoul",
+   "wilaya": "26",
+   "seq": 51,
+   "ons_page": 170
+  },
+  "2652": {
+   "name": "Tablat",
+   "wilaya": "26",
+   "seq": 52,
+   "ons_page": 170
+  },
+  "2653": {
+   "name": "Deux Bassins",
+   "wilaya": "26",
+   "seq": 53,
+   "ons_page": 170
+  },
+  "2654": {
+   "name": "Draa Essmar",
+   "wilaya": "26",
+   "seq": 54,
+   "ons_page": 171
+  },
+  "2655": {
+   "name": "Sidi Errabia",
+   "wilaya": "26",
+   "seq": 55,
+   "ons_page": 171
+  },
+  "2656": {
+   "name": "Bir Ben Abed",
+   "wilaya": "26",
+   "seq": 56,
+   "ons_page": 171
+  },
+  "2657": {
+   "name": "El Aouinet",
+   "wilaya": "26",
+   "seq": 57,
+   "ons_page": 171
+  },
+  "2658": {
+   "name": "Ouled Antar",
+   "wilaya": "26",
+   "seq": 58,
+   "ons_page": 171
+  },
+  "2659": {
+   "name": "Bouaichoune",
+   "wilaya": "26",
+   "seq": 59,
+   "ons_page": 171
+  },
+  "2660": {
+   "name": "Hannacha",
+   "wilaya": "26",
+   "seq": 60,
+   "ons_page": 171
+  },
+  "2661": {
+   "name": "Sedraia",
+   "wilaya": "26",
+   "seq": 61,
+   "ons_page": 171
+  },
+  "2662": {
+   "name": "Moudjebeur",
+   "wilaya": "26",
+   "seq": 62,
+   "ons_page": 171
+  },
+  "2663": {
+   "name": "Khams Djouamaa",
+   "wilaya": "26",
+   "seq": 63,
+   "ons_page": 171
+  },
+  "2664": {
+   "name": "Saneg",
+   "wilaya": "26",
+   "seq": 64,
+   "ons_page": 171
+  },
+  "2701": {
+   "name": "Mostaganem",
+   "wilaya": "27",
+   "seq": 1,
+   "ons_page": 171
+  },
+  "2702": {
+   "name": "Sayada",
+   "wilaya": "27",
+   "seq": 2,
+   "ons_page": 171
+  },
+  "2703": {
+   "name": "Fornaka",
+   "wilaya": "27",
+   "seq": 3,
+   "ons_page": 171
+  },
+  "2704": {
+   "name": "Stidia",
+   "wilaya": "27",
+   "seq": 4,
+   "ons_page": 171
+  },
+  "2705": {
+   "name": "Ain Nouissi",
+   "wilaya": "27",
+   "seq": 5,
+   "ons_page": 171
+  },
+  "2706": {
+   "name": "Hassi Maameche",
+   "wilaya": "27",
+   "seq": 6,
+   "ons_page": 171
+  },
+  "2707": {
+   "name": "Ain Tedles",
+   "wilaya": "27",
+   "seq": 7,
+   "ons_page": 171
+  },
+  "2708": {
+   "name": "Sour",
+   "wilaya": "27",
+   "seq": 8,
+   "ons_page": 171
+  },
+  "2709": {
+   "name": "Oued El Kheir",
+   "wilaya": "27",
+   "seq": 9,
+   "ons_page": 171
+  },
+  "2710": {
+   "name": "Sidi Belattar",
+   "wilaya": "27",
+   "seq": 10,
+   "ons_page": 171
+  },
+  "2711": {
+   "name": "Kheir Eddine",
+   "wilaya": "27",
+   "seq": 11,
+   "ons_page": 171
+  },
+  "2712": {
+   "name": "Sidi Ali",
+   "wilaya": "27",
+   "seq": 12,
+   "ons_page": 171
+  },
+  "2713": {
+   "name": "Abdelmalek Ramdane",
+   "wilaya": "27",
+   "seq": 13,
+   "ons_page": 171
+  },
+  "2714": {
+   "name": "Hadjadj",
+   "wilaya": "27",
+   "seq": 14,
+   "ons_page": 171
+  },
+  "2715": {
+   "name": "Nekmaria",
+   "wilaya": "27",
+   "seq": 15,
+   "ons_page": 171
+  },
+  "2716": {
+   "name": "Sidi Lakhdar",
+   "wilaya": "27",
+   "seq": 16,
+   "ons_page": 171
+  },
+  "2717": {
+   "name": "Achaacha",
+   "wilaya": "27",
+   "seq": 17,
+   "ons_page": 171
+  },
+  "2718": {
+   "name": "Khadra",
+   "wilaya": "27",
+   "seq": 18,
+   "ons_page": 171
+  },
+  "2719": {
+   "name": "Bouguirat",
+   "wilaya": "27",
+   "seq": 19,
+   "ons_page": 171
+  },
+  "2720": {
+   "name": "Sirat",
+   "wilaya": "27",
+   "seq": 20,
+   "ons_page": 171
+  },
+  "2721": {
+   "name": "Ain Sidi Cherif",
+   "wilaya": "27",
+   "seq": 21,
+   "ons_page": 171
+  },
+  "2722": {
+   "name": "Mesra",
+   "wilaya": "27",
+   "seq": 22,
+   "ons_page": 171
+  },
+  "2723": {
+   "name": "Mansourah",
+   "wilaya": "27",
+   "seq": 23,
+   "ons_page": 171
+  },
+  "2724": {
+   "name": "Souaflia",
+   "wilaya": "27",
+   "seq": 24,
+   "ons_page": 171
+  },
+  "2725": {
+   "name": "Ouled Boughalem",
+   "wilaya": "27",
+   "seq": 25,
+   "ons_page": 171
+  },
+  "2726": {
+   "name": "Ouled Maalah",
+   "wilaya": "27",
+   "seq": 26,
+   "ons_page": 171
+  },
+  "2727": {
+   "name": "Mezaghrane",
+   "wilaya": "27",
+   "seq": 27,
+   "ons_page": 171
+  },
+  "2728": {
+   "name": "Ain Boudinar",
+   "wilaya": "27",
+   "seq": 28,
+   "ons_page": 171
+  },
+  "2729": {
+   "name": "Tazgait",
+   "wilaya": "27",
+   "seq": 29,
+   "ons_page": 171
+  },
+  "2730": {
+   "name": "Safsaf",
+   "wilaya": "27",
+   "seq": 30,
+   "ons_page": 171
+  },
+  "2731": {
+   "name": "Touahria",
+   "wilaya": "27",
+   "seq": 31,
+   "ons_page": 171
+  },
+  "2732": {
+   "name": "El Hessiane",
+   "wilaya": "27",
+   "seq": 32,
+   "ons_page": 171
+  },
+  "2801": {
+   "name": "M'Sila",
+   "wilaya": "28",
+   "seq": 1,
+   "ons_page": 172
+  },
+  "2802": {
+   "name": "Maadid",
+   "wilaya": "28",
+   "seq": 2,
+   "ons_page": 172
+  },
+  "2803": {
+   "name": "Hammam Dhalaa",
+   "wilaya": "28",
+   "seq": 3,
+   "ons_page": 172
+  },
+  "2804": {
+   "name": "Ouled Derradj",
+   "wilaya": "28",
+   "seq": 4,
+   "ons_page": 172
+  },
+  "2805": {
+   "name": "Tarmount",
+   "wilaya": "28",
+   "seq": 5,
+   "ons_page": 172
+  },
+  "2806": {
+   "name": "M'Tarfa",
+   "wilaya": "28",
+   "seq": 6,
+   "ons_page": 172
+  },
+  "2807": {
+   "name": "Khoubana",
+   "wilaya": "28",
+   "seq": 7,
+   "ons_page": 172
+  },
+  "2808": {
+   "name": "M'Cif",
+   "wilaya": "28",
+   "seq": 8,
+   "ons_page": 172
+  },
+  "2809": {
+   "name": "Chellal",
+   "wilaya": "28",
+   "seq": 9,
+   "ons_page": 172
+  },
+  "2810": {
+   "name": "Ouled Madhi",
+   "wilaya": "28",
+   "seq": 10,
+   "ons_page": 172
+  },
+  "2811": {
+   "name": "Magra",
+   "wilaya": "28",
+   "seq": 11,
+   "ons_page": 172
+  },
+  "2812": {
+   "name": "Berhoum",
+   "wilaya": "28",
+   "seq": 12,
+   "ons_page": 172
+  },
+  "2813": {
+   "name": "Ain Khadra",
+   "wilaya": "28",
+   "seq": 13,
+   "ons_page": 172
+  },
+  "2814": {
+   "name": "Ouled Addi Guebala",
+   "wilaya": "28",
+   "seq": 14,
+   "ons_page": 172
+  },
+  "2815": {
+   "name": "Belaiba",
+   "wilaya": "28",
+   "seq": 15,
+   "ons_page": 172
+  },
+  "2816": {
+   "name": "Sidi Aissa",
+   "wilaya": "28",
+   "seq": 16,
+   "ons_page": 172
+  },
+  "2817": {
+   "name": "Ain El Hadjel",
+   "wilaya": "28",
+   "seq": 17,
+   "ons_page": 172
+  },
+  "2818": {
+   "name": "Sidi Hadjeres",
+   "wilaya": "28",
+   "seq": 18,
+   "ons_page": 172
+  },
+  "2819": {
+   "name": "Ouenougha",
+   "wilaya": "28",
+   "seq": 19,
+   "ons_page": 172
+  },
+  "2820": {
+   "name": "Bousaada",
+   "wilaya": "28",
+   "seq": 20,
+   "ons_page": 172
+  },
+  "2821": {
+   "name": "Ouled Sidi Brahim",
+   "wilaya": "28",
+   "seq": 21,
+   "ons_page": 172
+  },
+  "2822": {
+   "name": "Sidi Ameur",
+   "wilaya": "28",
+   "seq": 22,
+   "ons_page": 172
+  },
+  "2823": {
+   "name": "Tamsa",
+   "wilaya": "28",
+   "seq": 23,
+   "ons_page": 172
+  },
+  "2824": {
+   "name": "Ben Srour",
+   "wilaya": "28",
+   "seq": 24,
+   "ons_page": 172
+  },
+  "2825": {
+   "name": "Ouled Slimane",
+   "wilaya": "28",
+   "seq": 25,
+   "ons_page": 172
+  },
+  "2826": {
+   "name": "El Houamed",
+   "wilaya": "28",
+   "seq": 26,
+   "ons_page": 172
+  },
+  "2827": {
+   "name": "El Hamel",
+   "wilaya": "28",
+   "seq": 27,
+   "ons_page": 172
+  },
+  "2828": {
+   "name": "Ouled Mansour",
+   "wilaya": "28",
+   "seq": 28,
+   "ons_page": 172
+  },
+  "2829": {
+   "name": "Maarif",
+   "wilaya": "28",
+   "seq": 29,
+   "ons_page": 172
+  },
+  "2830": {
+   "name": "Dehahna",
+   "wilaya": "28",
+   "seq": 30,
+   "ons_page": 172
+  },
+  "2831": {
+   "name": "Bouti Sayeh",
+   "wilaya": "28",
+   "seq": 31,
+   "ons_page": 172
+  },
+  "2832": {
+   "name": "Khettouti Sed El Djir",
+   "wilaya": "28",
+   "seq": 32,
+   "ons_page": 172
+  },
+  "2833": {
+   "name": "Zerzour",
+   "wilaya": "28",
+   "seq": 33,
+   "ons_page": 172
+  },
+  "2834": {
+   "name": "Mohamed Boudiaf",
+   "wilaya": "28",
+   "seq": 34,
+   "ons_page": 172
+  },
+  "2835": {
+   "name": "Benzouh",
+   "wilaya": "28",
+   "seq": 35,
+   "ons_page": 172
+  },
+  "2836": {
+   "name": "Bir Fodda",
+   "wilaya": "28",
+   "seq": 36,
+   "ons_page": 172
+  },
+  "2837": {
+   "name": "Ain Fares",
+   "wilaya": "28",
+   "seq": 37,
+   "ons_page": 172
+  },
+  "2838": {
+   "name": "Sidi M'Hamed",
+   "wilaya": "28",
+   "seq": 38,
+   "ons_page": 172
+  },
+  "2839": {
+   "name": "Menaa",
+   "wilaya": "28",
+   "seq": 39,
+   "ons_page": 172
+  },
+  "2840": {
+   "name": "Soumaa",
+   "wilaya": "28",
+   "seq": 40,
+   "ons_page": 172
+  },
+  "2841": {
+   "name": "Ain El Melh",
+   "wilaya": "28",
+   "seq": 41,
+   "ons_page": 172
+  },
+  "2842": {
+   "name": "Medjedel",
+   "wilaya": "28",
+   "seq": 42,
+   "ons_page": 172
+  },
+  "2843": {
+   "name": "Slim",
+   "wilaya": "28",
+   "seq": 43,
+   "ons_page": 172
+  },
+  "2844": {
+   "name": "Ain Errich",
+   "wilaya": "28",
+   "seq": 44,
+   "ons_page": 172
+  },
+  "2845": {
+   "name": "Beni Ilmene",
+   "wilaya": "28",
+   "seq": 45,
+   "ons_page": 172
+  },
+  "2846": {
+   "name": "Oultene",
+   "wilaya": "28",
+   "seq": 46,
+   "ons_page": 172
+  },
+  "2847": {
+   "name": "Djebel Messaad",
+   "wilaya": "28",
+   "seq": 47,
+   "ons_page": 172
+  },
+  "2901": {
+   "name": "Mascara",
+   "wilaya": "29",
+   "seq": 1,
+   "ons_page": 173
+  },
+  "2902": {
+   "name": "Bouhanifia",
+   "wilaya": "29",
+   "seq": 2,
+   "ons_page": 173
+  },
+  "2903": {
+   "name": "Tizi",
+   "wilaya": "29",
+   "seq": 3,
+   "ons_page": 173
+  },
+  "2904": {
+   "name": "Hacine",
+   "wilaya": "29",
+   "seq": 4,
+   "ons_page": 173
+  },
+  "2905": {
+   "name": "Maoussa",
+   "wilaya": "29",
+   "seq": 5,
+   "ons_page": 173
+  },
+  "2906": {
+   "name": "Tighennif",
+   "wilaya": "29",
+   "seq": 6,
+   "ons_page": 173
+  },
+  "2907": {
+   "name": "El Hachem",
+   "wilaya": "29",
+   "seq": 7,
+   "ons_page": 173
+  },
+  "2908": {
+   "name": "Sidi Kada",
+   "wilaya": "29",
+   "seq": 8,
+   "ons_page": 173
+  },
+  "2909": {
+   "name": "Zelmata",
+   "wilaya": "29",
+   "seq": 9,
+   "ons_page": 173
+  },
+  "2910": {
+   "name": "Oued El Abtal",
+   "wilaya": "29",
+   "seq": 10,
+   "ons_page": 173
+  },
+  "2911": {
+   "name": "Ain Ferah",
+   "wilaya": "29",
+   "seq": 11,
+   "ons_page": 173
+  },
+  "2912": {
+   "name": "Ghriss",
+   "wilaya": "29",
+   "seq": 12,
+   "ons_page": 173
+  },
+  "2913": {
+   "name": "Froha",
+   "wilaya": "29",
+   "seq": 13,
+   "ons_page": 173
+  },
+  "2914": {
+   "name": "Matmore",
+   "wilaya": "29",
+   "seq": 14,
+   "ons_page": 173
+  },
+  "2915": {
+   "name": "Makda",
+   "wilaya": "29",
+   "seq": 15,
+   "ons_page": 173
+  },
+  "2916": {
+   "name": "Sidi Boussaid",
+   "wilaya": "29",
+   "seq": 16,
+   "ons_page": 173
+  },
+  "2917": {
+   "name": "El Bordj",
+   "wilaya": "29",
+   "seq": 17,
+   "ons_page": 173
+  },
+  "2918": {
+   "name": "Ain Fekan",
+   "wilaya": "29",
+   "seq": 18,
+   "ons_page": 173
+  },
+  "2919": {
+   "name": "Benian",
+   "wilaya": "29",
+   "seq": 19,
+   "ons_page": 173
+  },
+  "2920": {
+   "name": "Khalouia",
+   "wilaya": "29",
+   "seq": 20,
+   "ons_page": 173
+  },
+  "2921": {
+   "name": "El Menaouer",
+   "wilaya": "29",
+   "seq": 21,
+   "ons_page": 173
+  },
+  "2922": {
+   "name": "Oued Taria",
+   "wilaya": "29",
+   "seq": 22,
+   "ons_page": 173
+  },
+  "2923": {
+   "name": "Aouf",
+   "wilaya": "29",
+   "seq": 23,
+   "ons_page": 173
+  },
+  "2924": {
+   "name": "Ain Fares",
+   "wilaya": "29",
+   "seq": 24,
+   "ons_page": 173
+  },
+  "2925": {
+   "name": "Ain Frass",
+   "wilaya": "29",
+   "seq": 25,
+   "ons_page": 173
+  },
+  "2927": {
+   "name": "Oggaz",
+   "wilaya": "29",
+   "seq": 27,
+   "ons_page": 173
+  },
+  "2928": {
+   "name": "Alaimia",
+   "wilaya": "29",
+   "seq": 28,
+   "ons_page": 173
+  },
+  "2929": {
+   "name": "El Gaada",
+   "wilaya": "29",
+   "seq": 29,
+   "ons_page": 173
+  },
+  "2930": {
+   "name": "Zahana",
+   "wilaya": "29",
+   "seq": 30,
+   "ons_page": 173
+  },
+  "2931": {
+   "name": "Mohammadia",
+   "wilaya": "29",
+   "seq": 31,
+   "ons_page": 173
+  },
+  "2932": {
+   "name": "Sidi Abdelmoumene",
+   "wilaya": "29",
+   "seq": 32,
+   "ons_page": 173
+  },
+  "2933": {
+   "name": "Ferraguig",
+   "wilaya": "29",
+   "seq": 33,
+   "ons_page": 173
+  },
+  "2934": {
+   "name": "El Ghomri",
+   "wilaya": "29",
+   "seq": 34,
+   "ons_page": 173
+  },
+  "2935": {
+   "name": "Sedjerara",
+   "wilaya": "29",
+   "seq": 35,
+   "ons_page": 173
+  },
+  "2936": {
+   "name": "Moctadouz",
+   "wilaya": "29",
+   "seq": 36,
+   "ons_page": 173
+  },
+  "2937": {
+   "name": "Bouhenni",
+   "wilaya": "29",
+   "seq": 37,
+   "ons_page": 173
+  },
+  "2938": {
+   "name": "El Guetana",
+   "wilaya": "29",
+   "seq": 38,
+   "ons_page": 173
+  },
+  "2939": {
+   "name": "El Mamounia",
+   "wilaya": "29",
+   "seq": 39,
+   "ons_page": 173
+  },
+  "2940": {
+   "name": "El Keurt",
+   "wilaya": "29",
+   "seq": 40,
+   "ons_page": 173
+  },
+  "2941": {
+   "name": "Gharrous",
+   "wilaya": "29",
+   "seq": 41,
+   "ons_page": 173
+  },
+  "2942": {
+   "name": "Guerdjoum",
+   "wilaya": "29",
+   "seq": 42,
+   "ons_page": 173
+  },
+  "2943": {
+   "name": "Chorfa",
+   "wilaya": "29",
+   "seq": 43,
+   "ons_page": 173
+  },
+  "2944": {
+   "name": "Ras El Ain Amirouche",
+   "wilaya": "29",
+   "seq": 44,
+   "ons_page": 173
+  },
+  "2945": {
+   "name": "Nesmoth",
+   "wilaya": "29",
+   "seq": 45,
+   "ons_page": 173
+  },
+  "2946": {
+   "name": "Sidi Abdeldjabar",
+   "wilaya": "29",
+   "seq": 46,
+   "ons_page": 173
+  },
+  "2947": {
+   "name": "Sehailia",
+   "wilaya": "29",
+   "seq": 47,
+   "ons_page": 173
+  },
+  "3001": {
+   "name": "Ouargla",
+   "wilaya": "30",
+   "seq": 1,
+   "ons_page": 174
+  },
+  "3002": {
+   "name": "Ain Beida",
+   "wilaya": "30",
+   "seq": 2,
+   "ons_page": 174
+  },
+  "3003": {
+   "name": "N'Goussa",
+   "wilaya": "30",
+   "seq": 3,
+   "ons_page": 174
+  },
+  "3004": {
+   "name": "Hassi Messaoud",
+   "wilaya": "30",
+   "seq": 4,
+   "ons_page": 174
+  },
+  "3005": {
+   "name": "Rouissat",
+   "wilaya": "30",
+   "seq": 5,
+   "ons_page": 174
+  },
+  "3006": {
+   "name": "Balidat Ameur",
+   "wilaya": "30",
+   "seq": 6,
+   "ons_page": 174
+  },
+  "3007": {
+   "name": "Tebesbest",
+   "wilaya": "30",
+   "seq": 7,
+   "ons_page": 174
+  },
+  "3008": {
+   "name": "Nezla",
+   "wilaya": "30",
+   "seq": 8,
+   "ons_page": 174
+  },
+  "3009": {
+   "name": "Zaouia El Abidia",
+   "wilaya": "30",
+   "seq": 9,
+   "ons_page": 174
+  },
+  "3010": {
+   "name": "Sidi Slimane",
+   "wilaya": "30",
+   "seq": 10,
+   "ons_page": 174
+  },
+  "3011": {
+   "name": "Sidi Khouiled",
+   "wilaya": "30",
+   "seq": 11,
+   "ons_page": 174
+  },
+  "3012": {
+   "name": "Hassi Ben Abdellah",
+   "wilaya": "30",
+   "seq": 12,
+   "ons_page": 174
+  },
+  "3013": {
+   "name": "Touggourt",
+   "wilaya": "30",
+   "seq": 13,
+   "ons_page": 174
+  },
+  "3014": {
+   "name": "El Hadjira",
+   "wilaya": "30",
+   "seq": 14,
+   "ons_page": 174
+  },
+  "3015": {
+   "name": "Taibet",
+   "wilaya": "30",
+   "seq": 15,
+   "ons_page": 174
+  },
+  "3016": {
+   "name": "Tamacine",
+   "wilaya": "30",
+   "seq": 16,
+   "ons_page": 174
+  },
+  "3017": {
+   "name": "Benaceur",
+   "wilaya": "30",
+   "seq": 17,
+   "ons_page": 174
+  },
+  "3018": {
+   "name": "M'Naguer",
+   "wilaya": "30",
+   "seq": 18,
+   "ons_page": 174
+  },
+  "3019": {
+   "name": "Megarine",
+   "wilaya": "30",
+   "seq": 19,
+   "ons_page": 174
+  },
+  "3020": {
+   "name": "El Allia",
+   "wilaya": "30",
+   "seq": 20,
+   "ons_page": 174
+  },
+  "3021": {
+   "name": "El Borma",
+   "wilaya": "30",
+   "seq": 21,
+   "ons_page": 174
+  },
+  "3101": {
+   "name": "Oran",
+   "wilaya": "31",
+   "seq": 1,
+   "ons_page": 174
+  },
+  "3102": {
+   "name": "Gdyel",
+   "wilaya": "31",
+   "seq": 2,
+   "ons_page": 174
+  },
+  "3103": {
+   "name": "Bir El Djir",
+   "wilaya": "31",
+   "seq": 3,
+   "ons_page": 174
+  },
+  "3104": {
+   "name": "Hassi Bounif",
+   "wilaya": "31",
+   "seq": 4,
+   "ons_page": 174
+  },
+  "3105": {
+   "name": "Es Senia",
+   "wilaya": "31",
+   "seq": 5,
+   "ons_page": 174
+  },
+  "3106": {
+   "name": "Arzew",
+   "wilaya": "31",
+   "seq": 6,
+   "ons_page": 174
+  },
+  "3107": {
+   "name": "Bethioua",
+   "wilaya": "31",
+   "seq": 7,
+   "ons_page": 174
+  },
+  "3108": {
+   "name": "Marsat El Hadjadj",
+   "wilaya": "31",
+   "seq": 8,
+   "ons_page": 174
+  },
+  "3109": {
+   "name": "Ain Turk",
+   "wilaya": "31",
+   "seq": 9,
+   "ons_page": 174
+  },
+  "3110": {
+   "name": "El Ancor",
+   "wilaya": "31",
+   "seq": 10,
+   "ons_page": 174
+  },
+  "3111": {
+   "name": "Oued Tlelat",
+   "wilaya": "31",
+   "seq": 11,
+   "ons_page": 174
+  },
+  "3112": {
+   "name": "Tafraoui",
+   "wilaya": "31",
+   "seq": 12,
+   "ons_page": 174
+  },
+  "3113": {
+   "name": "Sidi Chami",
+   "wilaya": "31",
+   "seq": 13,
+   "ons_page": 174
+  },
+  "3114": {
+   "name": "Boufatis",
+   "wilaya": "31",
+   "seq": 14,
+   "ons_page": 174
+  },
+  "3115": {
+   "name": "Mers El Kebir",
+   "wilaya": "31",
+   "seq": 15,
+   "ons_page": 174
+  },
+  "3116": {
+   "name": "Bousfer",
+   "wilaya": "31",
+   "seq": 16,
+   "ons_page": 174
+  },
+  "3117": {
+   "name": "El Karma",
+   "wilaya": "31",
+   "seq": 17,
+   "ons_page": 174
+  },
+  "3118": {
+   "name": "El Braya",
+   "wilaya": "31",
+   "seq": 18,
+   "ons_page": 174
+  },
+  "3119": {
+   "name": "Hassi Ben Okba",
+   "wilaya": "31",
+   "seq": 19,
+   "ons_page": 174
+  },
+  "3120": {
+   "name": "Ben Freha",
+   "wilaya": "31",
+   "seq": 20,
+   "ons_page": 174
+  },
+  "3121": {
+   "name": "Hassi Mefsoukh",
+   "wilaya": "31",
+   "seq": 21,
+   "ons_page": 174
+  },
+  "3122": {
+   "name": "Sidi Ben Yabka",
+   "wilaya": "31",
+   "seq": 22,
+   "ons_page": 174
+  },
+  "3123": {
+   "name": "Misserghin",
+   "wilaya": "31",
+   "seq": 23,
+   "ons_page": 174
+  },
+  "3124": {
+   "name": "Boutlelis",
+   "wilaya": "31",
+   "seq": 24,
+   "ons_page": 174
+  },
+  "3125": {
+   "name": "Ain Kerma",
+   "wilaya": "31",
+   "seq": 25,
+   "ons_page": 174
+  },
+  "3126": {
+   "name": "Ain Biya",
+   "wilaya": "31",
+   "seq": 26,
+   "ons_page": 174
+  },
+  "3201": {
+   "name": "El Bayadh",
+   "wilaya": "32",
+   "seq": 1,
+   "ons_page": 175
+  },
+  "3202": {
+   "name": "Rogassa",
+   "wilaya": "32",
+   "seq": 2,
+   "ons_page": 175
+  },
+  "3203": {
+   "name": "Stitten",
+   "wilaya": "32",
+   "seq": 3,
+   "ons_page": 175
+  },
+  "3204": {
+   "name": "Brezina",
+   "wilaya": "32",
+   "seq": 4,
+   "ons_page": 175
+  },
+  "3205": {
+   "name": "Ghassoul",
+   "wilaya": "32",
+   "seq": 5,
+   "ons_page": 175
+  },
+  "3206": {
+   "name": "Boualem",
+   "wilaya": "32",
+   "seq": 6,
+   "ons_page": 175
+  },
+  "3207": {
+   "name": "El Abiodh Sidi",
+   "wilaya": "32",
+   "seq": 7,
+   "ons_page": 175
+  },
+  "3208": {
+   "name": "Ain El Orak",
+   "wilaya": "32",
+   "seq": 8,
+   "ons_page": 175
+  },
+  "3209": {
+   "name": "Arbaouat",
+   "wilaya": "32",
+   "seq": 9,
+   "ons_page": 175
+  },
+  "3210": {
+   "name": "Bougtoub",
+   "wilaya": "32",
+   "seq": 10,
+   "ons_page": 175
+  },
+  "3211": {
+   "name": "El Kheither",
+   "wilaya": "32",
+   "seq": 11,
+   "ons_page": 175
+  },
+  "3212": {
+   "name": "Kef El Ahmar",
+   "wilaya": "32",
+   "seq": 12,
+   "ons_page": 175
+  },
+  "3213": {
+   "name": "Boussemghoun",
+   "wilaya": "32",
+   "seq": 13,
+   "ons_page": 175
+  },
+  "3214": {
+   "name": "Chellala",
+   "wilaya": "32",
+   "seq": 14,
+   "ons_page": 175
+  },
+  "3215": {
+   "name": "Krakda",
+   "wilaya": "32",
+   "seq": 15,
+   "ons_page": 175
+  },
+  "3216": {
+   "name": "El Bnoud",
+   "wilaya": "32",
+   "seq": 16,
+   "ons_page": 175
+  },
+  "3217": {
+   "name": "Cheguig",
+   "wilaya": "32",
+   "seq": 17,
+   "ons_page": 175
+  },
+  "3218": {
+   "name": "Sidi Ameur",
+   "wilaya": "32",
+   "seq": 18,
+   "ons_page": 175
+  },
+  "3219": {
+   "name": "El Mehara",
+   "wilaya": "32",
+   "seq": 19,
+   "ons_page": 175
+  },
+  "3220": {
+   "name": "Tousmouline",
+   "wilaya": "32",
+   "seq": 20,
+   "ons_page": 175
+  },
+  "3221": {
+   "name": "Sidi Slimane",
+   "wilaya": "32",
+   "seq": 21,
+   "ons_page": 175
+  },
+  "3222": {
+   "name": "Sidi Tifour",
+   "wilaya": "32",
+   "seq": 22,
+   "ons_page": 175
+  },
+  "3302": {
+   "name": "Djanet",
+   "wilaya": "33",
+   "seq": 2,
+   "ons_page": 175
+  },
+  "3303": {
+   "name": "Debdeb",
+   "wilaya": "33",
+   "seq": 3,
+   "ons_page": 175
+  },
+  "3304": {
+   "name": "Bordj Omar Driss",
+   "wilaya": "33",
+   "seq": 4,
+   "ons_page": 175
+  },
+  "3305": {
+   "name": "Bordj El Haoues",
+   "wilaya": "33",
+   "seq": 5,
+   "ons_page": 175
+  },
+  "3401": {
+   "name": "Bordj Bou Arreridj",
+   "wilaya": "34",
+   "seq": 1,
+   "ons_page": 176
+  },
+  "3402": {
+   "name": "Ras El Oued",
+   "wilaya": "34",
+   "seq": 2,
+   "ons_page": 176
+  },
+  "3403": {
+   "name": "Bordj Zemoura",
+   "wilaya": "34",
+   "seq": 3,
+   "ons_page": 176
+  },
+  "3404": {
+   "name": "Mansoura",
+   "wilaya": "34",
+   "seq": 4,
+   "ons_page": 176
+  },
+  "3405": {
+   "name": "El M'Hir",
+   "wilaya": "34",
+   "seq": 5,
+   "ons_page": 176
+  },
+  "3406": {
+   "name": "Bendaoud",
+   "wilaya": "34",
+   "seq": 6,
+   "ons_page": 176
+  },
+  "3407": {
+   "name": "El Achir",
+   "wilaya": "34",
+   "seq": 7,
+   "ons_page": 176
+  },
+  "3408": {
+   "name": "Ain Taghrout",
+   "wilaya": "34",
+   "seq": 8,
+   "ons_page": 176
+  },
+  "3409": {
+   "name": "Bordj Ghdir",
+   "wilaya": "34",
+   "seq": 9,
+   "ons_page": 176
+  },
+  "3410": {
+   "name": "Sidi Embarek",
+   "wilaya": "34",
+   "seq": 10,
+   "ons_page": 176
+  },
+  "3411": {
+   "name": "El Hammadia",
+   "wilaya": "34",
+   "seq": 11,
+   "ons_page": 176
+  },
+  "3412": {
+   "name": "Belimour",
+   "wilaya": "34",
+   "seq": 12,
+   "ons_page": 176
+  },
+  "3413": {
+   "name": "Medjana",
+   "wilaya": "34",
+   "seq": 13,
+   "ons_page": 176
+  },
+  "3414": {
+   "name": "Theniet El Anseur",
+   "wilaya": "34",
+   "seq": 14,
+   "ons_page": 176
+  },
+  "3415": {
+   "name": "Djaafra",
+   "wilaya": "34",
+   "seq": 15,
+   "ons_page": 176
+  },
+  "3416": {
+   "name": "El Main",
+   "wilaya": "34",
+   "seq": 16,
+   "ons_page": 176
+  },
+  "3417": {
+   "name": "Ouled Brahem",
+   "wilaya": "34",
+   "seq": 17,
+   "ons_page": 176
+  },
+  "3418": {
+   "name": "Ouled Dahmane",
+   "wilaya": "34",
+   "seq": 18,
+   "ons_page": 176
+  },
+  "3419": {
+   "name": "Hasnaoua",
+   "wilaya": "34",
+   "seq": 19,
+   "ons_page": 176
+  },
+  "3420": {
+   "name": "Khelil",
+   "wilaya": "34",
+   "seq": 20,
+   "ons_page": 176
+  },
+  "3421": {
+   "name": "Taglait",
+   "wilaya": "34",
+   "seq": 21,
+   "ons_page": 176
+  },
+  "3422": {
+   "name": "Ksour",
+   "wilaya": "34",
+   "seq": 22,
+   "ons_page": 176
+  },
+  "3423": {
+   "name": "Ouled Sidi Brahim",
+   "wilaya": "34",
+   "seq": 23,
+   "ons_page": 176
+  },
+  "3424": {
+   "name": "Tafreg",
+   "wilaya": "34",
+   "seq": 24,
+   "ons_page": 176
+  },
+  "3425": {
+   "name": "Colla",
+   "wilaya": "34",
+   "seq": 25,
+   "ons_page": 176
+  },
+  "3426": {
+   "name": "Tixter",
+   "wilaya": "34",
+   "seq": 26,
+   "ons_page": 176
+  },
+  "3427": {
+   "name": "El Euch",
+   "wilaya": "34",
+   "seq": 27,
+   "ons_page": 176
+  },
+  "3428": {
+   "name": "El Anseur",
+   "wilaya": "34",
+   "seq": 28,
+   "ons_page": 176
+  },
+  "3429": {
+   "name": "Tesmart",
+   "wilaya": "34",
+   "seq": 29,
+   "ons_page": 176
+  },
+  "3430": {
+   "name": "Ain Tassera",
+   "wilaya": "34",
+   "seq": 30,
+   "ons_page": 176
+  },
+  "3431": {
+   "name": "Bir Kasdali",
+   "wilaya": "34",
+   "seq": 31,
+   "ons_page": 176
+  },
+  "3432": {
+   "name": "Ghilassa",
+   "wilaya": "34",
+   "seq": 32,
+   "ons_page": 176
+  },
+  "3433": {
+   "name": "Rabta",
+   "wilaya": "34",
+   "seq": 33,
+   "ons_page": 176
+  },
+  "3434": {
+   "name": "Haraza",
+   "wilaya": "34",
+   "seq": 34,
+   "ons_page": 176
+  },
+  "3501": {
+   "name": "Boumerdes",
+   "wilaya": "35",
+   "seq": 1,
+   "ons_page": 176
+  },
+  "3502": {
+   "name": "Boudouaou",
+   "wilaya": "35",
+   "seq": 2,
+   "ons_page": 176
+  },
+  "3504": {
+   "name": "Afir",
+   "wilaya": "35",
+   "seq": 4,
+   "ons_page": 176
+  },
+  "3505": {
+   "name": "Bordj Menaiel",
+   "wilaya": "35",
+   "seq": 5,
+   "ons_page": 176
+  },
+  "3506": {
+   "name": "Baghlia",
+   "wilaya": "35",
+   "seq": 6,
+   "ons_page": 176
+  },
+  "3507": {
+   "name": "Sidi Daoud",
+   "wilaya": "35",
+   "seq": 7,
+   "ons_page": 176
+  },
+  "3508": {
+   "name": "Naciria",
+   "wilaya": "35",
+   "seq": 8,
+   "ons_page": 176
+  },
+  "3509": {
+   "name": "Djinet",
+   "wilaya": "35",
+   "seq": 9,
+   "ons_page": 176
+  },
+  "3511": {
+   "name": "Zemmouri",
+   "wilaya": "35",
+   "seq": 11,
+   "ons_page": 176
+  },
+  "3512": {
+   "name": "Si Mustapha",
+   "wilaya": "35",
+   "seq": 12,
+   "ons_page": 177
+  },
+  "3513": {
+   "name": "Tidjelabine",
+   "wilaya": "35",
+   "seq": 13,
+   "ons_page": 177
+  },
+  "3514": {
+   "name": "Chabet El Ameur",
+   "wilaya": "35",
+   "seq": 14,
+   "ons_page": 177
+  },
+  "3515": {
+   "name": "Thenia",
+   "wilaya": "35",
+   "seq": 15,
+   "ons_page": 177
+  },
+  "3518": {
+   "name": "Timezrit",
+   "wilaya": "35",
+   "seq": 18,
+   "ons_page": 177
+  },
+  "3519": {
+   "name": "Corso",
+   "wilaya": "35",
+   "seq": 19,
+   "ons_page": 177
+  },
+  "3520": {
+   "name": "Ouled Moussa",
+   "wilaya": "35",
+   "seq": 20,
+   "ons_page": 177
+  },
+  "3521": {
+   "name": "Larbatache",
+   "wilaya": "35",
+   "seq": 21,
+   "ons_page": 177
+  },
+  "3522": {
+   "name": "Bouzegza Keddara",
+   "wilaya": "35",
+   "seq": 22,
+   "ons_page": 177
+  },
+  "3525": {
+   "name": "Taourga",
+   "wilaya": "35",
+   "seq": 25,
+   "ons_page": 177
+  },
+  "3526": {
+   "name": "Ouled Aissa",
+   "wilaya": "35",
+   "seq": 26,
+   "ons_page": 177
+  },
+  "3527": {
+   "name": "Ben Choud",
+   "wilaya": "35",
+   "seq": 27,
+   "ons_page": 177
+  },
+  "3528": {
+   "name": "Dellys",
+   "wilaya": "35",
+   "seq": 28,
+   "ons_page": 177
+  },
+  "3529": {
+   "name": "Ammal",
+   "wilaya": "35",
+   "seq": 29,
+   "ons_page": 177
+  },
+  "3530": {
+   "name": "Beni Amrane",
+   "wilaya": "35",
+   "seq": 30,
+   "ons_page": 177
+  },
+  "3531": {
+   "name": "Souk El Had",
+   "wilaya": "35",
+   "seq": 31,
+   "ons_page": 177
+  },
+  "3532": {
+   "name": "Boudouaou El Bahri",
+   "wilaya": "35",
+   "seq": 32,
+   "ons_page": 177
+  },
+  "3533": {
+   "name": "Ouled Hadjadj",
+   "wilaya": "35",
+   "seq": 33,
+   "ons_page": 177
+  },
+  "3535": {
+   "name": "Laghata",
+   "wilaya": "35",
+   "seq": 35,
+   "ons_page": 177
+  },
+  "3536": {
+   "name": "Hammedi",
+   "wilaya": "35",
+   "seq": 36,
+   "ons_page": 177
+  },
+  "3537": {
+   "name": "Khemis El Khechna",
+   "wilaya": "35",
+   "seq": 37,
+   "ons_page": 177
+  },
+  "3538": {
+   "name": "El Kharrouba",
+   "wilaya": "35",
+   "seq": 38,
+   "ons_page": 177
+  },
+  "3602": {
+   "name": "Bouhadjar",
+   "wilaya": "36",
+   "seq": 2,
+   "ons_page": 177
+  },
+  "3603": {
+   "name": "Ben M'Hidi",
+   "wilaya": "36",
+   "seq": 3,
+   "ons_page": 177
+  },
+  "3604": {
+   "name": "Bougous",
+   "wilaya": "36",
+   "seq": 4,
+   "ons_page": 177
+  },
+  "3605": {
+   "name": "El Kala",
+   "wilaya": "36",
+   "seq": 5,
+   "ons_page": 177
+  },
+  "3606": {
+   "name": "Ain El Assel",
+   "wilaya": "36",
+   "seq": 6,
+   "ons_page": 177
+  },
+  "3607": {
+   "name": "El Aioun",
+   "wilaya": "36",
+   "seq": 7,
+   "ons_page": 177
+  },
+  "3608": {
+   "name": "Bouteldja",
+   "wilaya": "36",
+   "seq": 8,
+   "ons_page": 177
+  },
+  "3609": {
+   "name": "Souarekh",
+   "wilaya": "36",
+   "seq": 9,
+   "ons_page": 177
+  },
+  "3610": {
+   "name": "Berrihane",
+   "wilaya": "36",
+   "seq": 10,
+   "ons_page": 177
+  },
+  "3611": {
+   "name": "Lac Des Oiseaux",
+   "wilaya": "36",
+   "seq": 11,
+   "ons_page": 177
+  },
+  "3612": {
+   "name": "Chefia",
+   "wilaya": "36",
+   "seq": 12,
+   "ons_page": 177
+  },
+  "3613": {
+   "name": "Drean",
+   "wilaya": "36",
+   "seq": 13,
+   "ons_page": 177
+  },
+  "3614": {
+   "name": "Chihani",
+   "wilaya": "36",
+   "seq": 14,
+   "ons_page": 177
+  },
+  "3615": {
+   "name": "Chbaita Mokhtar",
+   "wilaya": "36",
+   "seq": 15,
+   "ons_page": 177
+  },
+  "3616": {
+   "name": "Besbes",
+   "wilaya": "36",
+   "seq": 16,
+   "ons_page": 177
+  },
+  "3617": {
+   "name": "Asfour",
+   "wilaya": "36",
+   "seq": 17,
+   "ons_page": 177
+  },
+  "3618": {
+   "name": "Echatt",
+   "wilaya": "36",
+   "seq": 18,
+   "ons_page": 177
+  },
+  "3619": {
+   "name": "Zerizer",
+   "wilaya": "36",
+   "seq": 19,
+   "ons_page": 177
+  },
+  "3620": {
+   "name": "Zitouna",
+   "wilaya": "36",
+   "seq": 20,
+   "ons_page": 177
+  },
+  "3621": {
+   "name": "Ain Kerma",
+   "wilaya": "36",
+   "seq": 21,
+   "ons_page": 177
+  },
+  "3622": {
+   "name": "Oued Zitoun",
+   "wilaya": "36",
+   "seq": 22,
+   "ons_page": 177
+  },
+  "3623": {
+   "name": "Hammam Beni Salah",
+   "wilaya": "36",
+   "seq": 23,
+   "ons_page": 177
+  },
+  "3624": {
+   "name": "Raml Souk",
+   "wilaya": "36",
+   "seq": 24,
+   "ons_page": 177
+  },
+  "3701": {
+   "name": "Tindouf",
+   "wilaya": "37",
+   "seq": 1,
+   "ons_page": 178
+  },
+  "3702": {
+   "name": "Oum El Assel",
+   "wilaya": "37",
+   "seq": 2,
+   "ons_page": 178
+  },
+  "3801": {
+   "name": "Tissemsilt",
+   "wilaya": "38",
+   "seq": 1,
+   "ons_page": 178
+  },
+  "3802": {
+   "name": "Bordj Bounaama",
+   "wilaya": "38",
+   "seq": 2,
+   "ons_page": 178
+  },
+  "3803": {
+   "name": "Theniet El Had",
+   "wilaya": "38",
+   "seq": 3,
+   "ons_page": 178
+  },
+  "3804": {
+   "name": "Lazharia",
+   "wilaya": "38",
+   "seq": 4,
+   "ons_page": 178
+  },
+  "3805": {
+   "name": "Beni Chaib",
+   "wilaya": "38",
+   "seq": 5,
+   "ons_page": 178
+  },
+  "3806": {
+   "name": "Lardjem",
+   "wilaya": "38",
+   "seq": 6,
+   "ons_page": 178
+  },
+  "3807": {
+   "name": "Melaab",
+   "wilaya": "38",
+   "seq": 7,
+   "ons_page": 178
+  },
+  "3808": {
+   "name": "Sidi Lantri",
+   "wilaya": "38",
+   "seq": 8,
+   "ons_page": 178
+  },
+  "3809": {
+   "name": "Bordj El Emir A.E.K",
+   "wilaya": "38",
+   "seq": 9,
+   "ons_page": 178
+  },
+  "3810": {
+   "name": "Layoune",
+   "wilaya": "38",
+   "seq": 10,
+   "ons_page": 178
+  },
+  "3811": {
+   "name": "Khemisti",
+   "wilaya": "38",
+   "seq": 11,
+   "ons_page": 178
+  },
+  "3812": {
+   "name": "Ouled Bessem",
+   "wilaya": "38",
+   "seq": 12,
+   "ons_page": 178
+  },
+  "3813": {
+   "name": "Ammari",
+   "wilaya": "38",
+   "seq": 13,
+   "ons_page": 178
+  },
+  "3814": {
+   "name": "Youssoufia",
+   "wilaya": "38",
+   "seq": 14,
+   "ons_page": 178
+  },
+  "3815": {
+   "name": "Sidi Boutouchent",
+   "wilaya": "38",
+   "seq": 15,
+   "ons_page": 178
+  },
+  "3816": {
+   "name": "Larbaa",
+   "wilaya": "38",
+   "seq": 16,
+   "ons_page": 178
+  },
+  "3817": {
+   "name": "Maacem",
+   "wilaya": "38",
+   "seq": 17,
+   "ons_page": 178
+  },
+  "3818": {
+   "name": "Sidi Abed",
+   "wilaya": "38",
+   "seq": 18,
+   "ons_page": 178
+  },
+  "3819": {
+   "name": "Tamalaht",
+   "wilaya": "38",
+   "seq": 19,
+   "ons_page": 178
+  },
+  "3820": {
+   "name": "Sidi Slimane",
+   "wilaya": "38",
+   "seq": 20,
+   "ons_page": 178
+  },
+  "3821": {
+   "name": "Boucaid",
+   "wilaya": "38",
+   "seq": 21,
+   "ons_page": 178
+  },
+  "3822": {
+   "name": "Beni Lahcene",
+   "wilaya": "38",
+   "seq": 22,
+   "ons_page": 178
+  },
+  "3901": {
+   "name": "El Oued",
+   "wilaya": "39",
+   "seq": 1,
+   "ons_page": 178
+  },
+  "3902": {
+   "name": "Robbah",
+   "wilaya": "39",
+   "seq": 2,
+   "ons_page": 178
+  },
+  "3903": {
+   "name": "Oued El Alenda",
+   "wilaya": "39",
+   "seq": 3,
+   "ons_page": 178
+  },
+  "3904": {
+   "name": "Bayadha",
+   "wilaya": "39",
+   "seq": 4,
+   "ons_page": 178
+  },
+  "3905": {
+   "name": "Nakhla",
+   "wilaya": "39",
+   "seq": 5,
+   "ons_page": 178
+  },
+  "3906": {
+   "name": "Guemar",
+   "wilaya": "39",
+   "seq": 6,
+   "ons_page": 178
+  },
+  "3907": {
+   "name": "Kouinine",
+   "wilaya": "39",
+   "seq": 7,
+   "ons_page": 178
+  },
+  "3908": {
+   "name": "Reguiba",
+   "wilaya": "39",
+   "seq": 8,
+   "ons_page": 178
+  },
+  "3909": {
+   "name": "Hamraia",
+   "wilaya": "39",
+   "seq": 9,
+   "ons_page": 178
+  },
+  "3910": {
+   "name": "Taghzout",
+   "wilaya": "39",
+   "seq": 10,
+   "ons_page": 178
+  },
+  "3911": {
+   "name": "Djebila",
+   "wilaya": "39",
+   "seq": 11,
+   "ons_page": 178
+  },
+  "3912": {
+   "name": "Hassani Abdelkrim",
+   "wilaya": "39",
+   "seq": 12,
+   "ons_page": 178
+  },
+  "3913": {
+   "name": "Hassi Khelifa",
+   "wilaya": "39",
+   "seq": 13,
+   "ons_page": 178
+  },
+  "3914": {
+   "name": "Taleb Larbi",
+   "wilaya": "39",
+   "seq": 14,
+   "ons_page": 179
+  },
+  "3915": {
+   "name": "Douar El Ma",
+   "wilaya": "39",
+   "seq": 15,
+   "ons_page": 179
+  },
+  "3916": {
+   "name": "Sidi Aoun",
+   "wilaya": "39",
+   "seq": 16,
+   "ons_page": 179
+  },
+  "3917": {
+   "name": "Trifaou",
+   "wilaya": "39",
+   "seq": 17,
+   "ons_page": 179
+  },
+  "3918": {
+   "name": "Magrane",
+   "wilaya": "39",
+   "seq": 18,
+   "ons_page": 179
+  },
+  "3919": {
+   "name": "Beni Guecha",
+   "wilaya": "39",
+   "seq": 19,
+   "ons_page": 179
+  },
+  "3920": {
+   "name": "Ourmes",
+   "wilaya": "39",
+   "seq": 20,
+   "ons_page": 179
+  },
+  "3921": {
+   "name": "Still",
+   "wilaya": "39",
+   "seq": 21,
+   "ons_page": 179
+  },
+  "3922": {
+   "name": "M'Rara",
+   "wilaya": "39",
+   "seq": 22,
+   "ons_page": 179
+  },
+  "3923": {
+   "name": "Sidi Khellil",
+   "wilaya": "39",
+   "seq": 23,
+   "ons_page": 179
+  },
+  "3924": {
+   "name": "Tendla",
+   "wilaya": "39",
+   "seq": 24,
+   "ons_page": 179
+  },
+  "3925": {
+   "name": "El Ogla",
+   "wilaya": "39",
+   "seq": 25,
+   "ons_page": 179
+  },
+  "3926": {
+   "name": "Mih Ouensa",
+   "wilaya": "39",
+   "seq": 26,
+   "ons_page": 179
+  },
+  "3927": {
+   "name": "El M'Ghair",
+   "wilaya": "39",
+   "seq": 27,
+   "ons_page": 179
+  },
+  "3928": {
+   "name": "Djamaa",
+   "wilaya": "39",
+   "seq": 28,
+   "ons_page": 179
+  },
+  "3929": {
+   "name": "Oum Tiour",
+   "wilaya": "39",
+   "seq": 29,
+   "ons_page": 179
+  },
+  "3930": {
+   "name": "Sidi Amrane",
+   "wilaya": "39",
+   "seq": 30,
+   "ons_page": 179
+  },
+  "4001": {
+   "name": "Khenchela",
+   "wilaya": "40",
+   "seq": 1,
+   "ons_page": 179
+  },
+  "4002": {
+   "name": "M'Toussa",
+   "wilaya": "40",
+   "seq": 2,
+   "ons_page": 179
+  },
+  "4003": {
+   "name": "Kais",
+   "wilaya": "40",
+   "seq": 3,
+   "ons_page": 179
+  },
+  "4004": {
+   "name": "Baghai",
+   "wilaya": "40",
+   "seq": 4,
+   "ons_page": 179
+  },
+  "4005": {
+   "name": "El Hamma",
+   "wilaya": "40",
+   "seq": 5,
+   "ons_page": 179
+  },
+  "4006": {
+   "name": "Ain Touila",
+   "wilaya": "40",
+   "seq": 6,
+   "ons_page": 179
+  },
+  "4007": {
+   "name": "Taouzianat",
+   "wilaya": "40",
+   "seq": 7,
+   "ons_page": 179
+  },
+  "4008": {
+   "name": "Bouhmama",
+   "wilaya": "40",
+   "seq": 8,
+   "ons_page": 179
+  },
+  "4009": {
+   "name": "El Oueldja",
+   "wilaya": "40",
+   "seq": 9,
+   "ons_page": 179
+  },
+  "4010": {
+   "name": "Remila",
+   "wilaya": "40",
+   "seq": 10,
+   "ons_page": 179
+  },
+  "4011": {
+   "name": "Cherchar",
+   "wilaya": "40",
+   "seq": 11,
+   "ons_page": 179
+  },
+  "4012": {
+   "name": "Djellal",
+   "wilaya": "40",
+   "seq": 12,
+   "ons_page": 179
+  },
+  "4013": {
+   "name": "Babar",
+   "wilaya": "40",
+   "seq": 13,
+   "ons_page": 179
+  },
+  "4014": {
+   "name": "Tamza",
+   "wilaya": "40",
+   "seq": 14,
+   "ons_page": 179
+  },
+  "4015": {
+   "name": "Ensigha",
+   "wilaya": "40",
+   "seq": 15,
+   "ons_page": 179
+  },
+  "4016": {
+   "name": "Ouled Rechache",
+   "wilaya": "40",
+   "seq": 16,
+   "ons_page": 179
+  },
+  "4017": {
+   "name": "El Mahmal",
+   "wilaya": "40",
+   "seq": 17,
+   "ons_page": 179
+  },
+  "4018": {
+   "name": "M'Sara",
+   "wilaya": "40",
+   "seq": 18,
+   "ons_page": 179
+  },
+  "4019": {
+   "name": "Yabous",
+   "wilaya": "40",
+   "seq": 19,
+   "ons_page": 179
+  },
+  "4020": {
+   "name": "Khirane",
+   "wilaya": "40",
+   "seq": 20,
+   "ons_page": 179
+  },
+  "4021": {
+   "name": "Chelia",
+   "wilaya": "40",
+   "seq": 21,
+   "ons_page": 179
+  },
+  "4101": {
+   "name": "Souk-Ahras",
+   "wilaya": "41",
+   "seq": 1,
+   "ons_page": 180
+  },
+  "4102": {
+   "name": "Sedrata",
+   "wilaya": "41",
+   "seq": 2,
+   "ons_page": 180
+  },
+  "4103": {
+   "name": "Hanancha",
+   "wilaya": "41",
+   "seq": 3,
+   "ons_page": 180
+  },
+  "4104": {
+   "name": "Mechroha",
+   "wilaya": "41",
+   "seq": 4,
+   "ons_page": 180
+  },
+  "4105": {
+   "name": "Ouled Driss",
+   "wilaya": "41",
+   "seq": 5,
+   "ons_page": 180
+  },
+  "4106": {
+   "name": "Tiffech",
+   "wilaya": "41",
+   "seq": 6,
+   "ons_page": 180
+  },
+  "4107": {
+   "name": "Zaarouria",
+   "wilaya": "41",
+   "seq": 7,
+   "ons_page": 180
+  },
+  "4108": {
+   "name": "Taoura",
+   "wilaya": "41",
+   "seq": 8,
+   "ons_page": 180
+  },
+  "4109": {
+   "name": "Drea",
+   "wilaya": "41",
+   "seq": 9,
+   "ons_page": 180
+  },
+  "4110": {
+   "name": "Haddada",
+   "wilaya": "41",
+   "seq": 10,
+   "ons_page": 180
+  },
+  "4111": {
+   "name": "Khedara",
+   "wilaya": "41",
+   "seq": 11,
+   "ons_page": 180
+  },
+  "4112": {
+   "name": "Merahna",
+   "wilaya": "41",
+   "seq": 12,
+   "ons_page": 180
+  },
+  "4113": {
+   "name": "Ouled Moumen",
+   "wilaya": "41",
+   "seq": 13,
+   "ons_page": 180
+  },
+  "4114": {
+   "name": "Bir Bou Haouch",
+   "wilaya": "41",
+   "seq": 14,
+   "ons_page": 180
+  },
+  "4115": {
+   "name": "M'Daourouche",
+   "wilaya": "41",
+   "seq": 15,
+   "ons_page": 180
+  },
+  "4116": {
+   "name": "Oum El Adhaim",
+   "wilaya": "41",
+   "seq": 16,
+   "ons_page": 180
+  },
+  "4117": {
+   "name": "Ain Zana",
+   "wilaya": "41",
+   "seq": 17,
+   "ons_page": 180
+  },
+  "4118": {
+   "name": "Ain Soltane",
+   "wilaya": "41",
+   "seq": 18,
+   "ons_page": 180
+  },
+  "4119": {
+   "name": "Quillen",
+   "wilaya": "41",
+   "seq": 19,
+   "ons_page": 180
+  },
+  "4120": {
+   "name": "Sidi Fredj",
+   "wilaya": "41",
+   "seq": 20,
+   "ons_page": 180
+  },
+  "4121": {
+   "name": "Safel El Ouiden",
+   "wilaya": "41",
+   "seq": 21,
+   "ons_page": 180
+  },
+  "4122": {
+   "name": "Raggouba",
+   "wilaya": "41",
+   "seq": 22,
+   "ons_page": 180
+  },
+  "4123": {
+   "name": "Khemissa",
+   "wilaya": "41",
+   "seq": 23,
+   "ons_page": 180
+  },
+  "4124": {
+   "name": "Oued Keberit",
+   "wilaya": "41",
+   "seq": 24,
+   "ons_page": 180
+  },
+  "4125": {
+   "name": "Terraguelt",
+   "wilaya": "41",
+   "seq": 25,
+   "ons_page": 180
+  },
+  "4126": {
+   "name": "Zouabi",
+   "wilaya": "41",
+   "seq": 26,
+   "ons_page": 180
+  },
+  "4201": {
+   "name": "Tipaza",
+   "wilaya": "42",
+   "seq": 1,
+   "ons_page": 180
+  },
+  "4202": {
+   "name": "Menaceur",
+   "wilaya": "42",
+   "seq": 2,
+   "ons_page": 180
+  },
+  "4203": {
+   "name": "Larhat",
+   "wilaya": "42",
+   "seq": 3,
+   "ons_page": 180
+  },
+  "4204": {
+   "name": "Cité Nouvelle",
+   "wilaya": "42",
+   "seq": 4,
+   "ons_page": 141
+  },
+  "4205": {
+   "name": "Bourkika",
+   "wilaya": "42",
+   "seq": 5,
+   "ons_page": 180
+  },
+  "4206": {
+   "name": "Khemisti",
+   "wilaya": "42",
+   "seq": 6,
+   "ons_page": 180
+  },
+  "4210": {
+   "name": "Aghbal",
+   "wilaya": "42",
+   "seq": 10,
+   "ons_page": 180
+  },
+  "4212": {
+   "name": "Hadjout",
+   "wilaya": "42",
+   "seq": 12,
+   "ons_page": 180
+  },
+  "4213": {
+   "name": "Sidi Amar",
+   "wilaya": "42",
+   "seq": 13,
+   "ons_page": 180
+  },
+  "4214": {
+   "name": "Gouraya",
+   "wilaya": "42",
+   "seq": 14,
+   "ons_page": 180
+  },
+  "4215": {
+   "name": "Nador",
+   "wilaya": "42",
+   "seq": 15,
+   "ons_page": 180
+  },
+  "4216": {
+   "name": "Berbassa",
+   "wilaya": "42",
+   "seq": 16,
+   "ons_page": 141
+  },
+  "4217": {
+   "name": "Ain Tagourait",
+   "wilaya": "42",
+   "seq": 17,
+   "ons_page": 180
+  },
+  "4222": {
+   "name": "Cherchel",
+   "wilaya": "42",
+   "seq": 22,
+   "ons_page": 180
+  },
+  "4223": {
+   "name": "Sidi Kasadi",
+   "wilaya": "42",
+   "seq": 23,
+   "ons_page": 141
+  },
+  "4224": {
+   "name": "Boudjabroun",
+   "wilaya": "42",
+   "seq": 24,
+   "ons_page": 141
+  },
+  "4225": {
+   "name": "Ben Henni",
+   "wilaya": "42",
+   "seq": 25,
+   "ons_page": 141
+  },
+  "4226": {
+   "name": "El Hamdania",
+   "wilaya": "42",
+   "seq": 26,
+   "ons_page": 141
+  },
+  "4227": {
+   "name": "Ahmer El Ain",
+   "wilaya": "42",
+   "seq": 27,
+   "ons_page": 180
+  },
+  "4230": {
+   "name": "Bouharoun",
+   "wilaya": "42",
+   "seq": 30,
+   "ons_page": 180
+  },
+  "4232": {
+   "name": "Sidi Ghiles",
+   "wilaya": "42",
+   "seq": 32,
+   "ons_page": 181
+  },
+  "4233": {
+   "name": "Messelmoun",
+   "wilaya": "42",
+   "seq": 33,
+   "ons_page": 181
+  },
+  "4234": {
+   "name": "Sidi Rached",
+   "wilaya": "42",
+   "seq": 34,
+   "ons_page": 181
+  },
+  "4235": {
+   "name": "Kolea",
+   "wilaya": "42",
+   "seq": 35,
+   "ons_page": 181
+  },
+  "4236": {
+   "name": "Hattatba",
+   "wilaya": "42",
+   "seq": 36,
+   "ons_page": 181
+  },
+  "4240": {
+   "name": "Sidi Semiane",
+   "wilaya": "42",
+   "seq": 40,
+   "ons_page": 181
+  },
+  "4241": {
+   "name": "Beni Milleuk",
+   "wilaya": "42",
+   "seq": 41,
+   "ons_page": 181
+  },
+  "4242": {
+   "name": "Hadjeret Ennous",
+   "wilaya": "42",
+   "seq": 42,
+   "ons_page": 181
+  },
+  "4301": {
+   "name": "Mila",
+   "wilaya": "43",
+   "seq": 1,
+   "ons_page": 181
+  },
+  "4302": {
+   "name": "Ferdjioua",
+   "wilaya": "43",
+   "seq": 2,
+   "ons_page": 181
+  },
+  "4303": {
+   "name": "Chelghoum Laid",
+   "wilaya": "43",
+   "seq": 3,
+   "ons_page": 181
+  },
+  "4304": {
+   "name": "Djebel Aougueb",
+   "wilaya": "43",
+   "seq": 4,
+   "ons_page": 141
+  },
+  "4305": {
+   "name": "Ain Mellouk",
+   "wilaya": "43",
+   "seq": 5,
+   "ons_page": 181
+  },
+  "4306": {
+   "name": "Ouled Smail",
+   "wilaya": "43",
+   "seq": 6,
+   "ons_page": 141
+  },
+  "4307": {
+   "name": "Oued Seguen",
+   "wilaya": "43",
+   "seq": 7,
+   "ons_page": 181
+  },
+  "4308": {
+   "name": "Tadjenanet",
+   "wilaya": "43",
+   "seq": 8,
+   "ons_page": 181
+  },
+  "4309": {
+   "name": "Benyahia Abderrahmane",
+   "wilaya": "43",
+   "seq": 9,
+   "ons_page": 181
+  },
+  "4310": {
+   "name": "Oued Endja",
+   "wilaya": "43",
+   "seq": 10,
+   "ons_page": 181
+  },
+  "4311": {
+   "name": "Ahmed Rachdi",
+   "wilaya": "43",
+   "seq": 11,
+   "ons_page": 181
+  },
+  "4312": {
+   "name": "Ouled Khellouf",
+   "wilaya": "43",
+   "seq": 12,
+   "ons_page": 181
+  },
+  "4313": {
+   "name": "Tiberguent",
+   "wilaya": "43",
+   "seq": 13,
+   "ons_page": 181
+  },
+  "4314": {
+   "name": "Bouhatem",
+   "wilaya": "43",
+   "seq": 14,
+   "ons_page": 181
+  },
+  "4315": {
+   "name": "Rouached",
+   "wilaya": "43",
+   "seq": 15,
+   "ons_page": 181
+  },
+  "4316": {
+   "name": "Tassala Lemtai",
+   "wilaya": "43",
+   "seq": 16,
+   "ons_page": 181
+  },
+  "4317": {
+   "name": "Anouche Ali",
+   "wilaya": "43",
+   "seq": 17,
+   "ons_page": 141
+  },
+  "4318": {
+   "name": "Sidi Merouane",
+   "wilaya": "43",
+   "seq": 18,
+   "ons_page": 181
+  },
+  "4319": {
+   "name": "Tassadane Haddada",
+   "wilaya": "43",
+   "seq": 19,
+   "ons_page": 181
+  },
+  "4320": {
+   "name": "Derradji Bousselah",
+   "wilaya": "43",
+   "seq": 20,
+   "ons_page": 181
+  },
+  "4321": {
+   "name": "Minar Zarza",
+   "wilaya": "43",
+   "seq": 21,
+   "ons_page": 181
+  },
+  "4322": {
+   "name": "Amira Arres",
+   "wilaya": "43",
+   "seq": 22,
+   "ons_page": 181
+  },
+  "4323": {
+   "name": "Terrai Bainem",
+   "wilaya": "43",
+   "seq": 23,
+   "ons_page": 181
+  },
+  "4324": {
+   "name": "Hamala",
+   "wilaya": "43",
+   "seq": 24,
+   "ons_page": 181
+  },
+  "4325": {
+   "name": "Azeba Mechta",
+   "wilaya": "43",
+   "seq": 25,
+   "ons_page": 141
+  },
+  "4326": {
+   "name": "El M'Chira",
+   "wilaya": "43",
+   "seq": 26,
+   "ons_page": 181
+  },
+  "4327": {
+   "name": "Sidi Khelifa",
+   "wilaya": "43",
+   "seq": 27,
+   "ons_page": 181
+  },
+  "4328": {
+   "name": "Zeghaia",
+   "wilaya": "43",
+   "seq": 28,
+   "ons_page": 181
+  },
+  "4329": {
+   "name": "El Ayadi Barbes",
+   "wilaya": "43",
+   "seq": 29,
+   "ons_page": 181
+  },
+  "4330": {
+   "name": "Ain Beida Harriche",
+   "wilaya": "43",
+   "seq": 30,
+   "ons_page": 181
+  },
+  "4331": {
+   "name": "Yahia Beni Guecha",
+   "wilaya": "43",
+   "seq": 31,
+   "ons_page": 181
+  },
+  "4332": {
+   "name": "Cheraga",
+   "wilaya": "43",
+   "seq": 32,
+   "ons_page": 181
+  },
+  "4401": {
+   "name": "Ain-Defla",
+   "wilaya": "44",
+   "seq": 1,
+   "ons_page": 182
+  },
+  "4402": {
+   "name": "Miliana",
+   "wilaya": "44",
+   "seq": 2,
+   "ons_page": 182
+  },
+  "4403": {
+   "name": "Boumedfaa",
+   "wilaya": "44",
+   "seq": 3,
+   "ons_page": 182
+  },
+  "4404": {
+   "name": "Khemis Miliana",
+   "wilaya": "44",
+   "seq": 4,
+   "ons_page": 182
+  },
+  "4405": {
+   "name": "Hammam Righa",
+   "wilaya": "44",
+   "seq": 5,
+   "ons_page": 182
+  },
+  "4406": {
+   "name": "Arib",
+   "wilaya": "44",
+   "seq": 6,
+   "ons_page": 182
+  },
+  "4407": {
+   "name": "Djelida",
+   "wilaya": "44",
+   "seq": 7,
+   "ons_page": 182
+  },
+  "4408": {
+   "name": "El Amra",
+   "wilaya": "44",
+   "seq": 8,
+   "ons_page": 182
+  },
+  "4409": {
+   "name": "Bourached",
+   "wilaya": "44",
+   "seq": 9,
+   "ons_page": 182
+  },
+  "4410": {
+   "name": "El Attaf",
+   "wilaya": "44",
+   "seq": 10,
+   "ons_page": 182
+  },
+  "4411": {
+   "name": "El Abbadia",
+   "wilaya": "44",
+   "seq": 11,
+   "ons_page": 182
+  },
+  "4412": {
+   "name": "Djendel",
+   "wilaya": "44",
+   "seq": 12,
+   "ons_page": 182
+  },
+  "4413": {
+   "name": "Oued Cheurfa",
+   "wilaya": "44",
+   "seq": 13,
+   "ons_page": 141
+  },
+  "4414": {
+   "name": "Ain Lechiakh",
+   "wilaya": "44",
+   "seq": 14,
+   "ons_page": 182
+  },
+  "4415": {
+   "name": "Oued Djemaa",
+   "wilaya": "44",
+   "seq": 15,
+   "ons_page": 182
+  },
+  "4416": {
+   "name": "Rouina",
+   "wilaya": "44",
+   "seq": 16,
+   "ons_page": 182
+  },
+  "4417": {
+   "name": "Zeddine",
+   "wilaya": "44",
+   "seq": 17,
+   "ons_page": 182
+  },
+  "4418": {
+   "name": "El Hassania",
+   "wilaya": "44",
+   "seq": 18,
+   "ons_page": 182
+  },
+  "4419": {
+   "name": "Bir Ouled Khelifa",
+   "wilaya": "44",
+   "seq": 19,
+   "ons_page": 182
+  },
+  "4420": {
+   "name": "Ain Soltane",
+   "wilaya": "44",
+   "seq": 20,
+   "ons_page": 182
+  },
+  "4421": {
+   "name": "Tarik Ibn Ziad",
+   "wilaya": "44",
+   "seq": 21,
+   "ons_page": 182
+  },
+  "4422": {
+   "name": "Bordj Emir Khaled",
+   "wilaya": "44",
+   "seq": 22,
+   "ons_page": 182
+  },
+  "4423": {
+   "name": "Ain Torki",
+   "wilaya": "44",
+   "seq": 23,
+   "ons_page": 182
+  },
+  "4424": {
+   "name": "Sidi Lakhdar",
+   "wilaya": "44",
+   "seq": 24,
+   "ons_page": 182
+  },
+  "4425": {
+   "name": "Ben Allal",
+   "wilaya": "44",
+   "seq": 25,
+   "ons_page": 182
+  },
+  "4426": {
+   "name": "Ain Benian",
+   "wilaya": "44",
+   "seq": 26,
+   "ons_page": 182
+  },
+  "4427": {
+   "name": "El Hoceinia",
+   "wilaya": "44",
+   "seq": 27,
+   "ons_page": 182
+  },
+  "4428": {
+   "name": "Barbouche",
+   "wilaya": "44",
+   "seq": 28,
+   "ons_page": 182
+  },
+  "4429": {
+   "name": "Djemaa Ouled",
+   "wilaya": "44",
+   "seq": 29,
+   "ons_page": 182
+  },
+  "4430": {
+   "name": "Mekhatria",
+   "wilaya": "44",
+   "seq": 30,
+   "ons_page": 182
+  },
+  "4431": {
+   "name": "Bathia",
+   "wilaya": "44",
+   "seq": 31,
+   "ons_page": 182
+  },
+  "4432": {
+   "name": "Tachta Zegarra",
+   "wilaya": "44",
+   "seq": 32,
+   "ons_page": 182
+  },
+  "4433": {
+   "name": "Ain Bouyahia",
+   "wilaya": "44",
+   "seq": 33,
+   "ons_page": 182
+  },
+  "4434": {
+   "name": "El Mayene",
+   "wilaya": "44",
+   "seq": 34,
+   "ons_page": 182
+  },
+  "4435": {
+   "name": "Tiberkanine",
+   "wilaya": "44",
+   "seq": 35,
+   "ons_page": 182
+  },
+  "4436": {
+   "name": "Belaas",
+   "wilaya": "44",
+   "seq": 36,
+   "ons_page": 182
+  },
+  "4501": {
+   "name": "Naama",
+   "wilaya": "45",
+   "seq": 1,
+   "ons_page": 182
+  },
+  "4502": {
+   "name": "Mechria",
+   "wilaya": "45",
+   "seq": 2,
+   "ons_page": 182
+  },
+  "4503": {
+   "name": "Ain Sefra",
+   "wilaya": "45",
+   "seq": 3,
+   "ons_page": 182
+  },
+  "4504": {
+   "name": "Tiout",
+   "wilaya": "45",
+   "seq": 4,
+   "ons_page": 182
+  },
+  "4505": {
+   "name": "Sfissifa",
+   "wilaya": "45",
+   "seq": 5,
+   "ons_page": 182
+  },
+  "4506": {
+   "name": "Moghrar",
+   "wilaya": "45",
+   "seq": 6,
+   "ons_page": 182
+  },
+  "4507": {
+   "name": "Assila",
+   "wilaya": "45",
+   "seq": 7,
+   "ons_page": 141
+  },
+  "4508": {
+   "name": "Djenien Bourezg",
+   "wilaya": "45",
+   "seq": 8,
+   "ons_page": 182
+  },
+  "4509": {
+   "name": "Ain Ben Khelil",
+   "wilaya": "45",
+   "seq": 9,
+   "ons_page": 182
+  },
+  "4510": {
+   "name": "Mekmen Ben Amar",
+   "wilaya": "45",
+   "seq": 10,
+   "ons_page": 182
+  },
+  "4511": {
+   "name": "Kasdir",
+   "wilaya": "45",
+   "seq": 11,
+   "ons_page": 182
+  },
+  "4512": {
+   "name": "El Biod",
+   "wilaya": "45",
+   "seq": 12,
+   "ons_page": 182
+  },
+  "4601": {
+   "name": "Ain-Temouchent",
+   "wilaya": "46",
+   "seq": 1,
+   "ons_page": 183
+  },
+  "4602": {
+   "name": "Chaabet El Ham",
+   "wilaya": "46",
+   "seq": 2,
+   "ons_page": 183
+  },
+  "4603": {
+   "name": "Ain Kihel",
+   "wilaya": "46",
+   "seq": 3,
+   "ons_page": 183
+  },
+  "4604": {
+   "name": "Hammam",
+   "wilaya": "46",
+   "seq": 4,
+   "ons_page": 183
+  },
+  "4605": {
+   "name": "Bouzedjar",
+   "wilaya": "46",
+   "seq": 5,
+   "ons_page": 183
+  },
+  "4606": {
+   "name": "Oued Berkeche",
+   "wilaya": "46",
+   "seq": 6,
+   "ons_page": 183
+  },
+  "4607": {
+   "name": "Aghlal",
+   "wilaya": "46",
+   "seq": 7,
+   "ons_page": 183
+  },
+  "4608": {
+   "name": "Terga",
+   "wilaya": "46",
+   "seq": 8,
+   "ons_page": 183
+  },
+  "4609": {
+   "name": "Ain El Arbaa",
+   "wilaya": "46",
+   "seq": 9,
+   "ons_page": 183
+  },
+  "4610": {
+   "name": "Tamzoura",
+   "wilaya": "46",
+   "seq": 10,
+   "ons_page": 141
+  },
+  "4611": {
+   "name": "Chentouf",
+   "wilaya": "46",
+   "seq": 11,
+   "ons_page": 183
+  },
+  "4612": {
+   "name": "Sidi Ben Adda",
+   "wilaya": "46",
+   "seq": 12,
+   "ons_page": 183
+  },
+  "4613": {
+   "name": "Aoubelil",
+   "wilaya": "46",
+   "seq": 13,
+   "ons_page": 141
+  },
+  "4614": {
+   "name": "El Malah",
+   "wilaya": "46",
+   "seq": 14,
+   "ons_page": 183
+  },
+  "4615": {
+   "name": "Sidi Boumediene",
+   "wilaya": "46",
+   "seq": 15,
+   "ons_page": 183
+  },
+  "4616": {
+   "name": "Oued Sebbah",
+   "wilaya": "46",
+   "seq": 16,
+   "ons_page": 183
+  },
+  "4617": {
+   "name": "Ouled Boudjemaa",
+   "wilaya": "46",
+   "seq": 17,
+   "ons_page": 183
+  },
+  "4618": {
+   "name": "Ain Tolba",
+   "wilaya": "46",
+   "seq": 18,
+   "ons_page": 183
+  },
+  "4619": {
+   "name": "El Amria",
+   "wilaya": "46",
+   "seq": 19,
+   "ons_page": 183
+  },
+  "4620": {
+   "name": "Hassi El Ghella",
+   "wilaya": "46",
+   "seq": 20,
+   "ons_page": 183
+  },
+  "4621": {
+   "name": "Hassasna",
+   "wilaya": "46",
+   "seq": 21,
+   "ons_page": 183
+  },
+  "4622": {
+   "name": "Ouled Kihal",
+   "wilaya": "46",
+   "seq": 22,
+   "ons_page": 183
+  },
+  "4623": {
+   "name": "Beni Saf",
+   "wilaya": "46",
+   "seq": 23,
+   "ons_page": 183
+  },
+  "4624": {
+   "name": "Sidi Safi",
+   "wilaya": "46",
+   "seq": 24,
+   "ons_page": 183
+  },
+  "4625": {
+   "name": "Oulhaca Gherraba",
+   "wilaya": "46",
+   "seq": 25,
+   "ons_page": 183
+  },
+  "4626": {
+   "name": "Sidi Ouriach",
+   "wilaya": "46",
+   "seq": 26,
+   "ons_page": 183
+  },
+  "4627": {
+   "name": "El Emir",
+   "wilaya": "46",
+   "seq": 27,
+   "ons_page": 183
+  },
+  "4628": {
+   "name": "El Messaid",
+   "wilaya": "46",
+   "seq": 28,
+   "ons_page": 141
+  },
+  "4711": {
+   "name": "Hassi Fehal",
+   "wilaya": "47",
+   "seq": 11,
+   "ons_page": 142
+  }
+ },
+ "internal_conflicts": [
+  {
+   "code": "0920",
+   "a": "Boufarik",
+   "b": "Larbaa",
+   "page": 156
+  },
+  {
+   "code": "4204",
+   "a": "Cité Nouvelle",
+   "b": "Douaouda",
+   "page": 180
+  },
+  {
+   "code": "4216",
+   "a": "Berbassa",
+   "b": "Chaiba",
+   "page": 180
+  },
+  {
+   "code": "4223",
+   "a": "Sidi Kasadi",
+   "b": "Damous",
+   "page": 180
+  },
+  {
+   "code": "4224",
+   "a": "Boudjabroun",
+   "b": "Meurad",
+   "page": 180
+  },
+  {
+   "code": "4225",
+   "a": "Ben Henni",
+   "b": "Fouka",
+   "page": 180
+  },
+  {
+   "code": "4226",
+   "a": "El Hamdania",
+   "b": "Bou Ismail",
+   "page": 180
+  },
+  {
+   "code": "4304",
+   "a": "Djebel Aougueb",
+   "b": "Oued Athmania",
+   "page": 181
+  },
+  {
+   "code": "4306",
+   "a": "Ouled Smail",
+   "b": "Telaghma",
+   "page": 181
+  },
+  {
+   "code": "4317",
+   "a": "Anouche Ali",
+   "b": "Grarem Gouga",
+   "page": 181
+  },
+  {
+   "code": "4325",
+   "a": "Azeba Mechta",
+   "b": "Ain Tine",
+   "page": 181
+  },
+  {
+   "code": "4413",
+   "a": "Oued Cheurfa",
+   "b": "Oued Chorfa",
+   "page": 182
+  },
+  {
+   "code": "4507",
+   "a": "Assila",
+   "b": "Asla",
+   "page": 182
+  },
+  {
+   "code": "4610",
+   "a": "Tamzoura",
+   "b": "Tamzougha",
+   "page": 183
+  },
+  {
+   "code": "4613",
+   "a": "Aoubelil",
+   "b": "Aou Bellil",
+   "page": 183
+  },
+  {
+   "code": "4628",
+   "a": "El Messaid",
+   "b": "El M'Said",
+   "page": 183
+  }
+ ]
+}

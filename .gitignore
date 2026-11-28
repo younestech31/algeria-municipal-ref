@@ -1,0 +1,17 @@
+# deps / builds
+node_modules/
+dist/
+build/
+.next/
+__pycache__/
+*.pyc
+venv/
+.env
+.env.local
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log

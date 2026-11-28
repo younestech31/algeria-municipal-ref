@@ -1,0 +1,1004 @@
+{
+ "meta": {
+  "basis": "AIM 21/03/1998 (JO n°23 du 19 avril 1998) pp.9-11 — اشتقاق آلي بمطابقة الأسماء (exact ثم fuzzy≥0.80 داخل الولاية، ثم GGA≥0.72)",
+  "patch_1624": "2026-11-27: 1624 Bains Romains → 1624 Hammamet (استمرارية الرمز؛ كان fuzzy 0.52 خاطئاً إلى 1644)"
+ },
+ "changes": [
+  {
+   "code_1985": "1601",
+   "name_1985": "Alger-Centre",
+   "action": "recode_GGA",
+   "code_1998": "1601",
+   "match": "exact"
+  },
+  {
+   "code_1985": "1602",
+   "name_1985": "Sidi M’Hamed",
+   "action": "recode_GGA",
+   "code_1998": "1602",
+   "match": "exact"
+  },
+  {
+   "code_1985": "1603",
+   "name_1985": "El Madania",
+   "action": "recode_GGA",
+   "code_1998": "1603",
+   "match": "exact"
+  },
+  {
+   "code_1985": "1604",
+   "name_1985": "Hamma-Anassers",
+   "action": "recode_GGA",
+   "code_1998": "1604",
+   "match": "fuzzy 0.97"
+  },
+  {
+   "code_1985": "1605",
+   "name_1985": "Bab ElOQued",
+   "action": "recode_GGA",
+   "code_1998": "1605",
+   "match": "fuzzy 0.91"
+  },
+  {
+   "code_1985": "1606",
+   "name_1985": "Bologhine Ibnovw Ziri",
+   "action": "recode_GGA",
+   "code_1998": "1606",
+   "match": "fuzzy 0.93"
+  },
+  {
+   "code_1985": "1607",
+   "name_1985": "Casbah",
+   "action": "recode_GGA",
+   "code_1998": "1607",
+   "match": "exact"
+  },
+  {
+   "code_1985": "1608",
+   "name_1985": "Oued Koriche",
+   "action": "recode_GGA",
+   "code_1998": "1608",
+   "match": "exact"
+  },
+  {
+   "code_1985": "1609",
+   "name_1985": "Bir Mourad Rais",
+   "action": "recode_GGA",
+   "code_1998": "1609",
+   "match": "exact"
+  },
+  {
+   "code_1985": "1610",
+   "name_1985": "El Biar",
+   "action": "recode_GGA",
+   "code_1998": "1610",
+   "match": "exact"
+  },
+  {
+   "code_1985": "1611",
+   "name_1985": "Bouzaréah",
+   "action": "recode_GGA",
+   "code_1998": "1611",
+   "match": "exact"
+  },
+  {
+   "code_1985": "1612",
+   "name_1985": "Birkhadem",
+   "action": "recode_GGA",
+   "code_1998": "1612",
+   "match": "exact"
+  },
+  {
+   "code_1985": "1613",
+   "name_1985": "El Harrach",
+   "action": "recode_GGA",
+   "code_1998": "1613",
+   "match": "exact"
+  },
+  {
+   "code_1985": "1614",
+   "name_1985": "Baraki",
+   "action": "recode_GGA",
+   "code_1998": "1614",
+   "match": "exact"
+  },
+  {
+   "code_1985": "1615",
+   "name_1985": "Oued Smar",
+   "action": "recode_GGA",
+   "code_1998": "1615",
+   "match": "exact"
+  },
+  {
+   "code_1985": "1616",
+   "name_1985": "Bourouba",
+   "action": "recode_GGA",
+   "code_1998": "1616",
+   "match": "fuzzy 0.94"
+  },
+  {
+   "code_1985": "1617",
+   "name_1985": "Hussein Dey",
+   "action": "recode_GGA",
+   "code_1998": "1617",
+   "match": "exact"
+  },
+  {
+   "code_1985": "1618",
+   "name_1985": "Kouba",
+   "action": "recode_GGA",
+   "code_1998": "1618",
+   "match": "exact"
+  },
+  {
+   "code_1985": "1619",
+   "name_1985": "Bachedjerah",
+   "action": "recode_GGA",
+   "code_1998": "1619",
+   "match": "fuzzy 0.86"
+  },
+  {
+   "code_1985": "1620",
+   "name_1985": "Dar El Beida",
+   "action": "recode_GGA",
+   "code_1998": "1620",
+   "match": "exact"
+  },
+  {
+   "code_1985": "1621",
+   "name_1985": "Bab Azzouar",
+   "action": "recode_GGA",
+   "code_1998": "1621",
+   "match": "fuzzy 0.91"
+  },
+  {
+   "code_1985": "1622",
+   "name_1985": "Ben Aknoun",
+   "action": "recode_GGA",
+   "code_1998": "1622",
+   "match": "exact"
+  },
+  {
+   "code_1985": "1623",
+   "name_1985": "Dély Ibrahim",
+   "action": "recode_GGA",
+   "code_1998": "1623",
+   "match": "exact"
+  },
+  {
+   "code_1985": "1624",
+   "name_1985": "Bains Romains",
+   "action": "recode_GGA",
+   "code_1998": "1624",
+   "match": "code-continuity",
+   "note": "تصحيح: الوجهة الصحيحة 1624 (الملحق 1998 يعيد نشر 1601-1633 بنفس الترقيم؛ 1624 Hammamet هي إعادة تسمية للبلدية 1624 Bains Romains). الوجهة 1644 تعود حصرياً للنقل 4239 Aïn Bénian."
+  },
+  {
+   "code_1985": "1625",
+   "name_1985": "Rais Hamidou",
+   "action": "recode_GGA",
+   "code_1998": "1625",
+   "match": "exact"
+  },
+  {
+   "code_1985": "1626",
+   "name_1985": "Diasr Kasentina",
+   "action": "recode_GGA",
+   "code_1998": "1626",
+   "match": "fuzzy 0.87"
+  },
+  {
+   "code_1985": "1627",
+   "name_1985": "El Mouradia",
+   "action": "recode_GGA",
+   "code_1998": "1627",
+   "match": "exact"
+  },
+  {
+   "code_1985": "1628",
+   "name_1985": "Hydra",
+   "action": "recode_GGA",
+   "code_1998": "1628",
+   "match": "exact"
+  },
+  {
+   "code_1985": "1629",
+   "name_1985": "Mohammadia",
+   "action": "recode_GGA",
+   "code_1998": "1629",
+   "match": "exact"
+  },
+  {
+   "code_1985": "1630",
+   "name_1985": "Bordj El Kiffan",
+   "action": "recode_GGA",
+   "code_1998": "1630",
+   "match": "exact"
+  },
+  {
+   "code_1985": "1631",
+   "name_1985": "Hl Magharia",
+   "action": "recode_GGA",
+   "code_1998": "1631",
+   "match": "fuzzy 0.91"
+  },
+  {
+   "code_1985": "1632",
+   "name_1985": "Béni Messous",
+   "action": "recode_GGA",
+   "code_1998": "1632",
+   "match": "exact"
+  },
+  {
+   "code_1985": "1633",
+   "name_1985": "Les Eucalyptus",
+   "action": "recode_GGA",
+   "code_1998": "1633",
+   "match": "exact"
+  },
+  {
+   "code_1985": "0901",
+   "name_1985": "Blida",
+   "action": "kept",
+   "code_1998": "0901",
+   "match": "exact"
+  },
+  {
+   "code_1985": "0902",
+   "name_1985": "Chebli",
+   "action": "kept",
+   "code_1998": "0902",
+   "match": "exact"
+  },
+  {
+   "code_1985": "0903",
+   "name_1985": "Bouinan",
+   "action": "kept",
+   "code_1998": "0903",
+   "match": "exact"
+  },
+  {
+   "code_1985": "0904",
+   "name_1985": "Oued El Alleug",
+   "action": "kept",
+   "code_1998": "0904",
+   "match": "exact"
+  },
+  {
+   "code_1985": "0905",
+   "name_1985": "Tassala El Merdja",
+   "action": "transferred_GGA",
+   "code_1998": "1635",
+   "match": "fuzzy 0.94"
+  },
+  {
+   "code_1985": "0906",
+   "name_1985": "Ouled Chebel",
+   "action": "transferred_GGA",
+   "code_1998": "1636",
+   "match": "fuzzy 1.00"
+  },
+  {
+   "code_1985": "0907",
+   "name_1985": "Ouled Yaich",
+   "action": "kept",
+   "code_1998": "0907",
+   "match": "exact"
+  },
+  {
+   "code_1985": "0908",
+   "name_1985": "Chréa",
+   "action": "kept",
+   "code_1998": "0908",
+   "match": "exact"
+  },
+  {
+   "code_1985": "0909",
+   "name_1985": "Birtouta",
+   "action": "transferred_GGA",
+   "code_1998": "1634",
+   "match": "fuzzy 1.00"
+  },
+  {
+   "code_1985": "0910",
+   "name_1985": "El Affroun",
+   "action": "kept",
+   "code_1998": "0910",
+   "match": "exact"
+  },
+  {
+   "code_1985": "0911",
+   "name_1985": "Chiffa",
+   "action": "kept",
+   "code_1998": "0911",
+   "match": "exact"
+  },
+  {
+   "code_1985": "0912",
+   "name_1985": "Hammam Melouane",
+   "action": "kept",
+   "code_1998": "0912",
+   "match": "exact"
+  },
+  {
+   "code_1985": "0913",
+   "name_1985": "Ben Khellil",
+   "action": "kept",
+   "code_1998": "0913",
+   "match": "fuzzy 0.95"
+  },
+  {
+   "code_1985": "0914",
+   "name_1985": "Soumaa",
+   "action": "kept",
+   "code_1998": "0914",
+   "match": "exact"
+  },
+  {
+   "code_1985": "0915",
+   "name_1985": "Sidi Moussa",
+   "action": "transferred_GGA",
+   "code_1998": "1637",
+   "match": "fuzzy 1.00"
+  },
+  {
+   "code_1985": "0916",
+   "name_1985": "Mouzaia",
+   "action": "kept",
+   "code_1998": "0916",
+   "match": "exact"
+  },
+  {
+   "code_1985": "0917",
+   "name_1985": "Souhane",
+   "action": "kept",
+   "code_1998": "0917",
+   "match": "exact"
+  },
+  {
+   "code_1985": "0918",
+   "name_1985": "Meftah",
+   "action": "kept",
+   "code_1998": "0918",
+   "match": "exact"
+  },
+  {
+   "code_1985": "0919",
+   "name_1985": "Ouled Selama",
+   "action": "kept",
+   "code_1998": "0919",
+   "match": "exact"
+  },
+  {
+   "code_1985": "0920",
+   "name_1985": "Boufarik",
+   "action": "kept",
+   "code_1998": "0920",
+   "match": "exact"
+  },
+  {
+   "code_1985": "0921",
+   "name_1985": "Larbaa",
+   "action": "kept",
+   "code_1998": "0921",
+   "match": "exact"
+  },
+  {
+   "code_1985": "0922",
+   "name_1985": "Qued Djer",
+   "action": "kept",
+   "code_1998": "0922",
+   "match": "fuzzy 0.89"
+  },
+  {
+   "code_1985": "0923",
+   "name_1985": "Beni Tamou",
+   "action": "kept",
+   "code_1998": "0923",
+   "match": "exact"
+  },
+  {
+   "code_1985": "0924",
+   "name_1985": "Bouarta",
+   "action": "kept",
+   "code_1998": "0924",
+   "match": "fuzzy 0.86"
+  },
+  {
+   "code_1985": "0925",
+   "name_1985": "Beni Mered",
+   "action": "kept",
+   "code_1998": "0925",
+   "match": "exact"
+  },
+  {
+   "code_1985": "0926",
+   "name_1985": "Bougara",
+   "action": "kept",
+   "code_1998": "0926",
+   "match": "exact"
+  },
+  {
+   "code_1985": "0927",
+   "name_1985": "Guerrouaou",
+   "action": "kept",
+   "code_1998": "0927",
+   "match": "exact"
+  },
+  {
+   "code_1985": "0928",
+   "name_1985": "Ain Romana",
+   "action": "kept",
+   "code_1998": "0928",
+   "match": "exact"
+  },
+  {
+   "code_1985": "0929",
+   "name_1985": "Djebabra",
+   "action": "kept",
+   "code_1998": "0929",
+   "match": "fuzzy 0.93"
+  },
+  {
+   "code_1985": "3501",
+   "name_1985": "Boumerdés",
+   "action": "kept",
+   "code_1998": "3501",
+   "match": "exact"
+  },
+  {
+   "code_1985": "3502",
+   "name_1985": "Boudouaon",
+   "action": "kept",
+   "code_1998": "3502",
+   "match": "fuzzy 0.89"
+  },
+  {
+   "code_1985": "3503",
+   "name_1985": "Rouiba",
+   "action": "transferred_GGA",
+   "code_1998": "1642",
+   "match": "fuzzy 1.00"
+  },
+  {
+   "code_1985": "3504",
+   "name_1985": "Afir",
+   "action": "kept",
+   "code_1998": "3504",
+   "match": "exact"
+  },
+  {
+   "code_1985": "3505",
+   "name_1985": "Bordj Menalel",
+   "action": "kept",
+   "code_1998": "3505",
+   "match": "fuzzy 0.92"
+  },
+  {
+   "code_1985": "3506",
+   "name_1985": "Baghlia",
+   "action": "kept",
+   "code_1998": "3506",
+   "match": "exact"
+  },
+  {
+   "code_1985": "3507",
+   "name_1985": "Sidi Daoud",
+   "action": "kept",
+   "code_1998": "3507",
+   "match": "exact"
+  },
+  {
+   "code_1985": "3508",
+   "name_1985": "Naciria",
+   "action": "kept",
+   "code_1998": "3508",
+   "match": "exact"
+  },
+  {
+   "code_1985": "3509",
+   "name_1985": "Djinet",
+   "action": "kept",
+   "code_1998": "3509",
+   "match": "exact"
+  },
+  {
+   "code_1985": "3510",
+   "name_1985": "Isser",
+   "action": "kept",
+   "code_1998": "3510",
+   "match": "exact"
+  },
+  {
+   "code_1985": "3511",
+   "name_1985": "Zemmouri",
+   "action": "kept",
+   "code_1998": "3511",
+   "match": "exact"
+  },
+  {
+   "code_1985": "3512",
+   "name_1985": "Si Mustapha",
+   "action": "kept",
+   "code_1998": "3512",
+   "match": "exact"
+  },
+  {
+   "code_1985": "3513",
+   "name_1985": "Tidjelabine",
+   "action": "kept",
+   "code_1998": "3513",
+   "match": "exact"
+  },
+  {
+   "code_1985": "3514",
+   "name_1985": "Chabet El Ameur",
+   "action": "kept",
+   "code_1998": "3514",
+   "match": "exact"
+  },
+  {
+   "code_1985": "3515",
+   "name_1985": "Thenia",
+   "action": "kept",
+   "code_1998": "3515",
+   "match": "exact"
+  },
+  {
+   "code_1985": "3516",
+   "name_1985": "Reghaia",
+   "action": "transferred_GGA",
+   "code_1998": "1643",
+   "match": "fuzzy 1.00"
+  },
+  {
+   "code_1985": "3517",
+   "name_1985": "Ain Taya",
+   "action": "transferred_GGA",
+   "code_1998": "1638",
+   "match": "fuzzy 1.00"
+  },
+  {
+   "code_1985": "3518",
+   "name_1985": "Timezrit",
+   "action": "kept",
+   "code_1998": "3518",
+   "match": "exact"
+  },
+  {
+   "code_1985": "3519",
+   "name_1985": "Corso",
+   "action": "kept",
+   "code_1998": "3519",
+   "match": "exact"
+  },
+  {
+   "code_1985": "3520",
+   "name_1985": "Ouled Moussa",
+   "action": "kept",
+   "code_1998": "3520",
+   "match": "exact"
+  },
+  {
+   "code_1985": "3521",
+   "name_1985": "Larbatache",
+   "action": "kept",
+   "code_1998": "3521",
+   "match": "exact"
+  },
+  {
+   "code_1985": "3522",
+   "name_1985": "Bouzegza Keddara",
+   "action": "kept",
+   "code_1998": "3522",
+   "match": "exact"
+  },
+  {
+   "code_1985": "3523",
+   "name_1985": "Bordj El Bahri",
+   "action": "transferred_GGA",
+   "code_1998": "1639",
+   "match": "fuzzy 1.00"
+  },
+  {
+   "code_1985": "3524",
+   "name_1985": "Marsa",
+   "action": "transferred_GGA",
+   "code_1998": "1640",
+   "match": "fuzzy 0.77"
+  },
+  {
+   "code_1985": "3525",
+   "name_1985": "Taourga",
+   "action": "kept",
+   "code_1998": "3525",
+   "match": "exact"
+  },
+  {
+   "code_1985": "3526",
+   "name_1985": "Ouled Aissa",
+   "action": "kept",
+   "code_1998": "3526",
+   "match": "exact"
+  },
+  {
+   "code_1985": "3527",
+   "name_1985": "Ben Choud",
+   "action": "kept",
+   "code_1998": "3527",
+   "match": "exact"
+  },
+  {
+   "code_1985": "3528",
+   "name_1985": "Dellys",
+   "action": "kept",
+   "code_1998": "3528",
+   "match": "exact"
+  },
+  {
+   "code_1985": "3529",
+   "name_1985": "Ammal",
+   "action": "kept",
+   "code_1998": "3529",
+   "match": "exact"
+  },
+  {
+   "code_1985": "3530",
+   "name_1985": "Beni Amrane",
+   "action": "kept",
+   "code_1998": "3530",
+   "match": "exact"
+  },
+  {
+   "code_1985": "3531",
+   "name_1985": "Souk Ei Had",
+   "action": "kept",
+   "code_1998": "3531",
+   "match": "fuzzy 0.91"
+  },
+  {
+   "code_1985": "3532",
+   "name_1985": "Boudouaou El Bahri",
+   "action": "kept",
+   "code_1998": "3532",
+   "match": "exact"
+  },
+  {
+   "code_1985": "3533",
+   "name_1985": "Ouled Hedadj",
+   "action": "kept",
+   "code_1998": "3533",
+   "match": "exact"
+  },
+  {
+   "code_1985": "3534",
+   "name_1985": "Haraoua",
+   "action": "transferred_GGA",
+   "code_1998": "1641",
+   "match": "fuzzy 0.86"
+  },
+  {
+   "code_1985": "3535",
+   "name_1985": "Laghata",
+   "action": "kept",
+   "code_1998": "3535",
+   "match": "exact"
+  },
+  {
+   "code_1985": "3536",
+   "name_1985": "Hammedi",
+   "action": "kept",
+   "code_1998": "3536",
+   "match": "exact"
+  },
+  {
+   "code_1985": "3537",
+   "name_1985": "Khemis Ei Khechna",
+   "action": "kept",
+   "code_1998": "3537",
+   "match": "fuzzy 0.94"
+  },
+  {
+   "code_1985": "3538",
+   "name_1985": "El Kharrouba",
+   "action": "kept",
+   "code_1998": "3538",
+   "match": "exact"
+  },
+  {
+   "code_1985": "4201",
+   "name_1985": "Tipaza",
+   "action": "kept",
+   "code_1998": "4201",
+   "match": "exact"
+  },
+  {
+   "code_1985": "4202",
+   "name_1985": "Menaceur",
+   "action": "kept",
+   "code_1998": "4202",
+   "match": "exact"
+  },
+  {
+   "code_1985": "4203",
+   "name_1985": "Larhat",
+   "action": "kept",
+   "code_1998": "4203",
+   "match": "exact"
+  },
+  {
+   "code_1985": "4204",
+   "name_1985": "Douaouda",
+   "action": "kept",
+   "code_1998": "4204",
+   "match": "exact"
+  },
+  {
+   "code_1985": "4205",
+   "name_1985": "Bourkika",
+   "action": "kept",
+   "code_1998": "4205",
+   "match": "exact"
+  },
+  {
+   "code_1985": "4206",
+   "name_1985": "Khemisti",
+   "action": "kept",
+   "code_1998": "4206",
+   "match": "exact"
+  },
+  {
+   "code_1985": "4207",
+   "name_1985": "Zéralda",
+   "action": "transferred_GGA",
+   "code_1998": "1646",
+   "match": "fuzzy 1.00"
+  },
+  {
+   "code_1985": "4208",
+   "name_1985": "Saowla",
+   "action": "transferred_GGA",
+   "code_1998": "1657",
+   "match": "fuzzy 0.83"
+  },
+  {
+   "code_1985": "4209",
+   "name_1985": "Mahelma",
+   "action": "transferred_GGA",
+   "code_1998": "1647",
+   "match": "fuzzy 1.00"
+  },
+  {
+   "code_1985": "4210",
+   "name_1985": "Aghbal",
+   "action": "kept",
+   "code_1998": "4210",
+   "match": "exact"
+  },
+  {
+   "code_1985": "4211",
+   "name_1985": "Baba Hassen",
+   "action": "transferred_GGA",
+   "code_1998": "1655",
+   "match": "fuzzy 1.00"
+  },
+  {
+   "code_1985": "4212",
+   "name_1985": "Hadjout",
+   "action": "kept",
+   "code_1998": "4212",
+   "match": "exact"
+  },
+  {
+   "code_1985": "4213",
+   "name_1985": "Sidi Amar",
+   "action": "kept",
+   "code_1998": "4213",
+   "match": "exact"
+  },
+  {
+   "code_1985": "4214",
+   "name_1985": "Gouraya",
+   "action": "kept",
+   "code_1998": "4214",
+   "match": "exact"
+  },
+  {
+   "code_1985": "4215",
+   "name_1985": "Nador",
+   "action": "kept",
+   "code_1998": "4215",
+   "match": "exact"
+  },
+  {
+   "code_1985": "4216",
+   "name_1985": "Chaiba",
+   "action": "kept",
+   "code_1998": "4216",
+   "match": "exact"
+  },
+  {
+   "code_1985": "4217",
+   "name_1985": "Ain Tagouralt",
+   "action": "kept",
+   "code_1998": "4217",
+   "match": "fuzzy 0.92"
+  },
+  {
+   "code_1985": "4218",
+   "name_1985": "Douéra",
+   "action": "transferred_GGA",
+   "code_1998": "1654",
+   "match": "fuzzy 0.83"
+  },
+  {
+   "code_1985": "4219",
+   "name_1985": "Draria",
+   "action": "transferred_GGA",
+   "code_1998": "1653",
+   "match": "fuzzy 1.00"
+  },
+  {
+   "code_1985": "4220",
+   "name_1985": "Rahmania",
+   "action": "transferred_GGA",
+   "code_1998": "1648",
+   "match": "fuzzy 1.00"
+  },
+  {
+   "code_1985": "4221",
+   "name_1985": "Ouled Fayet",
+   "action": "transferred_GGA",
+   "code_1998": "1651",
+   "match": "fuzzy 1.00"
+  },
+  {
+   "code_1985": "4222",
+   "name_1985": "Cherchell",
+   "action": "kept",
+   "code_1998": "4222",
+   "match": "exact"
+  },
+  {
+   "code_1985": "4223",
+   "name_1985": "Damous",
+   "action": "kept",
+   "code_1998": "4223",
+   "match": "exact"
+  },
+  {
+   "code_1985": "4224",
+   "name_1985": "Meurad",
+   "action": "kept",
+   "code_1998": "4224",
+   "match": "exact"
+  },
+  {
+   "code_1985": "4225",
+   "name_1985": "Fouka",
+   "action": "kept",
+   "code_1998": "4225",
+   "match": "exact"
+  },
+  {
+   "code_1985": "4226",
+   "name_1985": "Bou Ismail",
+   "action": "kept",
+   "code_1998": "4226",
+   "match": "exact"
+  },
+  {
+   "code_1985": "4227",
+   "name_1985": "Ahmer El Ain",
+   "action": "kept",
+   "code_1998": "4227",
+   "match": "exact"
+  },
+  {
+   "code_1985": "4228",
+   "name_1985": "Chéraga",
+   "action": "transferred_GGA",
+   "code_1998": "1650",
+   "match": "fuzzy 1.00"
+  },
+  {
+   "code_1985": "4229",
+   "name_1985": "Staouéll",
+   "action": "transferred_GGA",
+   "code_1998": "1645",
+   "match": "fuzzy 0.75"
+  },
+  {
+   "code_1985": "4230",
+   "name_1985": "Bou Haroun",
+   "action": "kept",
+   "code_1998": "4230",
+   "match": "exact"
+  },
+  {
+   "code_1985": "4231",
+   "name_1985": "El Achour",
+   "action": "transferred_GGA",
+   "code_1998": "1652",
+   "match": "fuzzy 1.00"
+  },
+  {
+   "code_1985": "4232",
+   "name_1985": "Sidi Ghilas",
+   "action": "kept",
+   "code_1998": "4232",
+   "match": "fuzzy 0.91"
+  },
+  {
+   "code_1985": "4233",
+   "name_1985": "Messeloum",
+   "action": "kept",
+   "code_1998": "4233",
+   "match": "fuzzy 0.84"
+  },
+  {
+   "code_1985": "4234",
+   "name_1985": "Sidi Rached",
+   "action": "kept",
+   "code_1998": "4234",
+   "match": "exact"
+  },
+  {
+   "code_1985": "4235",
+   "name_1985": "Koléa",
+   "action": "kept",
+   "code_1998": "4235",
+   "match": "exact"
+  },
+  {
+   "code_1985": "4236",
+   "name_1985": "Attatba",
+   "action": "kept",
+   "code_1998": "4236",
+   "match": "exact"
+  },
+  {
+   "code_1985": "4237",
+   "name_1985": "Souidania",
+   "action": "transferred_GGA",
+   "code_1998": "1649",
+   "match": "fuzzy 1.00"
+  },
+  {
+   "code_1985": "4238",
+   "name_1985": "Khracia",
+   "action": "transferred_GGA",
+   "code_1998": "1656",
+   "match": "fuzzy 0.75"
+  },
+  {
+   "code_1985": "4239",
+   "name_1985": "Ain Benian",
+   "action": "transferred_GGA",
+   "code_1998": "1644",
+   "match": "fuzzy 1.00",
+   "note": "المطابق الرسمي: ملحق 1998 ص10 — 1644 Aïn Bénian"
+  },
+  {
+   "code_1985": "4240",
+   "name_1985": "Sidi Semiane",
+   "action": "kept",
+   "code_1998": "4240",
+   "match": "exact"
+  },
+  {
+   "code_1985": "4241",
+   "name_1985": "Béni Milleuk",
+   "action": "kept",
+   "code_1998": "4241",
+   "match": "exact"
+  },
+  {
+   "code_1985": "4242",
+   "name_1985": "Hadjerat: Ennous",
+   "action": "kept",
+   "code_1998": "4242",
+   "match": "exact"
+  }
+ ]
+}

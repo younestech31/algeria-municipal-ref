@@ -1,0 +1,405 @@
+﻿wilaya_code,wilaya_name_fr,wilaya_name_ar,commune_code,commune_name_fr,commune_name_ar,seat_fr,seat_ar,seat_differs_fr,page_fr,page_ar
+03,Laghouat,الأغواط,0301,Laghouat,الأغواط,Laghouat,الأغواط,0,10,10
+03,Laghouat,الأغواط,0302,Ksar El Hirane,قصر الحيران,Ksar El Hirane,قصر الحيران,0,10,10
+03,Laghouat,الأغواط,0303,Benacer Benchohra,بن ناصر بن شهرة,Benacer Benchohra,بن ناصر بن شهرة,0,10,10
+03,Laghouat,الأغواط,0304,Sidi Makhlouf,سيدي مخلوف,Sidi Makhlouf,سيدي مخلوف,0,10,10
+03,Laghouat,الأغواط,0305,Hassi Delaa,حاسي الدلاعة,Hassi Delaa,حاسي الدلاعة,0,10,10
+03,Laghouat,الأغواط,0306,Hassi R’Mel,حاسي الرمل,Hassi R’Mel,حاسي الرمل,0,10,10
+03,Laghouat,الأغواط,0307,Aïn Madhi,عين ماضي,Aïn Madhi,عين ماضي,0,10,10
+03,Laghouat,الأغواط,0308,Tadjemout,تاجموت,Tadjemout,تاجموت,0,10,10
+03,Laghouat,الأغواط,0309,Kheneg,الخنق,Kheneg,الخنق,0,10,10
+03,Laghouat,الأغواط,0318,Tadjrouna,تاجرونة,Tadjrouna,تاجرونة,0,10,10
+03,Laghouat,الأغواط,0320,El Assafia,العسافية,El Assafia Gharbia,العسافية الغربية,1,10,10
+03,Laghouat,الأغواط,0323,El Haouita,الحويطة,El Haouita,الحويطة,0,10,10
+05,Batna,باتنة,0501,Batna,باتنة,Batna,باتنة,0,11,10
+05,Batna,باتنة,0502,Ghassira,غسيرة,Ouled Abed,أولاد عابد,1,11,10
+05,Batna,باتنة,0503,Maafa,معافة,Barbat,برباط,1,11,10
+05,Batna,باتنة,0504,Merouana,مروانة,Merouana,مروانة,0,11,10
+05,Batna,باتنة,0505,Seriana,سريانة,Seriana,سريانة,0,11,10
+05,Batna,باتنة,0506,Menaa,منعة,Menaa,منعة,0,11,10
+05,Batna,باتنة,0507,Elmadher,المعذر,Elmadher,المعذر,0,11,10
+05,Batna,باتنة,0508,Tazoult,تازولت,Tazoult,تازولت,0,11,10
+05,Batna,باتنة,0509,N’Gaous,نقاوس,N’Gaous,نقاوس,0,11,10
+05,Batna,باتنة,0510,Guigba,القيقبة,Guigba,القيقبة,0,11,10
+05,Batna,باتنة,0511,Inoughissene,إينوغيسن,Inoughissene,إينوغيسن,0,11,11
+05,Batna,باتنة,0512,Ouyoun El Assafir,عيون العصافير,Sidi Mansar,سيدي منصر,1,11,11
+05,Batna,باتنة,0513,Djerma,جرمة,Sidi Khiar,سيدي خيار,1,11,11
+05,Batna,باتنة,0516,Arris,آريس,Arris,آريس,0,11,11
+05,Batna,باتنة,0517,Kimmel,كيمل,Abbassa,عباسة,1,11,11
+05,Batna,باتنة,0519,Aïn Djasser,عين جاسر,Aïn Djasser,عين جاسر,0,11,11
+05,Batna,باتنة,0520,Ouled Sellem,أولاد سلام,M’Cil,مسيل,1,11,11
+05,Batna,باتنة,0521,Tigherghar,تيغرغار,Tigherghar,تيغرغار,0,11,11
+05,Batna,باتنة,0522,Aïn Yagout,عين ياقوت,Aïn Yagout,عين ياقوت,0,11,11
+05,Batna,باتنة,0523,Fesdis,فسديس,Feidj Eddis Quessaya,فج الديس كساية,1,11,11
+05,Batna,باتنة,0524,Sefiane,سفيان,Sefiane,سفيان,0,11,11
+05,Batna,باتنة,0525,Rahbat,الرحبات,Ouled Driss,أولاد ادريس,1,11,11
+05,Batna,باتنة,0526,Tighanimine,تيغانمين,Boussalah,بوصالح,1,11,11
+05,Batna,باتنة,0527,Lemsane,لمسان,Koudiat M’Sara,كوديت مصارة,1,11,11
+05,Batna,باتنة,0528,Ksar Belezma,قصر بلزمة,El Ksar,القصر,1,11,11
+05,Batna,باتنة,0530,Ichmoul,إيشمول,Medina,مدينة,1,11,11
+05,Batna,باتنة,0531,Foum Toub,فم الطوب,Foum Toub,فم الطوب,0,11,11
+05,Batna,باتنة,0532,Béni Fedhala El Hakania,بني فضالة الحقانية,Akkar,عقار,1,12,11
+05,Batna,باتنة,0533,Oued El Ma,وادي الماء,Oued El Ma,وادي الماء,0,12,11
+05,Batna,باتنة,0534,Talkhamt,تالخمت,M’Sara,مصارة,1,12,11
+05,Batna,باتنة,0535,Bouzina,بوزينة,Aourir,أورير,1,12,11
+05,Batna,باتنة,0536,Chemora,الشمرة,Chemora,الشمرة,0,12,11
+05,Batna,باتنة,0537,Oued Chaaba,وادي الشعبة,Lamberidi,لمباريدي,1,12,11
+05,Batna,باتنة,0538,Taxlent,تاكسلانت,Taxlent,تاكسلانت,0,12,11
+05,Batna,باتنة,0539,Gosbat,القصبات,Taref,الطارف,1,12,11
+05,Batna,باتنة,0540,Ouled Aouf,أولاد عوف,Tamasaghit,تامزغيت,1,12,11
+05,Batna,باتنة,0541,Boumagueur,بومقر,Hassoune,حسون,1,12,11
+05,Batna,باتنة,0544,T’Kout,تكوت,T’Kout,تكوت,0,12,11
+05,Batna,باتنة,0545,Aïn Touta,عين التوتة,Aïn Touta,عين التوتة,0,12,11
+05,Batna,باتنة,0546,Hidoussa,حيدوسة,Nafla,نافلة,1,12,11
+05,Batna,باتنة,0547,Teniet El Abed,ثنية العابد,Teniet El Abed,ثنية العابد,0,12,11
+05,Batna,باتنة,0548,Oued Taga,وادي الطاقة,Bouhmar,بوحمر,1,12,12
+05,Batna,باتنة,0549,Ouled Fadel,أولاد فاضل,Touffana,تفانة,1,12,12
+05,Batna,باتنة,0550,Timgad,تيمقاد,Timgad,تيمقاد,0,12,12
+05,Batna,باتنة,0551,Ras El Aïoun,رأس العيون,Ras El Aïoun,رأس العيون,0,12,12
+05,Batna,باتنة,0552,Chir,شير,Chir,شير,0,12,12
+05,Batna,باتنة,0553,Ouled Si Slimane,أولاد سي سليمان,Ouled Si Slimane,أولاد سي سليمان,0,12,12
+05,Batna,باتنة,0554,Zana El Beïda,زانة البيضاء,Aïn El Beïda,عين البيضاء,1,12,12
+05,Batna,باتنة,0557,El Hassi,الحاسي,Tamahrit,تامحريت,1,12,12
+05,Batna,باتنة,0558,Lazrou,لازرو,Lazrou,لازرو,0,12,12
+05,Batna,باتنة,0559,Boumia,بومية,Aïn Roumane,عين رومان,1,12,12
+05,Batna,باتنة,0560,Boulhilat,بولهيلات,Boulhilat,بولهيلات,0,12,12
+05,Batna,باتنة,0561,Larbaa,لارباع,Bouyakakène,بويقاقن,1,12,12
+07,Biskra,بسكرة,0701,Biskra,بسكرة,Biskra,بسكرة,0,13,12
+07,Biskra,بسكرة,0702,Oumache,أوماش,Oumache,أوماش,0,13,12
+07,Biskra,بسكرة,0704,Chetma,شتمة,Chetma,شتمة,0,13,12
+07,Biskra,بسكرة,0711,Sidi Okba,سيدي عقبة,Sidi Okba,سيدي عقبة,0,13,12
+07,Biskra,بسكرة,0712,M’Chounèche,مشونش,M’Chounèche,مشونش,0,13,12
+07,Biskra,بسكرة,0713,El Haouch,الحوش,El Haouch,الحوش,0,13,12
+07,Biskra,بسكرة,0714,Aïn Naga,عين الناقة,Aïn Naga,عين الناقة,0,13,12
+07,Biskra,بسكرة,0715,Zeribet El Oued,زريبة الوادي,Zeribet El Oued,زريبة الوادي,0,13,12
+07,Biskra,بسكرة,0716,El Feïdh,الفيض,El Feïdh,الفيض,0,13,12
+07,Biskra,بسكرة,0721,Tolga,طولقة,Tolga,طولقة,0,13,12
+07,Biskra,بسكرة,0722,Lioua,ليوة,Lioua,ليوة,0,13,12
+07,Biskra,بسكرة,0723,Lichana,ليشانة,Lichana,ليشانة,0,13,12
+07,Biskra,بسكرة,0724,Ourlal,أورلال,Ourlal,أورلال,0,13,12
+07,Biskra,بسكرة,0725,M’Lili,أمليلي,M’Lili,أمليلي,0,13,12
+07,Biskra,بسكرة,0726,Foughala,فوغالة,Foughala,فوغالة,0,13,12
+07,Biskra,بسكرة,0727,Bordj Ben Azzouz,برج بن عزور,Bordj Ben Azzouz,برج بن عزور,0,13,13
+07,Biskra,بسكرة,0728,Meziraa,المزيرعة,Meziraa,المزيرعة,0,13,13
+07,Biskra,بسكرة,0729,Bouchagroun,بوشقرون,Bouchagroun,بوشقرون,0,13,13
+07,Biskra,بسكرة,0730,Mekhadma,أمخادمة,Mekhadma,أمخادمة,0,13,13
+07,Biskra,بسكرة,0731,El Ghrous,الغروس,El Ghrous,الغروس,0,13,13
+07,Biskra,بسكرة,0732,El Hadjeb,الحاجب,El Hadjeb,الحاجب,0,13,13
+07,Biskra,بسكرة,0733,Khangat Sidi Nadji,خنقة سيدي ناجي,Khangat Sidi Nadji,خنقة سيدي ناجي,0,13,13
+12,Tébessa,تبسة,1201,Tébessa,تبسة,Tébessa,تبسة,0,14,13
+12,Tébessa,تبسة,1203,Cheria,الشريعة,Cheria,الشريعة,0,14,13
+12,Tébessa,تبسة,1204,Stah Guentis,السطح قنتيس,Stah Guentis,السطح قنتيس,0,14,13
+12,Tébessa,تبسة,1205,El Aouinet,العوينات,El Aouinet,العوينات,0,14,13
+12,Tébessa,تبسة,1206,Lahouidjbet,الحويجبات,Lahouidjbet,الحويجبات,0,14,13
+12,Tébessa,تبسة,1207,Safsaf El Ouesra,صفصاف الوسرى,Bir El Ouesra,بئر الوسرة,1,14,13
+12,Tébessa,تبسة,1208,Hammamet,الحمامات,Hammamet,الحمامات,0,14,13
+12,Tébessa,تبسة,1210,Bir Mokkadem,بئر مقدم,Bir Mokkadem,بئر مقدم,0,14,13
+12,Tébessa,تبسة,1211,El Kouif,الكويف,El Kouif,الكويف,0,14,13
+12,Tébessa,تبسة,1212,Morsott,مرسط,Morsott,مرسط,0,14,13
+12,Tébessa,تبسة,1213,El Ogla,العقلة,El Ogla,العقلة,0,14,13
+12,Tébessa,تبسة,1214,Bir Dheheb,بئر الذهب,Bir Dheheb,بئر الذهب,0,14,13
+12,Tébessa,تبسة,1216,Gourrigueur,قريقر,Satha,سطحة,1,14,13
+12,Tébessa,تبسة,1217,Bekkaria,بكارية,Bekkaria,بكارية,0,14,13
+12,Tébessa,تبسة,1218,Boukhadra,بوخضرة,Boukhadra,بوخضرة,0,14,13
+12,Tébessa,تبسة,1219,Ouenza,الونزة,Ouenza,الونزة,0,14,13
+12,Tébessa,تبسة,1220,El Ma Labiod,الماء الأبيض,El Ma Labiod,الماء الأبيض,0,14,13
+12,Tébessa,تبسة,1221,Oum Ali,أم علي,Oum Ali,أم علي,0,14,13
+12,Tébessa,تبسة,1222,Thlidjene,ثليجان,Thlidjene,ثليجان,0,14,14
+12,Tébessa,تبسة,1223,Ain Zerga,عين الزرقاء,Ain Zerga,عين الزرقاء,0,14,14
+12,Tébessa,تبسة,1224,El Meridj,المريج,El Meridj,المريج,0,14,14
+12,Tébessa,تبسة,1225,Boulhaf Dyr,بولحاف الدير,Boulhaf,بولحاف,1,14,14
+12,Tébessa,تبسة,1226,Bedjene,بجن,Bedjene,بجن,0,14,14
+12,Tébessa,تبسة,1227,El Mezeraa,المزرعة,Brighitha,بريغيتة,1,14,14
+13,Tlemcen,تلمسان,1301,Tlemcen,تلمسان,Tlemcen,تلمسان,0,15,14
+13,Tlemcen,تلمسان,1302,Béni Mester,بني مستر,Béni Mester,بني مستر,0,15,14
+13,Tlemcen,تلمسان,1303,Aïn Tallout,عين تالوت,Aïn Tallout,عين تالوت,0,15,14
+13,Tlemcen,تلمسان,1304,Remchi,الرمشي,Remchi,الرمشي,0,15,14
+13,Tlemcen,تلمسان,1305,El Fehoul,الفحول,El Fehoul,الفحول,0,15,14
+13,Tlemcen,تلمسان,1306,Sabra,صبرة,Sabra,صبرة,0,15,14
+13,Tlemcen,تلمسان,1307,Ghazaouet,الغزوات,Ghazaouet,الغزوات,0,15,14
+13,Tlemcen,تلمسان,1308,Souani,السواني,Sidi Boudjenane,سيدي بوجنان,1,15,14
+13,Tlemcen,تلمسان,1309,Djebala,جبالة,Houanet,الحوانت,1,15,14
+13,Tlemcen,تلمسان,1311,Oued Lakhdar,وادي الأخضر,Oued Lakhdar,وادي الأخضر,0,15,14
+13,Tlemcen,تلمسان,1312,Aïn Fezza,عين فزة,Aïn Fezza,عين فزة,0,15,14
+13,Tlemcen,تلمسان,1313,Ouled Mimoun,أولاد ميمون,Ouled Mimoun,أولاد ميمون,0,15,14
+13,Tlemcen,تلمسان,1314,Amieur,عمير,Amieur,عمير,0,15,14
+13,Tlemcen,تلمسان,1315,Aïn Youcef,عين يوسف,Aïn Youcef,عين يوسف,0,15,14
+13,Tlemcen,تلمسان,1316,Zenata,زناتة,Zenata,زناتة,0,15,14
+13,Tlemcen,تلمسان,1317,Béni Snous,بني سنوس,Khemis,خميس,1,15,14
+13,Tlemcen,تلمسان,1318,Bab El Assa,باب العسة,Bab El Assa,باب العسة,0,15,14
+13,Tlemcen,تلمسان,1319,Dar Yaghmouracène,دار يغمراسن,El Bor,البور,1,15,14
+13,Tlemcen,تلمسان,1320,Fellaoucène,فلاوسن,Mahrez,محرز,1,15,14
+13,Tlemcen,تلمسان,1321,Azaïls,لعزايل,Tleta,ثلاثة,1,15,14
+13,Tlemcen,تلمسان,1322,Sebaa Chioukh,السبعة شيوخ,Sebaa Chioukh,السبعة شيوخ,0,15,15
+13,Tlemcen,تلمسان,1323,Tirni Béni Hediel,تيرني بني هديل,Tirni,تيرني,1,15,15
+13,Tlemcen,تلمسان,1324,Bensekrane,بن سكران,Bensekrane,بن سكران,0,15,15
+13,Tlemcen,تلمسان,1325,Aïn Nehala,عين النحالة,Aïn Nekrouf,عين نكروف,1,15,15
+13,Tlemcen,تلمسان,1326,Hennaya,الحناية,Hennaya,الحناية,0,15,15
+13,Tlemcen,تلمسان,1327,Maghnia,مغنية,Maghnia,مغنية,0,16,15
+13,Tlemcen,تلمسان,1328,Hammam Boughrara,حمام بوغرارة,Hammam Boughrara,حمام بوغرارة,0,16,15
+13,Tlemcen,تلمسان,1329,Souahlia,السواحلية,Tounane,تونان,1,16,15
+13,Tlemcen,تلمسان,1330,Msirda Fouaga,مسيردة الفواقة,Arbouz,عربوز,1,16,15
+13,Tlemcen,تلمسان,1331,Aïn Fetah,عين فتاح,Aïn Fetah,عين فتاح,0,16,15
+13,Tlemcen,تلمسان,1333,Souk Thlata,سوق الثلاثاء,Souk Thlata,سوق الثلاثاء,0,16,15
+13,Tlemcen,تلمسان,1334,Sidi Abdelli,سيد عبد اللى,Sidi Abdelli,سيد عبد اللى,0,16,15
+13,Tlemcen,تلمسان,1335,Sebdou,سبدو,Sebdou,سبدو,0,16,15
+13,Tlemcen,تلمسان,1336,Béni Ouarsous,بني ورسوس,Bordj Arima,برج عريمة,1,16,15
+13,Tlemcen,تلمسان,1337,Sidi Medjahed,سيدى مجاهد,Sidi Medjahed,سيدى مجاهد,0,16,15
+13,Tlemcen,تلمسان,1338,Béni Boussaïd,بني بوسعيد,Zouia,الزوية,1,16,15
+13,Tlemcen,تلمسان,1339,Marsa Ben M’Hidi,مرسى بن مهيدى,Marsa Ben M’Hidi,مرسى بن مهيدى,0,16,15
+13,Tlemcen,تلمسان,1340,Nédroma,ندرومة,Nédroma,ندرومة,0,16,15
+13,Tlemcen,تلمسان,1342,Béni Bahdel,بني بحدل,Béni Bahdel,بني بحدل,0,16,15
+13,Tlemcen,تلمسان,1344,Honaïne,حنين,Honaïne,حنين,0,16,15
+13,Tlemcen,تلمسان,1345,Tianet,تيانت,Tianet,تيانت,0,16,15
+13,Tlemcen,تلمسان,1346,Ouled Riyah,أولاد رياح,Beni Yakoub,بني يعقوب,1,16,15
+13,Tlemcen,تلمسان,1347,Bouhlou,بوحلو,Bouhlou,بوحلو,0,16,15
+13,Tlemcen,تلمسان,1348,Béni Khellad,بني خلاد,Béni Khellad,بني خلاد,0,16,15
+13,Tlemcen,تلمسان,1349,Aïn Ghoraba,عين الغرابة,Aïn Ghoraba,عين الغرابة,0,16,15
+13,Tlemcen,تلمسان,1350,Chetouane,شتوان,Chetouane,شتوان,0,16,15
+13,Tlemcen,تلمسان,1351,Mansourah,المنصورة,Mansourah,المنصورة,0,16,15
+13,Tlemcen,تلمسان,1352,Béni Semiel,بنى صميل,Aïn Isser,عين ايسر,1,16,15
+13,Tlemcen,تلمسان,1353,Ain Kebira,العين الكبيرة,Ain Kebira,العين الكبيرة,0,16,15
+14,Tiaret,تيارت,1401,Tiaret,تيارت,Tiaret,تيارت,0,17,16
+14,Tiaret,تيارت,1402,Medroussa,مدروسة,Medroussa,مدروسة,0,17,16
+14,Tiaret,تيارت,1403,Aïn Bouchekif,عين بوشقيف,Aïn Bouchekif,عين بوشقيف,0,17,16
+14,Tiaret,تيارت,1404,Sidi Ali Mellal,سيدي علي ملال,Sidi Ali Mellal,سيدي علي ملال,0,17,16
+14,Tiaret,تيارت,1405,Aïn Dzarit,عين دزاريت,Aïn Dzarit,عين دزاريت,0,17,16
+14,Tiaret,تيارت,1406,Aïn Deheb,عين الذهب,Aïn Deheb,عين الذهب,0,17,16
+14,Tiaret,تيارت,1407,Sidi Bakhti,سيدى بختي,Sidi Bakhti,سيدى بختي,0,17,16
+14,Tiaret,تيارت,1408,Médrissa,مدريسة,Médrissa,مدريسة,0,17,16
+14,Tiaret,تيارت,1410,Madna,مادنة,Madna,مادنة,0,17,16
+14,Tiaret,تيارت,1411,Sebt,السبت,Sebt,السبت,0,17,16
+14,Tiaret,تيارت,1412,Mellakou,ملاكو,Mellakou,ملاكو,0,17,16
+14,Tiaret,تيارت,1413,Dahmouni,الدحموني,Dahmouni,الدحموني,0,17,16
+14,Tiaret,تيارت,1414,Rahouia,الرحوية,Rahouia,الرحوية,0,17,16
+14,Tiaret,تيارت,1415,Mahdia,مهدية,Mahdia,مهدية,0,17,16
+14,Tiaret,تيارت,1416,Sougueur,السوقر,Sougueur,السوقر,0,17,16
+14,Tiaret,تيارت,1417,Sidi Abdelghani,سيدي عبد الغني,Sidi Abdelghani,سيدي عبد الغني,0,17,16
+14,Tiaret,تيارت,1418,Aïn El Hadid,عين الحديد,Aïn El Hadid,عين الحديد,0,17,16
+14,Tiaret,تيارت,1419,Djebilet Rosfa,جبيلة الرصفاء,Djebilet Rosfa,جبيلة الرصفاء,0,17,16
+14,Tiaret,تيارت,1420,Naïma,النعيمة,Naïma,النعيمة,0,17,16
+14,Tiaret,تيارت,1421,Meghila,مغيلة,Meghila,مغيلة,0,17,16
+14,Tiaret,تيارت,1422,Guertoufa,قرطوفة,Guertoufa,قرطوفة,0,17,16
+14,Tiaret,تيارت,1423,Sidi Hosni,سيدي حسني,Sidi Hosni,سيدي حسني,0,17,16
+14,Tiaret,تيارت,1424,Djileli Ben Amar,جيلالي بن عمار,Djileli Ben Amar,جيلالي بن عمار,0,17,16
+14,Tiaret,تيارت,1425,Sebaïne,سبعين,Sebaïne,سبعين,0,17,16
+14,Tiaret,تيارت,1426,Tousnina,توسنينة,Tousnina,توسنينة,0,17,16
+14,Tiaret,تيارت,1427,Frenda,فرندة,Frenda,فرندة,0,17,16
+14,Tiaret,تيارت,1428,Aïn Kermes,عين كرمس,Aïn Kermes,عين كرمس,0,17,16
+14,Tiaret,تيارت,1431,Nadorah,الناظورة,Nadorah,الناظورة,0,17,16
+14,Tiaret,تيارت,1432,Tagdemt,تاقدمت,Tagdemt,تاقدمت,0,18,17
+14,Tiaret,تيارت,1433,Oued Lili,وادى ليلي,Oued Lili,وادى ليلي,0,18,17
+14,Tiaret,تيارت,1434,Mechraa Sfa,مشرع الصفا,Mechraa Sfa,مشرع الصفا,0,18,17
+14,Tiaret,تيارت,1436,Chehaïma,شحيمة,Chehaïma,شحيمة,0,18,17
+14,Tiaret,تيارت,1437,Takhemaret,تخمارت,Takhemaret,تخمارت,0,18,17
+14,Tiaret,تيارت,1438,Sidi Abderrahmane,سيدي عبد الرحمان,Sidi Abderrahmane,سيدي عبد الرحمان,0,18,17
+14,Tiaret,تيارت,1441,Faïdja,الفايجة,Faïdja,الفايجة,0,18,17
+14,Tiaret,تيارت,1442,Tidda,تيدة,Tidda,تيدة,0,18,17
+17,Djelfa,الجلفة,1701,Djelfa,الجلفة,Djelfa,الجلفة,0,18,17
+17,Djelfa,الجلفة,1702,Moudjbara,المجبارة,Moudjbara,المجبارة,0,18,17
+17,Djelfa,الجلفة,1703,El Gueddid,القديد,El Gueddid,القديد,0,18,17
+17,Djelfa,الجلفة,1704,Hassi Bahbah,حاسي بحبح,Hassi Bahbah,حاسي بحبح,0,18,17
+17,Djelfa,الجلفة,1705,Aïn Maabed,عين معبد,Aïn Maabed,عين معبد,0,18,17
+17,Djelfa,الجلفة,1710,Zaccar,زكار,Zaccar,زكار,0,18,17
+17,Djelfa,الجلفة,1712,Sidi Baïzid,سيدي بايزيد,Sidi Baïzid,سيدي بايزيد,0,18,17
+17,Djelfa,الجلفة,1713,M’Liliha,المليليحة,M’Liliha,المليليحة,0,18,17
+17,Djelfa,الجلفة,1714,El Idrissia,الإدريسية,El Idrissia,الإدريسية,0,18,17
+17,Djelfa,الجلفة,1715,Douis,الدويس,Douis,الدويس,0,18,17
+17,Djelfa,الجلفة,1716,Hassi El Euch,حاسي العش,Hassi El Euch,حاسي العش,0,18,17
+17,Djelfa,الجلفة,1723,Aïn Chouhada,عين الشهداء,Aïn Chouhada,عين الشهداء,0,18,17
+17,Djelfa,الجلفة,1725,Dar Chioukh,دار الشيوخ,Dar Chioukh,دار الشيوخ,0,18,17
+17,Djelfa,الجلفة,1726,Charef,الشارف,Charef,الشارف,0,18,17
+17,Djelfa,الجلفة,1727,Ben Yaagoub,بن يعقوب,Ben Yaagoub,بن يعقوب,0,18,17
+17,Djelfa,الجلفة,1728,Zaafrane,زعفران,Zaafrane,زعفران,0,18,17
+17,Djelfa,الجلفة,1730,Aïn El Ibel,عين الإبل,Aïn El Ibel,عين الإبل,0,18,17
+17,Djelfa,الجلفة,1736,Tadmit,تعظميت,Tadmit,تعظميت,0,18,17
+26,Médéa,المدية,2601,Médéa,المدية,Médéa,المدية,0,19,18
+26,Médéa,المدية,2602,Ouzera,وزرة,Ouzera,وزرة,0,19,18
+26,Médéa,المدية,2605,Aïssaouia,العيساوية,Zaouia,الزاوية,1,19,18
+26,Médéa,المدية,2606,Ouled Deïde,أولاد ذايد,Djebel Sebagh Sidi Nadji,جبل سباغ سيدي ناجي,1,19,18
+26,Médéa,المدية,2607,El Omaria,العمارية,El Omaria,العمارية,0,19,18
+26,Médéa,المدية,2609,El Guelb El Kebir,القلب الكبير,El Guelb El Kebir,القلب الكبير,0,19,18
+26,Médéa,المدية,2611,Mezghenna,مزغنة,Mezghenna,مزغنة,0,19,18
+26,Médéa,المدية,2612,Ouled Brahim,أولاد ابراهيم,Ouled Brahim,أولاد ابراهيم,0,19,18
+26,Médéa,المدية,2613,Tizi Mahdi,تيزي مهدي,Tizi Mahdi,تيزي مهدي,0,19,18
+26,Médéa,المدية,2614,Sidi Ziane,سيدي زيان,Sidi Ziane,سيدي زيان,0,19,18
+26,Médéa,المدية,2615,Tamezguida,تمزقيدة,Tamezguida,تمزقيدة,0,19,18
+26,Médéa,المدية,2616,El Hamdania,الحمدانية,El Hamdania,الحمدانية,0,19,18
+26,Médéa,المدية,2619,Bouskène,بوسكن,Bouskène,بوسكن,0,19,18
+26,Médéa,المدية,2620,Rebaïa,الربعية,Rebaïa,الربعية,0,19,18
+26,Médéa,المدية,2621,Bouchrahil,بوشراحيل,Bouchrahil,بوشراحيل,0,19,18
+26,Médéa,المدية,2624,Baata,بعطة,Baata,بعطة,0,19,18
+26,Médéa,المدية,2626,Sidi Naamane,سيدي نعمان,Sidi Naamane,سيدي نعمان,0,19,18
+26,Médéa,المدية,2627,Ouled Bouachra,أولاد بوعشرة,Ouled Bouachra,أولاد بوعشرة,0,19,18
+26,Médéa,المدية,2628,Sidi Zahar,سيدي زهار,Sidi Zahar,سيدي زهار,0,19,18
+26,Médéa,المدية,2629,Oued Harbil,وادي حربيل,Oued Harbil,وادي حربيل,0,19,18
+26,Médéa,المدية,2630,Benchicao,بن شكاو,Benchicao,بن شكاو,0,19,18
+26,Médéa,المدية,2633,Souagui,السواقي,Souagui,السواقي,0,19,18
+26,Médéa,المدية,2634,Zoubiria,الزبيرية,Zoubiria,الزبيرية,0,19,18
+26,Médéa,المدية,2636,Al Azizia,العزيزية,Al Azizia,العزيزية,0,19,18
+26,Médéa,المدية,2637,Djouab,جواب,Nacerddine,نصر الدين,1,19,18
+26,Médéa,المدية,2639,Meghraoua,مغراوة,Meghraoua,مغراوة,0,19,18
+26,Médéa,المدية,2643,Ouamri,وامري,Ouamri,وامري,0,19,19
+26,Médéa,المدية,2644,Si Mahdjoub,سي المحجوب,Si Mahdjoub,سي المحجوب,0,19,19
+26,Médéa,المدية,2645,Eddouair,الدواير,Eddouair,الدواير,0,19,19
+26,Médéa,المدية,2646,Béni Slimane,بني سليمان,Béni Slimane,بني سليمان,0,19,19
+26,Médéa,المدية,2647,Berrouaghia,البرواقية,Berrouaghia,البرواقية,0,19,19
+26,Médéa,المدية,2648,Seghouane,سغوان,Seghouane,سغوان,0,20,19
+26,Médéa,المدية,2650,Mihoub,ميهوب,Aïn Gueblia,العين القبلية,1,20,19
+26,Médéa,المدية,2652,Tablat,تابلاط,Tablat,تابلاط,0,20,19
+26,Médéa,المدية,2653,Deux Bassins,الحوضان,Deux Bassins,الحوضان,0,20,19
+26,Médéa,المدية,2654,Draa Essamar,ذراع السمار,Draa Essamar,ذراع السمار,0,20,19
+26,Médéa,المدية,2655,Sidi Errabie,سيدي الربيع,Si Lakhdar,سى الأخضر,1,20,19
+26,Médéa,المدية,2656,Bir Ben Abed,بئر بن عابد,Zoudj El Beïda,زوج البيضاء,1,20,19
+26,Médéa,المدية,2659,Bouaïchoune,بوعيشون,Bouaïchoune,بوعيشون,0,20,19
+26,Médéa,المدية,2660,Hannacha,حناشة,Hannacha,حناشة,0,20,19
+26,Médéa,المدية,2661,Sedraïa,سدراية,Sedraïa,سدراية,0,20,19
+26,Médéa,المدية,2662,Medjebar,مجبر,Medjebar,مجبر,0,20,19
+26,Médéa,المدية,2663,Khamsa Djoumaa,خمس جوامع,Khamsa Djoumaa,خمس جوامع,0,20,19
+28,M’Sila,المسيلة,2801,M’Sila,المسيلة,M’Sila,المسيلة,0,20,19
+28,M’Sila,المسيلة,2802,Maadid,المعاضيد,Maadid,المعاضيد,0,20,19
+28,M’Sila,المسيلة,2803,Hammam Dhalaa,حمام الضلعة,Hammam Dhalaa,حمام الضلعة,0,20,19
+28,M’Sila,المسيلة,2804,Ouled Derradj,أولاد دراج,Ouled Derradj,أولاد دراج,0,20,19
+28,M’Sila,المسيلة,2805,Tarmount,تارمونت,Tarmount,تارمونت,0,20,19
+28,M’Sila,المسيلة,2806,M’Tarfa,المطارفة,Dialem,ديالم,1,20,19
+28,M’Sila,المسيلة,2809,Chellal,الشلال,Chellal,الشلال,0,20,19
+28,M’Sila,المسيلة,2810,Ouled Madhi,أولاد ماضي,Ouled Madhi,أولاد ماضي,0,20,19
+28,M’Sila,المسيلة,2811,Magra,مقرة,Magra,مقرة,0,20,19
+28,M’Sila,المسيلة,2812,Berhoum,برهوم,Berhoum,برهوم,0,20,19
+28,M’Sila,المسيلة,2813,Aïn Khadra,عين الخضراء,Aïn Khadra,عين الخضراء,0,20,20
+28,M’Sila,المسيلة,2814,Ouled Addi Guebala,أولاد عدي القبالة,Ouled Addi Guebala,أولاد عدي القبالة,0,20,20
+28,M’Sila,المسيلة,2815,Belaïba,بلعايبة,Belaïba,بلعايبة,0,20,20
+28,M’Sila,المسيلة,2816,Sidi Aïssa,سيدي عيسى,Sidi Aïssa,سيدي عيسى,0,20,20
+28,M’Sila,المسيلة,2817,Aïn El Hadjel,عين الحجل,Aïn El Hadjel,عين الحجل,0,20,20
+28,M’Sila,المسيلة,2818,Sidi Hadjeres,سيدي هجرس,Sidi Hadjeres,سيدي هجرس,0,20,20
+28,M’Sila,المسيلة,2819,Ouanougha,ونوغة,Méloiza,ملوزة,1,20,20
+28,M’Sila,المسيلة,2828,Ouled Mansour,أولاد منصور,Ouled Moussa,أولاد موسى,1,20,20
+28,M’Sila,المسيلة,2829,Maarif,المعاريف,Maarif,المعاريف,0,20,20
+28,M’Sila,المسيلة,2830,Dehahna,الدهاهنة,Dehahna,الدهاهنة,0,20,20
+28,M’Sila,المسيلة,2831,Bouti Sayah,بوطي السايح,Berarda,براردة,1,20,20
+28,M’Sila,المسيلة,2832,Khetouti Sed El Djir,خطوطي سد الجير,Khetouti Sed El Djir,خطوطي سد الجير,0,20,20
+28,M’Sila,المسيلة,2840,Souamaa,السوامع,Oued Rekhail,وادي رخايل,1,20,20
+28,M’Sila,المسيلة,2845,Béni Ilmane,بني يلمان,Béni Ilmane,بني يلمان,0,20,20
+32,El Bayadh,البيض,3201,El Bayadh,البيض,El Bayadh,البيض,0,21,20
+32,El Bayadh,البيض,3202,Rogassa,روقاصة,Rogassa,روقاصة,0,21,20
+32,El Bayadh,البيض,3203,Stitten,استيتن,Stitten,استيتن,0,21,20
+32,El Bayadh,البيض,3204,Brézina,بريزينة,Brézina,بريزينة,0,21,20
+32,El Bayadh,البيض,3205,Ghassoul,الغاسول,Ghassoul,الغاسول,0,21,20
+32,El Bayadh,البيض,3206,Boualem,بوعلام,Boualem,بوعلام,0,21,20
+32,El Bayadh,البيض,3210,Bougtob,بوقطب,Bougtob,بوقطب,0,21,20
+32,El Bayadh,البيض,3211,El Kheïther,الخيثر,El Kheïther,الخيثر,0,21,20
+32,El Bayadh,البيض,3212,Kef El Ahmar,الكاف الاحمر,Kef El Ahmar,الكاف الاحمر,0,21,20
+32,El Bayadh,البيض,3215,Krakda,كراكدة,Krakda,كراكدة,0,21,20
+32,El Bayadh,البيض,3217,Cheguig,الشقيق,Cheguig,الشقيق,0,21,20
+32,El Bayadh,البيض,3218,Sidi Amar,سيدي عمر,Sidi Amar,سيدي عمر,0,21,21
+32,El Bayadh,البيض,3220,Tousmouline,توسمولين,Tousmouline,توسمولين,0,21,21
+32,El Bayadh,البيض,3221,Sidi Slimane,سيدي سليمان,Sidi Slimane,سيدي سليمان,0,21,21
+32,El Bayadh,البيض,3222,Sidi Tifour,سيدي طيفور,Sidi Tifour,سيدي طيفور,0,21,21
+59,Aflou,آفلو,5901,Aflou,آفلو,Aflou,آفلو,0,21,21
+59,Aflou,آفلو,5902,Gueltat Sidi Saad,قلتة سيدي سعد,Gueltat Sidi Saad,قلتة سيدي سعد,0,21,21
+59,Aflou,آفلو,5903,Aïn Sidi Ali,عين سيدي علي,Aïn Sidi Ali,عين سيدي علي,0,21,21
+59,Aflou,آفلو,5904,El Beïdha,البيضاء,El Beïdha,البيضاء,0,21,21
+59,Aflou,آفلو,5905,Brida,بريدة,Brida,بريدة,0,21,21
+59,Aflou,آفلو,5906,El Ghicha,الغيشة,El Ghicha,الغيشة,0,21,21
+59,Aflou,آفلو,5907,Hadj Mechri,الحاج المشري,Hadj Mechri,الحاج المشري,0,21,21
+59,Aflou,آفلو,5908,Sebgag,سبقاق,Sebgag,سبقاق,0,21,21
+59,Aflou,آفلو,5909,Taouiala,تاويالة,Taouiala,تاويالة,0,21,21
+59,Aflou,آفلو,5910,Oued Morra,وادي مرة,Oued Morra,وادي مرة,0,21,21
+59,Aflou,آفلو,5911,Oued M’Zi,وادي مزي,Madna El Grada,مادنة القرادة,1,21,21
+59,Aflou,آفلو,5912,Sidi Bouzid,سيدي بوزيد,Sidi Bouzid,سيدي بوزيد,0,21,21
+60,Barika,بريكة,6001,Barika,بريكة,Barika,بريكة,0,22,21
+60,Barika,بريكة,6002,Bitam,بيطام,Bitam,بيطام,0,22,21
+60,Barika,بريكة,6003,Abdelkader Azil,عبد القادر عزيل,Layadate,لعياضات,1,22,21
+60,Barika,بريكة,6004,Tilatou,تيلاطو,Legridet,لقريدات,1,22,21
+60,Barika,بريكة,6005,Seggana,سقانة,Seggana,سقانة,0,22,21
+60,Barika,بريكة,6006,Djezzar,الجزار,Merabtine,مرابطين,1,22,21
+60,Barika,بريكة,6007,M’Doukal,امدوكال,M’Doukal,امدوكال,0,22,21
+60,Barika,بريكة,6008,Ouled Ammar,أولاد عمار,Ouled Ammar,أولاد عمار,0,22,21
+61,El Kantara,القنطرة,6101,El Kantara,القنطرة,El Kantara,القنطرة,0,22,22
+61,El Kantara,القنطرة,6102,Aïn Zaatout,عين زعطوط,Aïn Zaatout,عين زعطوط,0,22,22
+61,El Kantara,القنطرة,6103,Branis,البرانيس,Branis,البرانيس,0,22,22
+61,El Kantara,القنطرة,6104,El Outaya,الوطاية,El Outaya,الوطاية,0,22,22
+61,El Kantara,القنطرة,6105,Djemourah,جمورة,Djemourah,جمورة,0,22,22
+62,Bir El Ater,بئر العاتر,6201,Bir El Ater,بئر العاتر,Bir El Ater,بئر العاتر,0,22,22
+62,Bir El Ater,بئر العاتر,6202,Negrine,نقرين,Negrine,نقرين,0,22,22
+62,Bir El Ater,بئر العاتر,6203,El Ogla El Melha,العقلة المالحة,Ain Zeguig,عين زقيق,1,22,22
+62,Bir El Ater,بئر العاتر,6204,Ferkane,فركان,Ferkane,فركان,0,22,22
+63,El Aricha,العريشة,6301,El Aricha,العريشة,El Aricha,العريشة,0,22,22
+63,El Aricha,العريشة,6302,El Gor,القور,El Gor,القور,0,22,22
+63,El Aricha,العريشة,6303,Sidi Djillali,سيدي الجيلالي,Sidi Djillali,سيدي الجيلالي,0,22,22
+63,El Aricha,العريشة,6304,El Bouihi,البويهي,El Bouihi,البويهي,0,22,22
+64,Ksar Chellala,قصر الشلالة,6401,Ksar Chellala,قصر الشلالة,Ksar Chellala,قصر الشلالة,0,23,22
+64,Ksar Chellala,قصر الشلالة,6402,Zmalet El Emir Abdelkader,زمالة الأمير عبد القادر,Zmalet El Emir Abdelkader,زمالة الأمير عبد القادر,0,23,22
+64,Ksar Chellala,قصر الشلالة,6403,Rechaiga,الرشايقة,Rechaiga,الرشايقة,0,23,22
+64,Ksar Chellala,قصر الشلالة,6404,Hamadia,حمادية,Hamadia,حمادية,0,23,22
+64,Ksar Chellala,قصر الشلالة,6405,Serguine,سرقين,Serguine,سرقين,0,23,22
+64,Ksar Chellala,قصر الشلالة,6406,Bougara,بوقرة,Bougara,بوقرة,0,23,22
+65,Aïn Ouessara,عين وسارة,6501,Aïn Ouessara,عين وسارة,Aïn Ouessara,عين وسارة,0,23,22
+65,Aïn Ouessara,عين وسارة,6502,Birine,البيرين,Birine,البيرين,0,23,22
+65,Aïn Ouessara,عين وسارة,6503,Bouira Lahdab,بويرة الأحدب,Bouira Lahdab,بويرة الأحدب,0,23,22
+65,Aïn Ouessara,عين وسارة,6504,El Khemis,الخميس,El Khemis,الخميس,0,23,22
+65,Aïn Ouessara,عين وسارة,6505,Sidi Ladjel,سيدي لعجال,Sidi Ladjel,سيدي لعجال,0,23,23
+65,Aïn Ouessara,عين وسارة,6506,Had Sahary,حد الصحاري,Had Sahary,حد الصحاري,0,23,23
+65,Aïn Ouessara,عين وسارة,6507,Guernini,قرنيني,Guernini,قرنيني,0,23,23
+65,Aïn Ouessara,عين وسارة,6508,Benhar,بنهار,Benhar,بنهار,0,23,23
+65,Aïn Ouessara,عين وسارة,6509,Hassi Fedoul,حاسي فدول,Hassi Fedoul,حاسي فدول,0,23,23
+65,Aïn Ouessara,عين وسارة,6510,Aïn Fekka,عين فقة,Aïn Fekka,عين فقة,0,23,23
+66,Messaad,مسعد,6601,Messaad,مسعد,Messaad,مسعد,0,23,23
+66,Messaad,مسعد,6602,Sed Rahal,سد رحال,Sed Rahal,سد رحال,0,23,23
+66,Messaad,مسعد,6603,Faïdh El Botma,فيض البطمة,Faïdh El Botma,فيض البطمة,0,23,23
+66,Messaad,مسعد,6604,Guettara,قطارة,Guettara,قطارة,0,23,23
+66,Messaad,مسعد,6605,Selmana,سلمانة,Selmana,سلمانة,0,23,23
+66,Messaad,مسعد,6606,Oum Laadham,أم العظام,Oum Laadham,أم العظام,0,23,23
+66,Messaad,مسعد,6607,Deldoul,دلدول,Deldoul,دلدول,0,23,23
+66,Messaad,مسعد,6608,Amourah,عمورة,Amourah,عمورة,0,23,23
+67,Ksar El Boukhari,قصر البخاري,6701,Ksar El Boukhari,قصر البخاري,Ksar El Boukhari,قصر البخاري,0,24,23
+67,Ksar El Boukhari,قصر البخاري,6702,Ouled Maaref,أولاد معرف,Ouled Maaref,أولاد معرف,0,24,23
+67,Ksar El Boukhari,قصر البخاري,6703,Aïn Boucif,عين بوسيف,Aïn Boucif,عين بوسيف,0,24,23
+67,Ksar El Boukhari,قصر البخاري,6704,Derrag,دراق,Derrag,دراق,0,24,23
+67,Ksar El Boukhari,قصر البخاري,6705,Bouaiche,البواعيش,Bouaiche,البواعيش,0,24,23
+67,Ksar El Boukhari,قصر البخاري,6706,Kef Lakhdar,الكاف الأخضر,Kef Lakhdar,الكاف الأخضر,0,24,23
+67,Ksar El Boukhari,قصر البخاري,6707,Chelalet El Adhaoura,شلالة العذاورة,Chelalet El Adhaoura,شلالة العذاورة,0,24,24
+67,Ksar El Boukhari,قصر البخاري,6708,Ouled Hellal,أولاد هلال,Kermat Chiha,كرمة الشيحة,1,24,24
+67,Ksar El Boukhari,قصر البخاري,6709,Tafraout,تافراوت,Tafraout,تافراوت,0,24,24
+67,Ksar El Boukhari,قصر البخاري,6710,Boghar,بوغار,Boghar,بوغار,0,24,24
+67,Ksar El Boukhari,قصر البخاري,6711,Sidi Damed,سيدي دمد,Sidi Damed,سيدي دمد,0,24,24
+67,Ksar El Boukhari,قصر البخاري,6712,Aziz,عزيز,Aziz,عزيز,0,24,24
+67,Ksar El Boukhari,قصر البخاري,6713,Chahbounia,الشهبونية,Chahbounia,الشهبونية,0,24,24
+67,Ksar El Boukhari,قصر البخاري,6714,Cheniguel,شنيقل,Cheniguel,شنيقل,0,24,24
+67,Ksar El Boukhari,قصر البخاري,6715,Aïn Ouksir,عين القصير,Aïn Ouksir,عين القصير,0,24,24
+67,Ksar El Boukhari,قصر البخاري,6716,Oum El Djallil,أم الجليل,Mahdi Ben Barka,مهدى بن بركة,1,24,24
+67,Ksar El Boukhari,قصر البخاري,6717,M’Fatha,المفاتحة,M’Fatha,المفاتحة,0,24,24
+67,Ksar El Boukhari,قصر البخاري,6718,Boughezoul,بوغزول,Boughezoul,بوغزول,0,24,24
+67,Ksar El Boukhari,قصر البخاري,6719,El Ouinet,العوينات,El Ouinet,العوينات,0,24,24
+67,Ksar El Boukhari,قصر البخاري,6720,Ouled Antar,أولاد عنتر,Ouled Antar,أولاد عنتر,0,24,24
+67,Ksar El Boukhari,قصر البخاري,6721,Saneg,السانق,Mustapha Sayed El Ouali,مصطفى السيد الوالى,1,24,24
+68,Bou Saada,بوسعادة,6801,Bou Saada,بوسعادة,Bou Saada,بوسعادة,0,25,24
+68,Bou Saada,بوسعادة,6802,Khoubana,الخبانة,Bir Henni,بئر هنى,1,25,24
+68,Bou Saada,بوسعادة,6803,M’Cif,امسيف,Bir Huellalia,بئر هلالية,1,25,24
+68,Bou Saada,بوسعادة,6804,Ouled Sidi Brahim,أولاد سيدي إبراهيم,Eddis,الديس,1,25,24
+68,Bou Saada,بوسعادة,6805,Sidi Ameur,سيدي عامر,Sidi Ameur,سيدي عامر,0,25,24
+68,Bou Saada,بوسعادة,6806,Tamsa,تامسة,Tamsa,تامسة,0,25,24
+68,Bou Saada,بوسعادة,6807,Ben Srour,بن سرور,Ben Srour,بن سرور,0,25,24
+68,Bou Saada,بوسعادة,6808,Ouled Slimane,أولاد سليمان,Ouled Slimane,أولاد سليمان,0,25,24
+68,Bou Saada,بوسعادة,6809,El Houamed,الحوامد,Roumana,الرمانة,1,25,25
+68,Bou Saada,بوسعادة,6810,El Hamel,الهامل,El Hamel,الهامل,0,25,25
+68,Bou Saada,بوسعادة,6811,Zarzour,الزرزور,Zarzour,الزرزور,0,25,25
+68,Bou Saada,بوسعادة,6812,Mouhamed Boudiaf,محمد بوضياف,Mouhamed Boudiaf,محمد بوضياف,0,25,25
+68,Bou Saada,بوسعادة,6813,Benzouh,بنزوه,Benzouh,بنزوه,0,25,25
+68,Bou Saada,بوسعادة,6814,Bir Foda,بئر الفضة,Bir Foda,بئر الفضة,0,25,25
+68,Bou Saada,بوسعادة,6815,Aïn Farès,عين فارس,Aïn Farès,عين فارس,0,25,25
+68,Bou Saada,بوسعادة,6816,Sidi M’Hamed,سيدي امحمد,Bordj Belkhrif,برج بلخريف,1,25,25
+68,Bou Saada,بوسعادة,6817,Menaâ,مناعة,Menaâ,مناعة,0,25,25
+68,Bou Saada,بوسعادة,6818,Aïn El Meleh,عين الملح,Aïn El Meleh,عين الملح,0,25,25
+68,Bou Saada,بوسعادة,6819,Medjedel,امجدل,Medjedel,امجدل,0,25,25
+68,Bou Saada,بوسعادة,6820,Slim,سليم,Slim,سليم,0,25,25
+68,Bou Saada,بوسعادة,6821,Aïn Errich,عين الريش,Aïn Errich,عين الريش,0,25,25
+68,Bou Saada,بوسعادة,6822,Oultem,ولتام,El Allig,العليق,1,25,25
+68,Bou Saada,بوسعادة,6823,Djebel Messaad,جبل مساعد,Ain Oghrab,عين الغراب,1,25,25
+69,El Abiodh Sidi Cheikh,الأبيض سيدي الشيخ,6901,El Abiodh Sidi Cheikh,الأبيض سيدي الشيخ,El Abiodh Sidi Cheikh,الأبيض سيدي الشيخ,0,25,25
+69,El Abiodh Sidi Cheikh,الأبيض سيدي الشيخ,6902,Aïn El Orak,عين العراك,Aïn El Orak,عين العراك,0,25,25
+69,El Abiodh Sidi Cheikh,الأبيض سيدي الشيخ,6903,Arbaouat,أربوات,Arba fougani,عربة فوقاني,1,25,25
+69,El Abiodh Sidi Cheikh,الأبيض سيدي الشيخ,6904,Boussemghoun,بوسمغون,Boussemghoun,بوسمغون,0,25,25
+69,El Abiodh Sidi Cheikh,الأبيض سيدي الشيخ,6905,Chellala,الشلالة,Chellala Dahrania,شلالة الظهرانية,1,25,25
+69,El Abiodh Sidi Cheikh,الأبيض سيدي الشيخ,6906,El Bnoud,البنود,El Bnoud,البنود,0,25,25
+69,El Abiodh Sidi Cheikh,الأبيض سيدي الشيخ,6907,El Meharra,المحرة,El Meharra,المحرة,0,25,25

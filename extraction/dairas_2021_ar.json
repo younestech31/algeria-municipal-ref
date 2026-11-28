@@ -1,0 +1,1044 @@
+{
+ "meta": {
+  "decree": "DE 21-198 (ملحق عربي)",
+  "jo": "JO n° 38/2021 نسخة عربية (A2021038)"
+ },
+ "wilayas": {
+  "01": {
+   "name_ar": "أدرار",
+   "dairas": [
+    {
+     "seat_fr": "Adrar",
+     "seat_ar": "أدرار",
+     "communes_fr": [
+      "Adrar"
+     ],
+     "communes_ar": [
+      "أدرار"
+     ]
+    },
+    {
+     "seat_fr": "Fenoghil",
+     "seat_ar": "فنوغيل",
+     "communes_fr": [
+      "Bouda",
+      "Ouled Ahmed Timmi",
+      "Fenoghil"
+     ],
+     "communes_ar": [
+      "بودة",
+      "أولاد أحمد تيمي",
+      "فنوغيل"
+     ]
+    },
+    {
+     "seat_fr": "Reggane",
+     "seat_ar": "رقان",
+     "communes_fr": [
+      "Tamast",
+      "Tamantit",
+      "Reggane"
+     ],
+     "communes_ar": [
+      "تاماست",
+      "تامنطيت",
+      "رقان"
+     ]
+    },
+    {
+     "seat_fr": "Aoulef",
+     "seat_ar": "أولف",
+     "communes_fr": [
+      "Sali",
+      "Aoulef"
+     ],
+     "communes_ar": [
+      "سالي",
+      "أولف"
+     ]
+    },
+    {
+     "seat_fr": "Tsabit",
+     "seat_ar": "تسابيت",
+     "communes_fr": [
+      "Timekten",
+      "Tit",
+      "Akabli",
+      "Tsabit"
+     ],
+     "communes_ar": [
+      "تيمقتن",
+      "تيت",
+      "أقبلي",
+      "تسابيت"
+     ]
+    },
+    {
+     "seat_fr": "Zaouiet Kounta",
+     "seat_ar": "زاوية كنتة",
+     "communes_fr": [
+      "Sebaâ",
+      "Zaouiet Kounta",
+      "In Zghmir"
+     ],
+     "communes_ar": [
+      "السبع",
+      "زاوية كنتة",
+      "إن زغمير"
+     ]
+    }
+   ]
+  },
+  "07": {
+   "name_ar": "بسكرة",
+   "dairas": [
+    {
+     "seat_fr": "Biskra",
+     "seat_ar": "بسكرة",
+     "communes_fr": [
+      "Biskra"
+     ],
+     "communes_ar": [
+      "بسكرة"
+     ]
+    },
+    {
+     "seat_fr": "El Outaya",
+     "seat_ar": "الوطاية",
+     "communes_fr": [
+      "El Hadjeb",
+      "El Outaya"
+     ],
+     "communes_ar": [
+      "الحاجب",
+      "الوطاية"
+     ]
+    },
+    {
+     "seat_fr": "Sidi Okba",
+     "seat_ar": "سيدي عقبة",
+     "communes_fr": [
+      "Sidi Okba"
+     ],
+     "communes_ar": [
+      "سيدي عقبة"
+     ]
+    },
+    {
+     "seat_fr": "Tolga",
+     "seat_ar": "طولقة",
+     "communes_fr": [
+      "El Haouch",
+      "Chetma",
+      "Aïn Naga",
+      "Tolga"
+     ],
+     "communes_ar": [
+      "الحوش",
+      "شتمة",
+      "عين الناقة",
+      "طولقة"
+     ]
+    },
+    {
+     "seat_fr": "Ourlal",
+     "seat_ar": "أورلال",
+     "communes_fr": [
+      "Bouchagroun",
+      "Lichana",
+      "Bordj Ben Azzouz",
+      "Ourlal"
+     ],
+     "communes_ar": [
+      "بوشقرون",
+      "ليشانة",
+      "برج بن عزوز",
+      "أورلال"
+     ]
+    },
+    {
+     "seat_fr": "Zeribet El Oued",
+     "seat_ar": "زريبة الوادي",
+     "communes_fr": [
+      "Oumach",
+      "Lioua",
+      "M’Lili",
+      "Mekhadma",
+      "Zeribet El Oued",
+      "El Feïdh",
+      "Khenguet Sidi Nadji",
+      "Meziraâ"
+     ],
+     "communes_ar": [
+      "أوماش",
+      "ليوة",
+      "أمليلي",
+      "أمخادمة",
+      "زريبة الوادي",
+      "الفيض",
+      "خنقة سيدي ناجي",
+      "المزيرعة"
+     ]
+    },
+    {
+     "seat_fr": "El Kantara",
+     "seat_ar": "القنطرة",
+     "communes_fr": [
+      "El Kantara"
+     ],
+     "communes_ar": [
+      "القنطرة"
+     ]
+    },
+    {
+     "seat_fr": "Foughala",
+     "seat_ar": "فوغالة",
+     "communes_fr": [
+      "Aïn Zaatout",
+      "Foughala"
+     ],
+     "communes_ar": [
+      "عين زعطوط",
+      "فوغالة"
+     ]
+    },
+    {
+     "seat_fr": "M’Chounèche",
+     "seat_ar": "مشونش",
+     "communes_fr": [
+      "El Ghrous",
+      "M’Chounèche"
+     ],
+     "communes_ar": [
+      "الغروس",
+      "مشونش"
+     ]
+    },
+    {
+     "seat_fr": "Djemourah",
+     "seat_ar": "جمورة",
+     "communes_fr": [
+      "Djemourah",
+      "Branis"
+     ],
+     "communes_ar": [
+      "جمورة",
+      "البرانس"
+     ]
+    }
+   ]
+  },
+  "08": {
+   "name_ar": "بشار",
+   "dairas": [
+    {
+     "seat_fr": "Béchar",
+     "seat_ar": "بشار",
+     "communes_fr": [
+      "Béchar"
+     ],
+     "communes_ar": [
+      "بشار"
+     ]
+    },
+    {
+     "seat_fr": "Béni Ounif",
+     "seat_ar": "بني ونيف",
+     "communes_fr": [
+      "Béni Ounif"
+     ],
+     "communes_ar": [
+      "بني ونيف"
+     ]
+    },
+    {
+     "seat_fr": "Kenadsa",
+     "seat_ar": "قنادسة",
+     "communes_fr": [
+      "Kenadsa"
+     ],
+     "communes_ar": [
+      "قنادسة"
+     ]
+    },
+    {
+     "seat_fr": "Abadla",
+     "seat_ar": "العبادلة",
+     "communes_fr": [
+      "Meridja",
+      "Abadla"
+     ],
+     "communes_ar": [
+      "مريجة",
+      "العبادلة"
+     ]
+    },
+    {
+     "seat_fr": "Lahmar",
+     "seat_ar": "الاحمر",
+     "communes_fr": [
+      "Mechraâ Houari Boumediène",
+      "Erg Ferradj",
+      "Lahmar"
+     ],
+     "communes_ar": [
+      "مشرع هواري بومدين",
+      "عرق فراج",
+      "الاحمر"
+     ]
+    },
+    {
+     "seat_fr": "Taghit",
+     "seat_ar": "تاغيت",
+     "communes_fr": [
+      "Boukaïs",
+      "Mogheul",
+      "Taghit"
+     ],
+     "communes_ar": [
+      "بوقايس",
+      "موغل",
+      "تاغيت"
+     ]
+    }
+   ]
+  },
+  "11": {
+   "name_ar": "تامنغست",
+   "dairas": [
+    {
+     "seat_fr": "Tamenghasset",
+     "seat_ar": "تامنغست",
+     "communes_fr": [
+      "Tamenghasset"
+     ],
+     "communes_ar": [
+      "تامنغست"
+     ]
+    },
+    {
+     "seat_fr": "Tazrouk",
+     "seat_ar": "تاظروك",
+     "communes_fr": [
+      "In Amguel",
+      "Tazrouk",
+      "Idelès",
+      "Abalessa"
+     ],
+     "communes_ar": [
+      "إن أمقل",
+      "تاظروك",
+      "إدلس",
+      "أباليسا"
+     ]
+    },
+    {
+     "seat_fr": "Silet Abalessa",
+     "seat_ar": "سيلت أبالسة",
+     "communes_fr": [],
+     "communes_ar": []
+    }
+   ]
+  },
+  "30": {
+   "name_ar": "ورقلة",
+   "dairas": [
+    {
+     "seat_fr": "Ouargla",
+     "seat_ar": "ورقلة",
+     "communes_fr": [
+      "Ouargla"
+     ],
+     "communes_ar": [
+      "ورقلة"
+     ]
+    },
+    {
+     "seat_fr": "Hassi Messaoud",
+     "seat_ar": "حاسي مسعود",
+     "communes_fr": [
+      "Rouissat",
+      "Hassi Messaoud"
+     ],
+     "communes_ar": [
+      "الرويسات",
+      "حاسي مسعود"
+     ]
+    },
+    {
+     "seat_fr": "Sidi Khouiled",
+     "seat_ar": "سيدي خويلد",
+     "communes_fr": [
+      "Sidi Khouiled"
+     ],
+     "communes_ar": [
+      "سيدي خويلد"
+     ]
+    },
+    {
+     "seat_fr": "N’Goussa",
+     "seat_ar": "نقوسة",
+     "communes_fr": [
+      "Aïn Beida",
+      "Hassi Ben Abdellah",
+      "N’Goussa"
+     ],
+     "communes_ar": [
+      "عين البيضاء",
+      "حاسي بن عبد الله",
+      "نقوسة"
+     ]
+    },
+    {
+     "seat_fr": "El Borma",
+     "seat_ar": "البرمة",
+     "communes_fr": [
+      "El Borma"
+     ],
+     "communes_ar": [
+      "البرمة"
+     ]
+    }
+   ]
+  },
+  "33": {
+   "name_ar": "إيليزي",
+   "dairas": [
+    {
+     "seat_fr": "Illizi",
+     "seat_ar": "إيليزي",
+     "communes_fr": [
+      "Illizi"
+     ],
+     "communes_ar": [
+      "إيليزي"
+     ]
+    },
+    {
+     "seat_fr": "Bordj Omar Driss",
+     "seat_ar": "برج عمر ادريس",
+     "communes_fr": [
+      "Bordj Omar Driss"
+     ],
+     "communes_ar": [
+      "برج عمر ادريس"
+     ]
+    },
+    {
+     "seat_fr": "In Amenas",
+     "seat_ar": "إن أميناس",
+     "communes_fr": [
+      "In Amenas"
+     ],
+     "communes_ar": [
+      "إن أميناس"
+     ]
+    },
+    {
+     "seat_fr": "Deb Deb",
+     "seat_ar": "دبداب",
+     "communes_fr": [
+      "Deb Deb"
+     ],
+     "communes_ar": [
+      "دبداب"
+     ]
+    }
+   ]
+  },
+  "39": {
+   "name_ar": "الوادي",
+   "dairas": [
+    {
+     "seat_fr": "El Oued",
+     "seat_ar": "الوادي",
+     "communes_fr": [
+      "El Oued"
+     ],
+     "communes_ar": [
+      "الوادي"
+     ]
+    },
+    {
+     "seat_fr": "Taleb Larbi",
+     "seat_ar": "طالب العربي",
+     "communes_fr": [
+      "Kouinine",
+      "Taleb Larbi"
+     ],
+     "communes_ar": [
+      "كوينين",
+      "طالب العربي"
+     ]
+    },
+    {
+     "seat_fr": "Debila",
+     "seat_ar": "الدبيلة",
+     "communes_fr": [
+      "Douar El Ma",
+      "Beni Guecha",
+      "Debila"
+     ],
+     "communes_ar": [
+      "دوار الماء",
+      "بني قشة",
+      "الدبيلة"
+     ]
+    },
+    {
+     "seat_fr": "Guemar",
+     "seat_ar": "قمار",
+     "communes_fr": [
+      "Hassani Abdelkrim",
+      "Guemar"
+     ],
+     "communes_ar": [
+      "حساني عبد الكريم",
+      "قمار"
+     ]
+    },
+    {
+     "seat_fr": "Robbah",
+     "seat_ar": "رباح",
+     "communes_fr": [
+      "Taghzout",
+      "Ourmas",
+      "Robbah",
+      "El Ogla",
+      "Nakhla"
+     ],
+     "communes_ar": [
+      "تاغزوت",
+      "ورماس",
+      "رباح",
+      "العقلة",
+      "النخلة"
+     ]
+    },
+    {
+     "seat_fr": "Hassi Khelifa",
+     "seat_ar": "حاسي خليفة",
+     "communes_fr": [
+      "Hassi Khelifa"
+     ],
+     "communes_ar": [
+      "حاسي خليفة"
+     ]
+    },
+    {
+     "seat_fr": "Magrane",
+     "seat_ar": "المقرن",
+     "communes_fr": [
+      "Trifaoui",
+      "Magrane"
+     ],
+     "communes_ar": [
+      "الطريفاوي",
+      "المقرن"
+     ]
+    },
+    {
+     "seat_fr": "Bayadha",
+     "seat_ar": "البياضة",
+     "communes_fr": [
+      "Sidi Aoun",
+      "Bayadha"
+     ],
+     "communes_ar": [
+      "سيدي عون",
+      "البياضة"
+     ]
+    },
+    {
+     "seat_fr": "Réguiba",
+     "seat_ar": "الرقيبة",
+     "communes_fr": [
+      "Réguiba"
+     ],
+     "communes_ar": [
+      "الرقيبة"
+     ]
+    },
+    {
+     "seat_fr": "Mih Ouansa",
+     "seat_ar": "ميه ونسى",
+     "communes_fr": [
+      "Hamraia",
+      "Mih Ouansa",
+      "Oued El Alenda"
+     ],
+     "communes_ar": [
+      "حمراية",
+      "ميه ونسى",
+      "وادي العلندة"
+     ]
+    }
+   ]
+  },
+  "47": {
+   "name_ar": "غرداية",
+   "dairas": [
+    {
+     "seat_fr": "Ghardaïa",
+     "seat_ar": "غرداية",
+     "communes_fr": [
+      "Ghardaïa"
+     ],
+     "communes_ar": [
+      "غرداية"
+     ]
+    },
+    {
+     "seat_fr": "Metlili",
+     "seat_ar": "متليلي",
+     "communes_fr": [
+      "Metlili"
+     ],
+     "communes_ar": [
+      "متليلي"
+     ]
+    },
+    {
+     "seat_fr": "Berriane",
+     "seat_ar": "بريان",
+     "communes_fr": [
+      "Sebseb",
+      "Berriane"
+     ],
+     "communes_ar": [
+      "سبسب",
+      "بريان"
+     ]
+    },
+    {
+     "seat_fr": "El Guerrera",
+     "seat_ar": "القرارة",
+     "communes_fr": [
+      "El Guerrera"
+     ],
+     "communes_ar": [
+      "القرارة"
+     ]
+    },
+    {
+     "seat_fr": "Zelfana",
+     "seat_ar": "زلفانة",
+     "communes_fr": [
+      "Zelfana"
+     ],
+     "communes_ar": [
+      "زلفانة"
+     ]
+    },
+    {
+     "seat_fr": "Bounoura",
+     "seat_ar": "بونورة",
+     "communes_fr": [
+      "Bounoura"
+     ],
+     "communes_ar": [
+      "بونورة"
+     ]
+    },
+    {
+     "seat_fr": "Dhayet Bendhahoua",
+     "seat_ar": "ضاية بن ضحوة",
+     "communes_fr": [
+      "El Atteuf",
+      "Dhayet Bendhahoua"
+     ],
+     "communes_ar": [
+      "العطف",
+      "ضاية بن ضحوة"
+     ]
+    },
+    {
+     "seat_fr": "Mansoura",
+     "seat_ar": "المنصورة",
+     "communes_fr": [
+      "Mansoura"
+     ],
+     "communes_ar": [
+      "المنصورة"
+     ]
+    }
+   ]
+  },
+  "49": {
+   "name_ar": "تيميمون",
+   "dairas": [
+    {
+     "seat_fr": "Timimoun",
+     "seat_ar": "تيميمون",
+     "communes_fr": [
+      "Timimoun"
+     ],
+     "communes_ar": [
+      "تيميمون"
+     ]
+    },
+    {
+     "seat_fr": "Aougrout",
+     "seat_ar": "أوقروت",
+     "communes_fr": [
+      "Ouled Saïd",
+      "Aougrout"
+     ],
+     "communes_ar": [
+      "أولاد سعيد",
+      "أوقروت"
+     ]
+    },
+    {
+     "seat_fr": "Tinerkouk",
+     "seat_ar": "تينركوك",
+     "communes_fr": [
+      "Deldoul",
+      "Metarfa",
+      "Tinerkouk"
+     ],
+     "communes_ar": [
+      "دلدول",
+      "المطارفة",
+      "تينركوك"
+     ]
+    },
+    {
+     "seat_fr": "Charouine",
+     "seat_ar": "شروين",
+     "communes_fr": [
+      "Ksar Kaddour",
+      "Charouine",
+      "Talmine",
+      "Ouled Aïssa"
+     ],
+     "communes_ar": [
+      "قصر قدور",
+      "شروين",
+      "طالمين",
+      "أولاد عيسى"
+     ]
+    }
+   ]
+  },
+  "50": {
+   "name_ar": "برج باجي مختار",
+   "dairas": [
+    {
+     "seat_fr": "Bordj Badji Mokhtar",
+     "seat_ar": "برج باجي مختار",
+     "communes_fr": [
+      "Bordj Badji Mokhtar",
+      "Timiaouine"
+     ],
+     "communes_ar": [
+      "برج باجي مختار",
+      "تيمياوين"
+     ]
+    }
+   ]
+  },
+  "51": {
+   "name_ar": "أولاد جلال",
+   "dairas": [
+    {
+     "seat_fr": "Ouled Djellal",
+     "seat_ar": "أولاد جلال",
+     "communes_fr": [
+      "Ouled Djellal"
+     ],
+     "communes_ar": [
+      "أولاد جلال"
+     ]
+    },
+    {
+     "seat_fr": "Sidi Khaled",
+     "seat_ar": "سيدي خالد",
+     "communes_fr": [
+      "Doucen",
+      "Chaïba",
+      "Sidi Khaled",
+      "Besbes",
+      "Ras El Miaad"
+     ],
+     "communes_ar": [
+      "الدوسن",
+      "الشعيبة",
+      "سيدي خالد",
+      "بسباس",
+      "رأس الميعاد"
+     ]
+    }
+   ]
+  },
+  "52": {
+   "name_ar": "بني عباس",
+   "dairas": [
+    {
+     "seat_fr": "Beni Abbès",
+     "seat_ar": "بني عباس",
+     "communes_fr": [
+      "Beni Abbès"
+     ],
+     "communes_ar": [
+      "بني عباس"
+     ]
+    },
+    {
+     "seat_fr": "Kerzaz",
+     "seat_ar": "كرزاز",
+     "communes_fr": [
+      "Tamter",
+      "Kerzaz"
+     ],
+     "communes_ar": [
+      "تامترت",
+      "كرزاز"
+     ]
+    },
+    {
+     "seat_fr": "Igli",
+     "seat_ar": "أقلي",
+     "communes_fr": [
+      "Timoudi",
+      "Igli"
+     ],
+     "communes_ar": [
+      "تيمودي",
+      "أقلي"
+     ]
+    },
+    {
+     "seat_fr": "El Ouata",
+     "seat_ar": "الوطاء",
+     "communes_fr": [
+      "El Ouata"
+     ],
+     "communes_ar": [
+      "الوطاء"
+     ]
+    },
+    {
+     "seat_fr": "Ouled Khodeir",
+     "seat_ar": "أولاد خضير",
+     "communes_fr": [
+      "Béni Ikhlef",
+      "Ouled Khodeir"
+     ],
+     "communes_ar": [
+      "بني يخلف",
+      "أولاد خضير"
+     ]
+    },
+    {
+     "seat_fr": "Tabelbala",
+     "seat_ar": "تبلبالة",
+     "communes_fr": [
+      "Ksabi",
+      "Tabelbala"
+     ],
+     "communes_ar": [
+      "قصابي",
+      "تبلبالة"
+     ]
+    }
+   ]
+  },
+  "53": {
+   "name_ar": "إن صالح",
+   "dairas": [
+    {
+     "seat_fr": "In Salah",
+     "seat_ar": "إن صالح",
+     "communes_fr": [
+      "In Salah"
+     ],
+     "communes_ar": [
+      "إن صالح"
+     ]
+    },
+    {
+     "seat_fr": "In Ghar",
+     "seat_ar": "إن غار",
+     "communes_fr": [
+      "Fouggaret Ezzaouia",
+      "In Ghar"
+     ],
+     "communes_ar": [
+      "فقارت الزاوية",
+      "إن غار"
+     ]
+    }
+   ]
+  },
+  "54": {
+   "name_ar": "إن قزام",
+   "dairas": [
+    {
+     "seat_fr": "In Guezzam",
+     "seat_ar": "إن قزام",
+     "communes_fr": [
+      "In Guezzam"
+     ],
+     "communes_ar": [
+      "إن قزام"
+     ]
+    },
+    {
+     "seat_fr": "Tin Zaouatine",
+     "seat_ar": "تين زاوتين",
+     "communes_fr": [
+      "Tin Zaouatine"
+     ],
+     "communes_ar": [
+      "تين زاوتين"
+     ]
+    }
+   ]
+  },
+  "55": {
+   "name_ar": "توقرت",
+   "dairas": [
+    {
+     "seat_fr": "Touggourt",
+     "seat_ar": "توقرت",
+     "communes_fr": [
+      "Touggourt"
+     ],
+     "communes_ar": [
+      "توقرت"
+     ]
+    },
+    {
+     "seat_fr": "Taibet",
+     "seat_ar": "الطيبات",
+     "communes_fr": [
+      "Nezla",
+      "Tebesbest",
+      "Zaouia El Abidia",
+      "Taibet"
+     ],
+     "communes_ar": [
+      "النزلة",
+      "تيبسبست",
+      "زاوية العابدية",
+      "الطيبات"
+     ]
+    },
+    {
+     "seat_fr": "Megarine",
+     "seat_ar": "المقارين",
+     "communes_fr": [
+      "M’Naguar",
+      "Benaceur",
+      "Megarine"
+     ],
+     "communes_ar": [
+      "المنقر",
+      "بن ناصر",
+      "المقارين"
+     ]
+    },
+    {
+     "seat_fr": "Temacine",
+     "seat_ar": "تماسين",
+     "communes_fr": [
+      "Sidi Slimane",
+      "Temacine"
+     ],
+     "communes_ar": [
+      "سيدي سليمان",
+      "تماسين"
+     ]
+    },
+    {
+     "seat_fr": "El Hadjira",
+     "seat_ar": "الحجيرة",
+     "communes_fr": [
+      "Blidat Ameur",
+      "El Hadjira",
+      "El Allia"
+     ],
+     "communes_ar": [
+      "بليدة عامر",
+      "الحجيرة",
+      "العالية"
+     ]
+    }
+   ]
+  },
+  "56": {
+   "name_ar": "جانت",
+   "dairas": [
+    {
+     "seat_fr": "Djanet",
+     "seat_ar": "جانت",
+     "communes_fr": [
+      "Djanet",
+      "Bordj El Houasse"
+     ],
+     "communes_ar": [
+      "جانت",
+      "برج الحواس"
+     ]
+    }
+   ]
+  },
+  "57": {
+   "name_ar": "المغير",
+   "dairas": [
+    {
+     "seat_fr": "El Meghaier",
+     "seat_ar": "المغير",
+     "communes_fr": [
+      "El Meghaier"
+     ],
+     "communes_ar": [
+      "المغير"
+     ]
+    },
+    {
+     "seat_fr": "Djamaâ",
+     "seat_ar": "جامعة",
+     "communes_fr": [
+      "Sidi Khelil",
+      "Oum Touyour",
+      "Still",
+      "Djamaâ",
+      "Sidi Amrane",
+      "Tendla",
+      "M’Rara"
+     ],
+     "communes_ar": [
+      "سيدي خليل",
+      "أم الطيور",
+      "سطيل",
+      "جامعة",
+      "سيدي عمران",
+      "تندلة",
+      "مرارة"
+     ]
+    }
+   ]
+  },
+  "58": {
+   "name_ar": "المنيعة",
+   "dairas": [
+    {
+     "seat_fr": "El Meniaâ",
+     "seat_ar": "المنيعة",
+     "communes_fr": [
+      "El Meniaâ",
+      "Hassi Gara",
+      "Hassi Fehal"
+     ],
+     "communes_ar": [
+      "المنيعة",
+      "حاسي القارة",
+      "حاسي الفحل"
+     ]
+    }
+   ]
+  }
+ }
+}

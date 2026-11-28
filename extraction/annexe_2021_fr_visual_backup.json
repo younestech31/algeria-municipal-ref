@@ -1,0 +1,2612 @@
+{
+ "meta": {
+  "document": "Arrêté interministériel du 5 Safar 1443 correspondant au 12 septembre 2021 modifiant et complétant l'arrêté interministériel du 22 juin 1985 fixant le répertoire des collectivités territoriales, institué par les dispositions de l'article 1er du décret n° 85-20 du 2 février 1985",
+  "jo": "Journal officiel n° 79 du 17 octobre 2021, pages 12-24",
+  "pdf": "https://www.joradp.dz/FTP/jo-francais/2021/F2021079.pdf"
+ },
+ "lang": "fr",
+ "pages_total": 24,
+ "wilayas_new": [
+  {
+   "code": 49,
+   "name": "Timimoun",
+   "page": 12
+  },
+  {
+   "code": 50,
+   "name": "Bordj Badji Mokhtar",
+   "page": 12
+  },
+  {
+   "code": 51,
+   "name": "Ouled Djellal",
+   "page": 12
+  },
+  {
+   "code": 52,
+   "name": "Béni Abbès",
+   "page": 12
+  },
+  {
+   "code": 53,
+   "name": "In Salah",
+   "page": 12
+  },
+  {
+   "code": 54,
+   "name": "In Guezzam",
+   "page": 12
+  },
+  {
+   "code": 55,
+   "name": "Touggourt",
+   "page": 12
+  },
+  {
+   "code": 56,
+   "name": "Djanet",
+   "page": 12
+  },
+  {
+   "code": 57,
+   "name": "El Meghaier",
+   "page": 12
+  },
+  {
+   "code": 58,
+   "name": "El Meniaâ",
+   "page": 12
+  }
+ ],
+ "sections": [
+  {
+   "type": "unchanged",
+   "page": 12,
+   "text": "Sans changement"
+  },
+  {
+   "type": "unchanged",
+   "page": 13,
+   "text": "WILAYA DE CHLEF A LA WILAYA DE BEJAIA : SANS CHANGEMENT"
+  },
+  {
+   "type": "wilaya",
+   "page": 13,
+   "wilaya_name": "BISKRA",
+   "wilaya_code": "07",
+   "commune_count": 27,
+   "communes": [
+    {
+     "code": "0701",
+     "name": "Biskra",
+     "seat": "Biskra",
+     "page": 13
+    },
+    {
+     "code": "0702",
+     "name": "Oumach",
+     "seat": "Oumach",
+     "page": 13
+    },
+    {
+     "code": "0703",
+     "name": "Branis",
+     "seat": "Branis",
+     "page": 13
+    },
+    {
+     "code": "0704",
+     "name": "Chetma",
+     "seat": "Chetma",
+     "page": 13
+    },
+    {
+     "code": "0711",
+     "name": "Sidi Okba",
+     "seat": "Sidi Okba",
+     "page": 13
+    },
+    {
+     "code": "0712",
+     "name": "M’Chounèche",
+     "seat": "M’Chounèche",
+     "page": 13
+    },
+    {
+     "code": "0713",
+     "name": "El Haouch",
+     "seat": "El Haouch",
+     "page": 14
+    },
+    {
+     "code": "0714",
+     "name": "Aïn Naga",
+     "seat": "Aïn Naga",
+     "page": 14
+    },
+    {
+     "code": "0715",
+     "name": "Zeribet El Oued",
+     "seat": "Zeribet El Oued",
+     "page": 14
+    },
+    {
+     "code": "0716",
+     "name": "El Feidh",
+     "seat": "El Feidh",
+     "page": 14
+    },
+    {
+     "code": "0717",
+     "name": "El Kantara",
+     "seat": "El Kantara",
+     "page": 14
+    },
+    {
+     "code": "0718",
+     "name": "Aïn Zaâtout",
+     "seat": "Aïn Zaâtout",
+     "page": 14
+    },
+    {
+     "code": "0719",
+     "name": "El Outaya",
+     "seat": "El Outaya",
+     "page": 14
+    },
+    {
+     "code": "0720",
+     "name": "Djemorah",
+     "seat": "Djemorah",
+     "page": 14
+    },
+    {
+     "code": "0721",
+     "name": "Tolga",
+     "seat": "Tolga",
+     "page": 14
+    },
+    {
+     "code": "0722",
+     "name": "Lioua",
+     "seat": "Lioua",
+     "page": 14
+    },
+    {
+     "code": "0723",
+     "name": "Lichana",
+     "seat": "Lichana",
+     "page": 14
+    },
+    {
+     "code": "0724",
+     "name": "Ourlal",
+     "seat": "Ourlal",
+     "page": 14
+    },
+    {
+     "code": "0725",
+     "name": "M’Lili",
+     "seat": "M’Lili",
+     "page": 14
+    },
+    {
+     "code": "0726",
+     "name": "Foughala",
+     "seat": "Foughala",
+     "page": 14
+    },
+    {
+     "code": "0727",
+     "name": "Bordj Ben Azzouz",
+     "seat": "Bordj Ben Azzouz",
+     "page": 14
+    },
+    {
+     "code": "0728",
+     "name": "M’Ziraâ",
+     "seat": "M’Ziraâ",
+     "page": 14
+    },
+    {
+     "code": "0729",
+     "name": "Bouchagroun",
+     "seat": "Bouchagroun",
+     "page": 14
+    },
+    {
+     "code": "0730",
+     "name": "Mekhadma",
+     "seat": "Mekhadma",
+     "page": 14
+    },
+    {
+     "code": "0731",
+     "name": "El Ghrous",
+     "seat": "El Ghrous",
+     "page": 14
+    },
+    {
+     "code": "0732",
+     "name": "El Hadjeb",
+     "seat": "El Hadjeb",
+     "page": 14
+    },
+    {
+     "code": "0733",
+     "name": "Khenguet Sidi Nadji",
+     "seat": "Khenguet Sidi Nadji",
+     "page": 14
+    }
+   ]
+  },
+  {
+   "type": "wilaya",
+   "page": 14,
+   "wilaya_name": "BECHAR",
+   "wilaya_code": "08",
+   "commune_count": 11,
+   "communes": [
+    {
+     "code": "0801",
+     "name": "Béchar",
+     "seat": "Béchar",
+     "page": 14
+    },
+    {
+     "code": "0802",
+     "name": "Erg Ferradj",
+     "seat": "Erg Ferradj",
+     "page": 14
+    },
+    {
+     "code": "0804",
+     "name": "Meridja",
+     "seat": "Meridja",
+     "page": 14
+    },
+    {
+     "code": "0806",
+     "name": "Lahmar",
+     "seat": "Lahmar",
+     "page": 14
+    },
+    {
+     "code": "0809",
+     "name": "Mechraâ Houari Boumediène",
+     "seat": "Mechraâ Houari Boumediène",
+     "page": 14
+    },
+    {
+     "code": "0810",
+     "name": "Kenadsa",
+     "seat": "Kenadsa",
+     "page": 14
+    },
+    {
+     "code": "0813",
+     "name": "Taghit",
+     "seat": "Taghit",
+     "page": 14
+    },
+    {
+     "code": "0815",
+     "name": "Boukaïs",
+     "seat": "Boukaïs",
+     "page": 14
+    },
+    {
+     "code": "0816",
+     "name": "Mogheul",
+     "seat": "Mogheul",
+     "page": 14
+    },
+    {
+     "code": "0817",
+     "name": "Abadla",
+     "seat": "Abadla",
+     "page": 14
+    },
+    {
+     "code": "0821",
+     "name": "Béni Ounif",
+     "seat": "Béni Ounif",
+     "page": 14
+    }
+   ]
+  },
+  {
+   "type": "unchanged",
+   "page": 15,
+   "text": "WILAYA DE BLIDA A LA WILAYA DE BOUIRA : SANS CHANGEMENT"
+  },
+  {
+   "type": "wilaya",
+   "page": 15,
+   "wilaya_name": "TAMENGHASSET",
+   "wilaya_code": "11",
+   "commune_count": 5,
+   "communes": [
+    {
+     "code": "1101",
+     "name": "Tamenghasset",
+     "seat": "Tamenghasset",
+     "page": 15
+    },
+    {
+     "code": "1102",
+     "name": "Abalessa",
+     "seat": "Abalessa",
+     "page": 15
+    },
+    {
+     "code": "1105",
+     "name": "Idlès",
+     "seat": "Idlès",
+     "page": 15
+    },
+    {
+     "code": "1106",
+     "name": "Tazrouk",
+     "seat": "Tazrouk",
+     "page": 15
+    },
+    {
+     "code": "1109",
+     "name": "In Amguel",
+     "seat": "In Amguel",
+     "page": 15
+    }
+   ]
+  },
+  {
+   "type": "unchanged",
+   "page": 15,
+   "text": "WILAYA DE TEBESSA A LA WILAYA DE MASCARA : SANS CHANGEMENT"
+  },
+  {
+   "type": "wilaya",
+   "page": 15,
+   "wilaya_name": "OUARGLA",
+   "wilaya_code": "30",
+   "commune_count": 8,
+   "communes": [
+    {
+     "code": "3001",
+     "name": "Ouargla",
+     "seat": "Ouargla",
+     "page": 15
+    },
+    {
+     "code": "3002",
+     "name": "Aïn Beïda",
+     "seat": "Aïn Beïda",
+     "page": 15
+    },
+    {
+     "code": "3003",
+     "name": "N’Goussa",
+     "seat": "N’Goussa",
+     "page": 15
+    },
+    {
+     "code": "3004",
+     "name": "Hassi Messaoud",
+     "seat": "Hassi Messaoud",
+     "page": 15
+    },
+    {
+     "code": "3005",
+     "name": "Rouissat",
+     "seat": "Rouissat",
+     "page": 15
+    },
+    {
+     "code": "3011",
+     "name": "Sidi Khouiled",
+     "seat": "Sidi Khouiled",
+     "page": 15
+    },
+    {
+     "code": "3012",
+     "name": "Hassi Ben Abdelah",
+     "seat": "Hassi Ben Abdelah",
+     "page": 15
+    },
+    {
+     "code": "3021",
+     "name": "El Borma",
+     "seat": "El Borma",
+     "page": 15
+    }
+   ]
+  },
+  {
+   "type": "unchanged",
+   "page": 15,
+   "text": "WILAYA D’ORAN A LA WILAYA D’EL BAYADH : SANS CHANGEMENT"
+  },
+  {
+   "type": "wilaya",
+   "page": 15,
+   "wilaya_name": "ILLIZI",
+   "wilaya_code": "33",
+   "commune_count": 4,
+   "communes": [
+    {
+     "code": "3301",
+     "name": "Illizi",
+     "seat": "Illizi",
+     "page": 15
+    },
+    {
+     "code": "3303",
+     "name": "Deb Deb",
+     "seat": "Deb Deb",
+     "page": 15
+    },
+    {
+     "code": "3304",
+     "name": "Bordj Omar Driss",
+     "seat": "Bordj Omar Driss",
+     "page": 15
+    },
+    {
+     "code": "3306",
+     "name": "In Amenas",
+     "seat": "In Amenas",
+     "page": 15
+    }
+   ]
+  },
+  {
+   "type": "unchanged",
+   "page": 16,
+   "text": "WILAYA DE BORDJ BOU ARRERIDJ A LA WILAYA DE TISSEMSILT : SANS CHANGEMENT"
+  },
+  {
+   "type": "wilaya",
+   "page": 16,
+   "wilaya_name": "EL OUED",
+   "wilaya_code": "39",
+   "commune_count": 22,
+   "communes": [
+    {
+     "code": "3901",
+     "name": "El Oued",
+     "seat": "El Oued",
+     "page": 16
+    },
+    {
+     "code": "3902",
+     "name": "Robbah",
+     "seat": "Robbah",
+     "page": 16
+    },
+    {
+     "code": "3903",
+     "name": "Oued El Alenda",
+     "seat": "Oued El Alenda",
+     "page": 16
+    },
+    {
+     "code": "3904",
+     "name": "Bayadha",
+     "seat": "Bayadha",
+     "page": 16
+    },
+    {
+     "code": "3905",
+     "name": "Nakhla",
+     "seat": "Nakhla",
+     "page": 16
+    },
+    {
+     "code": "3906",
+     "name": "Guemar",
+     "seat": "Guemar",
+     "page": 16
+    },
+    {
+     "code": "3907",
+     "name": "Kouinine",
+     "seat": "Kouinine",
+     "page": 16
+    },
+    {
+     "code": "3908",
+     "name": "Reguiba",
+     "seat": "Reguiba",
+     "page": 16
+    },
+    {
+     "code": "3909",
+     "name": "Hamraïa",
+     "seat": "Hamraïa",
+     "page": 16
+    },
+    {
+     "code": "3910",
+     "name": "Taghzout",
+     "seat": "Taghzout",
+     "page": 16
+    },
+    {
+     "code": "3911",
+     "name": "Debila",
+     "seat": "Debila",
+     "page": 16
+    },
+    {
+     "code": "3912",
+     "name": "Hassani Abdelkrim",
+     "seat": "Hassani Abdelkrim",
+     "page": 16
+    },
+    {
+     "code": "3913",
+     "name": "Hassi Khelifa",
+     "seat": "Hassi Khelifa",
+     "page": 16
+    },
+    {
+     "code": "3914",
+     "name": "Taleb Larbi",
+     "seat": "Taleb Larbi",
+     "page": 16
+    },
+    {
+     "code": "3915",
+     "name": "Douar El Ma",
+     "seat": "Douar El Ma",
+     "page": 16
+    },
+    {
+     "code": "3916",
+     "name": "Sidi Aoun",
+     "seat": "Sidi Aoun",
+     "page": 16
+    },
+    {
+     "code": "3917",
+     "name": "Trifaoui",
+     "seat": "Trifaoui",
+     "page": 16
+    },
+    {
+     "code": "3918",
+     "name": "Magrane",
+     "seat": "Magrane",
+     "page": 16
+    },
+    {
+     "code": "3919",
+     "name": "Beni Guecha",
+     "seat": "Beni Guecha",
+     "page": 16
+    },
+    {
+     "code": "3920",
+     "name": "Ourmas",
+     "seat": "Ourmas",
+     "page": 16
+    },
+    {
+     "code": "3925",
+     "name": "El Ogla",
+     "seat": "El Ogla",
+     "page": 16
+    },
+    {
+     "code": "3926",
+     "name": "Mih Ouensa",
+     "seat": "Mih Ouensa",
+     "page": 16
+    }
+   ]
+  },
+  {
+   "type": "unchanged",
+   "page": 16,
+   "text": "WILAYA DE KHENCHELA A LA WILAYA D’AIN TIMOUCHENT : SANS CHANGEMENT"
+  },
+  {
+   "type": "wilaya",
+   "page": 16,
+   "wilaya_name": "GHARDAÏA",
+   "wilaya_code": "47",
+   "commune_count": 10,
+   "communes": [
+    {
+     "code": "4701",
+     "name": "Ghardaïa",
+     "seat": "Ghardaïa",
+     "page": 16
+    },
+    {
+     "code": "4703",
+     "name": "Dhayet Ben Dhahoua",
+     "seat": "Dhayet Ben Dhahoua",
+     "page": 16
+    },
+    {
+     "code": "4704",
+     "name": "Berriane",
+     "seat": "Berriane",
+     "page": 16
+    },
+    {
+     "code": "4705",
+     "name": "Metlili",
+     "seat": "Metlili",
+     "page": 16
+    },
+    {
+     "code": "4706",
+     "name": "El Guerrera",
+     "seat": "El Guerrera",
+     "page": 16
+    },
+    {
+     "code": "4707",
+     "name": "El Atteuf",
+     "seat": "El Atteuf",
+     "page": 16
+    },
+    {
+     "code": "4708",
+     "name": "Zelfana",
+     "seat": "Zelfana",
+     "page": 16
+    },
+    {
+     "code": "4709",
+     "name": "Sebseb",
+     "seat": "Sebseb",
+     "page": 16
+    },
+    {
+     "code": "4710",
+     "name": "Bounoura",
+     "seat": "Bounoura",
+     "page": 16
+    },
+    {
+     "code": "4713",
+     "name": "Mansoura",
+     "seat": "Mansoura nouvelle",
+     "page": 16
+    }
+   ]
+  },
+  {
+   "type": "unchanged",
+   "page": 17,
+   "text": "WILAYA DE RELIZANE : SANS CHANGEMENT"
+  },
+  {
+   "type": "wilaya",
+   "page": 17,
+   "wilaya_name": "TIMIMOUN",
+   "wilaya_code": "49",
+   "commune_count": 10,
+   "communes": [
+    {
+     "code": "4901",
+     "name": "Timimoun",
+     "seat": "Timimoun",
+     "page": 17
+    },
+    {
+     "code": "4902",
+     "name": "Charouine",
+     "seat": "Charouine",
+     "page": 17
+    },
+    {
+     "code": "4903",
+     "name": "Ksar Keddour",
+     "seat": "Ksar Keddour",
+     "page": 17
+    },
+    {
+     "code": "4904",
+     "name": "Ouled Saïd",
+     "seat": "Ouled Saïd",
+     "page": 17
+    },
+    {
+     "code": "4905",
+     "name": "Tinerkouk",
+     "seat": "Zaouiat Debbagh",
+     "page": 17
+    },
+    {
+     "code": "4906",
+     "name": "Deldoul",
+     "seat": "Ouled Abbou",
+     "page": 17
+    },
+    {
+     "code": "4907",
+     "name": "Metarfa",
+     "seat": "Ouled Mahmoud",
+     "page": 17
+    },
+    {
+     "code": "4908",
+     "name": "Aougrout",
+     "seat": "Tiberghamine",
+     "page": 17
+    },
+    {
+     "code": "4909",
+     "name": "Talmine",
+     "seat": "Boukezine",
+     "page": 17
+    },
+    {
+     "code": "4910",
+     "name": "Ouled Aïssa",
+     "seat": "Ouled Aïssa",
+     "page": 17
+    }
+   ]
+  },
+  {
+   "type": "wilaya",
+   "page": 17,
+   "wilaya_name": "BORDJ BADJI MOKHTAR",
+   "wilaya_code": "50",
+   "commune_count": 2,
+   "communes": [
+    {
+     "code": "5001",
+     "name": "Bordj Badji Mokhtar",
+     "seat": "Bordj Badji Mokhtar",
+     "page": 17
+    },
+    {
+     "code": "5002",
+     "name": "Timiaouine",
+     "seat": "Timiaouine",
+     "page": 17
+    }
+   ]
+  },
+  {
+   "type": "wilaya",
+   "page": 17,
+   "wilaya_name": "OULED DJELLAL",
+   "wilaya_code": "51",
+   "commune_count": 6,
+   "communes": [
+    {
+     "code": "5101",
+     "name": "Ouled Djellal",
+     "seat": "Ouled Djellal",
+     "page": 17
+    },
+    {
+     "code": "5102",
+     "name": "Ras El Miaâd",
+     "seat": "Ras El Miaâd",
+     "page": 17
+    },
+    {
+     "code": "5103",
+     "name": "Besbes",
+     "seat": "Besbes",
+     "page": 17
+    },
+    {
+     "code": "5104",
+     "name": "Sidi Khaled",
+     "seat": "Sidi Khaled",
+     "page": 17
+    },
+    {
+     "code": "5105",
+     "name": "Doucen",
+     "seat": "Doucen",
+     "page": 17
+    },
+    {
+     "code": "5106",
+     "name": "Chaïba",
+     "seat": "Chaïba",
+     "page": 17
+    }
+   ]
+  },
+  {
+   "type": "wilaya",
+   "page": 18,
+   "wilaya_name": "BENI ABBES",
+   "wilaya_code": "52",
+   "commune_count": 10,
+   "communes": [
+    {
+     "code": "5201",
+     "name": "Béni Abbès",
+     "seat": "Béni Abbès",
+     "page": 18
+    },
+    {
+     "code": "5202",
+     "name": "Ouled Khodeir",
+     "seat": "Ouled Khodeir",
+     "page": 18
+    },
+    {
+     "code": "5203",
+     "name": "Timoudi",
+     "seat": "Timoudi",
+     "page": 18
+    },
+    {
+     "code": "5204",
+     "name": "Béni Ikhlef",
+     "seat": "Béni Ikhlef",
+     "page": 18
+    },
+    {
+     "code": "5205",
+     "name": "Igli",
+     "seat": "Igli",
+     "page": 18
+    },
+    {
+     "code": "5206",
+     "name": "Tabelbala",
+     "seat": "Tabelbala",
+     "page": 18
+    },
+    {
+     "code": "5207",
+     "name": "El Ouata",
+     "seat": "El Ouata",
+     "page": 18
+    },
+    {
+     "code": "5208",
+     "name": "Kerzaz",
+     "seat": "Kerzaz",
+     "page": 18
+    },
+    {
+     "code": "5209",
+     "name": "Ksabi",
+     "seat": "Ksabi",
+     "page": 18
+    },
+    {
+     "code": "5210",
+     "name": "Tamtert",
+     "seat": "Tamtert",
+     "page": 18
+    }
+   ]
+  },
+  {
+   "type": "wilaya",
+   "page": 18,
+   "wilaya_name": "IN SALAH",
+   "wilaya_code": "53",
+   "commune_count": 3,
+   "communes": [
+    {
+     "code": "5301",
+     "name": "In Salah",
+     "seat": "In Salah",
+     "page": 18
+    },
+    {
+     "code": "5302",
+     "name": "In Ghar",
+     "seat": "In Ghar",
+     "page": 18
+    },
+    {
+     "code": "5303",
+     "name": "Foggaret Ezzaouia",
+     "seat": "Foggaret Ezzaouia",
+     "page": 18
+    }
+   ]
+  },
+  {
+   "type": "wilaya",
+   "page": 18,
+   "wilaya_name": "IN GUEZZAM",
+   "wilaya_code": "54",
+   "commune_count": 2,
+   "communes": [
+    {
+     "code": "5401",
+     "name": "In Guezzam",
+     "seat": "In Guezzam",
+     "page": 18
+    },
+    {
+     "code": "5402",
+     "name": "Tin Zaouatine",
+     "seat": "Tin Zaouatine",
+     "page": 18
+    }
+   ]
+  },
+  {
+   "type": "wilaya",
+   "page": 19,
+   "wilaya_name": "TOUGGOURT",
+   "wilaya_code": "55",
+   "commune_count": 13,
+   "communes": [
+    {
+     "code": "5501",
+     "name": "Touggourt",
+     "seat": "Touggourt",
+     "page": 19
+    },
+    {
+     "code": "5502",
+     "name": "Blidat Ameur",
+     "seat": "Blidat Ameur",
+     "page": 19
+    },
+    {
+     "code": "5503",
+     "name": "Tebesbest",
+     "seat": "Tebesbest",
+     "page": 19
+    },
+    {
+     "code": "5504",
+     "name": "Nezla",
+     "seat": "Nezla",
+     "page": 19
+    },
+    {
+     "code": "5505",
+     "name": "Zaouia El Abidia",
+     "seat": "Zaouia El Abidia",
+     "page": 19
+    },
+    {
+     "code": "5506",
+     "name": "Sidi Slimane",
+     "seat": "Sidi Slimane",
+     "page": 19
+    },
+    {
+     "code": "5507",
+     "name": "El Hadjira",
+     "seat": "El Hadjira",
+     "page": 19
+    },
+    {
+     "code": "5508",
+     "name": "Taibet",
+     "seat": "Taibet",
+     "page": 19
+    },
+    {
+     "code": "5509",
+     "name": "Tamacine",
+     "seat": "Tamacine",
+     "page": 19
+    },
+    {
+     "code": "5510",
+     "name": "Benaceur",
+     "seat": "Benaceur",
+     "page": 19
+    },
+    {
+     "code": "5511",
+     "name": "M’Naguar",
+     "seat": "M’Naguar",
+     "page": 19
+    },
+    {
+     "code": "5512",
+     "name": "Megarine",
+     "seat": "Megarine",
+     "page": 19
+    },
+    {
+     "code": "5513",
+     "name": "El Allia",
+     "seat": "El Allia",
+     "page": 19
+    }
+   ]
+  },
+  {
+   "type": "wilaya",
+   "page": 19,
+   "wilaya_name": "DJANET",
+   "wilaya_code": "56",
+   "commune_count": 2,
+   "communes": [
+    {
+     "code": "5601",
+     "name": "Djanet",
+     "seat": "Djanet",
+     "page": 19
+    },
+    {
+     "code": "5602",
+     "name": "Bordj El Haouasse",
+     "seat": "Bordj El Haouasse",
+     "page": 19
+    }
+   ]
+  },
+  {
+   "type": "wilaya",
+   "page": 19,
+   "wilaya_name": "EL MEGHAIER",
+   "wilaya_code": "57",
+   "commune_count": 8,
+   "communes": [
+    {
+     "code": "5701",
+     "name": "El Meghaier",
+     "seat": "El Meghaier",
+     "page": 19
+    },
+    {
+     "code": "5702",
+     "name": "Still",
+     "seat": "Still",
+     "page": 19
+    },
+    {
+     "code": "5703",
+     "name": "M’Rara",
+     "seat": "M’Rara",
+     "page": 19
+    },
+    {
+     "code": "5704",
+     "name": "Sidi Khelil",
+     "seat": "Sidi Khelil",
+     "page": 19
+    },
+    {
+     "code": "5705",
+     "name": "Tendla",
+     "seat": "Tendla",
+     "page": 19
+    },
+    {
+     "code": "5706",
+     "name": "Djamaâ",
+     "seat": "Djamaâ",
+     "page": 19
+    },
+    {
+     "code": "5707",
+     "name": "Oum Toyour",
+     "seat": "Oum Toyour",
+     "page": 19
+    },
+    {
+     "code": "5708",
+     "name": "Sidi Amrane",
+     "seat": "Sidi Amrane",
+     "page": 19
+    }
+   ]
+  },
+  {
+   "type": "wilaya",
+   "page": 19,
+   "wilaya_name": "EL MENIAA",
+   "wilaya_code": "58",
+   "commune_count": 3,
+   "communes": [
+    {
+     "code": "5801",
+     "name": "El Meniaâ",
+     "seat": "El Meniaâ",
+     "page": 19
+    },
+    {
+     "code": "5802",
+     "name": "Hassi Fehal",
+     "seat": "Hassi Fehal",
+     "page": 19
+    },
+    {
+     "code": "5803",
+     "name": "Hassi El Gara",
+     "seat": "Hassi El Gara",
+     "page": 19
+    }
+   ]
+  },
+  {
+   "type": "unchanged",
+   "page": 21,
+   "text": "Vu le décret exécutif n° 06-430 du 5 Dhou El Kaâda 1427 «  ...  (sans changement jusqu’à)"
+  },
+  {
+   "type": "unchanged",
+   "page": 21,
+   "text": "...  (le reste sans changement)  ...  »."
+  },
+  {
+   "type": "unchanged",
+   "page": 22,
+   "text": "—  ...  (sans changement)  ...  ;"
+  },
+  {
+   "type": "unchanged",
+   "page": 22,
+   "text": "—  ...  (sans changement)  ...  ;"
+  },
+  {
+   "type": "unchanged",
+   "page": 22,
+   "text": "—  ...  (sans changement)  ...  ;"
+  },
+  {
+   "type": "unchanged",
+   "page": 22,
+   "text": "—  ...  (sans changement)  ...  ;"
+  },
+  {
+   "type": "unchanged",
+   "page": 22,
+   "text": "—  ...  (sans changement)  ...  ;"
+  },
+  {
+   "type": "unchanged",
+   "page": 22,
+   "text": "—  ...  (sans changement)  ...  ;"
+  },
+  {
+   "type": "unchanged",
+   "page": 22,
+   "text": "—  ...  (sans changement)  ...  ; de la santé ;"
+  },
+  {
+   "type": "unchanged",
+   "page": 22,
+   "text": "...  (le reste sans changement)  ...   ...  (le reste sans changement)  ...  »."
+  },
+  {
+   "type": "unchanged",
+   "page": 22,
+   "text": "—  ...  (sans changement)  ...  ;"
+  },
+  {
+   "type": "unchanged",
+   "page": 22,
+   "text": "...  (le reste sans changement)  ...  ». Mila ;"
+  },
+  {
+   "type": "unchanged",
+   "page": 23,
+   "text": "—  ...  (sans changement)  ...  ;"
+  },
+  {
+   "type": "unchanged",
+   "page": 23,
+   "text": "—  ...  (sans changement)  ...  ;"
+  },
+  {
+   "type": "unchanged",
+   "page": 23,
+   "text": "...  (le reste sans changement)  ...  ». —  ...  (sans changement)  ...  ;"
+  },
+  {
+   "type": "unchanged",
+   "page": 23,
+   "text": "composition des membres du comité du bassin —  ...  (sans changement)  ...  ;"
+  },
+  {
+   "type": "unchanged",
+   "page": 23,
+   "text": "...  (le reste sans changement)  ...  »."
+  },
+  {
+   "type": "unchanged",
+   "page": 23,
+   "text": "—  ...  (sans changement)  ...  ; Par arrêté du 12 Dhou El Kaâda 1442 correspondant au"
+  },
+  {
+   "type": "unchanged",
+   "page": 23,
+   "text": "—  ...  (sans changement)  ...  ;"
+  },
+  {
+   "type": "unchanged",
+   "page": 23,
+   "text": "—  ...  (sans changement)  ...  ; du comité du bassin hydrographique « Cheliff- Zahrez », est"
+  },
+  {
+   "type": "unchanged",
+   "page": 23,
+   "text": "—  ...  (sans changement)  ...  ;"
+  },
+  {
+   "type": "unchanged",
+   "page": 23,
+   "text": "—  ...  (sans changement)  ...  ; « le comité présidé par Mme. Frioui Noura, représentante"
+  },
+  {
+   "type": "unchanged",
+   "page": 23,
+   "text": "—  ...  (sans changement)  ...  ; du ministre chargé des ressources en eau, est composé des"
+  },
+  {
+   "type": "unchanged",
+   "page": 23,
+   "text": "—  ...  (sans changement)  ...  ;"
+  },
+  {
+   "type": "unchanged",
+   "page": 23,
+   "text": "—  ...  (sans changement)  ...  collectivités locales ;"
+  },
+  {
+   "type": "unchanged",
+   "page": 23,
+   "text": "—  ...  (sans changement)  ...  ;"
+  },
+  {
+   "type": "unchanged",
+   "page": 23,
+   "text": "—  ...  (sans changement)  ...  ;"
+  },
+  {
+   "type": "unchanged",
+   "page": 23,
+   "text": "—  ...  (sans changement)  ...  ;"
+  },
+  {
+   "type": "unchanged",
+   "page": 23,
+   "text": "Mascara ; —  ...  (sans changement)  ...  ;"
+  },
+  {
+   "type": "unchanged",
+   "page": 24,
+   "text": "— Dekouka Sid Ahmed, représentant du ministre chargé —  ...  (sans changement)  ...  ;"
+  },
+  {
+   "type": "unchanged",
+   "page": 24,
+   "text": "—  ...  (sans changement)  ...  ;"
+  },
+  {
+   "type": "unchanged",
+   "page": 24,
+   "text": "...  (le reste sans changement)  ..."
+  },
+  {
+   "type": "unchanged",
+   "page": 24,
+   "text": "—  ...  (sans changement)  ...  ;"
+  },
+  {
+   "type": "unchanged",
+   "page": 24,
+   "text": "—  ...  (sans changement)  ...  ;"
+  },
+  {
+   "type": "unchanged",
+   "page": 24,
+   "text": "...  (le reste sans changement)  ...  »."
+  },
+  {
+   "type": "unchanged",
+   "page": 24,
+   "text": "—  ...  (sans changement)  ...  ; — Ferdjeli Nadjib, représentant de la wilaya de Biskra ;"
+  },
+  {
+   "type": "unchanged",
+   "page": 24,
+   "text": "—  ...  (sans changement)  ...  ; —  ...  (sans changement)  ...  ;"
+  },
+  {
+   "type": "unchanged",
+   "page": 24,
+   "text": "—  ...  (sans changement)  ...  ; — Tabache Mohamed, représentant de la wilaya de"
+  },
+  {
+   "type": "unchanged",
+   "page": 24,
+   "text": "Au titre des organismes professionnels, MM. : —  ...  (sans changement)  ...  ;"
+  },
+  {
+   "type": "unchanged",
+   "page": 24,
+   "text": "—  ...  (sans changement)  ...  ; — Belmrir Djabaar, représentant de la wilaya d'El Bayadh ;"
+  },
+  {
+   "type": "unchanged",
+   "page": 24,
+   "text": "— Boudaroua Djaloul, représentant de la chambre —  ...  (sans changement)  ...  ;"
+  },
+  {
+   "type": "unchanged",
+   "page": 24,
+   "text": "...  (le reste sans changement)  ...  ». Tamenghasset."
+  },
+  {
+   "type": "unchanged",
+   "page": 24,
+   "text": "correspondant au 19 juillet 2017 portant —  ...  (sans changement)  ...  ;"
+  },
+  {
+   "type": "unchanged",
+   "page": 24,
+   "text": "hydrographique « Sahara ». —  ...  (sans changement)  ...  ;"
+  },
+  {
+   "type": "unchanged",
+   "page": 24,
+   "text": "juin 2021, l’arrêté du 25 Chaoual 1438 correspondant au 19 —  ...  (sans changement)  ..."
+  },
+  {
+   "type": "unchanged",
+   "page": 24,
+   "text": "collectivités locales ;  ...  (le reste sans changement)  ...  »."
+  }
+ ],
+ "warnings": [
+  {
+   "type": "orphan",
+   "page": 20,
+   "y": 734.5956,
+   "text": "correspondant au 29 décembre 2014 fixant les Caractéristiques techniques des copies des documents"
+  },
+  {
+   "type": "orphan",
+   "page": 20,
+   "y": 722.4656,
+   "text": "caractéristiques techniques des documents d'état d'état civil délivrées par voie électronique"
+  },
+  {
+   "type": "orphan",
+   "page": 20,
+   "y": 704.4556,
+   "text": "civil."
+  },
+  {
+   "type": "orphan",
+   "page": 20,
+   "y": 698.2056,
+   "text": "En haut du document :"
+  },
+  {
+   "type": "orphan",
+   "page": 20,
+   "y": 692.9055999999999,
+   "text": "————"
+  },
+  {
+   "type": "orphan",
+   "page": 20,
+   "y": 673.8256,
+   "text": "Au milieu, sur la même ligne, avec des marges égales des"
+  },
+  {
+   "type": "orphan",
+   "page": 20,
+   "y": 663.5355999999999,
+   "text": "Le ministre de l'intérieur, des collectivités locales et de deux (2) côtés, la mention « République algérienne"
+  },
+  {
+   "type": "orphan",
+   "page": 20,
+   "y": 649.9355999999999,
+   "text": "l'aménagement du territoire, démocratique et populaire »."
+  },
+  {
+   "type": "orphan",
+   "page": 20,
+   "y": 615.8155999999999,
+   "text": "1442 correspondant au 7 juillet 2021 portant nomination des"
+  },
+  {
+   "type": "orphan",
+   "page": 20,
+   "y": 607.0722999999999,
+   "text": "• « ministère de l'intérieur et des collectivités locales » ;"
+  },
+  {
+   "type": "orphan",
+   "page": 20,
+   "y": 602.0156,
+   "text": "membres de Gouvernement ;"
+  },
+  {
+   "type": "orphan",
+   "page": 20,
+   "y": 589.2729999999999,
+   "text": "• « registre national automatisé d'état civil » ;"
+  },
+  {
+   "type": "orphan",
+   "page": 20,
+   "y": 571.4737,
+   "text": "correspondant au 17 février 2014 fixant la liste des • « numéro d'acte »."
+  },
+  {
+   "type": "orphan",
+   "page": 20,
+   "y": 554.0956,
+   "text": "documents d'état civil ;"
+  },
+  {
+   "type": "orphan",
+   "page": 20,
+   "y": 547.7677000000001,
+   "text": "Au milieu du document :"
+  },
+  {
+   "type": "orphan",
+   "page": 20,
+   "y": 519.9756,
+   "text": "correspondant au 10 décembre 2015 relatif à la délivrance avec des marges égales des deux (2) côtés ;"
+  },
+  {
+   "type": "orphan",
+   "page": 20,
+   "y": 506.1755999999999,
+   "text": "des copies de documents d'état civil, par voie électronique ;"
+  },
+  {
+   "type": "orphan",
+   "page": 20,
+   "y": 499.485,
+   "text": "• la mention « copie électronique » ;"
+  },
+  {
+   "type": "orphan",
+   "page": 20,
+   "y": 472.0555999999999,
+   "text": "décembre 2014 fixant les caractéristiques techniques des"
+  },
+  {
+   "type": "orphan",
+   "page": 20,
+   "y": 463.8865,
+   "text": "• les mentions marginales ;"
+  },
+  {
+   "type": "orphan",
+   "page": 20,
+   "y": 458.2555999999999,
+   "text": "documents d'état civil ;"
+  },
+  {
+   "type": "orphan",
+   "page": 20,
+   "y": 446.0872,
+   "text": "• espace réservé aux lieu et date d'établissement de l'acte."
+  },
+  {
+   "type": "orphan",
+   "page": 20,
+   "y": 425.5065999999999,
+   "text": "Arrête : En bas du document"
+  },
+  {
+   "type": "orphan",
+   "page": 20,
+   "y": 398.1212,
+   "text": "Article 1er. — Les dispositions de l'arrêté du 7 Rabie A droite :"
+  },
+  {
+   "type": "orphan",
+   "page": 20,
+   "y": 380.90159999999986,
+   "text": "El Aouel 1436 correspondant au 29 décembre 2014 susvisé, • la mention « écriture du nom et prénom(s) en caractères"
+  },
+  {
+   "type": "orphan",
+   "page": 20,
+   "y": 368.0718,
+   "text": "sont complétées par un article 5 bis rédigé comme suit : latins » ;"
+  },
+  {
+   "type": "orphan",
+   "page": 20,
+   "y": 349.83860000000004,
+   "text": "• la mention « extrait de registre national automatisé d'état"
+  },
+  {
+   "type": "orphan",
+   "page": 20,
+   "y": 338.1426,
+   "text": "civil » ;"
+  },
+  {
+   "type": "orphan",
+   "page": 20,
+   "y": 332.73159999999984,
+   "text": "« Art. 5 bis. — Les copies des documents d'état civil"
+  },
+  {
+   "type": "orphan",
+   "page": 20,
+   "y": 319.9092,
+   "text": "délivrées par voie électronique sont authentifiées par un • référence du document."
+  },
+  {
+   "type": "orphan",
+   "page": 20,
+   "y": 305.5315999999998,
+   "text": "certificat électronique qualifié, délivré par le tiers de"
+  },
+  {
+   "type": "orphan",
+   "page": 20,
+   "y": 296.2032,
+   "text": "confiance du ministère chargé de l'intérieur. Elles sont A gauche :"
+  },
+  {
+   "type": "orphan",
+   "page": 20,
+   "y": 278.33159999999975,
+   "text": "distinguées, notamment par : • un espace réservé au code (QR)."
+  },
+  {
+   "type": "orphan",
+   "page": 20,
+   "y": 260.4795999999998,
+   "text": "1) la mention « copie électronique » ;"
+  },
+  {
+   "type": "orphan",
+   "page": 20,
+   "y": 242.6275999999998,
+   "text": "2) un code (QR) permettant la lecture rapide et"
+  },
+  {
+   "type": "orphan",
+   "page": 20,
+   "y": 236.34489999999997,
+   "text": "MINISTERE DE L’ENERGIE ET DES MINES"
+  },
+  {
+   "type": "orphan",
+   "page": 20,
+   "y": 229.0275999999998,
+   "text": "l'authentification du document."
+  },
+  {
+   "type": "orphan",
+   "page": 20,
+   "y": 159.31289999999998,
+   "text": "règlement technique relatif aux spécifications"
+  },
+  {
+   "type": "orphan",
+   "page": 20,
+   "y": 147.1829,
+   "text": "techniques de maintenance des ouvrages de"
+  },
+  {
+   "type": "orphan",
+   "page": 20,
+   "y": 122.81290000000001,
+   "text": "de la République algérienne démocratique et populaire. ————"
+  },
+  {
+   "type": "orphan",
+   "page": 20,
+   "y": 102.16890000000001,
+   "text": "Le ministre de l’énergie et des mines,"
+  },
+  {
+   "type": "orphan",
+   "page": 20,
+   "y": 78.28759999999981,
+   "text": "septembre 2021."
+  },
+  {
+   "type": "orphan",
+   "page": 20,
+   "y": 72.23990000000002,
+   "text": "1442 correspondant au 7 juillet 2021 portant nomination des"
+  },
+  {
+   "type": "orphan",
+   "page": 20,
+   "y": 60.48859999999981,
+   "text": "Kamal BELDJOUD. membres du Gouvernement ;"
+  },
+  {
+   "type": "orphan",
+   "page": 21,
+   "y": 744.9356000000001,
+   "text": "correspondant au 26 novembre 2006, modifié et complété,"
+  },
+  {
+   "type": "orphan",
+   "page": 21,
+   "y": 739.5576000000003,
+   "text": "— Ilyes Mostefa, représentant du ministre chargé de la"
+  },
+  {
+   "type": "orphan",
+   "page": 21,
+   "y": 731.1356000000002,
+   "text": "fixant les règles techniques de conception, d’exploitation et"
+  },
+  {
+   "type": "orphan",
+   "page": 21,
+   "y": 726.0476000000003,
+   "text": "pêche ;"
+  },
+  {
+   "type": "orphan",
+   "page": 21,
+   "y": 717.3356000000002,
+   "text": "d’entretien du réseau de transport de l’électricité ;"
+  },
+  {
+   "type": "orphan",
+   "page": 21,
+   "y": 695.5286000000003,
+   "text": "————H————"
+  },
+  {
+   "type": "orphan",
+   "page": 21,
+   "y": 675.9356000000002,
+   "text": "correspondant au 31 mai 2021 fixant les attributions du"
+  },
+  {
+   "type": "orphan",
+   "page": 21,
+   "y": 647.2796000000004,
+   "text": "2021 portant délégation de signature au"
+  },
+  {
+   "type": "orphan",
+   "page": 21,
+   "y": 620.7356000000003,
+   "text": "janvier 2015 fixant le règlement technique relatif aux ————"
+  },
+  {
+   "type": "orphan",
+   "page": 21,
+   "y": 606.9356000000004,
+   "text": "spécifications techniques de maintenance des ouvrages de"
+  },
+  {
+   "type": "orphan",
+   "page": 21,
+   "y": 593.1356000000004,
+   "text": "transport de l’électricité ; Le ministre de la poste et des télécommunications,"
+  },
+  {
+   "type": "orphan",
+   "page": 21,
+   "y": 559.9866000000004,
+   "text": "Arrête :"
+  },
+  {
+   "type": "orphan",
+   "page": 21,
+   "y": 552.5896000000005,
+   "text": "1442 correspondant au 7 juillet 2021 portant nomination des"
+  },
+  {
+   "type": "orphan",
+   "page": 21,
+   "y": 539.0796000000005,
+   "text": "membres du Gouvernement ;"
+  },
+  {
+   "type": "orphan",
+   "page": 21,
+   "y": 498.9976000000004,
+   "text": "2015 fixant le règlement technique relatif aux spécifications correspondant au 6 juillet 2020 fixant les attributions du"
+  },
+  {
+   "type": "orphan",
+   "page": 21,
+   "y": 485.19760000000036,
+   "text": "techniques de maintenance des ouvrages de transport de ministre de la poste et des télécommunications ;"
+  },
+  {
+   "type": "orphan",
+   "page": 21,
+   "y": 444.5096000000005,
+   "text": "correspondant au 6 juillet 2020 portant organisation de"
+  },
+  {
+   "type": "orphan",
+   "page": 21,
+   "y": 430.9996000000005,
+   "text": "l'administration centrale du ministère de la poste et des"
+  },
+  {
+   "type": "orphan",
+   "page": 21,
+   "y": 407.69360000000034,
+   "text": "de la République algérienne démocratique et populaire."
+  },
+  {
+   "type": "orphan",
+   "page": 21,
+   "y": 363.44960000000054,
+   "text": "septembre 2021. Gouvernement à déléguer leur signature ;"
+  },
+  {
+   "type": "orphan",
+   "page": 21,
+   "y": 322.91960000000057,
+   "text": "correspondant au 4 mai 2021 portant nomination de"
+  },
+  {
+   "type": "orphan",
+   "page": 21,
+   "y": 309.4096000000006,
+   "text": "M. Ammar Chott, sous-directeur des moyens généraux au"
+  },
+  {
+   "type": "orphan",
+   "page": 21,
+   "y": 295.8996000000006,
+   "text": "ministère de la poste et des télécommunications ;"
+  },
+  {
+   "type": "orphan",
+   "page": 21,
+   "y": 286.0756000000003,
+   "text": "MINISTERE DE LA POSTE"
+  },
+  {
+   "type": "orphan",
+   "page": 21,
+   "y": 272.2756000000003,
+   "text": "ET DES TELECOMMUNICATIONS"
+  },
+  {
+   "type": "orphan",
+   "page": 21,
+   "y": 263.21060000000057,
+   "text": "Arrête :"
+  },
+  {
+   "type": "orphan",
+   "page": 21,
+   "y": 204.91860000000062,
+   "text": "1437 correspondant au 20 janvier 2016 fixant la généraux, à l'effet de signer, au nom du ministre de la poste et"
+  },
+  {
+   "type": "orphan",
+   "page": 21,
+   "y": 191.40860000000063,
+   "text": "liste nominative des membres du conseil des télécommunications, tous actes et décisions, à l'exclusion"
+  },
+  {
+   "type": "orphan",
+   "page": 21,
+   "y": 161.87560000000022,
+   "text": "fréquences."
+  },
+  {
+   "type": "orphan",
+   "page": 21,
+   "y": 147.96560000000022,
+   "text": "————"
+  },
+  {
+   "type": "orphan",
+   "page": 21,
+   "y": 128.86460000000065,
+   "text": "de la République algérienne démocratique et populaire."
+  },
+  {
+   "type": "orphan",
+   "page": 21,
+   "y": 88.50360000000022,
+   "text": "au 20 janvier 2016 fixant la liste nominative des membres septembre 2021."
+  },
+  {
+   "type": "orphan",
+   "page": 21,
+   "y": 74.70360000000022,
+   "text": "du conseil d’administration de l’agence nationale des"
+  },
+  {
+   "type": "orphan",
+   "page": 21,
+   "y": 61.31460000000064,
+   "text": "fréquences, est modifié comme suit : Karim BIBI-TRIKI."
+  },
+  {
+   "type": "orphan",
+   "page": 22,
+   "y": 736.5156000000001,
+   "text": "ET DE LA SECURITE HYDRIQUE correspondant au 19 juillet 2017 portant composition"
+  },
+  {
+   "type": "orphan",
+   "page": 22,
+   "y": 724.4446000000004,
+   "text": "des membres du comité du bassin hydrographique"
+  },
+  {
+   "type": "orphan",
+   "page": 22,
+   "y": 712.9746000000004,
+   "text": "« Constantinois-Seybousse-Mellègue »."
+  },
+  {
+   "type": "orphan",
+   "page": 22,
+   "y": 647.0456000000003,
+   "text": "———— composition des membres du comité du bassin"
+  },
+  {
+   "type": "orphan",
+   "page": 22,
+   "y": 632.5646000000002,
+   "text": "hydrographique « Constantinois-Seybousse-Mellègue », est"
+  },
+  {
+   "type": "orphan",
+   "page": 22,
+   "y": 602.3556000000003,
+   "text": "juillet 2017, modifié, portant composition des membres du « le comité présidé par M. Bougueroua Omar, représentant"
+  },
+  {
+   "type": "orphan",
+   "page": 22,
+   "y": 591.1856000000004,
+   "text": "comité du bassin hydrographique « Algérois-Hodna-"
+  },
+  {
+   "type": "orphan",
+   "page": 22,
+   "y": 586.6846,
+   "text": "du ministre chargé des ressources en eau, est composé des"
+  },
+  {
+   "type": "orphan",
+   "page": 22,
+   "y": 580.0156000000004,
+   "text": "Soummam », est modifié comme suit :"
+  },
+  {
+   "type": "orphan",
+   "page": 22,
+   "y": 575.2146,
+   "text": "membres suivants :"
+  },
+  {
+   "type": "orphan",
+   "page": 22,
+   "y": 557.6756000000004,
+   "text": "« le comité présidé par M. Ladjal Farid, représentant du"
+  },
+  {
+   "type": "orphan",
+   "page": 22,
+   "y": 552.2746,
+   "text": "Au titre de l'administration, Mme. MM. :"
+  },
+  {
+   "type": "orphan",
+   "page": 22,
+   "y": 546.5056000000004,
+   "text": "ministre chargé des ressources en eau, est composé des"
+  },
+  {
+   "type": "orphan",
+   "page": 22,
+   "y": 535.3356000000005,
+   "text": "membres suivants : — Boutata Hafid, représentant du ministre chargé des"
+  },
+  {
+   "type": "orphan",
+   "page": 22,
+   "y": 523.6655999999999,
+   "text": "collectivités locales ;"
+  },
+  {
+   "type": "orphan",
+   "page": 22,
+   "y": 512.9956000000004,
+   "text": "Au titre de l'administration, Mme. et MM. :"
+  },
+  {
+   "type": "orphan",
+   "page": 22,
+   "y": 506.52659999999986,
+   "text": "— Messikh Karima, représentante du ministre chargé des"
+  },
+  {
+   "type": "orphan",
+   "page": 22,
+   "y": 496.15660000000037,
+   "text": "— Machouk Mohamed, représentant du ministre chargé finances ;"
+  },
+  {
+   "type": "orphan",
+   "page": 22,
+   "y": 484.98660000000035,
+   "text": "des collectivités locales ;"
+  },
+  {
+   "type": "orphan",
+   "page": 22,
+   "y": 426.5005999999998,
+   "text": "— Ben Seradj Djamel Eddine, représentant du ministre"
+  },
+  {
+   "type": "orphan",
+   "page": 22,
+   "y": 417.63060000000036,
+   "text": "— Zemmouri Karim, représentant du ministre chargé de chargé de l'agriculture ;"
+  },
+  {
+   "type": "orphan",
+   "page": 22,
+   "y": 406.46060000000034,
+   "text": "l'aménagement du territoire ;"
+  },
+  {
+   "type": "orphan",
+   "page": 22,
+   "y": 397.89159999999976,
+   "text": "— Daas Mohamed Adil, représentant du ministre chargé"
+  },
+  {
+   "type": "orphan",
+   "page": 22,
+   "y": 372.78260000000034,
+   "text": "— Bensemmane Radia, représentante du ministre chargé — Manseur Abdelmadjid, représentant du ministre chargé"
+  },
+  {
+   "type": "orphan",
+   "page": 22,
+   "y": 361.6126000000003,
+   "text": "de la santé ; de l'éducation nationale ;"
+  },
+  {
+   "type": "orphan",
+   "page": 22,
+   "y": 322.43360000000035,
+   "text": "Au titre des collectivités territoriales, MM. :"
+  },
+  {
+   "type": "orphan",
+   "page": 22,
+   "y": 317.7335999999997,
+   "text": "Au titre des collectivités territoriales, Mmes. MM. :"
+  },
+  {
+   "type": "orphan",
+   "page": 22,
+   "y": 305.31060000000036,
+   "text": "— Ben Badi Ali, représentant de la wilaya de Tipaza ;"
+  },
+  {
+   "type": "orphan",
+   "page": 22,
+   "y": 300.5945999999997,
+   "text": "— Bouacha Ben Ouareth, représentant de la wilaya de"
+  },
+  {
+   "type": "orphan",
+   "page": 22,
+   "y": 289.12459999999965,
+   "text": "— Bechani Nasserddine, représentant de la wilaya de Souk Ahras ;"
+  },
+  {
+   "type": "orphan",
+   "page": 22,
+   "y": 277.01760000000036,
+   "text": "Médéa ;"
+  },
+  {
+   "type": "orphan",
+   "page": 22,
+   "y": 271.98559999999964,
+   "text": "— Graiche Noureddine, représentant de la wilaya de"
+  },
+  {
+   "type": "orphan",
+   "page": 22,
+   "y": 260.5155999999996,
+   "text": "— Benhouria Mourad, représentant de la wilaya de Bordj Guelma ;"
+  },
+  {
+   "type": "orphan",
+   "page": 22,
+   "y": 248.7246000000004,
+   "text": "Bou Arréridj ;"
+  },
+  {
+   "type": "orphan",
+   "page": 22,
+   "y": 243.37659999999963,
+   "text": "— Arabi Abderahman, représentant de la wilaya de"
+  },
+  {
+   "type": "orphan",
+   "page": 22,
+   "y": 231.90659999999963,
+   "text": "— Allouche Abdelkarim, représentant de la wilaya de Tébessa ;"
+  },
+  {
+   "type": "orphan",
+   "page": 22,
+   "y": 220.43160000000043,
+   "text": "Blida ;"
+  },
+  {
+   "type": "orphan",
+   "page": 22,
+   "y": 214.76759999999962,
+   "text": "— Bougoffa Amina, représentante de la wilaya de"
+  },
+  {
+   "type": "orphan",
+   "page": 22,
+   "y": 192.13860000000045,
+   "text": "Boumerdès ;"
+  },
+  {
+   "type": "orphan",
+   "page": 22,
+   "y": 186.1585999999996,
+   "text": "— Djoudi Bensalah, représentant de la wilaya de Batna ;"
+  },
+  {
+   "type": "orphan",
+   "page": 22,
+   "y": 175.01560000000046,
+   "text": "— Hamadouche Mohamed, représentant de la wilaya de"
+  },
+  {
+   "type": "orphan",
+   "page": 22,
+   "y": 169.0195999999996,
+   "text": "— Gasmi Ramdane, représentant de la wilaya de Skikda ;"
+  },
+  {
+   "type": "orphan",
+   "page": 22,
+   "y": 163.84560000000047,
+   "text": "Djelfa ;"
+  },
+  {
+   "type": "orphan",
+   "page": 22,
+   "y": 151.8805999999996,
+   "text": "— Briki Djamila, représentante de la wilaya de Annaba ;"
+  },
+  {
+   "type": "orphan",
+   "page": 22,
+   "y": 134.74159999999958,
+   "text": "— Chebri Abdelkrim, représentant de la wilaya de Sétif ;"
+  },
+  {
+   "type": "orphan",
+   "page": 22,
+   "y": 129.5996000000005,
+   "text": "— Boukercha Kamel, représentant de la wilaya d'Alger ;"
+  },
+  {
+   "type": "orphan",
+   "page": 22,
+   "y": 117.60259999999957,
+   "text": "— Mechati Mostefa, représentant de la wilaya de Jijel ;"
+  },
+  {
+   "type": "orphan",
+   "page": 22,
+   "y": 112.47660000000049,
+   "text": "— Mezarket Belaid, représentant de la wilaya de Béjaïa ;"
+  },
+  {
+   "type": "orphan",
+   "page": 22,
+   "y": 100.46359999999957,
+   "text": "— Latrache Djamel, représentant de la wilaya de"
+  },
+  {
+   "type": "orphan",
+   "page": 22,
+   "y": 95.3536000000005,
+   "text": "— Beghoura Nabil, représentant de la wilaya de M'Sila ;"
+  },
+  {
+   "type": "orphan",
+   "page": 22,
+   "y": 88.99359999999957,
+   "text": "Khenchela ;"
+  },
+  {
+   "type": "orphan",
+   "page": 22,
+   "y": 78.2306000000005,
+   "text": "— Smail Abdelkarim, représentant de la wilaya de Bouira."
+  },
+  {
+   "type": "orphan",
+   "page": 22,
+   "y": 71.85459999999958,
+   "text": "— Lecheheb Messaoud, représentant de la wilaya de"
+  },
+  {
+   "type": "orphan",
+   "page": 23,
+   "y": 758.7416000000004,
+   "text": "— Azza Abdelhamid, représentant de la wilaya d'Oum — Hafsi El Kaima, représentante de la wilaya de Naâma ;"
+  },
+  {
+   "type": "orphan",
+   "page": 23,
+   "y": 747.8356000000001,
+   "text": "El Bouaghi ;"
+  },
+  {
+   "type": "orphan",
+   "page": 23,
+   "y": 741.6226000000004,
+   "text": "— Barkelit Laid, représentant de la wilaya de Sidi Bel"
+  },
+  {
+   "type": "orphan",
+   "page": 23,
+   "y": 731.1666000000001,
+   "text": "— Mokhnache Abdel Nacer, représentant de la wilaya Abbès ;"
+  },
+  {
+   "type": "orphan",
+   "page": 23,
+   "y": 720.1666000000001,
+   "text": "d'El Tarf."
+  },
+  {
+   "type": "orphan",
+   "page": 23,
+   "y": 713.0536000000003,
+   "text": "— Zeghb Elkhoukh M'Hamed, représentant de la wilaya"
+  },
+  {
+   "type": "orphan",
+   "page": 23,
+   "y": 701.6036000000003,
+   "text": "Au titre des organismes de gestion des services de l'eau, de Saïda ;"
+  },
+  {
+   "type": "orphan",
+   "page": 23,
+   "y": 685.6666000000001,
+   "text": "MM : — Belaid Rachid, représentant de la wilaya de Tlemcen ;"
+  },
+  {
+   "type": "orphan",
+   "page": 23,
+   "y": 668.4976000000001,
+   "text": "— Mokrani Kamel, représentant de l'agence nationale des — Bouziane Abdelkader, représentant de la wilaya de"
+  },
+  {
+   "type": "orphan",
+   "page": 23,
+   "y": 656.9976000000001,
+   "text": "barrages et transferts ; Mostaganem."
+  },
+  {
+   "type": "orphan",
+   "page": 23,
+   "y": 639.8286000000002,
+   "text": "— Kasmi Kamel, représentant de l'algérienne des eaux ;"
+  },
+  {
+   "type": "orphan",
+   "page": 23,
+   "y": 633.1356000000002,
+   "text": "Au titre des organismes de gestion des services de l'eau,"
+  },
+  {
+   "type": "orphan",
+   "page": 23,
+   "y": 622.6596000000002,
+   "text": "— Hireche Hakim, représentant de l'office national de MM. :"
+  },
+  {
+   "type": "orphan",
+   "page": 23,
+   "y": 611.1596000000002,
+   "text": "l'assainissement ;"
+  },
+  {
+   "type": "orphan",
+   "page": 23,
+   "y": 593.9906000000002,
+   "text": "— Labadlia Redouane, représentant de l'office national de"
+  },
+  {
+   "type": "orphan",
+   "page": 23,
+   "y": 582.4906000000002,
+   "text": "l'irrigation et du drainage ;"
+  },
+  {
+   "type": "orphan",
+   "page": 23,
+   "y": 555.0316000000003,
+   "text": "————H———— — Nedjai Mohamed, représentant de l'office national de"
+  },
+  {
+   "type": "orphan",
+   "page": 23,
+   "y": 541.6396,
+   "text": "l'irrigation et du drainage."
+  },
+  {
+   "type": "orphan",
+   "page": 23,
+   "y": 509.1416000000002,
+   "text": "correspondant au 19 juillet 2017 portant"
+  },
+  {
+   "type": "orphan",
+   "page": 23,
+   "y": 486.1416000000002,
+   "text": "hydrographique « Oranie-Chott Chergui ». — Ben Ahmed Belkhir, représentant de la chambre"
+  },
+  {
+   "type": "orphan",
+   "page": 23,
+   "y": 475.1316000000002,
+   "text": "———— nationale de la pêche et de l'aquaculture de la wilaya"
+  },
+  {
+   "type": "orphan",
+   "page": 23,
+   "y": 461.6015999999999,
+   "text": "d'Oran ;"
+  },
+  {
+   "type": "orphan",
+   "page": 23,
+   "y": 433.0325999999999,
+   "text": "19 juillet 2017, modifié, portant composition des membres commerce et d'industrie ;"
+  },
+  {
+   "type": "orphan",
+   "page": 23,
+   "y": 420.6216000000003,
+   "text": "du comité du bassin hydrographique « Oranie-Chott"
+  },
+  {
+   "type": "orphan",
+   "page": 23,
+   "y": 409.7216000000003,
+   "text": "Chergui », est modifié comme suit :"
+  },
+  {
+   "type": "orphan",
+   "page": 23,
+   "y": 404.4735999999999,
+   "text": "————H————"
+  },
+  {
+   "type": "orphan",
+   "page": 23,
+   "y": 387.9216000000003,
+   "text": "« le comité présidé par Mme. Lehtihat Lamia,"
+  },
+  {
+   "type": "orphan",
+   "page": 23,
+   "y": 377.0216000000003,
+   "text": "représentante du ministre chargé des ressources en eau, est"
+  },
+  {
+   "type": "orphan",
+   "page": 23,
+   "y": 358.7836,
+   "text": "correspondant au 19 juillet 2017 portant"
+  },
+  {
+   "type": "orphan",
+   "page": 23,
+   "y": 347.3336,
+   "text": "Au titre de l'administration, Mme. et MM. : composition des membres du comité du bassin"
+  },
+  {
+   "type": "orphan",
+   "page": 23,
+   "y": 335.8836,
+   "text": "hydrographique « Cheliff- Zahrez »."
+  },
+  {
+   "type": "orphan",
+   "page": 23,
+   "y": 327.7526000000003,
+   "text": "— Mahmoudi Ahmed, représentant du ministre chargé des ————"
+  },
+  {
+   "type": "orphan",
+   "page": 23,
+   "y": 316.85260000000034,
+   "text": "collectivités locales ;"
+  },
+  {
+   "type": "orphan",
+   "page": 23,
+   "y": 278.51360000000005,
+   "text": "19 juillet 2017, modifié, portant composition des membres"
+  },
+  {
+   "type": "orphan",
+   "page": 23,
+   "y": 255.6136000000001,
+   "text": "modifié comme suit :"
+  },
+  {
+   "type": "orphan",
+   "page": 23,
+   "y": 209.81360000000012,
+   "text": "membres suivants :"
+  },
+  {
+   "type": "orphan",
+   "page": 23,
+   "y": 186.91360000000012,
+   "text": "— Djaballah Farid, représentant du ministre chargé de Au titre de l'administration, MM. :"
+  },
+  {
+   "type": "orphan",
+   "page": 23,
+   "y": 173.40060000000037,
+   "text": "l'industrie ; — Benchaib Fayçal, représentant du ministre chargé des"
+  },
+  {
+   "type": "orphan",
+   "page": 23,
+   "y": 135.03160000000037,
+   "text": "Au titre des collectivités territoriales, Mme. et MM. :"
+  },
+  {
+   "type": "orphan",
+   "page": 23,
+   "y": 118.46260000000035,
+   "text": "— Labgaa Moussa, représentant de la wilaya d'Oran ;"
+  },
+  {
+   "type": "orphan",
+   "page": 23,
+   "y": 101.89360000000035,
+   "text": "— Bessayah Halim, représentant de la wilaya de"
+  },
+  {
+   "type": "orphan",
+   "page": 23,
+   "y": 74.42460000000034,
+   "text": "— Hedjiedj Boualem, représentant de la wilaya de Aïn — Tahri Meyssoum, représentant du ministre chargé de"
+  },
+  {
+   "type": "orphan",
+   "page": 23,
+   "y": 63.52460000000033,
+   "text": "Témouchent ; l'agriculture ;"
+  },
+  {
+   "type": "orphan",
+   "page": 24,
+   "y": 746.7356000000001,
+   "text": "de la santé ;"
+  },
+  {
+   "type": "orphan",
+   "page": 24,
+   "y": 705.2816000000005,
+   "text": "Au titre des collectivités territoriales, MM. : — Barou Abdelkader, représentant du ministre chargé de"
+  },
+  {
+   "type": "orphan",
+   "page": 24,
+   "y": 693.1316000000005,
+   "text": "l'aménagement du territoire ;"
+  },
+  {
+   "type": "orphan",
+   "page": 24,
+   "y": 687.3976000000001,
+   "text": "— Ray Slimane, représentant de la wilaya de Tissemsilt ;"
+  },
+  {
+   "type": "orphan",
+   "page": 24,
+   "y": 669.7286000000001,
+   "text": "— Mahmoudi Khathir, représentant de la wilaya de"
+  },
+  {
+   "type": "orphan",
+   "page": 24,
+   "y": 657.7286000000001,
+   "text": "Tiaret ; — Aroua Manel, représentante du ministre chargé de la"
+  },
+  {
+   "type": "orphan",
+   "page": 24,
+   "y": 645.3436000000006,
+   "text": "santé ;"
+  },
+  {
+   "type": "orphan",
+   "page": 24,
+   "y": 640.0596000000002,
+   "text": "— Bouali Mohamed, représentant de la wilaya de Chlef ;"
+  },
+  {
+   "type": "orphan",
+   "page": 24,
+   "y": 622.3906000000002,
+   "text": "— Lamri Rachid, représentant de la wilaya de Relizane ;"
+  },
+  {
+   "type": "orphan",
+   "page": 24,
+   "y": 604.7216000000002,
+   "text": "— Benyamina Abdelkader, représentant de la wilaya de Au titre des collectivités territoriales, MM. :"
+  },
+  {
+   "type": "orphan",
+   "page": 24,
+   "y": 592.7216000000002,
+   "text": "Aïn Defla."
+  },
+  {
+   "type": "orphan",
+   "page": 24,
+   "y": 585.4056000000007,
+   "text": "— Kerzazi Miloud, représentant de la wilaya d'Adrar ;"
+  },
+  {
+   "type": "orphan",
+   "page": 24,
+   "y": 568.8416000000002,
+   "text": "Au titre des organismes de gestion des services de l'eau, — Bouchair Ramdane, représentant de la wilaya de"
+  },
+  {
+   "type": "orphan",
+   "page": 24,
+   "y": 556.7216000000002,
+   "text": "MM. : Ghardaïa ;"
+  },
+  {
+   "type": "orphan",
+   "page": 24,
+   "y": 489.8296000000008,
+   "text": "— Boudjaada Saad, représentant de l'office national de Laghouat ;"
+  },
+  {
+   "type": "orphan",
+   "page": 24,
+   "y": 474.0456000000002,
+   "text": "l'irrigation et du drainage. — Bennari Mohamed, représentant de la wilaya d'lllizi :"
+  },
+  {
+   "type": "orphan",
+   "page": 24,
+   "y": 402.70760000000024,
+   "text": "nationale de la pêche et de l'aquaculture de la wilaya de — Kheddim Allal, représentant de la wilaya de Béchar ;"
+  },
+  {
+   "type": "orphan",
+   "page": 24,
+   "y": 390.70760000000024,
+   "text": "Chlef ;"
+  },
+  {
+   "type": "orphan",
+   "page": 24,
+   "y": 382.9156000000007,
+   "text": "— Belanouar Habib, représentant de la wilaya de"
+  },
+  {
+   "type": "orphan",
+   "page": 24,
+   "y": 363.11060000000026,
+   "text": "————H————"
+  },
+  {
+   "type": "orphan",
+   "page": 24,
+   "y": 301.15860000000026,
+   "text": "composition des membres du comité du bassin"
+  },
+  {
+   "type": "orphan",
+   "page": 24,
+   "y": 277.04860000000025,
+   "text": "———— — Djabali Fateh, représentant de l'office national de"
+  },
+  {
+   "type": "orphan",
+   "page": 24,
+   "y": 263.03960000000075,
+   "text": "l'assainissement ;"
+  },
+  {
+   "type": "orphan",
+   "page": 24,
+   "y": 229.0386000000003,
+   "text": "juillet 2017, modifié, portant composition des membres du"
+  },
+  {
+   "type": "orphan",
+   "page": 24,
+   "y": 220.92060000000077,
+   "text": "comité du bassin hydrographique « Sahara », est modifié Au titre des organisations professionnelles, MM. :"
+  },
+  {
+   "type": "orphan",
+   "page": 24,
+   "y": 205.0386000000003,
+   "text": "comme suit : — Remma Salah, représentant de la chambre nationale"
+  },
+  {
+   "type": "orphan",
+   "page": 24,
+   "y": 190.95160000000078,
+   "text": "d'agriculture ;"
+  },
+  {
+   "type": "orphan",
+   "page": 24,
+   "y": 181.0386000000003,
+   "text": "« le comité présidé par M. Moustiri Abdelatif, représentant"
+  },
+  {
+   "type": "orphan",
+   "page": 24,
+   "y": 173.1326000000008,
+   "text": "du ministre chargé des ressources en eau, est composé des — Lazaar Abdelhakim, représentant de la chambre"
+  },
+  {
+   "type": "orphan",
+   "page": 24,
+   "y": 160.9826000000008,
+   "text": "membres suivants : nationale de la pêche et de l'aquaculture de la wilaya de"
+  },
+  {
+   "type": "orphan",
+   "page": 24,
+   "y": 148.83260000000078,
+   "text": "Ouargla ;"
+  },
+  {
+   "type": "orphan",
+   "page": 24,
+   "y": 133.0386000000003,
+   "text": "Au titre de l'administration, Mmes. et MM. : — Azzi Soltane, représentant de la chambre de commerce"
+  },
+  {
+   "type": "orphan",
+   "page": 24,
+   "y": 118.86360000000077,
+   "text": "— Aissat Ali, représentant du ministre chargé des et d'industrie ;"
+  },
+  {
+   "type": "orphan",
+   "page": 24,
+   "y": 71.65809999999999,
+   "text": "Imprimerie Officielle - Les Vergers, Bir-Mourad Raïs, BP 376 - ALGER-GARE"
+  }
+ ]
+}

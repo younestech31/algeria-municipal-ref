@@ -1,0 +1,1390 @@
+{
+ "meta": {
+  "missing": 153,
+  "resolved": 153,
+  "auto_ar_identity": 100,
+  "manual": 51,
+  "method": "AR-identity (sk_ar: NFKC+تطويل+تشكيل+همزات+اا) + إقران يدوي موثق بالوحيد المتبقي داخل الولاية"
+ },
+ "resolved": [
+  {
+   "code": "1624",
+   "wilaya": "16",
+   "ref_fr": "Hammamet",
+   "ref_ar": "الحمّامات",
+   "alias_fr": "Hammamet",
+   "repo_ar": "الحمامات",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "5210",
+   "wilaya": "52",
+   "ref_fr": "Tamtert",
+   "ref_ar": "تامترت",
+   "alias_fr": "Tamtert",
+   "repo_ar": "تامترت",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "0201",
+   "wilaya": "02",
+   "ref_fr": "Chief",
+   "ref_ar": "الشلف",
+   "alias_fr": "Chlef",
+   "repo_ar": "الشلف",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "0203",
+   "wilaya": "02",
+   "ref_fr": "Benafria",
+   "ref_ar": "بنايرية",
+   "alias_fr": "Benairia",
+   "repo_ar": "بنايرية",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "0216",
+   "wilaya": "02",
+   "ref_fr": "J Oued Goussine",
+   "ref_ar": "واد ڨوسين",
+   "alias_fr": "Oued Ghoussine",
+   "repo_ar": "وادي قوسين",
+   "evidence": "يدوي: ref \"J Oued Goussine\"/واد ڨوسين ≡ وادي قوسين (شوائب OCR-1985)"
+  },
+  {
+   "code": "0225",
+   "wilaya": "02",
+   "ref_fr": "Souk El Bagar",
+   "ref_ar": "سيدي عبد الرحمان",
+   "alias_fr": "Sidi Abderrahmane",
+   "repo_ar": "سيدي عبد الرحمن",
+   "evidence": "يدوي: ref FR \"Souk El Bagar\" فاسد؛ AR سيدي عبد الرحمان ≡ عبد الرحمن"
+  },
+  {
+   "code": "0228",
+   "wilaya": "02",
+   "ref_fr": "Labiod Medjadja",
+   "ref_ar": "الأبيض مجاجة",
+   "alias_fr": "Labiodh Medjadja",
+   "repo_ar": "الأبيض مجاجة",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "0404",
+   "wilaya": "04",
+   "ref_fr": "Behir Cherguli",
+   "ref_ar": "بحير الشرڨي",
+   "alias_fr": "Behir Chergui",
+   "repo_ar": "بحير الشرقي",
+   "evidence": "يدوي: ref \"Behir Cherguli\"/الشرڨي ≡ الشرقي (ڤ→ق)"
+  },
+  {
+   "code": "0405",
+   "wilaya": "04",
+   "ref_fr": "Amiria",
+   "ref_ar": "العامرية",
+   "alias_fr": "El Amiria",
+   "repo_ar": "العامرية",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "0413",
+   "wilaya": "04",
+   "ref_fr": "Hanchir Toumghanj",
+   "ref_ar": "هنشير تومغني",
+   "alias_fr": "Hanchir Toumghani",
+   "repo_ar": "هنشير تومغني",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "0419",
+   "wilaya": "04",
+   "ref_fr": "Boughrara Saoudi",
+   "ref_ar": "الفجوج بوغرارة سعودى",
+   "alias_fr": "El Fedjoudj Boughrara Saoudi",
+   "repo_ar": "الفجوج بوغرارة سعودي",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "0420",
+   "wilaya": "04",
+   "ref_fr": "Ouled Zouat",
+   "ref_ar": "أولاد زواي",
+   "alias_fr": "Ouled Zouai",
+   "repo_ar": "أولاد زواي",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "0426",
+   "wilaya": "04",
+   "ref_fr": "Rahia",
+   "ref_ar": "الراحية",
+   "alias_fr": "El Rahia",
+   "repo_ar": "الرحية",
+   "evidence": "يدوي: ref \"Rahia\"/الراحية ≡ الرحية (ألف OCR زائدة)"
+  },
+  {
+   "code": "0608",
+   "wilaya": "06",
+   "ref_fr": "Souk El Thenine",
+   "ref_ar": "ﺳﻮق اﻻﺛﻨﻴﻦ",
+   "alias_fr": "Souk El Ténine",
+   "repo_ar": "سوق لإثنين",
+   "evidence": "يدوي: ref AR (presentation forms) سوق الاثنين ≡ سوق لإثنين (خطأ طباعي repo موثق)"
+  },
+  {
+   "code": "0609",
+   "wilaya": "06",
+   "ref_fr": "Sidi Said",
+   "ref_ar": "مسيسنة",
+   "alias_fr": "M'Cisna",
+   "repo_ar": "مسيسنة",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "0618",
+   "wilaya": "06",
+   "ref_fr": "Ifelain Ilmathen",
+   "ref_ar": "افناين الماثن",
+   "alias_fr": "Fenaïa Ilmaten",
+   "repo_ar": "فناية الماثن",
+   "evidence": "يدوي: ref \"Ifelain Ilmathen\"/افناين الماثن ≡ فناية الماثن (إملاء 1985)"
+  },
+  {
+   "code": "0640",
+   "wilaya": "06",
+   "ref_fr": "Kseur",
+   "ref_ar": "القصر",
+   "alias_fr": "El Kseur",
+   "repo_ar": "القصر",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "0645",
+   "wilaya": "06",
+   "ref_fr": "Draa Kaid",
+   "ref_ar": "ذراع القايد",
+   "alias_fr": "Draâ El-Kaïd",
+   "repo_ar": "ذراع القايد",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "0922",
+   "wilaya": "09",
+   "ref_fr": "Qued Djer",
+   "ref_ar": "وادي الجر",
+   "alias_fr": "Oued Djer",
+   "repo_ar": "وادي جر",
+   "evidence": "يدوي: ref \"Qued Djer\"/وادي الجر ≡ Oued Djer/وادي جر"
+  },
+  {
+   "code": "0924",
+   "wilaya": "09",
+   "ref_fr": "Bouarta",
+   "ref_ar": "بومرفة",
+   "alias_fr": "Bouarfa",
+   "repo_ar": "بوعرفة",
+   "evidence": "يدوي: ref \"Bouarta\"/بومرفة ≡ Bouarfa/بوعرفة"
+  },
+  {
+   "code": "1008",
+   "wilaya": "10",
+   "ref_fr": "Bezite",
+   "ref_ar": "آيت لعزيز",
+   "alias_fr": "Aït Laaziz",
+   "repo_ar": "أيت لعزيز",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "1020",
+   "wilaya": "10",
+   "ref_fr": "El Morra",
+   "ref_ar": "الحاكمية",
+   "alias_fr": "El Hakimia",
+   "repo_ar": "الحاكمية",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "1021",
+   "wilaya": "10",
+   "ref_fr": "El Khebouzgia",
+   "ref_ar": "الخبوزية",
+   "alias_fr": "El Khabouzia",
+   "repo_ar": "الخبوزية",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "1024",
+   "wilaya": "10",
+   "ref_fr": "El Isseri",
+   "ref_ar": "زبربر",
+   "alias_fr": "Zbarbar",
+   "repo_ar": "زبربر",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "1036",
+   "wilaya": "10",
+   "ref_fr": "Bir Ghbaiou",
+   "ref_ar": "بئر غبالو",
+   "alias_fr": "Bir Ghbalou",
+   "repo_ar": "بئر غبالو",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "1043",
+   "wilaya": "10",
+   "ref_fr": "Taourirt",
+   "ref_ar": "آث منصور",
+   "alias_fr": "Ath Mansour",
+   "repo_ar": "آث  منصور",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "1044",
+   "wilaya": "10",
+   "ref_fr": "Bl Madjen",
+   "ref_ar": "المقراني",
+   "alias_fr": "El Mokrani",
+   "repo_ar": "المقراني",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "1505",
+   "wilaya": "15",
+   "ref_fr": "Souamas",
+   "ref_ar": "صوامع",
+   "alias_fr": "Souamaa",
+   "repo_ar": "صوامـــع",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "1515",
+   "wilaya": "15",
+   "ref_fr": "Bent Atss!",
+   "ref_ar": "بني عيسي",
+   "alias_fr": "Beni Aïssi",
+   "repo_ar": "بني عيسي",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "1519",
+   "wilaya": "15",
+   "ref_fr": "Noula Oumalou",
+   "ref_ar": "إيلولة أمالو",
+   "alias_fr": "Iloula Oumalou",
+   "repo_ar": "إيلولة أومـــالو",
+   "evidence": "يدوي: ref \"Noula Oumalou\"/إيلولة أمالو ≡ إيلولة أومالو (واو OCR ساقطة)"
+  },
+  {
+   "code": "1521",
+   "wilaya": "15",
+   "ref_fr": "Larba Nath Irathen",
+   "ref_ar": "الأربعاء نايت إيراثن",
+   "alias_fr": "Larbaa N'Aït Irathen",
+   "repo_ar": "الأربعــاء ناث إيراثن",
+   "evidence": "يدوي: ref \"Larba Nath Irathen\"/نايت إيراثن ≡ ناث إيراثن (صيغ ناث/نايت)"
+  },
+  {
+   "code": "1524",
+   "wilaya": "15",
+   "ref_fr": "OQuaguenoun",
+   "ref_ar": "واقنون",
+   "alias_fr": "Ouaguenoun",
+   "repo_ar": "واقنون",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "1525",
+   "wilaya": "15",
+   "ref_fr": "Ain Zaoula",
+   "ref_ar": "عين الزاوية",
+   "alias_fr": "Ain Zaouia",
+   "repo_ar": "عين الزاوية",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "1529",
+   "wilaya": "15",
+   "ref_fr": "Maatka",
+   "ref_ar": "المعاتقة",
+   "alias_fr": "Mâatkas",
+   "repo_ar": "معـــاتقة",
+   "evidence": "يدوي: ref \"Maatka\"/المعاتقة ≡ معاتقة (ال زائدة في ref)"
+  },
+  {
+   "code": "1530",
+   "wilaya": "15",
+   "ref_fr": "Ait Boumehdl",
+   "ref_ar": "آيت بومھدى",
+   "alias_fr": "Aït Boumahdi",
+   "repo_ar": "أيت بومهدي",
+   "evidence": "يدوي: ref \"Ait Boumehdl\"/آيت بومھدى ≡ أيت بومهدي (ھ/ه)"
+  },
+  {
+   "code": "1539",
+   "wilaya": "15",
+   "ref_fr": "Djebel Alissa Mimoun",
+   "ref_ar": "آيت عيسى ميمون",
+   "alias_fr": "Ait Aissa Mimoun",
+   "repo_ar": "أيت عيسى ميمون",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "1551",
+   "wilaya": "15",
+   "ref_fr": "Tizi N’Thlata",
+   "ref_ar": "تيزي نثلاثة",
+   "alias_fr": "Tizi N'Tleta",
+   "repo_ar": "تيزي نثلاثة",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "1552",
+   "wilaya": "15",
+   "ref_fr": "Beni Yennt",
+   "ref_ar": "بني يني",
+   "alias_fr": "Beni Yenni",
+   "repo_ar": "بني يني",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "1556",
+   "wilaya": "15",
+   "ref_fr": "Oued Ksari",
+   "ref_ar": "أيت يحي موسى",
+   "alias_fr": "Ait Yahia Moussa",
+   "repo_ar": "أيت يحي موسى",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "1557",
+   "wilaya": "15",
+   "ref_fr": "Souk El Thenine",
+   "ref_ar": "سوق الإثنين",
+   "alias_fr": "Souk El Tenine",
+   "repo_ar": "سوق الإثنين",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "1561",
+   "wilaya": "15",
+   "ref_fr": "Aghni Goughran",
+   "ref_ar": "آقنى قغران",
+   "alias_fr": "Agouni Gueghrane",
+   "repo_ar": "أقني قغران",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "1567",
+   "wilaya": "15",
+   "ref_fr": "Alt Toudert",
+   "ref_ar": "أيت تودرت",
+   "alias_fr": "Aït Toudert",
+   "repo_ar": "أيت تودرت",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "1604",
+   "wilaya": "16",
+   "ref_fr": "Hamma-Annassers",
+   "ref_ar": "حامة العناصر",
+   "alias_fr": "Belouizdad",
+   "repo_ar": "محمد بلوزداد",
+   "evidence": "يدوي: ref \"Hamma-Annassers\"/حامة العناصر ≡ Belouizdad/محمد بلوزداد (الوحيد المتبقي)"
+  },
+  {
+   "code": "1606",
+   "wilaya": "16",
+   "ref_fr": "Bologhine Ibnou Ziri",
+   "ref_ar": "بولوغين إبن زيري",
+   "alias_fr": "Bologhine",
+   "repo_ar": "بولوغين بن زيري",
+   "evidence": "يدوي: ref \"Bologhine Ibnou Ziri\"/إبن زيري ≡ بولوغين بن زيري"
+  },
+  {
+   "code": "1626",
+   "wilaya": "16",
+   "ref_fr": "Djasr Kacentina",
+   "ref_ar": "جسر قسنطينة",
+   "alias_fr": "Djasr Kasentina",
+   "repo_ar": "جسر قسنطينة",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "1633",
+   "wilaya": "16",
+   "ref_fr": "Les Eucalyptus",
+   "ref_ar": "الكاليتوس",
+   "alias_fr": "Eucalyptus",
+   "repo_ar": "الكاليتوس",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "1647",
+   "wilaya": "16",
+   "ref_fr": "Mahelma",
+   "ref_ar": "المعالمة",
+   "alias_fr": "Mâalma",
+   "repo_ar": "المعالمة",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "1821",
+   "wilaya": "18",
+   "ref_fr": "Khadrouch",
+   "ref_ar": "اولاد يحيى",
+   "alias_fr": "Ouled Yahia Khedrouche",
+   "repo_ar": "أولاد يحيى خدروش",
+   "evidence": "يدوي: ref \"Khadrouch\"/اولاد يحيى ≡ أولاد يحيى خدروش"
+  },
+  {
+   "code": "1823",
+   "wilaya": "18",
+   "ref_fr": "Keémir Oued Adjoul",
+   "ref_ar": "تيمير وادي عجول",
+   "alias_fr": "Kheïri Oued Adjoul",
+   "repo_ar": "خيري واد عجول",
+   "evidence": "يدوي: ref \"Keémir Oued Adjoul\"/تيمير واد عجول ≡ خيري واد عجول"
+  },
+  {
+   "code": "1912",
+   "wilaya": "19",
+   "ref_fr": "Maaoula",
+   "ref_ar": "معـاويـة",
+   "alias_fr": "Maaouia",
+   "repo_ar": "معاوية",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "1913",
+   "wilaya": "19",
+   "ref_fr": "Ain Légraj",
+   "ref_ar": "عين لڨراج",
+   "alias_fr": "Aïn Lagradj",
+   "repo_ar": "عين لقراج",
+   "evidence": "يدوي: ref \"Ain Légraj\"/عين لڨراج ≡ عين لقراج"
+  },
+  {
+   "code": "1929",
+   "wilaya": "19",
+   "ref_fr": "Beidha Bordj",
+   "ref_ar": "بيضاء برج",
+   "alias_fr": "Beïda Bordj",
+   "repo_ar": "بيضاء برج",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "1931",
+   "wilaya": "19",
+   "ref_fr": "Bazer Sakhra",
+   "ref_ar": "بازر الصخرة",
+   "alias_fr": "Bazer Sakra",
+   "repo_ar": "بازر سكرة",
+   "evidence": "يدوي: ref \"Bazer Sakhra\"/بازر الصخرة ≡ بازر سكرة"
+  },
+  {
+   "code": "1932",
+   "wilaya": "19",
+   "ref_fr": "Oum Ladioul",
+   "ref_ar": "حمــام السخنة",
+   "alias_fr": "Hammam Sokhna",
+   "repo_ar": "حمام السخنة",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "1937",
+   "wilaya": "19",
+   "ref_fr": "El Ouricta",
+   "ref_ar": "الأورسية",
+   "alias_fr": "El Ouricia",
+   "repo_ar": "أوريسيا",
+   "evidence": "يدوي: ref \"El Ouricta\"/الأورسية ≡ أوريسيا"
+  },
+  {
+   "code": "1945",
+   "wilaya": "19",
+   "ref_fr": "Tachouga",
+   "ref_ar": "تاشودة",
+   "alias_fr": "Tachouda",
+   "repo_ar": "تاشودة",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "1948",
+   "wilaya": "19",
+   "ref_fr": "Guelal Boutaleb",
+   "ref_ar": "قلال",
+   "alias_fr": "Guellal",
+   "repo_ar": "قلال",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "1951",
+   "wilaya": "19",
+   "ref_fr": "Ait Naoual Mezada",
+   "ref_ar": "آيت نوال مزادة",
+   "alias_fr": "Aït Nawal M'zada",
+   "repo_ar": "أيت نوال مزادة",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "1954",
+   "wilaya": "19",
+   "ref_fr": "Ait Tizt",
+   "ref_ar": "آيت تيزي",
+   "alias_fr": "Aït Tizi",
+   "repo_ar": "ايت تيزي",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "1956",
+   "wilaya": "19",
+   "ref_fr": "Guelta Zerka",
+   "ref_ar": "القلتة الزرقاء",
+   "alias_fr": "Guelta Zerga",
+   "repo_ar": "قلتة زرقاء",
+   "evidence": "يدوي: ref \"Guelta Zerka\"/القلتة الزرقاء ≡ قلتة زرقاء"
+  },
+  {
+   "code": "1957",
+   "wilaya": "19",
+   "ref_fr": "Oued £1 Barad",
+   "ref_ar": "واد البارد",
+   "alias_fr": "Oued El Bared",
+   "repo_ar": "واد البارد",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "2003",
+   "wilaya": "20",
+   "ref_fr": "Aïn Abid",
+   "ref_ar": "عين الحجر",
+   "alias_fr": "Aïn El Hadjar",
+   "repo_ar": "عين الحجر",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "2005",
+   "wilaya": "20",
+   "ref_fr": "Moulay Larbl",
+   "ref_ar": "موالي العربي",
+   "alias_fr": "Moulay Larbi",
+   "repo_ar": "مولاي العربي",
+   "evidence": "يدوي: ref \"Moulay Larbl\"/موالي العربي ≡ مولاي العربي"
+  },
+  {
+   "code": "2014",
+   "wilaya": "20",
+   "ref_fr": "Ouled Bratiim",
+   "ref_ar": "أولاد ابراھيم",
+   "alias_fr": "Ouled Brahim",
+   "repo_ar": "أولاد إبراهيم",
+   "evidence": "يدوي: ref \"Ouled Bratiim\"/اولاد ابراھيم ≡ أولاد إبراهيم"
+  },
+  {
+   "code": "2015",
+   "wilaya": "20",
+   "ref_fr": "Tireine",
+   "ref_ar": "تيرسين",
+   "alias_fr": "Tircine",
+   "repo_ar": "تيرسين",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "2103",
+   "wilaya": "21",
+   "ref_fr": "fl Hadaik",
+   "ref_ar": "الحدايق",
+   "alias_fr": "El Hadaik",
+   "repo_ar": "الحدائق",
+   "evidence": "يدوي: ref \"fl Hadaik\"/الحدايق ≡ الحدائق (ي/ئ OCR)"
+  },
+  {
+   "code": "2105",
+   "wilaya": "21",
+   "ref_fr": "Mohamed",
+   "ref_ar": "جندل",
+   "alias_fr": "Djendel Saadi Mohamed",
+   "repo_ar": "جندل سعدي محمد",
+   "evidence": "يدوي: ref \"Mohamed\" بترٌ من الاسم المركب؛ AR جندل ≡ جندل سعدي محمد"
+  },
+  {
+   "code": "2111",
+   "wilaya": "21",
+   "ref_fr": "Bent Zid",
+   "ref_ar": "بنى زيد",
+   "alias_fr": "Beni Zid",
+   "repo_ar": "بني زيد",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "2117",
+   "wilaya": "21",
+   "ref_fr": "ZerdaZas",
+   "ref_ar": "زردازة",
+   "alias_fr": "Zerdaza",
+   "repo_ar": "زردازة",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "2130",
+   "wilaya": "21",
+   "ref_fr": "Fu Fila",
+   "ref_ar": "فلفلة",
+   "alias_fr": "Filfila",
+   "repo_ar": "فلفلة",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "2131",
+   "wilaya": "21",
+   "ref_fr": "Cherala",
+   "ref_ar": "الشرايع",
+   "alias_fr": "Cheraia",
+   "repo_ar": "الشرايع",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "2209",
+   "wilaya": "22",
+   "ref_fr": "Mokrani",
+   "ref_ar": "بدر الدين المقراني",
+   "alias_fr": "Badredine El Mokrani",
+   "repo_ar": "بضرابين المقراني",
+   "evidence": "يدوي: ref \"Mokrani\"/بدر الدين المقراني ≡ Badredine El Mokrani (repo يطبع بضرابين — خطأ طباعي موثق)"
+  },
+  {
+   "code": "2213",
+   "wilaya": "22",
+   "ref_fr": "Timount",
+   "ref_ar": "تلموني",
+   "alias_fr": "Tilmouni",
+   "repo_ar": "تلموني",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "2219",
+   "wilaya": "22",
+   "ref_fr": "El Hacafba",
+   "ref_ar": "الحصيبة",
+   "alias_fr": "El Haçaiba",
+   "repo_ar": "الحصيبة",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "2247",
+   "wilaya": "22",
+   "ref_fr": "Chetouane Belafla",
+   "ref_ar": "شطوان بلايلة",
+   "alias_fr": "Chettouane Belaila",
+   "repo_ar": "شيطوان البلايلة",
+   "evidence": "يدوي: ref \"Chetouane Belafla\"/شطوان بلايلة ≡ شيطوان البلايلة"
+  },
+  {
+   "code": "2305",
+   "wilaya": "23",
+   "ref_fr": "El Bount",
+   "ref_ar": "البوني",
+   "alias_fr": "El Bouni",
+   "repo_ar": "البوني",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "2413",
+   "wilaya": "24",
+   "ref_fr": "Ain Makhiouf",
+   "ref_ar": "عين مخلوف",
+   "alias_fr": "Ain Makhlouf",
+   "repo_ar": "عين مخلوف",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "2419",
+   "wilaya": "24",
+   "ref_fr": "Maskhoutine",
+   "ref_ar": "حمام مسخوطين",
+   "alias_fr": "Hammam Debagh",
+   "repo_ar": "حمام دباغ",
+   "evidence": "يدوي: ref \"Maskhoutine\"/حمام مسخوطين ≡ Hammam Debagh (الوحيد المتبقي؛ فرق تسمية موثق)"
+  },
+  {
+   "code": "2425",
+   "wilaya": "24",
+   "ref_fr": "Bouchegouf",
+   "ref_ar": "بوشقوف",
+   "alias_fr": "Boucheghouf",
+   "repo_ar": "بوشقوف",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "2427",
+   "wilaya": "24",
+   "ref_fr": "Ain Hessania",
+   "ref_ar": "هواري بومدين",
+   "alias_fr": "Houari Boumediène",
+   "repo_ar": "هواري بومدين",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "2433",
+   "wilaya": "24",
+   "ref_fr": "Qued Cheharh",
+   "ref_ar": "وادي الشحم",
+   "alias_fr": "Oued Cheham",
+   "repo_ar": "وادي الشحم",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "2434",
+   "wilaya": "24",
+   "ref_fr": "Djebaliah Khemissi",
+   "ref_ar": "جبالة لخميسي",
+   "alias_fr": "Djebala Khemissi",
+   "repo_ar": "جبالة الخميسي",
+   "evidence": "يدوي: ref \"Djebaliah Khemissi\"/جبالة لخميسي ≡ جبالة الخميسي"
+  },
+  {
+   "code": "2503",
+   "wilaya": "25",
+   "ref_fr": "El Haria",
+   "ref_ar": "إبن باديس",
+   "alias_fr": "Ibn Badis",
+   "repo_ar": "أبن باديس الهرية",
+   "evidence": "يدوي: ref \"El Haria\"/إبن باديس ≡ Ibn Badis (الاسم السابق El Haria)"
+  },
+  {
+   "code": "2511",
+   "wilaya": "25",
+   "ref_fr": "Ain Kerma",
+   "ref_ar": "مسعود بوجريو",
+   "alias_fr": "Messaoud Boudjriou",
+   "repo_ar": "بوجريو مسعود",
+   "evidence": "يدوي: ref \"Ain Kerma\" فاسد؛ AR مسعود بوجريو ≡ Messaoud Boudjriou"
+  },
+  {
+   "code": "2701",
+   "wilaya": "27",
+   "ref_fr": "Mostagahem",
+   "ref_ar": "مستغانم",
+   "alias_fr": "Mostaganem",
+   "repo_ar": "مستغانم",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "2711",
+   "wilaya": "27",
+   "ref_fr": "Kheiredine Sos",
+   "ref_ar": "خير الدين",
+   "alias_fr": "Kheireddine",
+   "repo_ar": "خير الدين",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "2713",
+   "wilaya": "27",
+   "ref_fr": "Ramdane",
+   "ref_ar": "عبد المالك رمضان",
+   "alias_fr": "Abdelmalek Ramdane",
+   "repo_ar": "بن عبد المالك رمضان",
+   "evidence": "يدوي: ref \"Ramdane\"/عبد المالك رمضان ≡ Abdelmalek Ramdane"
+  },
+  {
+   "code": "2730",
+   "wilaya": "27",
+   "ref_fr": "Safsat",
+   "ref_ar": "صفصاف",
+   "alias_fr": "Safsaf",
+   "repo_ar": "صفصاف",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "2902",
+   "wilaya": "29",
+   "ref_fr": "Bou Hanifla",
+   "ref_ar": "بوحنيفية",
+   "alias_fr": "Bouhanifia",
+   "repo_ar": "بوحنيفية",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "2909",
+   "wilaya": "29",
+   "ref_fr": "M’Hamid",
+   "ref_ar": "زلماطة",
+   "alias_fr": "Zelmata",
+   "repo_ar": "زلامطة",
+   "evidence": "يدوي: ref \"M’Hamid\"/زلماطة ≡ Zelmata (repo يطبع زلامطة — تبادل موضع الهمزة)"
+  },
+  {
+   "code": "2911",
+   "wilaya": "29",
+   "ref_fr": "Afn Ferah",
+   "ref_ar": "عين فراح",
+   "alias_fr": "Ain Ferah",
+   "repo_ar": "عين فراح",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "2916",
+   "wilaya": "29",
+   "ref_fr": "Sidi Boussald",
+   "ref_ar": "سيدي بوسعيد",
+   "alias_fr": "Sidi Boussaid",
+   "repo_ar": "سيدي بوسعيد",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "2925",
+   "wilaya": "29",
+   "ref_fr": "Aln Frass",
+   "ref_ar": "عين فراس",
+   "alias_fr": "Aïn Fras",
+   "repo_ar": "عين أفرص",
+   "evidence": "يدوي: ref \"Aln Frass\"/عين فراس ≡ Aïn Fras/عين أفرص"
+  },
+  {
+   "code": "2932",
+   "wilaya": "29",
+   "ref_fr": "Sidi Abdeimouméne",
+   "ref_ar": "سيدي عبد المومن",
+   "alias_fr": "Sidi Abdelmoumen",
+   "repo_ar": "سيدي عبد المومن",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "2934",
+   "wilaya": "29",
+   "ref_fr": "El Ghomrt",
+   "ref_ar": "الغمري",
+   "alias_fr": "El Ghomri",
+   "repo_ar": "الغمري",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "2939",
+   "wilaya": "29",
+   "ref_fr": "El Mamounla",
+   "ref_ar": "المامونية",
+   "alias_fr": "Mamounia",
+   "repo_ar": "المأمونية",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "2944",
+   "wilaya": "29",
+   "ref_fr": "Ras Ain Amtrouche | 2944",
+   "ref_ar": "رأس العين عميروش",
+   "alias_fr": "Ras El Aïn Amirouche",
+   "repo_ar": "رأس عين عميروش",
+   "evidence": "يدوي: ref \"Ras Ain Amtrouche | 2944\"/رأس العين عميروش ≡ رأس عين عميروش (ال اختلافية)"
+  },
+  {
+   "code": "2945",
+   "wilaya": "29",
+   "ref_fr": "Nesmot",
+   "ref_ar": "نسموط",
+   "alias_fr": "Nesmoth",
+   "repo_ar": "نسمط",
+   "evidence": "يدوي: ref \"Nesmot\"/نسموط ≡ Nesmoth/نسمط"
+  },
+  {
+   "code": "3106",
+   "wilaya": "31",
+   "ref_fr": "Arew",
+   "ref_ar": "أرزيو",
+   "alias_fr": "Arzew",
+   "repo_ar": "أرزيو",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "3109",
+   "wilaya": "31",
+   "ref_fr": "Alin Turk",
+   "ref_ar": "عيْن التُرْكْ",
+   "alias_fr": "Aïn El Türck",
+   "repo_ar": "عين الترك",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "3112",
+   "wilaya": "31",
+   "ref_fr": "Tafraoul",
+   "ref_ar": "طفراوي",
+   "alias_fr": "Tafraoui",
+   "repo_ar": "طفراوي",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "3113",
+   "wilaya": "31",
+   "ref_fr": "Sidi Chamf",
+   "ref_ar": "سيدي الشحمي",
+   "alias_fr": "Sidi Chami",
+   "repo_ar": "سيدي الشحمي",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "3126",
+   "wilaya": "31",
+   "ref_fr": "Ain Biya",
+   "ref_ar": "عين البية",
+   "alias_fr": "Aïn El Bia",
+   "repo_ar": "عين البية",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "3404",
+   "wilaya": "34",
+   "ref_fr": "Mansoura",
+   "ref_ar": "منصورة",
+   "alias_fr": "Mansourah",
+   "repo_ar": "المنصورة",
+   "evidence": "يدوي: ref \"Mansoura\"/منصورة ≡ المنصورة"
+  },
+  {
+   "code": "3414",
+   "wilaya": "34",
+   "ref_fr": "Téniet En Nast",
+   "ref_ar": "ثنية النصر",
+   "alias_fr": "Teniet Ennasr",
+   "repo_ar": "ثنية النصر",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "3428",
+   "wilaya": "34",
+   "ref_fr": "Anseur",
+   "ref_ar": "العناصر",
+   "alias_fr": "El Annasser",
+   "repo_ar": "العناصر",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "3431",
+   "wilaya": "34",
+   "ref_fr": "Bir Kasdalf",
+   "ref_ar": "بئر قصد علي",
+   "alias_fr": "Bir Kasdali",
+   "repo_ar": "بئر قاصد علي",
+   "evidence": "يدوي: ref \"Bir Kasdalf\"/بئر قصد علي ≡ بئر قاصد علي"
+  },
+  {
+   "code": "3502",
+   "wilaya": "35",
+   "ref_fr": "Boudouaon",
+   "ref_ar": "بودواو",
+   "alias_fr": "Boudouaou",
+   "repo_ar": "بودواو",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "3531",
+   "wilaya": "35",
+   "ref_fr": "Souk Ei Had",
+   "ref_ar": "سوق الأحد",
+   "alias_fr": "Souk El Had",
+   "repo_ar": "سوق الحد",
+   "evidence": "يدوي: ref \"Souk Ei Had\"/سوق الأحد ≡ سوق الحد"
+  },
+  {
+   "code": "3535",
+   "wilaya": "35",
+   "ref_fr": "Laghata",
+   "ref_ar": "لقاطة",
+   "alias_fr": "Legata",
+   "repo_ar": "لقاطة",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "3537",
+   "wilaya": "35",
+   "ref_fr": "Khemis Ei Khechna",
+   "ref_ar": "خميس الخشنة",
+   "alias_fr": "Khemis El Khechna",
+   "repo_ar": "خميس الخشنة",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "3538",
+   "wilaya": "35",
+   "ref_fr": "El Kharrouba",
+   "ref_ar": "الخروبة",
+   "alias_fr": "Kherrouba",
+   "repo_ar": "الخروبة",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "3614",
+   "wilaya": "36",
+   "ref_fr": "Chihant",
+   "ref_ar": "شهانى",
+   "alias_fr": "Chihani",
+   "repo_ar": "شحاني",
+   "evidence": "يدوي: ref \"Chihant\"/شهانى ≡ Chihani/شحاني"
+  },
+  {
+   "code": "3618",
+   "wilaya": "36",
+   "ref_fr": "Beni Amar",
+   "ref_ar": "الشط",
+   "alias_fr": "Echatt",
+   "repo_ar": "الشط",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "3701",
+   "wilaya": "37",
+   "ref_fr": "Tindout",
+   "ref_ar": "تندوف",
+   "alias_fr": "Tindouf",
+   "repo_ar": "تندوف",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "3805",
+   "wilaya": "38",
+   "ref_fr": "Beni Chaih",
+   "ref_ar": "بنى شعيب",
+   "alias_fr": "Beni Chaib",
+   "repo_ar": "بني شعيب",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "3809",
+   "wilaya": "38",
+   "ref_fr": "Bordj El emir",
+   "ref_ar": "برج الامير عبد القادر",
+   "alias_fr": "Bordj El Emir Abdelkader",
+   "repo_ar": "برج الأمير عبد القادر",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "3812",
+   "wilaya": "38",
+   "ref_fr": "OQuled Bessem",
+   "ref_ar": "أولاد بسام",
+   "alias_fr": "Ouled Bessam",
+   "repo_ar": "أولاد بسام",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "3813",
+   "wilaya": "38",
+   "ref_fr": "Ammari",
+   "ref_ar": "عمارى",
+   "alias_fr": "Ammari Messouket",
+   "repo_ar": "عماري",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "3814",
+   "wilaya": "38",
+   "ref_fr": "Oued El Gharfa",
+   "ref_ar": "اليوسفية",
+   "alias_fr": "Youssoufia",
+   "repo_ar": "اليوسفية",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "3817",
+   "wilaya": "38",
+   "ref_fr": "Maassem",
+   "ref_ar": "المعاصم",
+   "alias_fr": "Maacem",
+   "repo_ar": "المعاصم",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "4004",
+   "wilaya": "40",
+   "ref_fr": "Baghal",
+   "ref_ar": "بغاي",
+   "alias_fr": "Baghaï",
+   "repo_ar": "بغاي",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "4007",
+   "wilaya": "40",
+   "ref_fr": "Fais",
+   "ref_ar": "تاوزيانت",
+   "alias_fr": "Taouzient",
+   "repo_ar": "تاوزيانت",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "4011",
+   "wilaya": "40",
+   "ref_fr": "Cherchar",
+   "ref_ar": "ششار",
+   "alias_fr": "Chechar",
+   "repo_ar": "ششار",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "4017",
+   "wilaya": "40",
+   "ref_fr": "£1 Mahmal",
+   "ref_ar": "المحمل",
+   "alias_fr": "El Mahmal",
+   "repo_ar": "المحمل",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "4019",
+   "wilaya": "40",
+   "ref_fr": "Yahous",
+   "ref_ar": "يابوس",
+   "alias_fr": "Yabous",
+   "repo_ar": "يابوس",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "4109",
+   "wilaya": "41",
+   "ref_fr": "Dryfa",
+   "ref_ar": "الدريعة",
+   "alias_fr": "Drea",
+   "repo_ar": "الدريعة",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "4119",
+   "wilaya": "41",
+   "ref_fr": "Quillen",
+   "ref_ar": "ويلان",
+   "alias_fr": "Ouillen",
+   "repo_ar": "ويلان",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "4124",
+   "wilaya": "41",
+   "ref_fr": "Qued Keberit",
+   "ref_ar": "وادى الكبريت",
+   "alias_fr": "Oued Kebrit",
+   "repo_ar": "وادي الكبريت",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "4126",
+   "wilaya": "41",
+   "ref_fr": "Zouabl",
+   "ref_ar": "الزوابى",
+   "alias_fr": "Zouabi",
+   "repo_ar": "الزوابي",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "4217",
+   "wilaya": "42",
+   "ref_fr": "Ain Tagouralt",
+   "ref_ar": "عين تقورايت",
+   "alias_fr": "Aïn Tagourait",
+   "repo_ar": "عين تاقورايت",
+   "evidence": "يدوي: ref \"Ain Tagouralt\"/عين تقورايت ≡ عين تاقورايت"
+  },
+  {
+   "code": "4233",
+   "wilaya": "42",
+   "ref_fr": "Messeloum",
+   "ref_ar": "مسلمون",
+   "alias_fr": "Messelmoun",
+   "repo_ar": "مسلمون",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "4304",
+   "wilaya": "43",
+   "ref_fr": "Qued Athménia",
+   "ref_ar": "وادي العثمانية",
+   "alias_fr": "Oued Athmania",
+   "repo_ar": "وادي العثمانية",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "4306",
+   "wilaya": "43",
+   "ref_fr": "Télerghma",
+   "ref_ar": "تلاغمة",
+   "alias_fr": "Teleghma",
+   "repo_ar": "التلاغمة",
+   "evidence": "يدوي: ref \"Télerghma\"/تلاغمة ≡ التلاغمة"
+  },
+  {
+   "code": "4309",
+   "wilaya": "43",
+   "ref_fr": "Benyahia",
+   "ref_ar": "بن يحيى عبد الرحمان",
+   "alias_fr": "Benyahia Abderrahmane",
+   "repo_ar": "بن يحي عبد الرحمن",
+   "evidence": "يدوي: ref \"Benyahia\"/بن يحيى عبد الرحمان ≡ بن يحي عبد الرحمن"
+  },
+  {
+   "code": "4312",
+   "wilaya": "43",
+   "ref_fr": "Ouled Khalout",
+   "ref_ar": "أولاد خلوف",
+   "alias_fr": "Ouled Khellouf",
+   "repo_ar": "أولاد اخلوف",
+   "evidence": "يدوي: ref \"Ouled Khalout\"/أولاد خلوف ≡ أولاد اخلوف (repo بلا ألف ال)"
+  },
+  {
+   "code": "4326",
+   "wilaya": "43",
+   "ref_fr": "El Mechira",
+   "ref_ar": "المشيرة",
+   "alias_fr": "M'Chira",
+   "repo_ar": "مشيرة",
+   "evidence": "يدوي: ref \"El Mechira\"/المشيرة ≡ M'Chira/مشيرة"
+  },
+  {
+   "code": "4403",
+   "wilaya": "44",
+   "ref_fr": "Moumedfa",
+   "ref_ar": "بومدفع",
+   "alias_fr": "Boumedfaa",
+   "repo_ar": "بومدفع",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "4414",
+   "wilaya": "44",
+   "ref_fr": "Aïn Chiakh",
+   "ref_ar": "عين االشياخ",
+   "alias_fr": "Aïn Lachiakh",
+   "repo_ar": "عين الاشياخ",
+   "evidence": "يدوي: ref \"Aïn Chiakh\"/عين االشياخ ≡ عين الاشياخ (ترتيب الألف وهمياً)"
+  },
+  {
+   "code": "4415",
+   "wilaya": "44",
+   "ref_fr": "Oued Diemaa",
+   "ref_ar": "وادى جمعة",
+   "alias_fr": "Oued Djemaa",
+   "repo_ar": "واد الجمعة",
+   "evidence": "يدوي: ref \"Oued Diemaa\"/وادى جمعة ≡ واد الجمعة"
+  },
+  {
+   "code": "4418",
+   "wilaya": "44",
+   "ref_fr": "Fl Hassania",
+   "ref_ar": "الحسنية",
+   "alias_fr": "El Hassania",
+   "repo_ar": "الحسانية",
+   "evidence": "يدوي: ref \"Fl Hassania\"/الحسنية ≡ الحسانية"
+  },
+  {
+   "code": "4422",
+   "wilaya": "44",
+   "ref_fr": "Bord) El Emir",
+   "ref_ar": "برج الأمير خالد",
+   "alias_fr": "Bordj Emir Khaled",
+   "repo_ar": "برج الأمير خالد",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "4430",
+   "wilaya": "44",
+   "ref_fr": "Lemkhatria",
+   "ref_ar": "المخاطرية",
+   "alias_fr": "Mekhatria",
+   "repo_ar": "المخاطرية",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "4432",
+   "wilaya": "44",
+   "ref_fr": "Tachta Zegagha",
+   "ref_ar": "تاشتة زقاغة",
+   "alias_fr": "Tacheta Zoughagha",
+   "repo_ar": "تاشتة زقاغة",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "4606",
+   "wilaya": "46",
+   "ref_fr": "Oued Berkéche",
+   "ref_ar": "وادى برقش",
+   "alias_fr": "Ouled Berkeche",
+   "repo_ar": "وادي برقش",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "4620",
+   "wilaya": "46",
+   "ref_fr": "Hassi E] Ghella",
+   "ref_ar": "حاسى الغلة",
+   "alias_fr": "Hassi El Ghella",
+   "repo_ar": "حاسي الغلة",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "4625",
+   "wilaya": "46",
+   "ref_fr": "Oulhaca El Ghéraba",
+   "ref_ar": "ولهاصة الغرابة",
+   "alias_fr": "Oulhaça Gherrarba",
+   "repo_ar": "ولهاصة الغرابة",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "4626",
+   "wilaya": "46",
+   "ref_fr": "Tadmaya",
+   "ref_ar": "سيدي وريلش",
+   "alias_fr": "Sidi Ouriache",
+   "repo_ar": "سيدي ورياش",
+   "evidence": "يدوي: ref \"Tadmaya\"/سيدي وريلش ≡ Sidi Ouriache/سيدي ورياش (الوحيد المتبقي)"
+  },
+  {
+   "code": "4830",
+   "wilaya": "48",
+   "ref_fr": "Bént Zentis",
+   "ref_ar": "بني زنتيس",
+   "alias_fr": "Beni Zentis",
+   "repo_ar": "بني زنطيس",
+   "evidence": "يدوي: ref \"Bént Zentis\"/بني زنتيس ≡ بني زنطيس"
+  },
+  {
+   "code": "4831",
+   "wilaya": "48",
+   "ref_fr": "S.guk El Haad",
+   "ref_ar": "سوق الحد",
+   "alias_fr": "Souk El Had",
+   "repo_ar": "سوق الحد",
+   "evidence": "AR-identity (sk_ar)"
+  },
+  {
+   "code": "4834",
+   "wilaya": "48",
+   "ref_fr": "Hat Echkala",
+   "ref_ar": "حد الشقالة",
+   "alias_fr": "Had Echkalla",
+   "repo_ar": "حد الشكالة",
+   "evidence": "يدوي: ref \"Hat Echkala\"/حد الشقالة ≡ حد الشكالة"
+  },
+  {
+   "code": "4838",
+   "wilaya": "48",
+   "ref_fr": "Ouled Sidi Mthoub",
+   "ref_ar": "أولاد سيدي ميهوب",
+   "alias_fr": "Ouled Sidi Mihoub",
+   "repo_ar": "أولاد سيدي الميهوب",
+   "evidence": "يدوي: ref \"Ouled Sidi Mthoub\"/اولاد سيدي ميهوب ≡ أولاد سيدي الميهوب"
+  },
+  {
+   "code": "5803",
+   "wilaya": "58",
+   "ref_fr": "Hassi El Gara",
+   "ref_ar": "حاسي القارة",
+   "alias_fr": "Hassi Gara",
+   "repo_ar": "حاسي القارة",
+   "evidence": "AR-identity (sk_ar)"
+  }
+ ],
+ "errors": [],
+ "wilaya_dump": {}
+}

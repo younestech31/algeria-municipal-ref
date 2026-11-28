@@ -1,0 +1,86 @@
+{
+ "generated": "2026-11-27",
+ "phase": "1 — دلتا 2026 + دلتا 2021 (الأصل والتعديلات المتعاقبة قيد الإكمال)",
+ "delta_2026": {
+  "source": "JO n° 58 du 12 août 2026 (pp. 8-25) — قرار وزاري مشترك 5 ماي 2026",
+  "pdf_fr": "https://www.joradp.dz/FTP/jo-francais/2026/F2026058.pdf",
+  "pdf_ar": "https://www.joradp.dz/FTP/jo-arabe/2026/A2026058.pdf",
+  "communes_extracted": 404,
+  "declared_sum": 404,
+  "declared_field_sum": 404,
+  "count_match": true,
+  "fr_ar_codes_match": true,
+  "unique_commune_codes": 404,
+  "new_wilayas": [
+   [
+    59,
+    "Aflou"
+   ],
+   [
+    60,
+    "Barika"
+   ],
+   [
+    61,
+    "El Kantara"
+   ],
+   [
+    62,
+    "Bir El Ater"
+   ],
+   [
+    63,
+    "El Aricha"
+   ],
+   [
+    64,
+    "Ksar Chellala"
+   ],
+   [
+    65,
+    "Aïn Ouessara"
+   ],
+   [
+    66,
+    "Messaad"
+   ],
+   [
+    67,
+    "Ksar El Boukhari"
+   ],
+   [
+    68,
+    "Bou Saada"
+   ],
+   [
+    69,
+    "El Abiodh Sidi Cheikh"
+   ]
+  ],
+  "seat_differs_count": 73,
+  "unchanged_wilaya_sections": [
+   "...  (sans changement)  ...",
+   "Les wilayas d’Adrar et de Chlef :  ...  (sans changement)  ...",
+   "Wilaya d’Oum El Bouaghi :  ...  (sans changement)  ...",
+   "Wilaya de Béjaïa :  ...  (sans changement)  ...",
+   "De la wilaya de Béchar à la wilaya de Tamenghasset :  ...  (sans changement)  ...",
+   "Wilaya de Tizi Ouzou et wilaya d’Alger :  ...  (sans changement)  ...",
+   "De la wilaya de Jijel à la wilaya de Constantine :  ...  (sans changement)  ...",
+   "Wilaya de Mostaganem :  ...  (sans changement)  ...",
+   "De la wilaya de Mascara à la wilaya de d’Oran :  ...  (sans changement)  ..."
+  ]
+ },
+ "delta_2021": {
+  "source": "JO n° 79 du 17 octobre 2021 (pp. 12-24) — قرار وزاري مشترك 12 سبتمبر 2021",
+  "pdf_fr": "https://www.joradp.dz/FTP/jo-francais/2021/F2021079.pdf",
+  "communes_extracted": 146,
+  "count_match": true
+ },
+ "pending": [
+  "OCR ملحق 1985 الأصلي (JO 44/1985 — مسح ضوئي بلا طبقة نصية)",
+  "OCR/تحليل ملحق 1998 (JO 1998 — مسح ضوئي)",
+  "تحليل النسخة العربية لقرار 2021 (A2021079)",
+  "تركيب الجدول الوطني الكامل: 1985 + 1998 + 2021 + 2026 → 1541 بلدية / 69 ولاية",
+  "التحقق النهائي: تفرد الرموز + مجموع كل ولاية + مطابقة أسماء عربي/فرنسي"
+ ]
+}

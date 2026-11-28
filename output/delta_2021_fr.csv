@@ -1,0 +1,147 @@
+﻿wilaya_code,wilaya_name_fr,commune_code,commune_name_fr,seat_fr,seat_differs_fr,page_fr
+07,BISKRA,0701,Biskra,Biskra,0,13
+07,BISKRA,0702,Oumach,Oumach,0,13
+07,BISKRA,0703,Branis,Branis,0,13
+07,BISKRA,0704,Chetma,Chetma,0,13
+07,BISKRA,0711,Sidi Okba,Sidi Okba,0,13
+07,BISKRA,0712,M’Chounèche,M’Chounèche,0,13
+07,BISKRA,0713,El Haouch,El Haouch,0,14
+07,BISKRA,0714,Aïn Naga,Aïn Naga,0,14
+07,BISKRA,0715,Zeribet El Oued,Zeribet El Oued,0,14
+07,BISKRA,0716,El Feidh,El Feidh,0,14
+07,BISKRA,0717,El Kantara,El Kantara,0,14
+07,BISKRA,0718,Aïn Zaâtout,Aïn Zaâtout,0,14
+07,BISKRA,0719,El Outaya,El Outaya,0,14
+07,BISKRA,0720,Djemorah,Djemorah,0,14
+07,BISKRA,0721,Tolga,Tolga,0,14
+07,BISKRA,0722,Lioua,Lioua,0,14
+07,BISKRA,0723,Lichana,Lichana,0,14
+07,BISKRA,0724,Ourlal,Ourlal,0,14
+07,BISKRA,0725,M’Lili,M’Lili,0,14
+07,BISKRA,0726,Foughala,Foughala,0,14
+07,BISKRA,0727,Bordj Ben Azzouz,Bordj Ben Azzouz,0,14
+07,BISKRA,0728,M’Ziraâ,M’Ziraâ,0,14
+07,BISKRA,0729,Bouchagroun,Bouchagroun,0,14
+07,BISKRA,0730,Mekhadma,Mekhadma,0,14
+07,BISKRA,0731,El Ghrous,El Ghrous,0,14
+07,BISKRA,0732,El Hadjeb,El Hadjeb,0,14
+07,BISKRA,0733,Khenguet Sidi Nadji,Khenguet Sidi Nadji,0,14
+08,BECHAR,0801,Béchar,Béchar,0,14
+08,BECHAR,0802,Erg Ferradj,Erg Ferradj,0,14
+08,BECHAR,0804,Meridja,Meridja,0,14
+08,BECHAR,0806,Lahmar,Lahmar,0,14
+08,BECHAR,0809,Mechraâ Houari Boumediène,Mechraâ Houari Boumediène,0,14
+08,BECHAR,0810,Kenadsa,Kenadsa,0,14
+08,BECHAR,0813,Taghit,Taghit,0,14
+08,BECHAR,0815,Boukaïs,Boukaïs,0,14
+08,BECHAR,0816,Mogheul,Mogheul,0,14
+08,BECHAR,0817,Abadla,Abadla,0,14
+08,BECHAR,0821,Béni Ounif,Béni Ounif,0,14
+11,TAMENGHASSET,1101,Tamenghasset,Tamenghasset,0,15
+11,TAMENGHASSET,1102,Abalessa,Abalessa,0,15
+11,TAMENGHASSET,1105,Idlès,Idlès,0,15
+11,TAMENGHASSET,1106,Tazrouk,Tazrouk,0,15
+11,TAMENGHASSET,1109,In Amguel,In Amguel,0,15
+30,OUARGLA,3001,Ouargla,Ouargla,0,15
+30,OUARGLA,3002,Aïn Beïda,Aïn Beïda,0,15
+30,OUARGLA,3003,N’Goussa,N’Goussa,0,15
+30,OUARGLA,3004,Hassi Messaoud,Hassi Messaoud,0,15
+30,OUARGLA,3005,Rouissat,Rouissat,0,15
+30,OUARGLA,3011,Sidi Khouiled,Sidi Khouiled,0,15
+30,OUARGLA,3012,Hassi Ben Abdelah,Hassi Ben Abdelah,0,15
+30,OUARGLA,3021,El Borma,El Borma,0,15
+33,ILLIZI,3301,Illizi,Illizi,0,15
+33,ILLIZI,3303,Deb Deb,Deb Deb,0,15
+33,ILLIZI,3304,Bordj Omar Driss,Bordj Omar Driss,0,15
+33,ILLIZI,3306,In Amenas,In Amenas,0,15
+39,EL OUED,3901,El Oued,El Oued,0,16
+39,EL OUED,3902,Robbah,Robbah,0,16
+39,EL OUED,3903,Oued El Alenda,Oued El Alenda,0,16
+39,EL OUED,3904,Bayadha,Bayadha,0,16
+39,EL OUED,3905,Nakhla,Nakhla,0,16
+39,EL OUED,3906,Guemar,Guemar,0,16
+39,EL OUED,3907,Kouinine,Kouinine,0,16
+39,EL OUED,3908,Reguiba,Reguiba,0,16
+39,EL OUED,3909,Hamraïa,Hamraïa,0,16
+39,EL OUED,3910,Taghzout,Taghzout,0,16
+39,EL OUED,3911,Debila,Debila,0,16
+39,EL OUED,3912,Hassani Abdelkrim,Hassani Abdelkrim,0,16
+39,EL OUED,3913,Hassi Khelifa,Hassi Khelifa,0,16
+39,EL OUED,3914,Taleb Larbi,Taleb Larbi,0,16
+39,EL OUED,3915,Douar El Ma,Douar El Ma,0,16
+39,EL OUED,3916,Sidi Aoun,Sidi Aoun,0,16
+39,EL OUED,3917,Trifaoui,Trifaoui,0,16
+39,EL OUED,3918,Magrane,Magrane,0,16
+39,EL OUED,3919,Beni Guecha,Beni Guecha,0,16
+39,EL OUED,3920,Ourmas,Ourmas,0,16
+39,EL OUED,3925,El Ogla,El Ogla,0,16
+39,EL OUED,3926,Mih Ouensa,Mih Ouensa,0,16
+47,GHARDAÏA,4701,Ghardaïa,Ghardaïa,0,16
+47,GHARDAÏA,4703,Dhayet Ben Dhahoua,Dhayet Ben Dhahoua,0,16
+47,GHARDAÏA,4704,Berriane,Berriane,0,16
+47,GHARDAÏA,4705,Metlili,Metlili,0,16
+47,GHARDAÏA,4706,El Guerrera,El Guerrera,0,16
+47,GHARDAÏA,4707,El Atteuf,El Atteuf,0,16
+47,GHARDAÏA,4708,Zelfana,Zelfana,0,16
+47,GHARDAÏA,4709,Sebseb,Sebseb,0,16
+47,GHARDAÏA,4710,Bounoura,Bounoura,0,16
+47,GHARDAÏA,4713,Mansoura,Mansoura nouvelle,1,16
+49,TIMIMOUN,4901,Timimoun,Timimoun,0,17
+49,TIMIMOUN,4902,Charouine,Charouine,0,17
+49,TIMIMOUN,4903,Ksar Keddour,Ksar Keddour,0,17
+49,TIMIMOUN,4904,Ouled Saïd,Ouled Saïd,0,17
+49,TIMIMOUN,4905,Tinerkouk,Zaouiat Debbagh,1,17
+49,TIMIMOUN,4906,Deldoul,Ouled Abbou,1,17
+49,TIMIMOUN,4907,Metarfa,Ouled Mahmoud,1,17
+49,TIMIMOUN,4908,Aougrout,Tiberghamine,1,17
+49,TIMIMOUN,4909,Talmine,Boukezine,1,17
+49,TIMIMOUN,4910,Ouled Aïssa,Ouled Aïssa,0,17
+50,BORDJ BADJI MOKHTAR,5001,Bordj Badji Mokhtar,Bordj Badji Mokhtar,0,17
+50,BORDJ BADJI MOKHTAR,5002,Timiaouine,Timiaouine,0,17
+51,OULED DJELLAL,5101,Ouled Djellal,Ouled Djellal,0,17
+51,OULED DJELLAL,5102,Ras El Miaâd,Ras El Miaâd,0,17
+51,OULED DJELLAL,5103,Besbes,Besbes,0,17
+51,OULED DJELLAL,5104,Sidi Khaled,Sidi Khaled,0,17
+51,OULED DJELLAL,5105,Doucen,Doucen,0,17
+51,OULED DJELLAL,5106,Chaïba,Chaïba,0,17
+52,BENI ABBES,5201,Béni Abbès,Béni Abbès,0,18
+52,BENI ABBES,5202,Ouled Khodeir,Ouled Khodeir,0,18
+52,BENI ABBES,5203,Timoudi,Timoudi,0,18
+52,BENI ABBES,5204,Béni Ikhlef,Béni Ikhlef,0,18
+52,BENI ABBES,5205,Igli,Igli,0,18
+52,BENI ABBES,5206,Tabelbala,Tabelbala,0,18
+52,BENI ABBES,5207,El Ouata,El Ouata,0,18
+52,BENI ABBES,5208,Kerzaz,Kerzaz,0,18
+52,BENI ABBES,5209,Ksabi,Ksabi,0,18
+52,BENI ABBES,5210,Tamtert,Tamtert,0,18
+53,IN SALAH,5301,In Salah,In Salah,0,18
+53,IN SALAH,5302,In Ghar,In Ghar,0,18
+53,IN SALAH,5303,Foggaret Ezzaouia,Foggaret Ezzaouia,0,18
+54,IN GUEZZAM,5401,In Guezzam,In Guezzam,0,18
+54,IN GUEZZAM,5402,Tin Zaouatine,Tin Zaouatine,0,18
+55,TOUGGOURT,5501,Touggourt,Touggourt,0,19
+55,TOUGGOURT,5502,Blidat Ameur,Blidat Ameur,0,19
+55,TOUGGOURT,5503,Tebesbest,Tebesbest,0,19
+55,TOUGGOURT,5504,Nezla,Nezla,0,19
+55,TOUGGOURT,5505,Zaouia El Abidia,Zaouia El Abidia,0,19
+55,TOUGGOURT,5506,Sidi Slimane,Sidi Slimane,0,19
+55,TOUGGOURT,5507,El Hadjira,El Hadjira,0,19
+55,TOUGGOURT,5508,Taibet,Taibet,0,19
+55,TOUGGOURT,5509,Tamacine,Tamacine,0,19
+55,TOUGGOURT,5510,Benaceur,Benaceur,0,19
+55,TOUGGOURT,5511,M’Naguar,M’Naguar,0,19
+55,TOUGGOURT,5512,Megarine,Megarine,0,19
+55,TOUGGOURT,5513,El Allia,El Allia,0,19
+56,DJANET,5601,Djanet,Djanet,0,19
+56,DJANET,5602,Bordj El Haouasse,Bordj El Haouasse,0,19
+57,EL MEGHAIER,5701,El Meghaier,El Meghaier,0,19
+57,EL MEGHAIER,5702,Still,Still,0,19
+57,EL MEGHAIER,5703,M’Rara,M’Rara,0,19
+57,EL MEGHAIER,5704,Sidi Khelil,Sidi Khelil,0,19
+57,EL MEGHAIER,5705,Tendla,Tendla,0,19
+57,EL MEGHAIER,5706,Djamaâ,Djamaâ,0,19
+57,EL MEGHAIER,5707,Oum Toyour,Oum Toyour,0,19
+57,EL MEGHAIER,5708,Sidi Amrane,Sidi Amrane,0,19
+58,EL MENIAA,5801,El Meniaâ,El Meniaâ,0,19
+58,EL MENIAA,5802,Hassi Fehal,Hassi Fehal,0,19
+58,EL MENIAA,5803,Hassi El Gara,Hassi El Gara,0,19

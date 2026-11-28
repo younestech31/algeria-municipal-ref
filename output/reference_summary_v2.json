@@ -1,0 +1,297 @@
+{
+ "totals": {
+  "communes": 1541,
+  "wilayas": 69
+ },
+ "wilayas": {
+  "01": {
+   "name": "Adrar",
+   "communes": 16
+  },
+  "02": {
+   "name": "Chlef",
+   "communes": 35
+  },
+  "03": {
+   "name": "Laghouat",
+   "communes": 12
+  },
+  "04": {
+   "name": "Oum El Bouaghi",
+   "communes": 29
+  },
+  "05": {
+   "name": "Batna",
+   "communes": 53
+  },
+  "06": {
+   "name": "Bejaia",
+   "communes": 52
+  },
+  "07": {
+   "name": "Biskra",
+   "communes": 22
+  },
+  "08": {
+   "name": "Bechar",
+   "communes": 11
+  },
+  "09": {
+   "name": "Blida",
+   "communes": 25
+  },
+  "10": {
+   "name": "Bouira",
+   "communes": 45
+  },
+  "11": {
+   "name": "Tamanrasset",
+   "communes": 5
+  },
+  "12": {
+   "name": "Tebessa",
+   "communes": 24
+  },
+  "13": {
+   "name": "Tlemcen",
+   "communes": 49
+  },
+  "14": {
+   "name": "Tiaret",
+   "communes": 36
+  },
+  "15": {
+   "name": "Tizi Ouzou",
+   "communes": 67
+  },
+  "16": {
+   "name": "Alger",
+   "communes": 57
+  },
+  "17": {
+   "name": "Djelfa",
+   "communes": 18
+  },
+  "18": {
+   "name": "Jijel",
+   "communes": 28
+  },
+  "19": {
+   "name": "Setif",
+   "communes": 60
+  },
+  "20": {
+   "name": "Saida",
+   "communes": 16
+  },
+  "21": {
+   "name": "Skikda",
+   "communes": 38
+  },
+  "22": {
+   "name": "Sidi Bel Abbes",
+   "communes": 52
+  },
+  "23": {
+   "name": "Annaba",
+   "communes": 12
+  },
+  "24": {
+   "name": "Guelma",
+   "communes": 34
+  },
+  "25": {
+   "name": "Constantine",
+   "communes": 12
+  },
+  "26": {
+   "name": "Medea",
+   "communes": 43
+  },
+  "27": {
+   "name": "Mostaganem",
+   "communes": 32
+  },
+  "28": {
+   "name": "M'Sila",
+   "communes": 24
+  },
+  "29": {
+   "name": "Mascara",
+   "communes": 47
+  },
+  "30": {
+   "name": "Ouargla",
+   "communes": 8
+  },
+  "31": {
+   "name": "Oran",
+   "communes": 26
+  },
+  "32": {
+   "name": "El Bayadh",
+   "communes": 15
+  },
+  "33": {
+   "name": "Illizi",
+   "communes": 4
+  },
+  "34": {
+   "name": "Bordj Bou Arreridj",
+   "communes": 34
+  },
+  "35": {
+   "name": "Boumerdes",
+   "communes": 32
+  },
+  "36": {
+   "name": "El Tarf",
+   "communes": 24
+  },
+  "37": {
+   "name": "Tindouf",
+   "communes": 2
+  },
+  "38": {
+   "name": "Tissemsilt",
+   "communes": 22
+  },
+  "39": {
+   "name": "El Oued",
+   "communes": 22
+  },
+  "40": {
+   "name": "Khenchela",
+   "communes": 21
+  },
+  "41": {
+   "name": "Souk Ahras",
+   "communes": 26
+  },
+  "42": {
+   "name": "Tipaza",
+   "communes": 28
+  },
+  "43": {
+   "name": "Mila",
+   "communes": 32
+  },
+  "44": {
+   "name": "Ain Defla",
+   "communes": 36
+  },
+  "45": {
+   "name": "Naama",
+   "communes": 12
+  },
+  "46": {
+   "name": "Ain Temouchent",
+   "communes": 28
+  },
+  "47": {
+   "name": "Ghardaia",
+   "communes": 10
+  },
+  "48": {
+   "name": "Relizane",
+   "communes": 38
+  },
+  "49": {
+   "name": "Timimoun",
+   "communes": 10
+  },
+  "50": {
+   "name": "Bordj Badji Mokhtar",
+   "communes": 2
+  },
+  "51": {
+   "name": "Ouled Djellal",
+   "communes": 6
+  },
+  "52": {
+   "name": "Béni Abbès",
+   "communes": 10
+  },
+  "53": {
+   "name": "In Salah",
+   "communes": 3
+  },
+  "54": {
+   "name": "In Guezzam",
+   "communes": 2
+  },
+  "55": {
+   "name": "Touggourt",
+   "communes": 13
+  },
+  "56": {
+   "name": "Djanet",
+   "communes": 2
+  },
+  "57": {
+   "name": "El Meghaier",
+   "communes": 8
+  },
+  "58": {
+   "name": "El Meniaâ",
+   "communes": 3
+  },
+  "59": {
+   "name": "Aflou",
+   "communes": 12
+  },
+  "60": {
+   "name": "Barika",
+   "communes": 8
+  },
+  "61": {
+   "name": "El Kantara",
+   "communes": 5
+  },
+  "62": {
+   "name": "Bir El Ater",
+   "communes": 4
+  },
+  "63": {
+   "name": "El Aricha",
+   "communes": 4
+  },
+  "64": {
+   "name": "Ksar Chellala",
+   "communes": 6
+  },
+  "65": {
+   "name": "Aïn Ouessara",
+   "communes": 10
+  },
+  "66": {
+   "name": "Messaad",
+   "communes": 8
+  },
+  "67": {
+   "name": "Ksar El Boukhari",
+   "communes": 21
+  },
+  "68": {
+   "name": "Bou Saada",
+   "communes": 23
+  },
+  "69": {
+   "name": "El Abiodh Sidi Cheikh",
+   "communes": 7
+  }
+ },
+ "legal_stages": [
+  "Décret 85-20 + AIM 22/06/1985 (JO 44) — القاعدة: 1541 بلدية/48 ولاية",
+  "AIM 21/03/1998 (JO 23) — GGA: 33 إعادة ترميز + 24 نقل",
+  "AIM 12/09/2021 (JO 79) — 10 ولايات جديدة 49-58",
+  "AIM 05/05/2026 (JO 58) — 11 ولاية جديدة 59-69"
+ ],
+ "sources": {
+  "1985": "F1985044 (تصويري، استخراج مدقق + A1985044 عربي)",
+  "1998": "F1998023 ص9-11 (قراءة بصرية كاملة)",
+  "2021": "annexe_2021_fr.json (مستخرج سابقاً)",
+  "2026": "annexe_2026_fr.json (مستخرج سابقاً)",
+  "ons_alias": "Armature urbaine 2008 (تدقيق متقاطع فقط)"
+ }
+}
