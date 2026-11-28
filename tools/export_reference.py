@@ -48,6 +48,7 @@ def build_seat_assignments(reference):
                 empty_members += 1
             if record.get('seat_note'):
                 explicit_notes += 1
+            assignments.extend(members)
             seat_text = (record.get('seat_fr') or '').strip()
             seat_key = norm(seat_text)
             if not seat_key:
@@ -80,7 +81,6 @@ def build_seat_assignments(reference):
                     'seat_fr': seat_text, 'source': record.get('source', ''),
                     'reason': 'NO_EXACT_MEMBER_NAME_MATCH', 'member_codes': members,
                     'seat_note': record.get('seat_note')})
-            assignments.extend(members)
     if ambiguous:
         raise ValueError(f'Ambiguous seat mappings: {ambiguous}')
     if len(assignments) != len(set(assignments)):
@@ -105,10 +105,17 @@ def build_seat_assignments(reference):
 
 
 seat_codes, seat_report = build_seat_assignments(V3)
-if len(V3['state']) != 1541 or seat_report['totals']['dairas'] != 550:
+totals = seat_report['totals']
+if len(V3['state']) != 1541 or totals['dairas'] != 550:
     raise ValueError('Reference totals differ from accepted 1,541 / 550 baseline')
-if seat_report['totals']['seat_communes_marked'] != 504:
+if totals['commune_assignments'] != 1541 or totals['unique_assigned_communes'] != 1541:
+    raise ValueError('Every commune must belong to exactly one daira')
+if totals['seat_communes_marked'] != 504 or totals['matched_historical_names'] != 471:
     raise ValueError('Seat assignment baseline changed; review source differences before exporting')
+if totals['matched_2026_alias_names'] != 33 or totals['unresolved_daira_seats'] != 46:
+    raise ValueError('Unresolved seat baseline changed; do not infer new assignments')
+if totals['blank_seat_names'] != 2 or totals['dairas_without_members'] != 1:
+    raise ValueError('Blank or empty daira baseline changed')
 
 rows = [['code', 'wilaya_code', 'wilaya_fr', 'wilaya_ar', 'wilaya_ar_source',
          'commune_fr', 'commune_fr_2026', 'commune_ar', 'daira_fr', 'daira_ar',
