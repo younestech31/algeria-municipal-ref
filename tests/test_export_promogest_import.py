@@ -26,7 +26,7 @@ class PromoGestImportExportTests(unittest.TestCase):
             (ROOT / "validation" / "daira-review" / "report.json").read_text(encoding="utf-8")
         )
         self.assertEqual(critical_issue["confirmedVisualConflicts"], 283)
-        self.assertEqual(critical_issue["confirmedVisualConflicts"], review_report["issues"]["confirmed_count"])
+        self.assertEqual(critical_issue["confirmedVisualConflicts"], review_report["issues"][0]["confirmed_count"])
         self.assertEqual(critical_issue["state"], "open")
         self.assertFalse(review_report["coverage"]["independent_review_completed"])
         self.assertEqual(review_report["current_grade_promotions"], 0)
