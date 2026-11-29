@@ -1,0 +1,1636 @@
+{
+  "schema_version": "1.0",
+  "as_of": "2026-11-28",
+  "status": "bounded_secondary_followup_not_acceptance",
+  "release_eligible": false,
+  "chain_complete": false,
+  "independent_review_pending": true,
+  "repository": "lexifina/algeria-law",
+  "ref": "7d4d50636585286fc042dcdaad9eedff6f335ffc",
+  "prior_search_file": "extraction/tizi-setif-identity-source-search.json",
+  "prior_search_sha256": "f1d403c49251b5bcbb7c0269978bb5fab9892438e35427d0cea99fd92358ce43",
+  "assets": [
+    {
+      "path": "decret-executif/2014/14-136/art-001.md",
+      "git_blob_sha": "c5027e731c6b9d2c2aba782fc5fe62ef60be1962",
+      "snapshot": "evidence/dairas/secondary-navigation/c5027e731c6b9d2c2aba782fc5fe62ef60be1962.md",
+      "sha256": "971b42091f23bf51beaafa096b324dbada0b3c9f006e89ac8aeb925a800199a0",
+      "bytes": 14794,
+      "classification": "sectoral_reference",
+      "screening_note": "Power-line public-utility works, not a municipal rename.",
+      "excerpt": "ux dispositions de l'article 10 du décret exécutif n° 93-186 du 27 juillet 1993, complété, susvisé, le présent décret a pour objet de déclarer d'utilité publique l'opération relative à la réalisation de lignes hautes et très hautes tensions suivantes, en raison du caractère d'infrastructure d’intérêt général, d'envergure nationale et stratégique de cette opéra",
+      "scope": "bounded_secondary_fragment_screen_only",
+      "primary_verified": false,
+      "identity_accepted": false
+    },
+    {
+      "path": "decret-executif/2023/23-91/art-002.md",
+      "git_blob_sha": "01831f9e0487d691900f7bf8420b36dd3ebf33c3",
+      "snapshot": "evidence/dairas/secondary-navigation/01831f9e0487d691900f7bf8420b36dd3ebf33c3.md",
+      "sha256": "44e7939920f638205050b192b21db5189df07592509040198f5102fc5f1d1a9a",
+      "bytes": 298,
+      "classification": "tourism_zones_amendment_candidate",
+      "screening_note": "Article 2 mentions denominations of communes/dairas within tourism-zone data; full primary annex and legal effect remain unreviewed. Do not dismiss as unrelated or certify a municipal rename.",
+      "excerpt": "# Art. 2\nLes superficies des zones d'expansion touristique ainsi que la dénomination de certaines zones, communes, daïras et wilayas des zones d'expansion touristique, sont modifiées et fixées conformément à l'annexe du présent décret et aux plans joints",
+      "scope": "bounded_secondary_fragment_screen_only",
+      "primary_verified": false,
+      "identity_accepted": false
+    },
+    {
+      "path": "arrete/2019/08/20-portant-declaration-et-delimitation-des-parcs/texte.md",
+      "git_blob_sha": "56156a2852f60602c7f0c522a5f63b41f6f2640e",
+      "snapshot": "evidence/dairas/secondary-navigation/56156a2852f60602c7f0c522a5f63b41f6f2640e.md",
+      "sha256": "de3dcd3978fdda17a318e0747a8f8c6e916187a4ba06e92e156bc4161c802fa7",
+      "bytes": 3254,
+      "classification": "sectoral_reference",
+      "screening_note": "Technology parks and geographic boundaries, not an explicit historical identity bridge in the reviewed excerpt.",
+      "excerpt": "# Texte\nLe ministre de l’intérieur, des collectivités locales et de l’aménagement du territoire, Le ministre des finances, La ministre de la poste, des télécommunications, des technologies et du numérique,\nVu l’ordonnance n° 08-04 du Aouel Ramadhan 1429 ",
+      "scope": "bounded_secondary_fragment_screen_only",
+      "primary_verified": false,
+      "identity_accepted": false
+    },
+    {
+      "path": "decret-executif/2024/24-74/visas.md",
+      "git_blob_sha": "d77dca77503231210e1dac84c4d250ae42d623f1",
+      "snapshot": "evidence/dairas/secondary-navigation/d77dca77503231210e1dac84c4d250ae42d623f1.md",
+      "sha256": "255f7565509ca14afb217e6db476cfd9d201363c2a44c82c30c780c65f500230",
+      "bytes": 3891,
+      "classification": "preamble_and_parser_spillover",
+      "screening_note": "Training-office denomination in visas; forest-annex material appears in the same secondary fragment. Path boundaries are not reliable primary-act boundaries.",
+      "excerpt": "1 ha et 20 a 4 ha 23 a et 11 ca 59 a et 28 ca 3 ha et 40 a 2 ha et 80 a 29 ha, 94 a et 27 ca ANNEXE Liste des communes de la wilaya de Tissemsilt et superficies des parcelles de forêts domaniales concernées par l'opération de déclassement Total 48 ha, 51 a et 65 ca Vu le décret exécutif n° 09-316 du 17 Chaoual 1430 correspondant au 6 oc",
+      "scope": "bounded_secondary_fragment_screen_only",
+      "primary_verified": false,
+      "identity_accepted": false
+    },
+    {
+      "path": "decret-executif/2021/21-224/art-008.md",
+      "git_blob_sha": "3d25b3b04342436a64b346fa1c815ef89584fec3",
+      "snapshot": "evidence/dairas/secondary-navigation/3d25b3b04342436a64b346fa1c815ef89584fec3.md",
+      "sha256": "50dcac19da9dc065e7416c2d97232e2aff37b019cf9fa5d2d5f7f15c0a35232a",
+      "bytes": 985,
+      "classification": "lexical_false_positive",
+      "screening_note": "Medicines: dénominations communes internationales, not administrative communes.",
+      "excerpt": "# Art. 8\nLa liste des médicaments essentiels est fixée par classes thérapeutiques, en dénominations communes internationales - formes-dosages, assortie des règles pertinentes de bon usage du médicament. Cette liste intègre les noms de marques des produits enregist",
+      "scope": "bounded_secondary_fragment_screen_only",
+      "primary_verified": false,
+      "identity_accepted": false
+    },
+    {
+      "path": "arrete/2009/02/17-fixant-les-procedures-de-traitement-et-la/art-014.md",
+      "git_blob_sha": "4c5e19bc7411d540de107bff3cbcfca07635cc5b",
+      "snapshot": "evidence/dairas/secondary-navigation/4c5e19bc7411d540de107bff3cbcfca07635cc5b.md",
+      "sha256": "4f8ce37af570c6af494502edd0d55b0904f88165f160b367ddc43fd04eecd003",
+      "bytes": 2154,
+      "classification": "lexical_false_positive",
+      "screening_note": "Commercial denomination and transport-permit modification paperwork, not a municipal name.",
+      "excerpt": "articulières suivantes, propres à chaque type de modification.\nTYPE DE MODIFICATION PIECES REQUISES Changement de dénomination commerciale Changement de localisation du siège social Lieu d’exercice de l’activité Changement de la forme juridique d’exercice de l’activité Changement pour erreur matérielle ou omission n’incombant pas au bénéficiaire.\nProrogati",
+      "scope": "bounded_secondary_fragment_screen_only",
+      "primary_verified": false,
+      "identity_accepted": false
+    },
+    {
+      "path": "arrete/2004/12/25-modifiant-et-completant-l-arrete/visas.md",
+      "git_blob_sha": "8005b23280750c7cbf2c54225e5af6118bb59026",
+      "snapshot": "evidence/dairas/secondary-navigation/8005b23280750c7cbf2c54225e5af6118bb59026.md",
+      "sha256": "1832995d587943868ec4b4c82d8cfffa89a676727f1576fb83912273781f030f",
+      "bytes": 2740,
+      "classification": "preamble_reference",
+      "screening_note": "School denomination in preamble only.",
+      "excerpt": "és des établissements pour handicapés (CNFPH) ;\nVu le décret n° 87-258 du 1er décembre 1987 portant changement de dénomination et réorganisation de l’école de formation des cadres de Chéraga ;\nVu le décret présidentiel n°04-136 du 29 Safar 1425 correspondant au 19 avril 2004 portant nomination du Chef du Gouvernement ;\nVu le décret présidentiel",
+      "scope": "bounded_secondary_fragment_screen_only",
+      "primary_verified": false,
+      "identity_accepted": false
+    },
+    {
+      "path": "arrete/2013/12/05-fixant-la-liste-des-etablissements-publics/visas.md",
+      "git_blob_sha": "893461721bd8bf82359f5491e17e545667944148",
+      "snapshot": "evidence/dairas/secondary-navigation/893461721bd8bf82359f5491e17e545667944148.md",
+      "sha256": "33a77cdf87af10026d85cdbff4ea8d8e499401769791ce4f8efe806ac17e12b6",
+      "bytes": 2182,
+      "classification": "preamble_reference",
+      "screening_note": "Education institute denomination in preamble only.",
+      "excerpt": "plété, portant réaménagement du statut du centre national de formation des cadres de l'éducation et changement de sa dénomination en institut national de formation et de perfectionnement des personnels de l'éducation ;\nVu le décret exécutif n° 04-343 du 21 Ramadhan 1425 correspondant au 4 novembre 2004 portant statut-type des instituts de formatio",
+      "scope": "bounded_secondary_fragment_screen_only",
+      "primary_verified": false,
+      "identity_accepted": false
+    },
+    {
+      "path": "arrete/2005/10/30-modifiant-et-completant-l-arrete/visas.md",
+      "git_blob_sha": "96d0a6bd7e6f3fe2d48a49b9dc86c09f7f690ccf",
+      "snapshot": "evidence/dairas/secondary-navigation/96d0a6bd7e6f3fe2d48a49b9dc86c09f7f690ccf.md",
+      "sha256": "314abfcb5596884f6535cfe738572cad8aa8692aa3833e1334913e779c9f065b",
+      "bytes": 2488,
+      "classification": "preamble_reference",
+      "screening_note": "Education institute denomination in preamble only.",
+      "excerpt": "plété, portant réaménagement du statut du centre national de formation des cadres de l’éducation et changement de sa dénomination en institut national de formation et de perfectionnement des personnels de l’éducation ;\nVu l’arrêté interministériel du Aouel Dhou El Hidja 1418 correspondant au 29 mars 1998 fixant le cadre d’organisation des concours",
+      "scope": "bounded_secondary_fragment_screen_only",
+      "primary_verified": false,
+      "identity_accepted": false
+    },
+    {
+      "path": "arrete/2022/01/25-fixant-la-liste-des-etablissements-publics-de/visas.md",
+      "git_blob_sha": "ac1d0a76e4a848ef21fbbc41f2cab028ba3e1f19",
+      "snapshot": "evidence/dairas/secondary-navigation/ac1d0a76e4a848ef21fbbc41f2cab028ba3e1f19.md",
+      "sha256": "4caadce62208131c08c6059a7dceb6e16180c95bc1bf7b6f1ad1db72c5ce337d",
+      "bytes": 1587,
+      "classification": "preamble_reference",
+      "screening_note": "School denomination in preamble only.",
+      "excerpt": "es établissements pour handicapés (C.N.F.P.H) ;\nVu le décret n° 87-258 du 1er décembre 1987 portant changement de dénomination et réorganisation de l’école de formation des cadres de Chéraga ;\nVu le décret présidentiel n° 21-281 du 26 Dhou El Kaâda 1442 correspondant au 7 juillet 2021, modifié, portant nomination des membres du Gouvernement ;\nV",
+      "scope": "bounded_secondary_fragment_screen_only",
+      "primary_verified": false,
+      "identity_accepted": false
+    },
+    {
+      "path": "arrete/2009/09/16-fixant-la-liste-des-etablissements-publics/visas.md",
+      "git_blob_sha": "0049717783d39295520323eb468b98ecd577ef36",
+      "snapshot": "evidence/dairas/secondary-navigation/0049717783d39295520323eb468b98ecd577ef36.md",
+      "sha256": "820673b9383579b3d3bab8cfa22e59b15902e746d5da5ec12cbf926030ee8270",
+      "bytes": 2403,
+      "classification": "preamble_reference",
+      "screening_note": "Education institute denomination in preamble only.",
+      "excerpt": "plété, portant réaménagement du statut du centre national de formation des cadres de l’éducation et changement de sa dénomination en institut national de formation et de perfectionnement des personnels de l'éducation ;\nVu le décret exécutif n° 04-343 du 21 Ramadhan 1425 correspondant au 4 novembre 2004 portant statut-type des instituts de formatio",
+      "scope": "bounded_secondary_fragment_screen_only",
+      "primary_verified": false,
+      "identity_accepted": false
+    },
+    {
+      "path": "arrete/2007/02/18-modifiant-et-completant-l-arrete-du-9-dhou-el/art-010.md",
+      "git_blob_sha": "5b9426cb8fe7a78389926b858e89d46d16c70075",
+      "snapshot": "evidence/dairas/secondary-navigation/5b9426cb8fe7a78389926b858e89d46d16c70075.md",
+      "sha256": "57aa4197bbffa57c07a38d91f397ed0906b237e1d8cd7a902cd5b77ffade7410",
+      "bytes": 3288,
+      "classification": "sectoral_reference",
+      "screening_note": "Territorial competence of local employment agencies is not an annex amendment to daira membership.",
+      "excerpt": "t populaire.\nFait à Alger, le 29 Moharram 1428 correspondant au 18 février 2007.\nTayeb LOUH.\nANNEXE AGENCES LOCALES ET LEURS COMPETENCES TERRITORIALES Nombre AGENCES LOCALES Dénomination COMPETENCE TERRITORIALE WILAYAS ADRAR CHLEF LAGHOUAT OUM EL BOUAGHI BATNA BEJAIA BISKRA BECHAR BLIDA BOUIRA TAMENGHASSET TEBESSA TLEMCEN TIARET TIZI OUZOU ALGER DJELFA JIJEL SETIF SAI",
+      "scope": "bounded_secondary_fragment_screen_only",
+      "primary_verified": false,
+      "identity_accepted": false
+    },
+    {
+      "path": "arrete/2004/03/03-fixant-le-cadre-d-organisation-de-la-formation/visas.md",
+      "git_blob_sha": "53731f9132d4f5550687fb7d403ff20498fac2ca",
+      "snapshot": "evidence/dairas/secondary-navigation/53731f9132d4f5550687fb7d403ff20498fac2ca.md",
+      "sha256": "b70a1a13add5f9f99dd777706ccae28799a4857c24c36445e36a319cca67c4e9",
+      "bytes": 2329,
+      "classification": "preamble_reference",
+      "screening_note": "School denomination in preamble only.",
+      "excerpt": "és des établissements pour handicapés (CNFPH) ;\nVu le décret n° 87-258 du 1er décembre 1987 portant changement de dénomination et réorganisation de l’école de formation des cadres de Chéraga ;\nVu le décret présidentiel n° 03-208 du 3 Rabie El Aouel 1424 correspondant au 5 mai 2003 portant nomination du Chef du Gouvernement ;\nVu le décret présid",
+      "scope": "bounded_secondary_fragment_screen_only",
+      "primary_verified": false,
+      "identity_accepted": false
+    },
+    {
+      "path": "arrete/2004/03/01-fixant-le-cadre-d-organisation-de-la-formation-2/visas.md",
+      "git_blob_sha": "ce40923554831079beaad5c3c63daa9b29057f14",
+      "snapshot": "evidence/dairas/secondary-navigation/ce40923554831079beaad5c3c63daa9b29057f14.md",
+      "sha256": "26a3753d13f1d441b4a32df9f992136dfd845ed7379ab224270a685babf42921",
+      "bytes": 3024,
+      "classification": "preamble_reference",
+      "screening_note": "School denomination in preamble only.",
+      "excerpt": "des établissements pour handicapés de (CNFPH) ;\nVu le décret n° 87-258 du 1er décembre 1987 portant changement de dénomination et réorganisation de l’école de formation des cadres de Chéraga ;\nVu le décret présidentiel n° 03-208 du 3 Rabie El Aouel 1424 correspondant au 5 mai 2003 portant nomination du Chef du Gouvernement ;\nVu le décret présid",
+      "scope": "bounded_secondary_fragment_screen_only",
+      "primary_verified": false,
+      "identity_accepted": false
+    },
+    {
+      "path": "arrete/2004/02/03-fixant-le-cadre-d-organisation-de-la-formation/visas.md",
+      "git_blob_sha": "2c910a63a2d0684a16ce48e2f31343795280a0fc",
+      "snapshot": "evidence/dairas/secondary-navigation/2c910a63a2d0684a16ce48e2f31343795280a0fc.md",
+      "sha256": "f9c7cebf3a03195c863fadfbe44d405029e75f63d2d854da6ab7cc587aa7d50d",
+      "bytes": 3048,
+      "classification": "preamble_reference",
+      "screening_note": "Education institute denominations in preamble only.",
+      "excerpt": "nt au 7 février 2000 portant réaménagement du statut des instituts de technologie de l’éducation et modification de leurs dénominations en instituts de formation en cours d’emploi ;\nVu l’arrêté interministériel du 28 Safar 1423 correspondant au 11 mai 2002 fixant les programmes de la formation spécialisée pour l’accès à certains corps spécifiques au sec",
+      "scope": "bounded_secondary_fragment_screen_only",
+      "primary_verified": false,
+      "identity_accepted": false
+    },
+    {
+      "path": "arrete/2007/11/05-determinant-les-caracteristiques-techniques-du/art-003.md",
+      "git_blob_sha": "88e806c780fc6acf192a49e3f7318f76d9830660",
+      "snapshot": "evidence/dairas/secondary-navigation/88e806c780fc6acf192a49e3f7318f76d9830660.md",
+      "sha256": "74f2d05b0bc1113d17b2cf9fd3c0abb66b9ab9493d27d854abdb41a7f1dd599a",
+      "bytes": 3902,
+      "classification": "lexical_false_positive",
+      "screening_note": "Ballot technical specifications and party denomination, not a commune rename.",
+      "excerpt": " corps : 14 gras. 5 - Commune :............. (pour le bulletin de vote APC).\n— corps : 14 gras. 6 - Dénomination du Parti politique en langue arabe et en caractères latins :\n— en langue arabe, corps : 14 gras ;\n— en caractères latins : corps : 12 gras. 7 - L’identification de la liste des candidats indépendants par la mention “Liste indépendante” en",
+      "scope": "bounded_secondary_fragment_screen_only",
+      "primary_verified": false,
+      "identity_accepted": false
+    },
+    {
+      "path": "arrete/2021/06/16-portant-homologation-des-indices-des-salaires/art-002.md",
+      "git_blob_sha": "464ea98ad90f4c347bf14014b4208090cb6e3ec5",
+      "snapshot": "evidence/dairas/secondary-navigation/464ea98ad90f4c347bf14014b4208090cb6e3ec5.md",
+      "sha256": "936d17d651770b7b502073d8cbae6f6b7ca46b09ba3e324ec508ae8a541869ec",
+      "bytes": 16160,
+      "classification": "parser_spillover",
+      "screening_note": "Salary/material-index fragment contains later medicines material. Cannot attribute all contents to the path-labelled act.",
+      "excerpt": "présent arrêté s'appliquent à toutes les spécialités pharmaceutiques enregistrées correspondant aux dénominations communes internationales, formes, dosages contenus dans la liste des substances et médicaments ayant des propriétés psychotropes à risque avéré d'abus, de pharmacodépendance et d'usage détourné, citée à l'article 1er ci-dessus.\n",
+      "scope": "bounded_secondary_fragment_screen_only",
+      "primary_verified": false,
+      "identity_accepted": false
+    },
+    {
+      "path": "decret-executif/2013/13-323/art-002.md",
+      "git_blob_sha": "a607ce74f89639b15df88fd3dd1efc3eb63db908",
+      "snapshot": "evidence/dairas/secondary-navigation/a607ce74f89639b15df88fd3dd1efc3eb63db908.md",
+      "sha256": "af73a7d4d0a6391f413c00e4f3e2536baeb4c9b3989669110b8a67b687101ae4",
+      "bytes": 3161,
+      "classification": "sectoral_reference",
+      "screening_note": "Annaba tramway route; Hocine is in a street name, not a municipal identity.",
+      "excerpt": "s urbains Kouche Noureddine ;\n— l'intersection avec l'avenue Bouali Saïd ;\n— l'intersection avec le Boulevard Bouzered Hocine ;\n— la cité Didouche Mourad ;\n— le stade communal Didouche Mourad ;\n— l'intersection (giratoire plaine Ouest) avec la pénétrante Ouest.\n• Secteur 3 : à partir de l'entrée de la cité Safsaf vers le campus universitaire B",
+      "scope": "bounded_secondary_fragment_screen_only",
+      "primary_verified": false,
+      "identity_accepted": false
+    },
+    {
+      "path": "arrete/2017/06/17-portant-ouverture-d-instance-de-classement-de-l/art-002.md",
+      "git_blob_sha": "f35751e11e9013c4f8eec8a1eddf22d159ef0372",
+      "snapshot": "evidence/dairas/secondary-navigation/f35751e11e9013c4f8eec8a1eddf22d159ef0372.md",
+      "sha256": "31e74ae1228ef80000c4477a3036d5d443078e2956d8c3b4193b2b3426b0dfe6",
+      "bytes": 1877,
+      "classification": "sectoral_reference",
+      "screening_note": "Cultural monument delimitation; Asselah Hocine is a street name.",
+      "excerpt": " est reporté sur le plan annexé à l'original du présent arrêté et délimité comme suit :\n— au Nord : boulevard Asselah Hocine et le boulevard Benboulaid ;\n— au Sud : boulevard Khemisti ;\n— à l'Est : boulevard Asselah Hocine ;\n— à l'Ouest : rue Larbi Ben M'hidi et le boulevard Khemisti ;\nDélimitation de la zone de protection : 200 m à partir de",
+      "scope": "bounded_secondary_fragment_screen_only",
+      "primary_verified": false,
+      "identity_accepted": false
+    },
+    {
+      "path": "arrete/1999/01/02-fixant-les-modalites-d-application-des/art-002.md",
+      "git_blob_sha": "7db4681b3a5b0b2f6adff0b995abbc389eb31e63",
+      "snapshot": "evidence/dairas/secondary-navigation/7db4681b3a5b0b2f6adff0b995abbc389eb31e63.md",
+      "sha256": "10e92f2101a8267da6c8b82d7f2a20cfbee3fe49c55d84c329cc96a37ea542c3",
+      "bytes": 3691,
+      "classification": "parser_spillover",
+      "screening_note": "Artisan prize financing fragment spills into research appointments and veterinary provisions; Hocine is a personal name here.",
+      "excerpt": "difiée comme suit :\nA) — Au titre de l’administration centrale, Mmes et MM. :\n— Adelhamid Guerfi,\n— Hocine Khaldoune,\n— Nadjet Akkouche,\n— Tata Wahida Ziani.\nB) — Au titre des personnalités choisies en raison de leur compétence scientifique MM. :\n— Lamine Cheriet,\n— Lakhdar Boukehil,\n— Messaoud Chihoub,\n— Mohamed Bousoltane,\n— Omar Sa",
+      "scope": "bounded_secondary_fragment_screen_only",
+      "primary_verified": false,
+      "identity_accepted": false
+    },
+    {
+      "path": "arrete/2017/10/30-portant-approbation-des-plans-d-amenagement/visas.md",
+      "git_blob_sha": "b10d6e7b0467c07c024ee7bf1293b106b3f6fb2e",
+      "snapshot": "evidence/dairas/secondary-navigation/b10d6e7b0467c07c024ee7bf1293b106b3f6fb2e.md",
+      "sha256": "182196adb141362cb88a614f72bc585210e02d2ebcdaf1a5c9322eb263624ff9",
+      "bytes": 2616,
+      "classification": "preamble_and_parser_spillover",
+      "screening_note": "Tourism-plan visas plus water-sector annex spillover. Hocine NECIB is a minister, not the commune name.",
+      "excerpt": "laya de Boumerdès) ;\nLe ministre des finances Abderrahmane RAOUYA Le ministre des ressources en eau Hocine NECIB —————— ANNEXE « La liste des actions...............................................\n(sans changement jusqu'à) redevances à l'eau. * En termes de contributions au titre des études :\n— actualiser les cinq (5) plans direct",
+      "scope": "bounded_secondary_fragment_screen_only",
+      "primary_verified": false,
+      "identity_accepted": false
+    },
+    {
+      "path": "decret-executif/2022/22-301-2/texte.md",
+      "git_blob_sha": "1db3370732f681265be5419b2af64ffa6c78ddb2",
+      "snapshot": "evidence/dairas/secondary-navigation/1db3370732f681265be5419b2af64ffa6c78ddb2.md",
+      "sha256": "c2b1a2f65e6b1c874d699ab17febd2a03a664eea2bcbdff65f50718cad2a491e",
+      "bytes": 598,
+      "classification": "sectoral_rectification_candidate",
+      "screening_note": "Secondary text explicitly says BENI HOCINE → BENI OUSSINE in the 2022 investment-zone list. It is not an observed historical commune rename or a code bridge. Primary JO65/2022 and original JO60/2022 remain required.",
+      "excerpt": " « EL HASSAINE ; Lire : « EL HASSIANE ».\nC- Page 41 : 2ème colonne - wilaya de SETIF - 5ème ligne :\nAu lieu de : « BENI HOCINE » ; Lire : « BENI OUSSINE »......................... (le reste sans changement)......................\n",
+      "scope": "bounded_secondary_fragment_screen_only",
+      "primary_verified": false,
+      "identity_accepted": false
+    },
+    {
+      "path": "decret-executif/2022/22-301-2/README.md",
+      "git_blob_sha": "72a27c58d34dd09a55fee48116bc9b6dd90f9dfa",
+      "snapshot": "evidence/dairas/secondary-navigation/72a27c58d34dd09a55fee48116bc9b6dd90f9dfa.md",
+      "sha256": "a1f5fe770133c329a27f2aa4dcde5210f309130d877551eaff2e0a6858c794c6",
+      "bytes": 400,
+      "classification": "secondary_metadata",
+      "screening_note": "Secondary catalogue labels this a rectificatif to investment decree 22-301 and points to JO65/2022; metadata is not a verified gazette cover.",
+      "excerpt": "és relevant des zones auxquelles l'Etat accorde un intérêt particulier en matière d’investissement. (Rectificatif)\n\nListe des localités relevant des zones · as enacted, Journal officiel n° 65 of 2022-09-28 · 0 articles · <https://www.joradp.dz/FTP/jo-francais/2022/F2022065.pdf>\n\n",
+      "scope": "bounded_secondary_fragment_screen_only",
+      "primary_verified": false,
+      "identity_accepted": false
+    },
+    {
+      "path": "decret-executif/2022/22-301/README.md",
+      "git_blob_sha": "1705aa4a8609432610b8d0c21597de7c2bbc3d90",
+      "snapshot": "evidence/dairas/secondary-navigation/1705aa4a8609432610b8d0c21597de7c2bbc3d90.md",
+      "sha256": "37e6c7a097f05f54327e937df1973a01f6d6fcff3e358d4d3f3988afc6c9766d",
+      "bytes": 571,
+      "classification": "secondary_metadata",
+      "screening_note": "Secondary catalogue points to original investment decree in JO60/2022, not a historical rename act.",
+      "excerpt": "térêt particulier en matière d’investissement\n\nListe des localités relevant des zones · as enacted, Journal officiel n° 60 of 2022-09-18 · 4 articles · <https://www.joradp.dz/FTP/jo-francais/2022/F2022060.pdf>\n\n| Provision | File |\n| --- | --- |\n| Art. 1 | [art-001.md](art-001.md) |\n| Art. 2 | [art-002.md](art-002.md) |\n| Art. 3 | [art-003.",
+      "scope": "bounded_secondary_fragment_screen_only",
+      "primary_verified": false,
+      "identity_accepted": false
+    },
+    {
+      "path": "decret-executif/2022/22-301/art-001.md",
+      "git_blob_sha": "29d5d6d5689a99dc8d4b35128c71fb3231a33dde",
+      "snapshot": "evidence/dairas/secondary-navigation/29d5d6d5689a99dc8d4b35128c71fb3231a33dde.md",
+      "sha256": "c31f41b660906a78b974c81da6ff2e5b5f7366c54e7a4a19561605d3aad9f784",
+      "bytes": 335,
+      "classification": "sectoral_scope_context",
+      "screening_note": "Article 1 explicitly frames decree 22-301 as investment-zone localities under investment law article 28.",
+      "excerpt": "itions de l’article 28 de la loi n° 22-18 du 25 Dhou El Hidja 1443 correspondant au 24 juillet 2022 relative à l'investissement, le présent décret a pour objet de fixer la liste des localités relevant des zones auxquelles l'Etat accorde un intérêt particulier en matière d’investissement.\n",
+      "scope": "bounded_secondary_fragment_screen_only",
+      "primary_verified": false,
+      "identity_accepted": false
+    }
+  ],
+  "queries": [
+    {
+      "endpoint": "search/code",
+      "query": "repo:lexifina/algeria-law \"Hocine\" \"Oussine\"",
+      "per_page": 100,
+      "pages_requested": [
+        1
+      ],
+      "status": "success",
+      "total_count": 1,
+      "incomplete_results": false,
+      "returned_count": 1,
+      "error": null,
+      "exhaustive": false,
+      "results": [
+        {
+          "repository": "lexifina/algeria-law",
+          "path": "decret-executif/2022/22-301-2/texte.md",
+          "git_blob_sha": "1db3370732f681265be5419b2af64ffa6c78ddb2",
+          "url": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/decret-executif/2022/22-301-2/texte.md",
+          "classification": "navigation_hit_not_primary_evidence"
+        }
+      ]
+    },
+    {
+      "endpoint": "search/code",
+      "query": "\"F2022065.pdf\"",
+      "per_page": 30,
+      "pages_requested": [
+        1
+      ],
+      "status": "success",
+      "total_count": 8,
+      "incomplete_results": false,
+      "returned_count": 8,
+      "error": null,
+      "exhaustive": false,
+      "results": [
+        {
+          "repository": "lexifina/algeria-law",
+          "path": "decret-executif/2022/22-301-2/README.md",
+          "git_blob_sha": "72a27c58d34dd09a55fee48116bc9b6dd90f9dfa",
+          "url": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/decret-executif/2022/22-301-2/README.md",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "lexifina/algeria-law",
+          "path": "decret-presidentiel/2022/22-329/README.md",
+          "git_blob_sha": "3dde306c5656dc3e49bf23a00f49e61c9e759c8d",
+          "url": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/decret-presidentiel/2022/22-329/README.md",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "lexifina/algeria-law",
+          "path": "decret-presidentiel/2022/22-332/README.md",
+          "git_blob_sha": "787e1d31b097d67d4f21e8731910d1bc3c5d5ff5",
+          "url": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/decret-presidentiel/2022/22-332/README.md",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "lexifina/algeria-law",
+          "path": "decret-presidentiel/2022/22-331/README.md",
+          "git_blob_sha": "0abb02463b47fcaa6206e29ae4a14cdb2c73afc2",
+          "url": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/decret-presidentiel/2022/22-331/README.md",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "lexifina/algeria-law",
+          "path": "decret-presidentiel/2022/22-328/README.md",
+          "git_blob_sha": "e3c7c181f890613b9d97e0e94b8c76099fd3c23a",
+          "url": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/decret-presidentiel/2022/22-328/README.md",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "lexifina/algeria-law",
+          "path": "decret-presidentiel/2022/22-330/README.md",
+          "git_blob_sha": "6ec7d267ad8de9063ee9cc6316591a331dfc5616",
+          "url": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/decret-presidentiel/2022/22-330/README.md",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "lexifina/algeria-law",
+          "path": "arrete/2022/07/11-modifiant-et-completant-l-arrete/README.md",
+          "git_blob_sha": "7ebedcf9b4608be0a87684797a4d6cca8cea0d8a",
+          "url": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/arrete/2022/07/11-modifiant-et-completant-l-arrete/README.md",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "lexifina/algeria-law",
+          "path": "arrete/2022/04/21-modifiant-l-arrete-du-30-ramadhan-1425/README.md",
+          "git_blob_sha": "162e2b485f0f21d33f3d21e752ed9ef31fe4aeee",
+          "url": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/arrete/2022/04/21-modifiant-l-arrete-du-30-ramadhan-1425/README.md",
+          "classification": "navigation_hit_not_primary_evidence"
+        }
+      ]
+    },
+    {
+      "endpoint": "search/code",
+      "query": "\"F2022060.pdf\"",
+      "per_page": 30,
+      "pages_requested": [
+        1
+      ],
+      "status": "success",
+      "total_count": 8,
+      "incomplete_results": false,
+      "returned_count": 8,
+      "error": null,
+      "exhaustive": false,
+      "results": [
+        {
+          "repository": "lexifina/algeria-law",
+          "path": "decret-executif/2022/22-299/README.md",
+          "git_blob_sha": "593881d750b91f7d9e333b421e0a38c07ddd1f99",
+          "url": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/decret-executif/2022/22-299/README.md",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "lexifina/algeria-law",
+          "path": "decret-executif/2022/22-301/README.md",
+          "git_blob_sha": "1705aa4a8609432610b8d0c21597de7c2bbc3d90",
+          "url": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/decret-executif/2022/22-301/README.md",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "lexifina/algeria-law",
+          "path": "decret-executif/2022/22-298/README.md",
+          "git_blob_sha": "bc3dfc863d6965b587e4802708bc98326edbc641",
+          "url": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/decret-executif/2022/22-298/README.md",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "lexifina/algeria-law",
+          "path": "decret-executif/2022/22-302/README.md",
+          "git_blob_sha": "c89ec4a3f3adbb56ff1be6bab89ce1d134c09e28",
+          "url": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/decret-executif/2022/22-302/README.md",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "lexifina/algeria-law",
+          "path": "decret-executif/2022/22-297/README.md",
+          "git_blob_sha": "9fee4a004dfc53b1fdc27df0bdc52e3e848fe010",
+          "url": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/decret-executif/2022/22-297/README.md",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "lexifina/algeria-law",
+          "path": "decret-executif/2022/22-303/README.md",
+          "git_blob_sha": "2fd42099286c2e73c58c5d53d3a03832b5cc7c6d",
+          "url": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/decret-executif/2022/22-303/README.md",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "lexifina/algeria-law",
+          "path": "decret-executif/2022/22-300/README.md",
+          "git_blob_sha": "7ceeece157edc145d922e1a395bf27419ac2aad9",
+          "url": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/decret-executif/2022/22-300/README.md",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "lexifina/algeria-law",
+          "path": "decret-presidentiel/2022/22-296/README.md",
+          "git_blob_sha": "ab90f9aa9056b7c56543e13c557a4246a716544b",
+          "url": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/decret-presidentiel/2022/22-296/README.md",
+          "classification": "navigation_hit_not_primary_evidence"
+        }
+      ]
+    },
+    {
+      "endpoint": "search/code",
+      "query": "\"BENI HOCINE\" \"BENI OUSSINE\"",
+      "per_page": 30,
+      "pages_requested": [
+        1
+      ],
+      "status": "success",
+      "total_count": 8,
+      "incomplete_results": false,
+      "returned_count": 8,
+      "error": null,
+      "exhaustive": false,
+      "results": [
+        {
+          "repository": "bighadj22/Wocart",
+          "path": "cod-shared/places/algeria.ts",
+          "git_blob_sha": "d2bea22082bf8191821126ee187a3e23ca9b0639",
+          "url": "https://github.com/bighadj22/Wocart/blob/2fee150e5aafb720aff6842eed4d36ccfa2a1076/cod-shared/places/algeria.ts",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "othmanus/algeria-cities",
+          "path": "csv/ascii/algeria_postcodes.csv",
+          "git_blob_sha": "22bb963c81ab397cfa44e2dab5af5c778d78e485",
+          "url": "https://github.com/othmanus/algeria-cities/blob/e42fcae8e372b336712f874a7c823e1ef7243ee1/csv/ascii/algeria_postcodes.csv",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "lexifina/algeria-law",
+          "path": "decret-executif/2022/22-301-2/texte.md",
+          "git_blob_sha": "1db3370732f681265be5419b2af64ffa6c78ddb2",
+          "url": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/decret-executif/2022/22-301-2/texte.md",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "zahsadz/Algerian-Administrative-Division-with-latitude-and-longitude",
+          "path": "csv/baladiyas.csv",
+          "git_blob_sha": "22a76d0dc5593f037dc03e636a3540f44bd981dd",
+          "url": "https://github.com/zahsadz/Algerian-Administrative-Division-with-latitude-and-longitude/blob/8b2930f287c41b3ce28194973339e68b8f470a71/csv/baladiyas.csv",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "zahsadz/Algerian-Administrative-Division-with-latitude-and-longitude",
+          "path": "sql/baladiyas.sql",
+          "git_blob_sha": "d9d5612a89e4f42146ca6c927c9365545205779b",
+          "url": "https://github.com/zahsadz/Algerian-Administrative-Division-with-latitude-and-longitude/blob/8b2930f287c41b3ce28194973339e68b8f470a71/sql/baladiyas.sql",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "m-szigeti/QGIS_pluginprocessing_heatmap",
+          "path": "DZA/DZA_adm2.csv",
+          "git_blob_sha": "c18c97287a83bd79b3727e97fad146b37f573755",
+          "url": "https://github.com/m-szigeti/QGIS_pluginprocessing_heatmap/blob/c116f15de765fab05b0959ca1619323f25bc2a5c/DZA/DZA_adm2.csv",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "achrafbenamrane/oneframe.dz",
+          "path": "src/app/data/wilayas.json",
+          "git_blob_sha": "1d488b2cf4543a180faa4605996c5189d38db465",
+          "url": "https://github.com/achrafbenamrane/oneframe.dz/blob/6e316d45e03e32bd0ce85ecd4054768ec03c613a/src/app/data/wilayas.json",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "zakarialoumaizia/Algeria-Cities",
+          "path": "csv/ascii/algeria_postcodes.csv",
+          "git_blob_sha": "22bb963c81ab397cfa44e2dab5af5c778d78e485",
+          "url": "https://github.com/zakarialoumaizia/Algeria-Cities/blob/297f31ab6e8b4076a137e3a8c90b17e33d166d35/csv/ascii/algeria_postcodes.csv",
+          "classification": "navigation_hit_not_primary_evidence"
+        }
+      ]
+    },
+    {
+      "endpoint": "search/code",
+      "query": "\"Oum Ladioul\" \"Sokhna\"",
+      "per_page": 30,
+      "pages_requested": [
+        1
+      ],
+      "status": "success",
+      "total_count": 5,
+      "incomplete_results": false,
+      "returned_count": 5,
+      "error": null,
+      "exhaustive": false,
+      "results": [
+        {
+          "repository": "younestech31/PROMO-GEST",
+          "path": "docs/reference-data/P1-01-MASTER-1541-RECONCILIATION-REPORT.md",
+          "git_blob_sha": "f528590ad656f522e260103db2315fd1affec6c0",
+          "url": "https://github.com/younestech31/PROMO-GEST/blob/60adbfbf9498fb1475ff7fba1e6228ecd78245d7/docs/reference-data/P1-01-MASTER-1541-RECONCILIATION-REPORT.md",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "younestech31/PROMO-GEST",
+          "path": "docs/reference-data/P1-01-PRACTITIONER-QUEUE-110.csv",
+          "git_blob_sha": "701ca8c13692cb527a77a94851c39133e674ffa1",
+          "url": "https://github.com/younestech31/PROMO-GEST/blob/60adbfbf9498fb1475ff7fba1e6228ecd78245d7/docs/reference-data/P1-01-PRACTITIONER-QUEUE-110.csv",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "younestech31/PROMO-GEST",
+          "path": "docs/reference-data/P1-01-JO44-FLAGGED-QUEUE-BILINGUAL-READINGS.csv",
+          "git_blob_sha": "b11d3998054f440379619f709bdcedaacf5b4884",
+          "url": "https://github.com/younestech31/PROMO-GEST/blob/60adbfbf9498fb1475ff7fba1e6228ecd78245d7/docs/reference-data/P1-01-JO44-FLAGGED-QUEUE-BILINGUAL-READINGS.csv",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "younestech31/PROMO-GEST",
+          "path": "docs/reference-data/P1-01-JO44-1985-W19-SETIF-TEXT-EXTRACT-60.csv",
+          "git_blob_sha": "2fcabe486393e8b54e17cdbc563f071f09a2a380",
+          "url": "https://github.com/younestech31/PROMO-GEST/blob/60adbfbf9498fb1475ff7fba1e6228ecd78245d7/docs/reference-data/P1-01-JO44-1985-W19-SETIF-TEXT-EXTRACT-60.csv",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "younestech31/PROMO-GEST",
+          "path": "docs/reference-data/P1-01-POST-1985-NAMING-INSTRUMENTS-BILINGUAL-READINGS.csv",
+          "git_blob_sha": "41bb46e45a6cd1a13efcce1e09acdab8aaf02f5e",
+          "url": "https://github.com/younestech31/PROMO-GEST/blob/60adbfbf9498fb1475ff7fba1e6228ecd78245d7/docs/reference-data/P1-01-POST-1985-NAMING-INSTRUMENTS-BILINGUAL-READINGS.csv",
+          "classification": "navigation_hit_not_primary_evidence"
+        }
+      ]
+    },
+    {
+      "endpoint": "search/code",
+      "query": "\"changement\" \"Sokhna\"",
+      "per_page": 30,
+      "pages_requested": [
+        1
+      ],
+      "status": "success",
+      "total_count": 324,
+      "incomplete_results": false,
+      "returned_count": 30,
+      "error": null,
+      "exhaustive": false,
+      "results": [
+        {
+          "repository": "frandrone07-cmyk/Extraction_hebdo",
+          "path": "docs/decisions/0004-sokhna-ci-ai-architecture.md",
+          "git_blob_sha": "709427a1a47859b77586aee11c2b76ce67c42f24",
+          "url": "https://github.com/frandrone07-cmyk/Extraction_hebdo/blob/6d1cf42f08a4153d1b9e7914d9795883962a9a22/docs/decisions/0004-sokhna-ci-ai-architecture.md",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "7h30th3r0n3/Evil-M5Project",
+          "path": "SD-Card-File/NTLM/ntlm_wordlist.txt",
+          "git_blob_sha": "f5ae76345b05b0b941f957c12423eb45b1996b82",
+          "url": "https://github.com/7h30th3r0n3/Evil-M5Project/blob/0644df469ae68f9240440ee3e8d7da463ec00f04/SD-Card-File/NTLM/ntlm_wordlist.txt",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "koutto/jok3r",
+          "path": "wordlists/passwords/french-pass-top20k.txt",
+          "git_blob_sha": "935d660ddc53692f68795f3589761731d5751d0a",
+          "url": "https://github.com/koutto/jok3r/blob/076199667835c29f6f7128dc6e89e36aae089981/wordlists/passwords/french-pass-top20k.txt",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "iam-super-user/AppSec-Payloads",
+          "path": "Fuzzing/Passwords/richelieu-french-top20000.txt",
+          "git_blob_sha": "4dec68d25a21489eb06491253af37c600dd2a4c4",
+          "url": "https://github.com/iam-super-user/AppSec-Payloads/blob/7f48e3bada4b418b5421873da341e40144f0d3cf/Fuzzing/Passwords/richelieu-french-top20000.txt",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "tarraschk/richelieu",
+          "path": "french_passwords_top20000.txt",
+          "git_blob_sha": "935d660ddc53692f68795f3589761731d5751d0a",
+          "url": "https://github.com/tarraschk/richelieu/blob/04c9b968ea53c96f07398eeca2b81e004bf41f3e/french_passwords_top20000.txt",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "clem9669/wordlists",
+          "path": "fr-top20000",
+          "git_blob_sha": "9f3c768badf62cf848fdfd368d9b2e78bb2dbbbf",
+          "url": "https://github.com/clem9669/wordlists/blob/38ce0061f8b9f29f19687be03827aefd24b170f0/fr-top20000",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "StellarSand/IYPS",
+          "path": "app/src/main/res/raw/richelieu_french.txt",
+          "git_blob_sha": "69e41ecbfe8278180cb1f40af84e7342728c0b2b",
+          "url": "https://github.com/StellarSand/IYPS/blob/6de1c117f5207f12d8e05445aefed5bce6a830ab/app/src/main/res/raw/richelieu_french.txt",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "thenurhabib/wphunter",
+          "path": "password.txt",
+          "git_blob_sha": "529a657e45ecc5b44e1dd1974aa791c9cd64ccdc",
+          "url": "https://github.com/thenurhabib/wphunter/blob/57b87087f69a6512707be59596704ea7126ef497/password.txt",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "cirosantilli/expired-domain-names-by-day-2021",
+          "path": "08/23/44",
+          "git_blob_sha": "aabfde1986bf0ae9f47d909c6ed9d3b2b56d2dfc",
+          "url": "https://github.com/cirosantilli/expired-domain-names-by-day-2021/blob/521e797405c1ae7edd154046714c771b83107768/08/23/44",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "agilare/ladecadanse",
+          "path": "resources/bad_p.txt",
+          "git_blob_sha": "77822d5989e0f198b57f14730ee4cd5f486690d5",
+          "url": "https://github.com/agilare/ladecadanse/blob/3a07765fe17aa4d2eccb0fdbc2e7119ca5025736/resources/bad_p.txt",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "TrixSec/Brute-XMLRPC",
+          "path": "wppass.txt",
+          "git_blob_sha": "319a818b965598c0318df5556f770f3736ebef40",
+          "url": "https://github.com/TrixSec/Brute-XMLRPC/blob/40c5233d04b12552abca6edb7347c867299ed1b0/wppass.txt",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "samugit83/redamon",
+          "path": "mcp/kali-sandbox/wordlists/files/seclists/Passwords/Common-Credentials/Language-Specific/French-common-password-list-top-20000.txt",
+          "git_blob_sha": "86ac349b13c7addfc0bb98eea8271c143b5c1ae7",
+          "url": "https://github.com/samugit83/redamon/blob/c887625cd2e5aa222390f6585cbef0d170cb10e5/mcp/kali-sandbox/wordlists/files/seclists/Passwords/Common-Credentials/Language-Specific/French-common-password-list-top-20000.txt",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "tech234a/annotation-urls",
+          "path": "Gy_urls.txt",
+          "git_blob_sha": "c157a98323b6b8fe13202a401b34808f57829d39",
+          "url": "https://github.com/tech234a/annotation-urls/blob/5c0300471b87c6a5f3dd8883484f8155b5ff33d7/Gy_urls.txt",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "AfricTivistes/civic-action-prize-cms",
+          "path": "site/content/french/newsroom/africtivistes-civic-action-prize.md",
+          "git_blob_sha": "64c2c235d623f2ca9ec732ce2c8cf3573a22dfa9",
+          "url": "https://github.com/AfricTivistes/civic-action-prize-cms/blob/029768094d4c4fef575f57f5f48a67fde3697558/site/content/french/newsroom/africtivistes-civic-action-prize.md",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "masakhane-io/lafand-mt",
+          "path": "model_predictions/wol/afribyt5_wol_fr_news.txt",
+          "git_blob_sha": "30cd73bb6187414a8f85ec1b2888a67afaaf45ab",
+          "url": "https://github.com/masakhane-io/lafand-mt/blob/c1a423500753a28b2fae8f5d5e1634de768cd89b/model_predictions/wol/afribyt5_wol_fr_news.txt",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "masakhane-io/lafand-mt",
+          "path": "model_predictions/wol/m2m100_wol_fr_news.txt",
+          "git_blob_sha": "e5845839f41cacfbe53845080215c990259c8db7",
+          "url": "https://github.com/masakhane-io/lafand-mt/blob/c1a423500753a28b2fae8f5d5e1634de768cd89b/model_predictions/wol/m2m100_wol_fr_news.txt",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "masakhane-io/lafand-mt",
+          "path": "model_predictions/wol/byt5_wol_fr_news.txt",
+          "git_blob_sha": "8e5e61681e46b5693edc900c218a022f5dc25a7c",
+          "url": "https://github.com/masakhane-io/lafand-mt/blob/c1a423500753a28b2fae8f5d5e1634de768cd89b/model_predictions/wol/byt5_wol_fr_news.txt",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "masakhane-io/lafand-mt",
+          "path": "model_predictions/wol/mbart50_wol_fr_news.txt",
+          "git_blob_sha": "290e611c27d43ceb524327605024e5a291a54176",
+          "url": "https://github.com/masakhane-io/lafand-mt/blob/c1a423500753a28b2fae8f5d5e1634de768cd89b/model_predictions/wol/mbart50_wol_fr_news.txt",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "frandrone07-cmyk/Extraction_hebdo",
+          "path": "web/src/main.js",
+          "git_blob_sha": "dd167e1d4ccdf1f5fef80189708c1abb1e754848",
+          "url": "https://github.com/frandrone07-cmyk/Extraction_hebdo/blob/6d1cf42f08a4153d1b9e7914d9795883962a9a22/web/src/main.js",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "Geographie-cites/thesaR",
+          "path": "DATA/resultat.txt",
+          "git_blob_sha": "f195f3d7fbeb1bb7e96b9459dbd43141e3fc226d",
+          "url": "https://github.com/Geographie-cites/thesaR/blob/c27b39ee70481b72542df3c24602e9d28ca42af3/DATA/resultat.txt",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "masakhane-io/lafand-mt",
+          "path": "model_predictions/wol/m2m100_wol_fr_news_to_flores.txt",
+          "git_blob_sha": "e205b4297e57ed0dd873dcb22e2cb06a422a6638",
+          "url": "https://github.com/masakhane-io/lafand-mt/blob/c1a423500753a28b2fae8f5d5e1634de768cd89b/model_predictions/wol/m2m100_wol_fr_news_to_flores.txt",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "Sidikh14/Groupe-Sagfa",
+          "path": "src/app/notre-histoire/page.tsx",
+          "git_blob_sha": "fd3e12eb86fc7cd9b9d5af122057d28abe9b68f2",
+          "url": "https://github.com/Sidikh14/Groupe-Sagfa/blob/38f6df493cac765e63ae714b270e149f7b33e487/src/app/notre-histoire/page.tsx",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "masakhane-io/lafand-mt",
+          "path": "model_predictions/wol/m2m100_wol_fr_rel_news_newsft.txt",
+          "git_blob_sha": "23d09da64be4e5ff75f9462aead6500558bdb1d9",
+          "url": "https://github.com/masakhane-io/lafand-mt/blob/c1a423500753a28b2fae8f5d5e1634de768cd89b/model_predictions/wol/m2m100_wol_fr_rel_news_newsft.txt",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "betagouv/aplus",
+          "path": "data/french_passwords_top20000.txt",
+          "git_blob_sha": "935d660ddc53692f68795f3589761731d5751d0a",
+          "url": "https://github.com/betagouv/aplus/blob/4745ba6b779156f5e3a2143646bd42976e2cbfbb/data/french_passwords_top20000.txt",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "worldbank/wb-nlp-apps",
+          "path": "data/whitelists/whitelists/doc-freq-wiki-wordlist.txt",
+          "git_blob_sha": "d89306b36a12f39c6e296428bb45ef389c32a93c",
+          "url": "https://github.com/worldbank/wb-nlp-apps/blob/c2537c6d1f0716c5f8edc3e69dd15732b3ee3d71/data/whitelists/whitelists/doc-freq-wiki-wordlist.txt",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "osigaud/pystk_project",
+          "path": "src/agents/team2/anticipe_kart.py",
+          "git_blob_sha": "b519dd60ad7d12726d83ad94ea7a52b8728d0a8b",
+          "url": "https://github.com/osigaud/pystk_project/blob/ddf2cb6573850f890bba26d4e5f82888d9dac82a/src/agents/team2/anticipe_kart.py",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "kvx17/kvxputer",
+          "path": "tools/sd_pack/support_files/netops/responder/ntlm_wordlist.txt",
+          "git_blob_sha": "f5ae76345b05b0b941f957c12423eb45b1996b82",
+          "url": "https://github.com/kvx17/kvxputer/blob/c2ff56f154c35eb13fcfab845fb30dcecf372449/tools/sd_pack/support_files/netops/responder/ntlm_wordlist.txt",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "gauthelo/kallaama-speech-dataset",
+          "path": "data/transcriptions/raw/transcriptions-wol/stm/wol_42211.stm",
+          "git_blob_sha": "73cf88bc46afcf507089179c0fbfd5ee391dd8d7",
+          "url": "https://github.com/gauthelo/kallaama-speech-dataset/blob/abd99f746382364f68c6d6f2acd229623c3e931e/data/transcriptions/raw/transcriptions-wol/stm/wol_42211.stm",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "osigaud/pystk_project",
+          "path": "src/agents/team2/acceleration_kart.py",
+          "git_blob_sha": "6528b5c986f56b505ac4769f635508530e463eab",
+          "url": "https://github.com/osigaud/pystk_project/blob/ddf2cb6573850f890bba26d4e5f82888d9dac82a/src/agents/team2/acceleration_kart.py",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "LucTin4/real-tree-model",
+          "path": "papier/usage/treeModel.bib",
+          "git_blob_sha": "0f0c8ecae9728f0dd7ff22456569920712c87ed8",
+          "url": "https://github.com/LucTin4/real-tree-model/blob/26728fbd5e324e31a0e463035161884c9520f24a/papier/usage/treeModel.bib",
+          "classification": "navigation_hit_not_primary_evidence"
+        }
+      ]
+    },
+    {
+      "endpoint": "search/code",
+      "query": "\"F1988009.pdf\"",
+      "per_page": 30,
+      "pages_requested": [
+        1
+      ],
+      "status": "success",
+      "total_count": 0,
+      "incomplete_results": false,
+      "returned_count": 0,
+      "error": null,
+      "exhaustive": false,
+      "results": []
+    },
+    {
+      "endpoint": "search/code",
+      "query": "\"F1990004.pdf\"",
+      "per_page": 30,
+      "pages_requested": [
+        1
+      ],
+      "status": "success",
+      "total_count": 0,
+      "incomplete_results": false,
+      "returned_count": 0,
+      "error": null,
+      "exhaustive": false,
+      "results": []
+    },
+    {
+      "endpoint": "search/code",
+      "query": "\"Oum Ladioul\"",
+      "per_page": 30,
+      "pages_requested": [
+        1
+      ],
+      "status": "success",
+      "total_count": 6,
+      "incomplete_results": false,
+      "returned_count": 6,
+      "error": null,
+      "exhaustive": false,
+      "results": [
+        {
+          "repository": "younestech31/PROMO-GEST",
+          "path": "docs/reference-data/P1-01-MASTER-1541-RECONCILIATION-REPORT.md",
+          "git_blob_sha": "f528590ad656f522e260103db2315fd1affec6c0",
+          "url": "https://github.com/younestech31/PROMO-GEST/blob/60adbfbf9498fb1475ff7fba1e6228ecd78245d7/docs/reference-data/P1-01-MASTER-1541-RECONCILIATION-REPORT.md",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "younestech31/PROMO-GEST",
+          "path": "docs/reference-data/P1-01-PRACTITIONER-QUEUE-110.csv",
+          "git_blob_sha": "701ca8c13692cb527a77a94851c39133e674ffa1",
+          "url": "https://github.com/younestech31/PROMO-GEST/blob/60adbfbf9498fb1475ff7fba1e6228ecd78245d7/docs/reference-data/P1-01-PRACTITIONER-QUEUE-110.csv",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "younestech31/PROMO-GEST",
+          "path": "docs/reference-data/P1-01-JO44-ARABIC-IMAGE-ROW-MAP-1541.csv",
+          "git_blob_sha": "fc7159255836d1dc2be7bfa9f4fc299e062c554a",
+          "url": "https://github.com/younestech31/PROMO-GEST/blob/60adbfbf9498fb1475ff7fba1e6228ecd78245d7/docs/reference-data/P1-01-JO44-ARABIC-IMAGE-ROW-MAP-1541.csv",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "younestech31/PROMO-GEST",
+          "path": "docs/reference-data/P1-01-JO44-1985-W19-SETIF-TEXT-EXTRACT-60.csv",
+          "git_blob_sha": "2fcabe486393e8b54e17cdbc563f071f09a2a380",
+          "url": "https://github.com/younestech31/PROMO-GEST/blob/60adbfbf9498fb1475ff7fba1e6228ecd78245d7/docs/reference-data/P1-01-JO44-1985-W19-SETIF-TEXT-EXTRACT-60.csv",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "younestech31/PROMO-GEST",
+          "path": "docs/reference-data/P1-01-JO44-FLAGGED-QUEUE-BILINGUAL-READINGS.csv",
+          "git_blob_sha": "b11d3998054f440379619f709bdcedaacf5b4884",
+          "url": "https://github.com/younestech31/PROMO-GEST/blob/60adbfbf9498fb1475ff7fba1e6228ecd78245d7/docs/reference-data/P1-01-JO44-FLAGGED-QUEUE-BILINGUAL-READINGS.csv",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "younestech31/PROMO-GEST",
+          "path": "docs/reference-data/P1-01-POST-1985-NAMING-INSTRUMENTS-BILINGUAL-READINGS.csv",
+          "git_blob_sha": "41bb46e45a6cd1a13efcce1e09acdab8aaf02f5e",
+          "url": "https://github.com/younestech31/PROMO-GEST/blob/60adbfbf9498fb1475ff7fba1e6228ecd78245d7/docs/reference-data/P1-01-POST-1985-NAMING-INSTRUMENTS-BILINGUAL-READINGS.csv",
+          "classification": "navigation_hit_not_primary_evidence"
+        }
+      ]
+    },
+    {
+      "endpoint": "search/code",
+      "query": "\"Oum Ladjoul\"",
+      "per_page": 30,
+      "pages_requested": [
+        1
+      ],
+      "status": "success",
+      "total_count": 53,
+      "incomplete_results": false,
+      "returned_count": 30,
+      "error": null,
+      "exhaustive": false,
+      "results": [
+        {
+          "repository": "othmanus/algeria-cities",
+          "path": "csv/ascii/algeria_postcodes.csv",
+          "git_blob_sha": "22bb963c81ab397cfa44e2dab5af5c778d78e485",
+          "url": "https://github.com/othmanus/algeria-cities/blob/e42fcae8e372b336712f874a7c823e1ef7243ee1/csv/ascii/algeria_postcodes.csv",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "FayzaRouibi/Graph_Rag-El9anoni-",
+          "path": "data/final chunks from data/F2024011_chunk18.txt",
+          "git_blob_sha": "661d4031e49df480020f89a6c419a003422b5161",
+          "url": "https://github.com/FayzaRouibi/Graph_Rag-El9anoni-/blob/73906283d38ec58792b9cbf37e3c2e3ec41ccf8f/data/final chunks from data/F2024011_chunk18.txt",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "p-svacha/ProceduralTextGeneration",
+          "path": "Assets/Resources/Geographical/cities/DZ_cities.txt",
+          "git_blob_sha": "4f8e7846483079752c8ce04513d2d830f4ac53b8",
+          "url": "https://github.com/p-svacha/ProceduralTextGeneration/blob/00fd9ef76d320f2a901a8037e65168a3e1528eaf/Assets/Resources/Geographical/cities/DZ_cities.txt",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "KindaSpoony/nightwalker-nofe",
+          "path": "reports/CHAOS_20260419.md",
+          "git_blob_sha": "20ba95a84598f2c33ee281fd51fa893c7d0db955",
+          "url": "https://github.com/KindaSpoony/nightwalker-nofe/blob/093a41778c6873ecbde05266290597f3efd3ada3/reports/CHAOS_20260419.md",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "KindaSpoony/nightwalker-nofe",
+          "path": "reports/CHAOS_20260417.md",
+          "git_blob_sha": "0b18f31e99f21d70b67feed7cdf929e92936b285",
+          "url": "https://github.com/KindaSpoony/nightwalker-nofe/blob/093a41778c6873ecbde05266290597f3efd3ada3/reports/CHAOS_20260417.md",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "KindaSpoony/nightwalker-nofe",
+          "path": "reports/CHAOS_20260421.md",
+          "git_blob_sha": "85999fa49a1eb8362dd98354456e041f9ef61bb1",
+          "url": "https://github.com/KindaSpoony/nightwalker-nofe/blob/093a41778c6873ecbde05266290597f3efd3ada3/reports/CHAOS_20260421.md",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "KindaSpoony/nightwalker-nofe",
+          "path": "reports/CHAOS_20260418.md",
+          "git_blob_sha": "8fb1cc738b197c354f185d2b1379ede52a335df4",
+          "url": "https://github.com/KindaSpoony/nightwalker-nofe/blob/093a41778c6873ecbde05266290597f3efd3ada3/reports/CHAOS_20260418.md",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "KindaSpoony/nightwalker-nofe",
+          "path": "reports/CHAOS_20260420.md",
+          "git_blob_sha": "b91a31cf59878dccd1afdc17ba8b00be512d5a82",
+          "url": "https://github.com/KindaSpoony/nightwalker-nofe/blob/093a41778c6873ecbde05266290597f3efd3ada3/reports/CHAOS_20260420.md",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "dfalbel/ptwikiwords",
+          "path": "data-raw/wikipages/6q6p7wj91l.html",
+          "git_blob_sha": "45626eb2a246945e72ff18164512eb97f6e6950c",
+          "url": "https://github.com/dfalbel/ptwikiwords/blob/f755772f4ec37107de9972e2df076ea56827bcae/data-raw/wikipages/6q6p7wj91l.html",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "dfalbel/ptwikiwords",
+          "path": "data-raw/wikipages/yggmha9jyp.html",
+          "git_blob_sha": "b336231c81b405b7c697524895ae1f51adc3a28e",
+          "url": "https://github.com/dfalbel/ptwikiwords/blob/f755772f4ec37107de9972e2df076ea56827bcae/data-raw/wikipages/yggmha9jyp.html",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "whosonfirst-data/whosonfirst-data-admin-dz",
+          "path": "data/130/999/301/5/1309993015.geojson",
+          "git_blob_sha": "ba34433dee01ba4dae2e3d0a1bc339c794c74968",
+          "url": "https://github.com/whosonfirst-data/whosonfirst-data-admin-dz/blob/42074aef3bebde221792609b805940b10627046d/data/130/999/301/5/1309993015.geojson",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "mustaphaabdelaziz/Cardio",
+          "path": "seeds/algeriaState.js",
+          "git_blob_sha": "1157f538091097c7e8589b265255ecadc69250bb",
+          "url": "https://github.com/mustaphaabdelaziz/Cardio/blob/3ea5fbb1b1a87f3f20d21979536c87b5715a574a/seeds/algeriaState.js",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "YtnomSnrub/oolong",
+          "path": "assets/data/presets/cities/Algeria;9984.txt",
+          "git_blob_sha": "165138d48b99c03f6be7b7be4e192a43b9bb5841",
+          "url": "https://github.com/YtnomSnrub/oolong/blob/9b441d8161170ff8ecbe2720550a30176f53db0b/assets/data/presets/cities/Algeria;9984.txt",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "harrouzihocine/ASSAS-INVEST",
+          "path": "seeds/algeriaState.js",
+          "git_blob_sha": "0bef4399a0e22c8da88fe2cec25d8709d9e8b6a1",
+          "url": "https://github.com/harrouzihocine/ASSAS-INVEST/blob/7a2f00fb12c1892bd1857ab3c6ef746fd128c045/seeds/algeriaState.js",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "harrouzihocine/Pharmacy-Management",
+          "path": "seeds/algeriaState.js",
+          "git_blob_sha": "55d242737eeb941e7f93bf6ba60f850b8304de95",
+          "url": "https://github.com/harrouzihocine/Pharmacy-Management/blob/140d71d6dfa2772af234901259352fd673a179cd/seeds/algeriaState.js",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "vbdouu/taskly-platform",
+          "path": "client/public/js/algeria-locations.js",
+          "git_blob_sha": "e0b161253841736d7ec27df9988f523d52f2eb6f",
+          "url": "https://github.com/vbdouu/taskly-platform/blob/30e81caf96df90f500c5db6be71dcdcf93bd05f8/client/public/js/algeria-locations.js",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "etu-frs/lstore",
+          "path": "LS/data/algeria-shipping-data.ts",
+          "git_blob_sha": "7c7c787218c9a6147c4ca192080d3c12ae6e283c",
+          "url": "https://github.com/etu-frs/lstore/blob/f0f8ee7b91c76e57e46e2836043bb1a002c45e3f/LS/data/algeria-shipping-data.ts",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "jessehartloff/Lab5",
+          "path": "cities/dz.csv",
+          "git_blob_sha": "4dd2929fe6cc216a9a992fbcc6780c5c12aa94d5",
+          "url": "https://github.com/jessehartloff/Lab5/blob/5e107c07feba3d3186787ff6702de03912c90f2c/cities/dz.csv",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "ish4ra/GitSphere",
+          "path": "geography/DZ.json",
+          "git_blob_sha": "4626855328a4ad5a12cd2aa157d0ee4000bafee1",
+          "url": "https://github.com/ish4ra/GitSphere/blob/45cbb27b9c3b36931888f8097aceed2ba22ab1b4/geography/DZ.json",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "pxrllc/NewScopeDaily",
+          "path": "public/data/daily/2026-04-21/map.json",
+          "git_blob_sha": "a1a6df544801d22fca27c6abea9113a24cbf917e",
+          "url": "https://github.com/pxrllc/NewScopeDaily/blob/52211297789aa1937ca04398937c82906248b171/public/data/daily/2026-04-21/map.json",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "pxrllc/NewScopeDaily",
+          "path": "public/data/daily/2026-04-19/map.json",
+          "git_blob_sha": "cbf001fe052b3df407609310aa155a20eed77576",
+          "url": "https://github.com/pxrllc/NewScopeDaily/blob/52211297789aa1937ca04398937c82906248b171/public/data/daily/2026-04-19/map.json",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "pxrllc/NewScopeDaily",
+          "path": "public/data/daily/2026-04-18/map.json",
+          "git_blob_sha": "3059d96e8a3cf9a09b12250b6573d0d8b4ca4852",
+          "url": "https://github.com/pxrllc/NewScopeDaily/blob/52211297789aa1937ca04398937c82906248b171/public/data/daily/2026-04-18/map.json",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "pxrllc/NewScopeDaily",
+          "path": "public/data/daily/2026-04-20/map.json",
+          "git_blob_sha": "a43359328d808873b0c66c59c81630bbffd1b36c",
+          "url": "https://github.com/pxrllc/NewScopeDaily/blob/52211297789aa1937ca04398937c82906248b171/public/data/daily/2026-04-20/map.json",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "pxrllc/NewScopeDaily",
+          "path": "public/data/daily/2026-04-20/feed.json",
+          "git_blob_sha": "fa4825f1b8ea0d4183e9308e7d3974ef67426cf1",
+          "url": "https://github.com/pxrllc/NewScopeDaily/blob/52211297789aa1937ca04398937c82906248b171/public/data/daily/2026-04-20/feed.json",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "pxrllc/NewScopeDaily",
+          "path": "public/data/daily/2026-04-17/feed.json",
+          "git_blob_sha": "872fa51445100921bc265a03f41b58f0e40b0c2a",
+          "url": "https://github.com/pxrllc/NewScopeDaily/blob/52211297789aa1937ca04398937c82906248b171/public/data/daily/2026-04-17/feed.json",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "pxrllc/NewScopeDaily",
+          "path": "public/data/daily/2026-04-21/feed.json",
+          "git_blob_sha": "a9f9b25a9f05aa350f9a25f2e749e337c1769b76",
+          "url": "https://github.com/pxrllc/NewScopeDaily/blob/52211297789aa1937ca04398937c82906248b171/public/data/daily/2026-04-21/feed.json",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "pxrllc/NewScopeDaily",
+          "path": "public/data/daily/2026-04-19/feed.json",
+          "git_blob_sha": "458596d4a855be7353f076b70c555dd616cd9096",
+          "url": "https://github.com/pxrllc/NewScopeDaily/blob/52211297789aa1937ca04398937c82906248b171/public/data/daily/2026-04-19/feed.json",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "pxrllc/NewScopeDaily",
+          "path": "public/data/daily/2026-04-18/feed.json",
+          "git_blob_sha": "2b2befeb2103f736a5aa785c5e4bddeb19d0faaa",
+          "url": "https://github.com/pxrllc/NewScopeDaily/blob/52211297789aa1937ca04398937c82906248b171/public/data/daily/2026-04-18/feed.json",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "com-480-data-visualization/NewsMaster",
+          "path": "public/data/18.04.2026/topics.json",
+          "git_blob_sha": "6c329a021d8daf6bcfc7c828cd721bbb55022ce3",
+          "url": "https://github.com/com-480-data-visualization/NewsMaster/blob/1dba22027aedb812ebe937ad81760bfe79ecf7aa/public/data/18.04.2026/topics.json",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "ziyoujudian/fr",
+          "path": "61/ef bb bfspecificaton petite taille concasseur machine.md",
+          "git_blob_sha": "4559a48178ac04c930a6755b2001b332e1d76ca9",
+          "url": "https://github.com/ziyoujudian/fr/blob/852241935ff79de0bcceb98812396f3a613e1439/61/ef bb bfspecificaton petite taille concasseur machine.md",
+          "classification": "navigation_hit_not_primary_evidence"
+        }
+      ]
+    },
+    {
+      "endpoint": "search/code",
+      "query": "\"Ladioul\" \"dénomination\"",
+      "per_page": 30,
+      "pages_requested": [
+        1
+      ],
+      "status": "rate_limited",
+      "total_count": null,
+      "incomplete_results": null,
+      "returned_count": null,
+      "error": "API rate limit exceeded for user ID 59291258. If you reach out to GitHub Support for help, please include the request ID A4A8:A3CAC:106D08B:1A5B065:6B0C3D19 and timestamp 2026-11-29 14:56:26 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service)",
+      "exhaustive": false,
+      "results": []
+    },
+    {
+      "endpoint": "search/code",
+      "query": "repo:lexifina/algeria-law \"Hammam Sokhna\"",
+      "per_page": 30,
+      "pages_requested": [
+        1
+      ],
+      "status": "rate_limited",
+      "total_count": null,
+      "incomplete_results": null,
+      "returned_count": null,
+      "error": "API rate limit exceeded for user ID 59291258. If you reach out to GitHub Support for help, please include the request ID A4B2:19CAD8:11000C7:1AEF1A3:6B0C3D1A and timestamp 2026-11-29 14:56:26 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service)",
+      "exhaustive": false,
+      "results": []
+    },
+    {
+      "endpoint": "search/code",
+      "query": "repo:lexifina/algeria-law \"91-306\"",
+      "per_page": 30,
+      "pages_requested": [
+        1
+      ],
+      "status": "rate_limited",
+      "total_count": null,
+      "incomplete_results": null,
+      "returned_count": null,
+      "error": "API rate limit exceeded for user ID 59291258. If you reach out to GitHub Support for help, please include the request ID A4B8:356548:1097D43:1A952F6:6B0C3D1A and timestamp 2026-11-29 14:56:26 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service)",
+      "exhaustive": false,
+      "results": []
+    },
+    {
+      "endpoint": "search/repositories",
+      "query": "JORADP archive",
+      "per_page": 30,
+      "pages_requested": [
+        1
+      ],
+      "status": "success",
+      "total_count": 2,
+      "incomplete_results": false,
+      "returned_count": 2,
+      "error": null,
+      "exhaustive": false,
+      "results": [
+        {
+          "repository": "Mus4ever/joradp-archive",
+          "path": null,
+          "git_blob_sha": null,
+          "url": "https://github.com/Mus4ever/joradp-archive",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "levitastech/aspir-jo",
+          "path": null,
+          "git_blob_sha": null,
+          "url": "https://github.com/levitastech/aspir-jo",
+          "classification": "navigation_hit_not_primary_evidence"
+        }
+      ]
+    },
+    {
+      "endpoint": "search/repositories",
+      "query": "journal officiel algerie pdf",
+      "per_page": 30,
+      "pages_requested": [
+        1
+      ],
+      "status": "success",
+      "total_count": 0,
+      "incomplete_results": false,
+      "returned_count": 0,
+      "error": null,
+      "exhaustive": false,
+      "results": []
+    },
+    {
+      "endpoint": "search/repositories",
+      "query": "joradp",
+      "per_page": 30,
+      "pages_requested": [
+        1
+      ],
+      "status": "success",
+      "total_count": 10,
+      "incomplete_results": false,
+      "returned_count": 10,
+      "error": null,
+      "exhaustive": false,
+      "results": [
+        {
+          "repository": "zebrazebra/JORADP",
+          "path": null,
+          "git_blob_sha": null,
+          "url": "https://github.com/zebrazebra/JORADP",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "yasmine586/joradp-rag",
+          "path": null,
+          "git_blob_sha": null,
+          "url": "https://github.com/yasmine586/joradp-rag",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "Mus4ever/joradp-archive",
+          "path": null,
+          "git_blob_sha": null,
+          "url": "https://github.com/Mus4ever/joradp-archive",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "ikram-rezaiguia/agent-joradp",
+          "path": null,
+          "git_blob_sha": null,
+          "url": "https://github.com/ikram-rezaiguia/agent-joradp",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "harrysof/JORADP_Scraper",
+          "path": null,
+          "git_blob_sha": null,
+          "url": "https://github.com/harrysof/JORADP_Scraper",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "sofianelaoudi-reg/vveille-joradp",
+          "path": null,
+          "git_blob_sha": null,
+          "url": "https://github.com/sofianelaoudi-reg/vveille-joradp",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "treetechnox/joradp-lois-ui",
+          "path": null,
+          "git_blob_sha": null,
+          "url": "https://github.com/treetechnox/joradp-lois-ui",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "levitastech/aspir-jo",
+          "path": null,
+          "git_blob_sha": null,
+          "url": "https://github.com/levitastech/aspir-jo",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "MessikaO/MezanLegalRAG",
+          "path": null,
+          "git_blob_sha": null,
+          "url": "https://github.com/MessikaO/MezanLegalRAG",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "Hokoki-DZ/hokoki-ai",
+          "path": null,
+          "git_blob_sha": null,
+          "url": "https://github.com/Hokoki-DZ/hokoki-ai",
+          "classification": "navigation_hit_not_primary_evidence"
+        }
+      ]
+    },
+    {
+      "endpoint": "search/repositories",
+      "query": "journal-officiel algerie",
+      "per_page": 30,
+      "pages_requested": [
+        1
+      ],
+      "status": "success",
+      "total_count": 3,
+      "incomplete_results": false,
+      "returned_count": 3,
+      "error": null,
+      "exhaustive": false,
+      "results": [
+        {
+          "repository": "Connacri/jaradp",
+          "path": null,
+          "git_blob_sha": null,
+          "url": "https://github.com/Connacri/jaradp",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "oussamidat/algerie-decoupage-administratif",
+          "path": null,
+          "git_blob_sha": null,
+          "url": "https://github.com/oussamidat/algerie-decoupage-administratif",
+          "classification": "navigation_hit_not_primary_evidence"
+        },
+        {
+          "repository": "syscli/algeria",
+          "path": null,
+          "git_blob_sha": null,
+          "url": "https://github.com/syscli/algeria",
+          "classification": "navigation_hit_not_primary_evidence"
+        }
+      ]
+    },
+    {
+      "endpoint": "search/code",
+      "query": "\"Hammam Sokhna\" \"dénomination\"",
+      "per_page": 30,
+      "pages_requested": [
+        1
+      ],
+      "status": "success",
+      "total_count": 1,
+      "incomplete_results": false,
+      "returned_count": 1,
+      "error": null,
+      "exhaustive": false,
+      "results": [
+        {
+          "repository": "abdicheibrahim/ATRST",
+          "path": "ProjetAtrst/wwwroot/data/establishments.json",
+          "git_blob_sha": "1448d1b6921914743cb422bb70d10f0665f0be01",
+          "url": "https://github.com/abdicheibrahim/ATRST/blob/f5da93463d1f2fe5ea069bb62b5ffbc9bcf38317/ProjetAtrst/wwwroot/data/establishments.json",
+          "classification": "navigation_hit_not_primary_evidence"
+        }
+      ]
+    },
+    {
+      "endpoint": "search/code",
+      "query": "\"Ladioul\" \"dénomination\"",
+      "per_page": 30,
+      "pages_requested": [
+        1
+      ],
+      "status": "success",
+      "total_count": 0,
+      "incomplete_results": false,
+      "returned_count": 0,
+      "error": null,
+      "exhaustive": false,
+      "results": []
+    }
+  ],
+  "repository_trees": [
+    {
+      "repository": "Hokoki-DZ/hokoki-ai",
+      "ref": "85dfff53dc0a904822ad9b930a3d7777dfced371",
+      "truncated": false,
+      "entries": 92,
+      "pdf_paths": [],
+      "target_filename_matches": [],
+      "scope": "bounded_tree_listing_not_gazette_coverage"
+    },
+    {
+      "repository": "MessikaO/MezanLegalRAG",
+      "ref": "0b320edf63c596df5794ba3a3f218d9adeaf9aa3",
+      "truncated": false,
+      "entries": 5,
+      "pdf_paths": [],
+      "target_filename_matches": [],
+      "scope": "bounded_tree_listing_not_gazette_coverage"
+    },
+    {
+      "repository": "harrysof/JORADP_Scraper",
+      "ref": "5f3f7e243636e2e40b67d1f2e800b33e8ae77a8f",
+      "truncated": false,
+      "entries": 3,
+      "pdf_paths": [],
+      "target_filename_matches": [],
+      "scope": "bounded_tree_listing_not_gazette_coverage"
+    },
+    {
+      "repository": "ikram-rezaiguia/agent-joradp",
+      "ref": "aa68836cc5536baa3c0e30627b125a53bcea71c2",
+      "truncated": false,
+      "entries": 144,
+      "pdf_paths": [],
+      "target_filename_matches": [],
+      "scope": "bounded_tree_listing_not_gazette_coverage"
+    },
+    {
+      "repository": "oussamidat/algerie-decoupage-administratif",
+      "ref": "3f3c5d0536c8f2263df46e3642cb1a724af2bf32",
+      "truncated": false,
+      "entries": 89,
+      "pdf_paths": [
+        "sources/jo/1984-02-07_JO006_loi_84-09.pdf",
+        "sources/jo/1984-05-08_JO019_loi_84-09_rectificatif.pdf",
+        "sources/jo/1991-09-04_JO041_decret_91-306_dairas.pdf",
+        "sources/jo/1997-08-06_JO051_decret_97-292_grand_alger.pdf",
+        "sources/jo/2019-12-18_JO078_loi_19-12.pdf",
+        "sources/jo/2026-04-05_JO025_loi_26-06.pdf"
+      ],
+      "target_filename_matches": [],
+      "scope": "bounded_tree_listing_not_gazette_coverage"
+    },
+    {
+      "repository": "sofianelaoudi-reg/vveille-joradp",
+      "ref": "eede2eade25dc671c48aa65481d04e717e02109d",
+      "truncated": false,
+      "entries": 7,
+      "pdf_paths": [],
+      "target_filename_matches": [],
+      "scope": "bounded_tree_listing_not_gazette_coverage"
+    },
+    {
+      "repository": "treetechnox/joradp-lois-ui",
+      "ref": "5cbbf0ac652174926299d1f31e169b260c501303",
+      "truncated": false,
+      "entries": 225,
+      "pdf_paths": [],
+      "target_filename_matches": [],
+      "scope": "bounded_tree_listing_not_gazette_coverage"
+    },
+    {
+      "repository": "yasmine586/joradp-rag",
+      "ref": "d41b725bbce3c9878be4a1918085b52b28fe4575",
+      "truncated": false,
+      "entries": 21,
+      "pdf_paths": [],
+      "target_filename_matches": [],
+      "scope": "bounded_tree_listing_not_gazette_coverage"
+    },
+    {
+      "repository": "levitastech/aspir-jo",
+      "ref": "bfab1948c8813b2adc859e84f4a009916e3e8dd4",
+      "truncated": false,
+      "entries": 13,
+      "pdf_paths": [],
+      "target_filename_matches": [],
+      "scope": "bounded_tree_listing_not_gazette_coverage"
+    },
+    {
+      "repository": "FayzaRouibi/Graph_Rag-El9anoni-",
+      "ref": "73906283d38ec58792b9cbf37e3c2e3ec41ccf8f",
+      "truncated": false,
+      "entries": 5185,
+      "pdf_paths": [
+        "GraphRAG_ Algerian Legal Assistant.pdf",
+        "Knowekdge_Graph/pdf/F2024001.pdf",
+        "Knowekdge_Graph/pdf/F2024002.pdf",
+        "Knowekdge_Graph/pdf/F2024003.pdf",
+        "Knowekdge_Graph/pdf/F2024004.pdf",
+        "Knowekdge_Graph/pdf/F2024005.pdf",
+        "Knowekdge_Graph/pdf/F2024006.pdf",
+        "Knowekdge_Graph/pdf/F2024007.pdf",
+        "Knowekdge_Graph/pdf/F2024008.pdf",
+        "Knowekdge_Graph/pdf/F2024009.pdf",
+        "Knowekdge_Graph/pdf/F2024010.pdf",
+        "Knowekdge_Graph/pdf/F2024011.pdf",
+        "Knowekdge_Graph/pdf/F2024012.pdf",
+        "Knowekdge_Graph/pdf/F2024013.pdf",
+        "Knowekdge_Graph/pdf/F2024014.pdf",
+        "Knowekdge_Graph/pdf/F2024015.pdf",
+        "Knowekdge_Graph/pdf/F2024016.pdf",
+        "Knowekdge_Graph/pdf/F2024017.pdf",
+        "Knowekdge_Graph/pdf/F2024018.pdf",
+        "Knowekdge_Graph/pdf/F2024019.pdf",
+        "Knowekdge_Graph/pdf/F2024020.pdf",
+        "Knowekdge_Graph/pdf/F2024021.pdf",
+        "Knowekdge_Graph/pdf/F2024022.pdf",
+        "Knowekdge_Graph/pdf/F2024023.pdf",
+        "Knowekdge_Graph/pdf/F2024024.pdf",
+        "Knowekdge_Graph/pdf/F2024025.pdf",
+        "Knowekdge_Graph/pdf/F2024026.pdf",
+        "Knowekdge_Graph/pdf/F2024027.pdf",
+        "Knowekdge_Graph/pdf/F2024028.pdf",
+        "Knowekdge_Graph/pdf/F2024029.pdf",
+        "Knowekdge_Graph/pdf/F2024030.pdf",
+        "Knowekdge_Graph/pdf/F2024031.pdf",
+        "Knowekdge_Graph/pdf/F2024032.pdf",
+        "Knowekdge_Graph/pdf/F2024033.pdf",
+        "Knowekdge_Graph/pdf/F2024034.pdf",
+        "Knowekdge_Graph/pdf/F2024035.pdf",
+        "Knowekdge_Graph/pdf/F2024036.pdf",
+        "Knowekdge_Graph/pdf/F2024037.pdf",
+        "Knowekdge_Graph/pdf/F2024038.pdf",
+        "Knowekdge_Graph/pdf/F2024039.pdf",
+        "Knowekdge_Graph/pdf/F2024040.pdf",
+        "Knowekdge_Graph/pdf/F2024041.pdf",
+        "Knowekdge_Graph/pdf/F2024042.pdf",
+        "Knowekdge_Graph/pdf/F2024043.pdf",
+        "Knowekdge_Graph/pdf/F2024044.pdf",
+        "Knowekdge_Graph/pdf/F2024045.pdf",
+        "Knowekdge_Graph/pdf/F2024046.pdf",
+        "Knowekdge_Graph/pdf/F2024047.pdf",
+        "Knowekdge_Graph/pdf/F2024048.pdf",
+        "Knowekdge_Graph/pdf/F2024049.pdf",
+        "Knowekdge_Graph/pdf/F2024050.pdf",
+        "Knowekdge_Graph/pdf/F2024051.pdf",
+        "Knowekdge_Graph/pdf/F2024052.pdf",
+        "Knowekdge_Graph/pdf/F2024053.pdf",
+        "Knowekdge_Graph/pdf/F2024054.pdf",
+        "Knowekdge_Graph/pdf/F2024055.pdf",
+        "Knowekdge_Graph/pdf/F2024056.pdf",
+        "Knowekdge_Graph/pdf/F2024057.pdf",
+        "Knowekdge_Graph/pdf/F2024058.pdf",
+        "Knowekdge_Graph/pdf/F2024059.pdf",
+        "Knowekdge_Graph/pdf/F2024060.pdf",
+        "Knowekdge_Graph/pdf/F2024061.pdf",
+        "Knowekdge_Graph/pdf/F2024062.pdf",
+        "Knowekdge_Graph/pdf/F2024063.pdf",
+        "Knowekdge_Graph/pdf/F2024064.pdf",
+        "Knowekdge_Graph/pdf/F2024065.pdf",
+        "Knowekdge_Graph/pdf/F2024066.pdf",
+        "Knowekdge_Graph/pdf/F2024067.pdf",
+        "Knowekdge_Graph/pdf/F2024068.pdf",
+        "Knowekdge_Graph/pdf/F2024069.pdf",
+        "Knowekdge_Graph/pdf/F2024070.pdf",
+        "Knowekdge_Graph/pdf/F2024071.pdf",
+        "Knowekdge_Graph/pdf/F2024072.pdf",
+        "Knowekdge_Graph/pdf/F2024073.pdf",
+        "Knowekdge_Graph/pdf/F2024074.pdf",
+        "Knowekdge_Graph/pdf/F2024075.pdf",
+        "Knowekdge_Graph/pdf/F2024076.pdf",
+        "Knowekdge_Graph/pdf/F2024077.pdf",
+        "Knowekdge_Graph/pdf/F2024078.pdf",
+        "Knowekdge_Graph/pdf/F2024079.pdf",
+        "Knowekdge_Graph/pdf/F2024080.pdf",
+        "Knowekdge_Graph/pdf/F2024081.pdf",
+        "Knowekdge_Graph/pdf/F2024082.pdf",
+        "Knowekdge_Graph/pdf/F2024083.pdf",
+        "Knowekdge_Graph/pdf/F2024084.pdf",
+        "Knowekdge_Graph/pdf/F2024085.pdf",
+        "Knowekdge_Graph/pdf/F2024086.pdf",
+        "Knowekdge_Graph/pdf/F2024087.pdf",
+        "Knowekdge_Graph/pdf/F2024088.pdf"
+      ],
+      "target_filename_matches": [],
+      "scope": "bounded_tree_listing_not_gazette_coverage"
+    }
+  ],
+  "required_primary_sources": [
+    {
+      "issue": "60/2022",
+      "publication_date_hint": "2022-09-18",
+      "url_hint": "https://www.joradp.dz/FTP/jo-francais/2022/F2022060.pdf",
+      "purpose": "Original investment-zone list: verify SETIF row and exact legal scope."
+    },
+    {
+      "issue": "65/2022",
+      "publication_date_hint": "2022-09-28",
+      "url_hint": "https://www.joradp.dz/FTP/jo-francais/2022/F2022065.pdf",
+      "purpose": "Locate rectificatif itself. The corrected page41 is in the original issue, not a verified page locator in JO65."
+    }
+  ],
+  "conclusions": {
+    "accepted_identities": 0,
+    "additional_identity_proposals": 0,
+    "remaining_historical_members_without_codes": [
+      "Beni Oussine",
+      "Hammam Sokhna"
+    ],
+    "nulls_filled": 0,
+    "active_539_tasks_added": 0,
+    "full_target_issue_pdfs_acquired": 0
+  }
+}

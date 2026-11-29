@@ -17,6 +17,8 @@ jobs:
       - run: cd validation/independent-review-worklist && sha256sum -c SHA256SUMS
       - run: python tools/plan_daira_corrections.py --check
       - run: cd analysis/daira-correction-plan && sha256sum -c SHA256SUMS
+      - run: python tools/screen_identity_secondary_followup.py --check
+      - run: cd analysis/daira-continuity/secondary-followup && sha256sum -c SHA256SUMS
       - run: python tools/verify_cached_gazette_facsimiles.py --check
       - run: python tools/compare_cached_rename_bridges.py --check
       - run: cd analysis/daira-continuity/cached-rename-bridges && sha256sum -c SHA256SUMS

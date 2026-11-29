@@ -66880,7 +66880,7 @@
     "extraction/reviewed_dairas/oran_1991_fr.json": "69676b0f1905f8fdff1884fc64104cfeb197a18ec1f50473ed12e29e7f1f3f78",
     "releases/2026.1/audit.json": "60d4c138aae26641ea93adef8da34d1c5779c1a73135756aa94009fe6a130528",
     "releases/2026.1/reference.json": "61b1a10909dcd51134fc1ff0d0389d7854fc5ef8e45f1f1f302f41f55396add7",
-    "tools/build_null_daira_backlog.py": "ca9ea25c9c93e92857e8e467c4dcc279e76389ad7e75f6a223e2dbe54fda5610",
+    "tools/build_null_daira_backlog.py": "c816f98cf5f80404e388204132298acd0d2400fbd95b6ac5b9bf85f049c7d210",
     "tools/review_planning_common.py": "ff28537c892f9df854f325ceb339bc79b83359f94dde481bb7c9a78da2a4e7eb"
   },
   "limitations": [
@@ -66895,6 +66895,14 @@
   "reference_sha256": "61b1a10909dcd51134fc1ff0d0389d7854fc5ef8e45f1f1f302f41f55396add7",
   "release_eligible": false,
   "schema_version": "1.0",
+  "secondary_identity_followup_navigation": {
+    "accepted_identities": 0,
+    "file": "extraction/tizi-setif-secondary-followup.json",
+    "nulls_filled": 0,
+    "report": "analysis/daira-continuity/secondary-followup/REPORT.md",
+    "scope": "Secondary investment-list rectification candidate only; no historical code bridge or primary PDF acquired.",
+    "sha256": "a874c1271e85572ea1de4524ff1596673892bced76e70ea94a04ac9a7e90b34a"
+  },
   "source_acquisition_leads": [
     {
       "file": "data/raw/1991/F1991041.pdf",

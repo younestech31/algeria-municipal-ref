@@ -117,6 +117,12 @@ def build(root=ROOT):
         'report': 'analysis/daira-continuity/cached-rename-bridges/REPORT.md',
         'scope': 'Two incremental facsimile-supported proposals, not independent approval; two names remain code-unbound.',
         'accepted_identities': 0, 'nulls_filled': 0}
+    followup_path = 'extraction/tizi-setif-secondary-followup.json'
+    report['secondary_identity_followup_navigation'] = {
+        'file': followup_path, 'sha256': sha((root / followup_path).read_bytes()),
+        'report': 'analysis/daira-continuity/secondary-followup/REPORT.md',
+        'scope': 'Secondary investment-list rectification candidate only; no historical code bridge or primary PDF acquired.',
+        'accepted_identities': 0, 'nulls_filled': 0}
     report['source_acquisition_leads'] = [{'file': 'data/raw/1991/F1991041.pdf',
         'sha256': sha((root / 'data/raw/1991/F1991041.pdf').read_bytes()),
         'scope': 'Historical annex lead only; use origin-wilaya hints, then trace intervening amendments. No current row/codes accepted.',
@@ -147,6 +153,7 @@ def build(root=ROOT):
               '[تيزي وزو وسطيف1991](../daira-continuity/tizi-setif-baselines/REPORT.md): 41 خلية كاملة /127 عضواً تاريخياً من ثلاث صفحات أصلية، مع ثلاث علامات نطاق لاحقة لا نوسعها. هذه ليست127 إسناداً حالياً موثقاً؛ لا ربط رموز ولا ملء null، والأعداد1002/340/31 لا تتناقص.', '',
               '[شواهد مؤشر1985](../daira-continuity/tizi-setif-identities/REPORT.md): 127 صفاً مقروءاً و123 اقتراح هوية غير مقبول، مع4 أعضاء1991 دون ربط رموز. لا نقابل الأسماء بالاستبعاد أو بمقار البلديات في عمود SIEGES؛ يلزم سند أولي للهويات المعلقة ومراجعة مستقلة واستمرارية قبل أي ملء null.', '',
               'تحديث لاحق منفصل: [صور قراري تغيير الاسم](../daira-continuity/cached-rename-bridges/REPORT.md) تضيف مقترحين غير مقبولين ليصبح الإجمالي125، مع اسمين بلا ربط. ست صور مسترجعة من مرآة غير حكومية، وليست ملفات PDF كاملة لعددي1988/1990؛ لا موافقة مستقلة أو ملء null.', '',
+              '[متابعة ثانوية للاستدراك القطاعي2022](../daira-continuity/secondary-followup/REPORT.md): BENI HOCINE → BENI OUSSINE في قائمة الاستثمار، لا قبول ربط الرمز1953. حُفظت25 شذرة مع مقتطفات فرز؛ ما زال ج.ر60/2022 و65/2022 مطلوبين، ويبقى الاسمان بلا رموز. الاستعلام الذي حدته الخدمة ليس صفر نتائج.', '',
               '## خطوات كل مجموعة', '',
               '1. تحديد خلية أصلية بمقرها وجميع أعضائها ومحدد الصفحة/الصف، لا مطابقة اسم المقر وحده.',
               '2. ربط الأعضاء بالمؤشر المناسب وتاريخ الرمز؛ لا إسقاط رمز حالي على ملحق قديم.',
