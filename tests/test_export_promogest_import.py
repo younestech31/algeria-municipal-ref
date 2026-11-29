@@ -16,6 +16,17 @@ SPEC.loader.exec_module(module)
 
 
 class PromoGestImportExportTests(unittest.TestCase):
+    def test_source_advisory_keeps_daira_release_blocked(self):
+        status = module.source_status(ROOT)
+        self.assertEqual(status["status"], "CANDIDATE_ONLY_BLOCKED")
+        self.assertEqual(status["productionReadiness"], "blocked")
+        self.assertEqual(status["criticalIssue"]["id"], "DAIRA-2026.1-001")
+        self.assertEqual(status["criticalIssue"]["confirmedVisualConflicts"], 15)
+        self.assertEqual(status["cellAuditCounts"]["totalAssignmentsAudited"], 539)
+        self.assertEqual(status["cellAuditCounts"]["candidateDiffersFromPublished"], 266)
+        self.assertEqual(status["cellAuditCounts"]["candidateMatchesPublished"], 252)
+        self.assertEqual(status["cellAuditCounts"]["unresolvedIdentity"], 6)
+
     def test_exact_three_csv_contract_and_counts(self):
         exports = module.build_exports(ROOT)
         self.assertEqual(set(exports), {"communes.csv", "wilayas.csv", "aliases.csv"})
@@ -42,7 +53,6 @@ class PromoGestImportExportTests(unittest.TestCase):
         self.assertEqual(sum(value == "نعم" for value in markers), 504)
         self.assertEqual(sum(value == "" for value in markers), 1037)
         self.assertEqual(sum(value == "لا" for value in markers), 0)
-
         pairs = {(row["wilaya_code"], row["daira_fr"], row["daira_ar"]) for row in communes}
         self.assertEqual(len(pairs), 549)
 
@@ -57,22 +67,35 @@ class PromoGestImportExportTests(unittest.TestCase):
         second = module.build_exports(ROOT)
         self.assertEqual(first, second)
 
-    def test_new_destination_only(self):
+    def test_candidate_write_always_carries_non_importable_status_marker(self):
         exports = module.build_exports(ROOT)
+        status = module.source_status(ROOT)
         with tempfile.TemporaryDirectory() as tmp:
-            target = Path(tmp) / "new-export"
-            module.write_exports(exports, target)
+            target = Path(tmp) / "new-candidate"
+            module.write_exports(exports, target, status)
             self.assertEqual(
                 {path.name for path in target.iterdir()},
-                {"communes.csv", "wilayas.csv", "aliases.csv"},
+                {"communes.csv", "wilayas.csv", "aliases.csv", module.SOURCE_STATUS_FILE},
             )
+            marker = json.loads((target / module.SOURCE_STATUS_FILE).read_text(encoding="utf-8"))
+            self.assertEqual(marker["status"], "CANDIDATE_ONLY_BLOCKED")
+            self.assertEqual(marker["productionReadiness"], "blocked")
             with self.assertRaises(FileExistsError):
-                module.write_exports(exports, target)
+                module.write_exports(exports, target, status)
+
+    def test_cli_requires_explicit_candidate_only_acknowledgement(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            target = Path(tmp) / "not-created"
+            self.assertEqual(module.main(["--output", str(target)]), 2)
+            self.assertFalse(target.exists())
 
     def test_changed_source_rows_fail_closed(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             shutil.copytree(ROOT / "output", root / "output")
+            shutil.copytree(ROOT / "releases", root / "releases")
+            shutil.copy2(ROOT / "release-status.json", root / "release-status.json")
+            shutil.copytree(ROOT / "analysis/daira-cell-audit", root / "analysis/daira-cell-audit")
             chunk = root / "output/push_chunk_1.json"
             payload = json.loads(chunk.read_text(encoding="utf-8"))
             payload[0][2] = "DRIFTED"
