@@ -21,7 +21,15 @@ class PromoGestImportExportTests(unittest.TestCase):
         self.assertEqual(status["status"], "CANDIDATE_ONLY_BLOCKED")
         self.assertEqual(status["productionReadiness"], "blocked")
         self.assertEqual(status["criticalIssue"]["id"], "DAIRA-2026.1-001")
-        self.assertEqual(status["criticalIssue"]["confirmedVisualConflicts"], 15)
+        critical_issue = status["criticalIssue"]
+        review_report = json.loads(
+            (ROOT / "validation" / "daira-review" / "report.json").read_text(encoding="utf-8")
+        )
+        self.assertEqual(critical_issue["confirmedVisualConflicts"], 283)
+        self.assertEqual(critical_issue["confirmedVisualConflicts"], review_report["issues"]["confirmed_count"])
+        self.assertEqual(critical_issue["state"], "open")
+        self.assertFalse(review_report["coverage"]["independent_review_completed"])
+        self.assertEqual(review_report["current_grade_promotions"], 0)
         self.assertEqual(status["cellAuditCounts"]["totalAssignmentsAudited"], 539)
         self.assertEqual(status["cellAuditCounts"]["candidateDiffersFromPublished"], 266)
         self.assertEqual(status["cellAuditCounts"]["candidateMatchesPublished"], 252)
