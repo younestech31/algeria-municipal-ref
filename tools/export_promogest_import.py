@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+from collections import Counter
 import io
 import json
 import hashlib
@@ -97,7 +98,10 @@ def source_status(root: Path = ROOT) -> dict:
         raise InvalidExport("daira readiness status changed; a fresh independent source review is required")
 
     audit = _read_json(root / "analysis/daira-cell-audit/report.json")
-    counts = audit.get("counts", {})
+    assignments = audit.get("assignments", [])
+    if len(assignments) != 539:
+        raise InvalidExport("daira audit scope differs from the pinned 539-assignment advisory")
+    counts = Counter(item.get("status") for item in assignments)
     return {
         "schemaVersion": 1,
         "status": "CANDIDATE_ONLY_BLOCKED",
@@ -112,12 +116,13 @@ def source_status(root: Path = ROOT) -> dict:
             "potentialAuditScope": issue.get("potential_scope"),
         },
         "cellAuditCounts": {
-            "candidateDiffersFromPublished": counts.get("candidate_differs_from_published"),
-            "candidateMatchesPublished": counts.get("candidate_matches_published"),
-            "unresolvedIdentity": counts.get("unresolved_identity"),
-            "visuallyDocumentedConflictIndependentReviewPending": counts.get(
+            "candidateDiffersFromPublished": counts["candidate_differs_from_published"],
+            "candidateMatchesPublished": counts["candidate_matches_published"],
+            "unresolvedIdentity": counts["unresolved_identity"],
+            "visuallyDocumentedConflictIndependentReviewPending": counts[
                 "visually_documented_conflict_independent_review_pending"
-            ),
+            ],
+            "totalAssignmentsAudited": len(assignments),
         },
         "warning": "These CSVs are structural candidates only. Do not package, stage, activate, or serve the daira fields until an independently reviewed successor dataset closes DAIRA-2026.1-001.",
         "sourceReadback": "REPOSITORY_PAYLOADS_NOT_GOOGLE_SHEETS",
@@ -145,7 +150,8 @@ def _csv_bytes(header: tuple[str, ...], rows: list[list[str]]) -> bytes:
 
 
 def build_exports(root: Path = ROOT) -> dict[str, bytes]:
-    """Read immutable source payloads and return the three verified CSV byte streams."""
+    """Read pinned payloads and return CSV candidate bytes after checking the block advisory."""
+    source_status(root)
     canonical_header, canonical = _read_csv(root / "output/reference_national_v3.csv")
     if tuple(canonical_header) != CANONICAL_HEADER:
         raise InvalidExport("reference_national_v3.csv: unexpected canonical header")
@@ -291,7 +297,7 @@ def write_exports(exports: dict[str, bytes], output: Path, status: dict) -> None
             with (output / name).open("xb") as stream:
                 stream.write(raw)
                 stream.flush()
-        status_raw = (json.dumps(status, ensure_ascii=False, indent=2, sort_keys=True) + "\\n").encode("utf-8")
+        status_raw = (json.dumps(status, ensure_ascii=False, indent=2, sort_keys=True) + "\n").encode("utf-8")
         with (output / SOURCE_STATUS_FILE).open("xb") as stream:
             stream.write(status_raw)
             stream.flush()
