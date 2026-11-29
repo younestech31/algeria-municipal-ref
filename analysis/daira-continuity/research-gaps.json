@@ -3,7 +3,7 @@
   "independent_review_pending": true,
   "inputs": {
     "analysis/daira-continuity/local-text-search.json": "7e1824c7dc8c76f19d02eb3e1f87c8dc9db02d75c2755b6e071e1ddedccd607e",
-    "extraction/daira-continuity-research.json": "92f1feab7115133b6d2e8acae5593e7a3b952588a3ea50eb4015144318f17069",
+    "extraction/daira-continuity-research.json": "ecc48909982e14932454d074e9fe0afe25b5298594e04a8d24df3f6304af699c",
     "tools/build_daira_research_gaps.py": "b8d3474371ec37e0901fc27dbe0f2be16fd20a314ddc3fa67d36875bfd09789f"
   },
   "limitations": [

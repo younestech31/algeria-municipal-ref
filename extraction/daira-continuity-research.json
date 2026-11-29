@@ -249,6 +249,56 @@
       ],
       "new_primary_verified_amendments": 0,
       "legal_chain_certified": false
+    },
+    "followup_repository_tree_screen": {
+      "scope": "Four returned GitHub repository trees only; not repository history, releases, LFS objects, linked storage or all GitHub. No claim that relevant sources do not exist.",
+      "repositories": [
+        {
+          "repository": "Mus4ever/joradp-archive",
+          "tree_sha": "affac6ce5457fa94f4f8fd375128496125bc9181",
+          "tree_api_url": "https://api.github.com/repos/Mus4ever/joradp-archive/git/trees/affac6ce5457fa94f4f8fd375128496125bc9181",
+          "tree_truncated": false,
+          "entries_returned": 191,
+          "pdf_paths_in_returned_tree": [
+            "reconnaissance/conseil_etat/samples/sample_node_28.pdf",
+            "reconnaissance/conseil_etat/samples/sample_node_30.pdf",
+            "reconnaissance/conseil_etat/samples/sample_node_44.pdf",
+            "reports/revue_recon/samples/guide_indemnisation_v2.pdf",
+            "reports/revue_recon/samples/guide_recherche_v4.pdf",
+            "reports/revue_recon/samples/revue_2021_02.pdf",
+            "reports/revue_recon/samples/revue_2023_01.pdf"
+          ],
+          "relevant_new_primary_issue_obtained": false
+        },
+        {
+          "repository": "zebrazebra/JORADP",
+          "tree_sha": "28407e34a869b4d89aea11d183cf1a8754fb5698",
+          "tree_api_url": "https://api.github.com/repos/zebrazebra/JORADP/git/trees/28407e34a869b4d89aea11d183cf1a8754fb5698",
+          "tree_truncated": false,
+          "entries_returned": 113,
+          "pdf_paths_in_returned_tree": [],
+          "relevant_new_primary_issue_obtained": false
+        },
+        {
+          "repository": "Connacri/jaradp",
+          "tree_sha": "ed88bc54bed239800750458cf69b0af043b50f12",
+          "tree_api_url": "https://api.github.com/repos/Connacri/jaradp/git/trees/ed88bc54bed239800750458cf69b0af043b50f12",
+          "tree_truncated": false,
+          "entries_returned": 155,
+          "pdf_paths_in_returned_tree": [],
+          "relevant_new_primary_issue_obtained": false
+        },
+        {
+          "repository": "syscli/algeria",
+          "tree_sha": "7789ea926e7c0751f33775ecf558fa026e2ee81b",
+          "tree_api_url": "https://api.github.com/repos/syscli/algeria/git/trees/7789ea926e7c0751f33775ecf558fa026e2ee81b",
+          "tree_truncated": false,
+          "entries_returned": 68,
+          "pdf_paths_in_returned_tree": [],
+          "relevant_new_primary_issue_obtained": false
+        }
+      ],
+      "new_primary_pdfs_obtained": 0
     }
   },
   "local_visual_screening": [

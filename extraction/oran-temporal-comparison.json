@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "status": "agent_temporal_comparison_only",
+  "release_eligible": false,
+  "chain_complete": false,
+  "independent_review_pending": true,
+  "current_assignment_grade": null,
+  "wilaya_code": "31",
+  "scope": "Only six members explicitly enumerated in the two Oran membership cells of the 2018 annex. Not a full 2018 or current Oran reconstruction.",
+  "sources": {
+    "index_1985": {
+      "file": "data/raw/1985/F1985044.pdf",
+      "pdf_page": 23,
+      "printed_page": 1067,
+      "sha256": "bc9f42cbf3d7bb1fc576383ea8d7194d6ae7a06945003b5ede31581e9a48daf2",
+      "evidence_image": "evidence/dairas/continuity/F1985044-p23.png",
+      "evidence_sha256": "351f71471a298e81e63c7bd567cf534ad4a2cbf4e3bb00e9d65a1a322c1683ee"
+    },
+    "annex_1991": {
+      "file": "data/raw/1991/F1991041.pdf",
+      "pdf_page": 21,
+      "printed_page": 1311,
+      "sha256": "5bfe8861f54dea0ada45b6db7c71bd406c9503328171aff7ee2f8a03bf993edf",
+      "evidence_image": "evidence/dairas/oran-1991/F1991041-p21.png",
+      "evidence_sha256": "7c44a26b5733ed3c66c6a595ce93d156d59db4b1ca59ec7ed7b3269bacf082c7"
+    },
+    "annex_2018": {
+      "file": "data/raw/2018/F2018072.pdf",
+      "pdf_page": 22,
+      "printed_page": 22,
+      "sha256": "f9882f61df57da25e8a901bccef773d61f94a0a4ad0279ee5ab3be2a0f5e90d7",
+      "evidence_image": "evidence/dairas/continuity/F2018072-p22.png",
+      "evidence_sha256": "96f755e4a3998b748b9654ac9169aca805c94761bc8e2ac20fe57dcb7ccdcfbc"
+    }
+  },
+  "seat_correspondences": [
+    {
+      "before_table_row": 1,
+      "before_seat_printed": "ES SENIA",
+      "after_seat_printed": "Es Senia",
+      "method": "explicit_agent_comparison_of_cited_cells_not_an_alias_rule"
+    },
+    {
+      "before_table_row": 4,
+      "before_seat_printed": "BOUTLETIS",
+      "after_seat_printed": "Boutlelis",
+      "method": "explicit_agent_comparison_of_cited_cells_not_an_alias_rule"
+    }
+  ],
+  "identity_witnesses": [
+    {
+      "code_printed_in_1985_index": "3105",
+      "index_name_printed": "Es Sénia",
+      "annex_1991_member_printed": "Es Senia",
+      "annex_2018_member_printed": "Es Senia",
+      "identity_status": "agent_candidate_independent_review_pending",
+      "basis": "index_1985/right-column/commune:3105"
+    },
+    {
+      "code_printed_in_1985_index": "3117",
+      "index_name_printed": "El Karma",
+      "annex_1991_member_printed": "El Kerma",
+      "annex_2018_member_printed": "El Kerma",
+      "identity_status": "agent_candidate_independent_review_pending",
+      "basis": "index_1985/right-column/commune:3117"
+    },
+    {
+      "code_printed_in_1985_index": "3113",
+      "index_name_printed": "Sidi Chami",
+      "annex_1991_member_printed": "Sidi Chahmi",
+      "annex_2018_member_printed": "Sidi Chahmi",
+      "identity_status": "agent_candidate_independent_review_pending",
+      "basis": "index_1985/right-column/commune:3113"
+    },
+    {
+      "code_printed_in_1985_index": "3123",
+      "index_name_printed": "Messerghin",
+      "annex_1991_member_printed": "Misserghin",
+      "annex_2018_member_printed": "Misserghin",
+      "identity_status": "agent_candidate_independent_review_pending",
+      "basis": "index_1985/right-column/commune:3123"
+    },
+    {
+      "code_printed_in_1985_index": "3124",
+      "index_name_printed": "Boutlélis",
+      "annex_1991_member_printed": "Boutlelis",
+      "annex_2018_member_printed": "Boutlelis",
+      "identity_status": "agent_candidate_independent_review_pending",
+      "basis": "index_1985/right-column/commune:3124"
+    },
+    {
+      "code_printed_in_1985_index": "3125",
+      "index_name_printed": "Aïn Kerma",
+      "annex_1991_member_printed": "Aïn El Karma",
+      "annex_2018_member_printed": "Aïn El Karma",
+      "identity_status": "agent_candidate_independent_review_pending",
+      "basis": "index_1985/right-column/commune:3125"
+    }
+  ],
+  "limitations": [
+    "The 1985 index prints codes; the 1991 and 2018 daira annexes do not.",
+    "Different French literals in the index and daira annexes remain visible; these proposed identity links need independent review.",
+    "An observed difference between the 1991 and 2018 annexes does not date the first legal transfer or prove absence of intervening amendments.",
+    "Unchanged markers do not enumerate members and will not be expanded into accepted assignments.",
+    "No current daira or name field is changed, including candidate OCR discrepancies in the frozen reference."
+  ]
+}
