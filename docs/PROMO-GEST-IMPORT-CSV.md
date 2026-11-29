@@ -1,34 +1,58 @@
-# PROMO-GEST operational-reference CSV adapter
+# PROMO-GEST P1-02 — candidate CSV adapter (production blocked)
 
-This repository contains a deterministic adapter for the existing PROMO-GEST
-P1-02 operator preflight. It writes the three UTF-8 CSV inputs expected by that
-preflight:
+This repository contains a deterministic **candidate-only** adapter for the
+existing PROMO-GEST P1-02 7/6/6-column structural preflight. It is not an
+operational import package.
 
-- `communes.csv`: 1,541 rows and seven columns, sourced from the four checked-in
-  `output/push_chunk_0..3.json` payloads and reconciled exactly against the
-  seven-column projection of `output/reference_national_v3.csv`.
-- `wilayas.csv`: 69 rows and six columns. The checked-in legacy
-  `output/push_wilayas.json` header names only five columns although each
-  data row contains six values; the adapter repairs the header to include
-  `wilaya_ar_source` and preserves that sixth value.
-- `aliases.csv`: 151 rows and six columns, with each reference FR/AR name
-  checked against the historical name on the matching commune code.
+## Why candidate-only
+
+The current [2026.1 source advisory](../release-status.json) records an open
+critical issue, `DAIRA-2026.1-001`, and blocks production use of the daira field.
+The review concerns the 539 non-null JO-sourced daira assignments in that
+release's extraction pipeline: 15 visually documented conflicts are pending
+independent review, six identities remain unresolved, and the broader cell
+audit found 266 candidate differences and 252 candidate matches. The 266
+differences are review candidates, not 266 confirmed errors. The frozen release
+and source outputs have not been silently rewritten.
+
+The separate operational v3 export also contains 1,002 daira assignments from
+a secondary/community source. They must not be presented as Official-Journal
+facts or blanket legal validation. The 550 declared daira records / 549 observed
+bilingual pairs remain distinct.
+
+## Candidate structure
+
+When explicitly requested, the adapter derives:
+
+- `communes.csv`: 1,541 rows / seven columns. Four `push_chunk_*.json`
+  payloads must match the canonical 16-column source export's seven-column
+  projection exactly, row-for-row.
+- `wilayas.csv`: 69 rows / six columns. The legacy JSON has a five-cell
+  header but six values per data row; the adapter restores the
+  `wilaya_ar_source` header and preserves all six values.
+- `aliases.csv`: 151 rows / six columns. Reference FR/AR labels must match
+  the historical labels at the exact commune code.
 
 Run from the repository root:
 
 ```sh
-python tools/export_promogest_import.py --output /path/to/new-empty-output
+python tools/export_promogest_import.py --candidate-only --output /path/to/new-candidate
 ```
 
-The destination must not exist. The command never replaces prior output. Its
-result is a set of structural CSV exports, not a signed source package, legal
-approval, Google Sheets read-back, PostgreSQL import or activation receipt.
-It preserves all blank seat markers as unknown and retains the declared 550
-daira count separately from the 549 observed bilingual daira-name pairs.
-It does not synthesize the empty Silet Abalessa daira row or infer unresolved
-seats.
+The destination must not exist. The directory contains those three CSVs plus
+`SOURCE-STATUS.json`, which records `CANDIDATE_ONLY_BLOCKED` and binds the
+output to the currently open daira advisory. It intentionally lacks the
+PROMO-GEST immutable package's `COMPLETE` marker and must not be passed to
+the operator importer, staged in PostgreSQL, activated or served. The command
+does not fetch Google Sheets or recover the missing historical 45-envelope
+capture journal.
 
-The source composition remains mixed: 142 daira records derive from JO 52/2026,
-68 from JO 38/2021, and 340 from the secondary/community algerie-decoupage
-layer. Do not describe all 550 as official-journal source records or as
-independently legally reviewed.
+Blank seat markers remain unknown; no seat or missing daira is inferred.
+There are no database, legal-approval, Google Sheets write or activation
+operations in this tool.
+
+Before any operational import, independently review the affected source
+assignments and publish a reviewed successor with updated source evidence and
+status advisory. Then reconcile that exact successor with the receiving
+PROMO-GEST package-provenance contract and rerun the existing PG18 importer
+tests against actual source bytes.
