@@ -99,6 +99,12 @@ def build(root=ROOT):
              'tools/build_null_daira_backlog.py', 'tools/review_planning_common.py']
     report['inputs'] = {p: sha((root / p).read_bytes()) for p in paths}
     report['reference_sha256'] = manifest['reference_sha256']
+    baseline_path = 'extraction/tizi-setif-1991-observations.json'
+    report['historical_baseline_navigation'] = {
+        'file': baseline_path, 'sha256': sha((root / baseline_path).read_bytes()),
+        'report': 'analysis/daira-continuity/tizi-setif-baselines/REPORT.md',
+        'scope': 'Code-free historical cells only; not a current assignment crosswalk.',
+        'code_bindings_attempted': 0, 'nulls_filled': 0}
     report['source_acquisition_leads'] = [{'file': 'data/raw/1991/F1991041.pdf',
         'sha256': sha((root / 'data/raw/1991/F1991041.pdf').read_bytes()),
         'scope': 'Historical annex lead only; use origin-wilaya hints, then trace intervening amendments. No current row/codes accepted.',
@@ -125,7 +131,9 @@ def build(root=ROOT):
              '|---|---|---|---|']
     for w in report['wilayas']:
         lines.append(f"| {w['wilaya_code']} | {w['null_members']} | {w['excluded_secondary_groups']} | {w['historical_oran_witnesses_not_current']} |")
-    lines += ['', '## خطوات كل مجموعة', '',
+    lines += ['', '## تقدم اكتساب تاريخي — بلا ربط رموز', '',
+              '[تيزي وزو وسطيف1991](../daira-continuity/tizi-setif-baselines/REPORT.md): 41 خلية كاملة /127 عضواً تاريخياً من ثلاث صفحات أصلية، مع ثلاث علامات نطاق لاحقة لا نوسعها. هذه ليست127 إسناداً حالياً موثقاً؛ لا ربط رموز ولا ملء null، والأعداد1002/340/31 لا تتناقص.', '',
+              '## خطوات كل مجموعة', '',
               '1. تحديد خلية أصلية بمقرها وجميع أعضائها ومحدد الصفحة/الصف، لا مطابقة اسم المقر وحده.',
               '2. ربط الأعضاء بالمؤشر المناسب وتاريخ الرمز؛ لا إسقاط رمز حالي على ملحق قديم.',
               '3. تتبع التعديلات والاستدراكات والاستكمال وعبارات «دون تغيير»، مع إبقاء الفجوات معلنة.',

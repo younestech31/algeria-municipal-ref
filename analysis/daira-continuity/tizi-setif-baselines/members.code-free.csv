@@ -1,0 +1,128 @@
+wilaya_code_printed,row_in_wilaya,row_on_page,column,member_ordinal_in_cell,seat_printed,member_printed,source_file,pdf_page,printed_page,evidence_image
+15,1,1,right,1,OUACIF,Ouacif,data/raw/1991/F1991041.pdf,11,1301,evidence/dairas/continuity/F1991041-p11.png
+15,1,1,right,2,OUACIF,Aït Boumahdi,data/raw/1991/F1991041.pdf,11,1301,evidence/dairas/continuity/F1991041-p11.png
+15,1,1,right,3,OUACIF,Aït Toudert,data/raw/1991/F1991041.pdf,11,1301,evidence/dairas/continuity/F1991041-p11.png
+15,2,2,right,1,AIN EL HAMMAM,Aïn El Hammam,data/raw/1991/F1991041.pdf,11,1301,evidence/dairas/continuity/F1991041-p11.png
+15,2,2,right,2,AIN EL HAMMAM,Aït Yahia,data/raw/1991/F1991041.pdf,11,1301,evidence/dairas/continuity/F1991041-p11.png
+15,2,2,right,3,AIN EL HAMMAM,Akbil,data/raw/1991/F1991041.pdf,11,1301,evidence/dairas/continuity/F1991041-p11.png
+15,2,2,right,4,AIN EL HAMMAM,Abi Youcef,data/raw/1991/F1991041.pdf,11,1301,evidence/dairas/continuity/F1991041-p11.png
+15,3,3,right,1,AZZAZGA,Azzazga,data/raw/1991/F1991041.pdf,11,1301,evidence/dairas/continuity/F1991041-p11.png
+15,3,3,right,2,AZZAZGA,Fréha,data/raw/1991/F1991041.pdf,11,1301,evidence/dairas/continuity/F1991041-p11.png
+15,3,3,right,3,AZZAZGA,Zekri,data/raw/1991/F1991041.pdf,11,1301,evidence/dairas/continuity/F1991041-p11.png
+15,3,3,right,4,AZZAZGA,Yakourène,data/raw/1991/F1991041.pdf,11,1301,evidence/dairas/continuity/F1991041-p11.png
+15,3,3,right,5,AZZAZGA,Ifigha,data/raw/1991/F1991041.pdf,11,1301,evidence/dairas/continuity/F1991041-p11.png
+15,4,4,right,1,BOGHNI,Boghni,data/raw/1991/F1991041.pdf,11,1301,evidence/dairas/continuity/F1991041-p11.png
+15,4,4,right,2,BOGHNI,Mechtras,data/raw/1991/F1991041.pdf,11,1301,evidence/dairas/continuity/F1991041-p11.png
+15,4,4,right,3,BOGHNI,Bounouh,data/raw/1991/F1991041.pdf,11,1301,evidence/dairas/continuity/F1991041-p11.png
+15,4,4,right,4,BOGHNI,Assi Youcef,data/raw/1991/F1991041.pdf,11,1301,evidence/dairas/continuity/F1991041-p11.png
+15,5,5,right,1,DRAA EL MIZAN,Draa El Mizan,data/raw/1991/F1991041.pdf,11,1301,evidence/dairas/continuity/F1991041-p11.png
+15,5,5,right,2,DRAA EL MIZAN,Frikat,data/raw/1991/F1991041.pdf,11,1301,evidence/dairas/continuity/F1991041-p11.png
+15,5,5,right,3,DRAA EL MIZAN,Aïn Zaouia,data/raw/1991/F1991041.pdf,11,1301,evidence/dairas/continuity/F1991041-p11.png
+15,5,5,right,4,DRAA EL MIZAN,Aït Yahia Moussa,data/raw/1991/F1991041.pdf,11,1301,evidence/dairas/continuity/F1991041-p11.png
+15,6,6,right,1,OUAGUENOUN,Ouaguenoun,data/raw/1991/F1991041.pdf,11,1301,evidence/dairas/continuity/F1991041-p11.png
+15,6,6,right,2,OUAGUENOUN,Timizart,data/raw/1991/F1991041.pdf,11,1301,evidence/dairas/continuity/F1991041-p11.png
+15,6,6,right,3,OUAGUENOUN,Djebel Aïssa Mimoun,data/raw/1991/F1991041.pdf,11,1301,evidence/dairas/continuity/F1991041-p11.png
+15,7,7,right,1,LARBAA NATH IRATEN,Larbaa Nath Iraten,data/raw/1991/F1991041.pdf,11,1301,evidence/dairas/continuity/F1991041-p11.png
+15,7,7,right,2,LARBAA NATH IRATEN,Aït Agouacha,data/raw/1991/F1991041.pdf,11,1301,evidence/dairas/continuity/F1991041-p11.png
+15,7,7,right,3,LARBAA NATH IRATEN,Irdjen,data/raw/1991/F1991041.pdf,11,1301,evidence/dairas/continuity/F1991041-p11.png
+15,7,7,right,4,LARBAA NATH IRATEN,Aït Oumalou,data/raw/1991/F1991041.pdf,11,1301,evidence/dairas/continuity/F1991041-p11.png
+15,8,8,right,1,AZZEFOUN,Azzefoun,data/raw/1991/F1991041.pdf,11,1301,evidence/dairas/continuity/F1991041-p11.png
+15,8,8,right,2,AZZEFOUN,Akerrou,data/raw/1991/F1991041.pdf,11,1301,evidence/dairas/continuity/F1991041-p11.png
+15,8,8,right,3,AZZEFOUN,Aït Chaffa,data/raw/1991/F1991041.pdf,11,1301,evidence/dairas/continuity/F1991041-p11.png
+15,8,8,right,4,AZZEFOUN,Aghrib,data/raw/1991/F1991041.pdf,11,1301,evidence/dairas/continuity/F1991041-p11.png
+15,9,9,right,1,DRAA BEN KHEDDA,Draa Ben Khedda,data/raw/1991/F1991041.pdf,11,1301,evidence/dairas/continuity/F1991041-p11.png
+15,9,9,right,2,DRAA BEN KHEDDA,Tadmaït,data/raw/1991/F1991041.pdf,11,1301,evidence/dairas/continuity/F1991041-p11.png
+15,9,9,right,3,DRAA BEN KHEDDA,Sidi Naamane,data/raw/1991/F1991041.pdf,11,1301,evidence/dairas/continuity/F1991041-p11.png
+15,9,9,right,4,DRAA BEN KHEDDA,Tirmitine,data/raw/1991/F1991041.pdf,11,1301,evidence/dairas/continuity/F1991041-p11.png
+15,10,10,right,1,TIGZIRT,Tigzirt,data/raw/1991/F1991041.pdf,11,1301,evidence/dairas/continuity/F1991041-p11.png
+15,10,10,right,2,TIGZIRT,Iflissen,data/raw/1991/F1991041.pdf,11,1301,evidence/dairas/continuity/F1991041-p11.png
+15,10,10,right,3,TIGZIRT,Mizrana,data/raw/1991/F1991041.pdf,11,1301,evidence/dairas/continuity/F1991041-p11.png
+15,11,1,left,1,BOUZEGUENE,Bouzeguène,data/raw/1991/F1991041.pdf,12,1302,evidence/dairas/continuity/F1991041-p12.png
+15,11,1,left,2,BOUZEGUENE,Idjeur,data/raw/1991/F1991041.pdf,12,1302,evidence/dairas/continuity/F1991041-p12.png
+15,11,1,left,3,BOUZEGUENE,Illoula Oumalou,data/raw/1991/F1991041.pdf,12,1302,evidence/dairas/continuity/F1991041-p12.png
+15,11,1,left,4,BOUZEGUENE,Béni Zeki,data/raw/1991/F1991041.pdf,12,1302,evidence/dairas/continuity/F1991041-p12.png
+15,12,2,left,1,BENI DOUALA,Béni Douala,data/raw/1991/F1991041.pdf,12,1302,evidence/dairas/continuity/F1991041-p12.png
+15,12,2,left,2,BENI DOUALA,Aït Mahmoud,data/raw/1991/F1991041.pdf,12,1302,evidence/dairas/continuity/F1991041-p12.png
+15,12,2,left,3,BENI DOUALA,Béni Aïssi,data/raw/1991/F1991041.pdf,12,1302,evidence/dairas/continuity/F1991041-p12.png
+15,12,2,left,4,BENI DOUALA,Béni Zmenzer,data/raw/1991/F1991041.pdf,12,1302,evidence/dairas/continuity/F1991041-p12.png
+15,13,3,left,1,OUADHIA,Ouadhia,data/raw/1991/F1991041.pdf,12,1302,evidence/dairas/continuity/F1991041-p12.png
+15,13,3,left,2,OUADHIA,Aghni Goughrane,data/raw/1991/F1991041.pdf,12,1302,evidence/dairas/continuity/F1991041-p12.png
+15,13,3,left,3,OUADHIA,Tizi N’talata,data/raw/1991/F1991041.pdf,12,1302,evidence/dairas/continuity/F1991041-p12.png
+15,13,3,left,4,OUADHIA,Aït Bouaddou,data/raw/1991/F1991041.pdf,12,1302,evidence/dairas/continuity/F1991041-p12.png
+15,14,4,left,1,MAATKA,Maatka,data/raw/1991/F1991041.pdf,12,1302,evidence/dairas/continuity/F1991041-p12.png
+15,14,4,left,2,MAATKA,Souk El Tenine,data/raw/1991/F1991041.pdf,12,1302,evidence/dairas/continuity/F1991041-p12.png
+15,15,5,left,1,MEKLA,Mekla,data/raw/1991/F1991041.pdf,12,1302,evidence/dairas/continuity/F1991041-p12.png
+15,15,5,left,2,MEKLA,Aït Khelili,data/raw/1991/F1991041.pdf,12,1302,evidence/dairas/continuity/F1991041-p12.png
+15,15,5,left,3,MEKLA,Souamaa,data/raw/1991/F1991041.pdf,12,1302,evidence/dairas/continuity/F1991041-p12.png
+15,16,6,left,1,BENNI YENNI,Béni Yenni,data/raw/1991/F1991041.pdf,12,1302,evidence/dairas/continuity/F1991041-p12.png
+15,16,6,left,2,BENNI YENNI,Yatafène,data/raw/1991/F1991041.pdf,12,1302,evidence/dairas/continuity/F1991041-p12.png
+15,16,6,left,3,BENNI YENNI,Iboudrarène,data/raw/1991/F1991041.pdf,12,1302,evidence/dairas/continuity/F1991041-p12.png
+15,17,7,left,1,IFERHOUNENE,Iferhounène,data/raw/1991/F1991041.pdf,12,1302,evidence/dairas/continuity/F1991041-p12.png
+15,17,7,left,2,IFERHOUNENE,Imsouhal,data/raw/1991/F1991041.pdf,12,1302,evidence/dairas/continuity/F1991041-p12.png
+15,17,7,left,3,IFERHOUNENE,Illilten,data/raw/1991/F1991041.pdf,12,1302,evidence/dairas/continuity/F1991041-p12.png
+15,18,8,left,1,TIZI RACHED,Tizi Rached,data/raw/1991/F1991041.pdf,12,1302,evidence/dairas/continuity/F1991041-p12.png
+15,19,9,left,1,TIZI GHENIF,Tizi Ghenif,data/raw/1991/F1991041.pdf,12,1302,evidence/dairas/continuity/F1991041-p12.png
+15,19,9,left,2,TIZI GHENIF,M’Kira,data/raw/1991/F1991041.pdf,12,1302,evidence/dairas/continuity/F1991041-p12.png
+15,20,10,left,1,MAKOUDA,Makouda,data/raw/1991/F1991041.pdf,12,1302,evidence/dairas/continuity/F1991041-p12.png
+15,20,10,left,2,MAKOUDA,Boudjima,data/raw/1991/F1991041.pdf,12,1302,evidence/dairas/continuity/F1991041-p12.png
+15,21,11,left,1,TIZI OUZOU,Tizi Ouzou,data/raw/1991/F1991041.pdf,12,1302,evidence/dairas/continuity/F1991041-p12.png
+19,1,1,left,1,AIN ARNAT,Aïn Arnat,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,1,1,left,2,AIN ARNAT,Aïn Abessa,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,1,1,left,3,AIN ARNAT,El Ouricia,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,1,1,left,4,AIN ARNAT,Mezloug,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,2,2,left,1,BENI AZIZ,Beni Aziz,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,2,2,left,2,BENI AZIZ,Aïn Sebt,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,2,2,left,3,BENI AZIZ,Maaouia,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,3,3,left,1,BENI OURTILANE,Beni Ourtilane,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,3,3,left,2,BENI OURTILANE,Aïn Legradj,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,3,3,left,3,BENI OURTILANE,Beni Chebana,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,3,3,left,4,BENI OURTILANE,Beni Mouhli,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,4,4,left,1,BOUANDAS,Bouandas,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,4,4,left,2,BOUANDAS,Bousselam,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,4,4,left,3,BOUANDAS,Aït Tizi,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,4,4,left,4,BOUANDAS,Aït Naoual M’Zada,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,5,5,left,1,AIN OULMENE,Aïn Oulmène,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,5,5,left,2,AIN OULMENE,Ouled Si Ahmed,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,5,5,left,3,AIN OULMENE,Ksar El Abtal,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,5,5,left,4,AIN OULMENE,Guellal,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,6,6,left,1,AIN AZEL,Aïn Azel,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,6,6,left,2,AIN AZEL,Beida Bordj,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,6,6,left,3,AIN AZEL,Aïn Lahdjar,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,6,6,left,4,AIN AZEL,Bir Haddada,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,7,7,left,1,EL EULMA,El Eulma,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,7,7,left,2,EL EULMA,Bazer Sakra,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,7,7,left,3,EL EULMA,Guelta Zerga,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,8,8,left,1,BOUGAA,Bougaa,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,8,8,left,2,BOUGAA,Beni Oussine,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,8,8,left,3,BOUGAA,Aïn Roua,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,9,9,left,1,AIN EL KEBIRA,Aïn El Kebira,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,9,9,left,2,AIN EL KEBIRA,Dehamcha,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,9,9,left,3,AIN EL KEBIRA,Ouled Addouane,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,10,10,left,1,SALAH BEY,Salah Bey,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,10,10,left,2,SALAH BEY,Hamma,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,10,10,left,3,SALAH BEY,Ouled Tebben,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,10,10,left,4,SALAH BEY,Rasfa,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,10,10,left,5,SALAH BEY,Boutaleb,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,11,1,right,1,HAMMAM GUERGOUR,Hammam Guergour,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,11,1,right,2,HAMMAM GUERGOUR,Draa Kebila,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,12,2,right,1,AMOUCHA,Amoucha,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,12,2,right,2,AMOUCHA,Tizi N’Bchar,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,12,2,right,3,AMOUCHA,Oued Bared,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,13,3,right,1,GUIDJEL,Guijel,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,13,3,right,2,GUIDJEL,Ouled Sabor,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,14,4,right,1,BABOR,Babor,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,14,4,right,2,BABOR,Serdj El Ghoul,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,15,5,right,1,HAMMAM SOKHNA,Hammam Sokhna,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,15,5,right,2,HAMMAM SOKHNA,Taya,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,15,5,right,3,HAMMAM SOKHNA,Telaa,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,16,6,right,1,DJEMILA,Djemila,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,16,6,right,2,DJEMILA,Beni Foudda,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,17,7,right,1,MAOKLANE,Maoklane,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,17,7,right,2,MAOKLANE,Tala Ifacene,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,18,8,right,1,GUENZET,Guenzet,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,18,8,right,2,GUENZET,Harbil,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,19,9,right,1,BIR EL ARCH,Bir El Arch,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,19,9,right,2,BIR EL ARCH,Belaa,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,19,9,right,3,BIR EL ARCH,El Ouldja,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,19,9,right,4,BIR EL ARCH,Tachouda,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png
+19,20,10,right,1,SETIF,Sétif,data/raw/1991/F1991041.pdf,14,1304,evidence/dairas/continuity/F1991041-p14.png

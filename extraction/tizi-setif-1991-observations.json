@@ -1,0 +1,680 @@
+{
+  "schema_version": "1.0",
+  "status": "agent_historical_literal_observations_only",
+  "release_eligible": false,
+  "chain_complete": false,
+  "independent_review_pending": true,
+  "current_assignment_grade": null,
+  "instrument": "91-306",
+  "instrument_date": "1991-08-24",
+  "gazette_date": "1991-09-04",
+  "scope": "Complete visually observed 1991 Tizi Ouzou and Setif cells; code-free historical acquisition context only.",
+  "sources": {
+    "1991-p11": {
+      "file": "data/raw/1991/F1991041.pdf",
+      "pdf_page": 11,
+      "printed_page": 1301,
+      "evidence_image": "evidence/dairas/continuity/F1991041-p11.png",
+      "sha256": "5bfe8861f54dea0ada45b6db7c71bd406c9503328171aff7ee2f8a03bf993edf",
+      "evidence_sha256": "0c7172a237d3465d34c1db369989f1d34dd729a40999515344afff71916cf69e"
+    },
+    "1991-p12": {
+      "file": "data/raw/1991/F1991041.pdf",
+      "pdf_page": 12,
+      "printed_page": 1302,
+      "evidence_image": "evidence/dairas/continuity/F1991041-p12.png",
+      "sha256": "5bfe8861f54dea0ada45b6db7c71bd406c9503328171aff7ee2f8a03bf993edf",
+      "evidence_sha256": "bbff081662e74b573005fec3be1de5052bc6b6f6734e8e3ab0650e9574e5d663"
+    },
+    "1991-p14": {
+      "file": "data/raw/1991/F1991041.pdf",
+      "pdf_page": 14,
+      "printed_page": 1304,
+      "evidence_image": "evidence/dairas/continuity/F1991041-p14.png",
+      "sha256": "5bfe8861f54dea0ada45b6db7c71bd406c9503328171aff7ee2f8a03bf993edf",
+      "evidence_sha256": "374cde66a09120847dd50107cf0538a0cda651f120255b1b82ee3ee89d4dfa03"
+    },
+    "2021-p9": {
+      "file": "data/raw/2021/F2021038.pdf",
+      "pdf_page": 9,
+      "printed_page": 9,
+      "evidence_image": "evidence/dairas/identity-research/F2021038-p09.png",
+      "sha256": "87bb51e23bc027b16155c8682c425c8b26ceaf411f34c2d8ba6c4716b3068e6c",
+      "evidence_sha256": "d02deef047c35414fc2417f1c93a0cde41e4c7fdc26698f70ce1768c3a58b64e"
+    },
+    "2026-p13": {
+      "file": "data/raw/2026/F2026052.pdf",
+      "pdf_page": 13,
+      "printed_page": 13,
+      "evidence_image": "evidence/dairas/batch-2026/F2026052-p13.png",
+      "sha256": "438d83be0a5b82d646a1ba1035f2ec13cbcb6b92e300e08f4887c4f4ee78d268",
+      "evidence_sha256": "8f7517543fe9c7a8f8005343d8b033484fcbddcb5ee2ee1a4f8c472318e56d46"
+    }
+  },
+  "wilayas": [
+    {
+      "wilaya_code_printed": "15",
+      "wilaya_name_printed": "TIZI OUZOU",
+      "groups": [
+        {
+          "row_in_wilaya": 1,
+          "row_on_page": 1,
+          "source_id": "1991-p11",
+          "column": "right",
+          "seat_printed": "OUACIF",
+          "members_printed": [
+            "Ouacif",
+            "Aït Boumahdi",
+            "Aït Toudert"
+          ],
+          "kind": "literal_cell"
+        },
+        {
+          "row_in_wilaya": 2,
+          "row_on_page": 2,
+          "source_id": "1991-p11",
+          "column": "right",
+          "seat_printed": "AIN EL HAMMAM",
+          "members_printed": [
+            "Aïn El Hammam",
+            "Aït Yahia",
+            "Akbil",
+            "Abi Youcef"
+          ],
+          "kind": "literal_cell"
+        },
+        {
+          "row_in_wilaya": 3,
+          "row_on_page": 3,
+          "source_id": "1991-p11",
+          "column": "right",
+          "seat_printed": "AZZAZGA",
+          "members_printed": [
+            "Azzazga",
+            "Fréha",
+            "Zekri",
+            "Yakourène",
+            "Ifigha"
+          ],
+          "kind": "literal_cell"
+        },
+        {
+          "row_in_wilaya": 4,
+          "row_on_page": 4,
+          "source_id": "1991-p11",
+          "column": "right",
+          "seat_printed": "BOGHNI",
+          "members_printed": [
+            "Boghni",
+            "Mechtras",
+            "Bounouh",
+            "Assi Youcef"
+          ],
+          "kind": "literal_cell"
+        },
+        {
+          "row_in_wilaya": 5,
+          "row_on_page": 5,
+          "source_id": "1991-p11",
+          "column": "right",
+          "seat_printed": "DRAA EL MIZAN",
+          "members_printed": [
+            "Draa El Mizan",
+            "Frikat",
+            "Aïn Zaouia",
+            "Aït Yahia Moussa"
+          ],
+          "kind": "literal_cell"
+        },
+        {
+          "row_in_wilaya": 6,
+          "row_on_page": 6,
+          "source_id": "1991-p11",
+          "column": "right",
+          "seat_printed": "OUAGUENOUN",
+          "members_printed": [
+            "Ouaguenoun",
+            "Timizart",
+            "Djebel Aïssa Mimoun"
+          ],
+          "kind": "literal_cell"
+        },
+        {
+          "row_in_wilaya": 7,
+          "row_on_page": 7,
+          "source_id": "1991-p11",
+          "column": "right",
+          "seat_printed": "LARBAA NATH IRATEN",
+          "members_printed": [
+            "Larbaa Nath Iraten",
+            "Aït Agouacha",
+            "Irdjen",
+            "Aït Oumalou"
+          ],
+          "kind": "literal_cell"
+        },
+        {
+          "row_in_wilaya": 8,
+          "row_on_page": 8,
+          "source_id": "1991-p11",
+          "column": "right",
+          "seat_printed": "AZZEFOUN",
+          "members_printed": [
+            "Azzefoun",
+            "Akerrou",
+            "Aït Chaffa",
+            "Aghrib"
+          ],
+          "kind": "literal_cell"
+        },
+        {
+          "row_in_wilaya": 9,
+          "row_on_page": 9,
+          "source_id": "1991-p11",
+          "column": "right",
+          "seat_printed": "DRAA BEN KHEDDA",
+          "members_printed": [
+            "Draa Ben Khedda",
+            "Tadmaït",
+            "Sidi Naamane",
+            "Tirmitine"
+          ],
+          "kind": "literal_cell"
+        },
+        {
+          "row_in_wilaya": 10,
+          "row_on_page": 10,
+          "source_id": "1991-p11",
+          "column": "right",
+          "seat_printed": "TIGZIRT",
+          "members_printed": [
+            "Tigzirt",
+            "Iflissen",
+            "Mizrana"
+          ],
+          "kind": "literal_cell"
+        },
+        {
+          "row_in_wilaya": 11,
+          "row_on_page": 1,
+          "source_id": "1991-p12",
+          "column": "left",
+          "seat_printed": "BOUZEGUENE",
+          "members_printed": [
+            "Bouzeguène",
+            "Idjeur",
+            "Illoula Oumalou",
+            "Béni Zeki"
+          ],
+          "kind": "literal_cell"
+        },
+        {
+          "row_in_wilaya": 12,
+          "row_on_page": 2,
+          "source_id": "1991-p12",
+          "column": "left",
+          "seat_printed": "BENI DOUALA",
+          "members_printed": [
+            "Béni Douala",
+            "Aït Mahmoud",
+            "Béni Aïssi",
+            "Béni Zmenzer"
+          ],
+          "kind": "literal_cell"
+        },
+        {
+          "row_in_wilaya": 13,
+          "row_on_page": 3,
+          "source_id": "1991-p12",
+          "column": "left",
+          "seat_printed": "OUADHIA",
+          "members_printed": [
+            "Ouadhia",
+            "Aghni Goughrane",
+            "Tizi N’talata",
+            "Aït Bouaddou"
+          ],
+          "kind": "literal_cell"
+        },
+        {
+          "row_in_wilaya": 14,
+          "row_on_page": 4,
+          "source_id": "1991-p12",
+          "column": "left",
+          "seat_printed": "MAATKA",
+          "members_printed": [
+            "Maatka",
+            "Souk El Tenine"
+          ],
+          "kind": "literal_cell"
+        },
+        {
+          "row_in_wilaya": 15,
+          "row_on_page": 5,
+          "source_id": "1991-p12",
+          "column": "left",
+          "seat_printed": "MEKLA",
+          "members_printed": [
+            "Mekla",
+            "Aït Khelili",
+            "Souamaa"
+          ],
+          "kind": "literal_cell"
+        },
+        {
+          "row_in_wilaya": 16,
+          "row_on_page": 6,
+          "source_id": "1991-p12",
+          "column": "left",
+          "seat_printed": "BENNI YENNI",
+          "members_printed": [
+            "Béni Yenni",
+            "Yatafène",
+            "Iboudrarène"
+          ],
+          "kind": "literal_cell"
+        },
+        {
+          "row_in_wilaya": 17,
+          "row_on_page": 7,
+          "source_id": "1991-p12",
+          "column": "left",
+          "seat_printed": "IFERHOUNENE",
+          "members_printed": [
+            "Iferhounène",
+            "Imsouhal",
+            "Illilten"
+          ],
+          "kind": "literal_cell"
+        },
+        {
+          "row_in_wilaya": 18,
+          "row_on_page": 8,
+          "source_id": "1991-p12",
+          "column": "left",
+          "seat_printed": "TIZI RACHED",
+          "members_printed": [
+            "Tizi Rached"
+          ],
+          "kind": "literal_cell"
+        },
+        {
+          "row_in_wilaya": 19,
+          "row_on_page": 9,
+          "source_id": "1991-p12",
+          "column": "left",
+          "seat_printed": "TIZI GHENIF",
+          "members_printed": [
+            "Tizi Ghenif",
+            "M’Kira"
+          ],
+          "kind": "literal_cell"
+        },
+        {
+          "row_in_wilaya": 20,
+          "row_on_page": 10,
+          "source_id": "1991-p12",
+          "column": "left",
+          "seat_printed": "MAKOUDA",
+          "members_printed": [
+            "Makouda",
+            "Boudjima"
+          ],
+          "kind": "literal_cell"
+        },
+        {
+          "row_in_wilaya": 21,
+          "row_on_page": 11,
+          "source_id": "1991-p12",
+          "column": "left",
+          "seat_printed": "TIZI OUZOU",
+          "members_printed": [
+            "Tizi Ouzou"
+          ],
+          "kind": "literal_cell"
+        }
+      ]
+    },
+    {
+      "wilaya_code_printed": "19",
+      "wilaya_name_printed": "SETIF",
+      "groups": [
+        {
+          "row_in_wilaya": 1,
+          "row_on_page": 1,
+          "source_id": "1991-p14",
+          "column": "left",
+          "seat_printed": "AIN ARNAT",
+          "members_printed": [
+            "Aïn Arnat",
+            "Aïn Abessa",
+            "El Ouricia",
+            "Mezloug"
+          ],
+          "kind": "literal_cell"
+        },
+        {
+          "row_in_wilaya": 2,
+          "row_on_page": 2,
+          "source_id": "1991-p14",
+          "column": "left",
+          "seat_printed": "BENI AZIZ",
+          "members_printed": [
+            "Beni Aziz",
+            "Aïn Sebt",
+            "Maaouia"
+          ],
+          "kind": "literal_cell"
+        },
+        {
+          "row_in_wilaya": 3,
+          "row_on_page": 3,
+          "source_id": "1991-p14",
+          "column": "left",
+          "seat_printed": "BENI OURTILANE",
+          "members_printed": [
+            "Beni Ourtilane",
+            "Aïn Legradj",
+            "Beni Chebana",
+            "Beni Mouhli"
+          ],
+          "kind": "literal_cell"
+        },
+        {
+          "row_in_wilaya": 4,
+          "row_on_page": 4,
+          "source_id": "1991-p14",
+          "column": "left",
+          "seat_printed": "BOUANDAS",
+          "members_printed": [
+            "Bouandas",
+            "Bousselam",
+            "Aït Tizi",
+            "Aït Naoual M’Zada"
+          ],
+          "kind": "literal_cell"
+        },
+        {
+          "row_in_wilaya": 5,
+          "row_on_page": 5,
+          "source_id": "1991-p14",
+          "column": "left",
+          "seat_printed": "AIN OULMENE",
+          "members_printed": [
+            "Aïn Oulmène",
+            "Ouled Si Ahmed",
+            "Ksar El Abtal",
+            "Guellal"
+          ],
+          "kind": "literal_cell"
+        },
+        {
+          "row_in_wilaya": 6,
+          "row_on_page": 6,
+          "source_id": "1991-p14",
+          "column": "left",
+          "seat_printed": "AIN AZEL",
+          "members_printed": [
+            "Aïn Azel",
+            "Beida Bordj",
+            "Aïn Lahdjar",
+            "Bir Haddada"
+          ],
+          "kind": "literal_cell"
+        },
+        {
+          "row_in_wilaya": 7,
+          "row_on_page": 7,
+          "source_id": "1991-p14",
+          "column": "left",
+          "seat_printed": "EL EULMA",
+          "members_printed": [
+            "El Eulma",
+            "Bazer Sakra",
+            "Guelta Zerga"
+          ],
+          "kind": "literal_cell"
+        },
+        {
+          "row_in_wilaya": 8,
+          "row_on_page": 8,
+          "source_id": "1991-p14",
+          "column": "left",
+          "seat_printed": "BOUGAA",
+          "members_printed": [
+            "Bougaa",
+            "Beni Oussine",
+            "Aïn Roua"
+          ],
+          "kind": "literal_cell"
+        },
+        {
+          "row_in_wilaya": 9,
+          "row_on_page": 9,
+          "source_id": "1991-p14",
+          "column": "left",
+          "seat_printed": "AIN EL KEBIRA",
+          "members_printed": [
+            "Aïn El Kebira",
+            "Dehamcha",
+            "Ouled Addouane"
+          ],
+          "kind": "literal_cell"
+        },
+        {
+          "row_in_wilaya": 10,
+          "row_on_page": 10,
+          "source_id": "1991-p14",
+          "column": "left",
+          "seat_printed": "SALAH BEY",
+          "members_printed": [
+            "Salah Bey",
+            "Hamma",
+            "Ouled Tebben",
+            "Rasfa",
+            "Boutaleb"
+          ],
+          "kind": "literal_cell"
+        },
+        {
+          "row_in_wilaya": 11,
+          "row_on_page": 1,
+          "source_id": "1991-p14",
+          "column": "right",
+          "seat_printed": "HAMMAM GUERGOUR",
+          "members_printed": [
+            "Hammam Guergour",
+            "Draa Kebila"
+          ],
+          "kind": "literal_cell"
+        },
+        {
+          "row_in_wilaya": 12,
+          "row_on_page": 2,
+          "source_id": "1991-p14",
+          "column": "right",
+          "seat_printed": "AMOUCHA",
+          "members_printed": [
+            "Amoucha",
+            "Tizi N’Bchar",
+            "Oued Bared"
+          ],
+          "kind": "literal_cell"
+        },
+        {
+          "row_in_wilaya": 13,
+          "row_on_page": 3,
+          "source_id": "1991-p14",
+          "column": "right",
+          "seat_printed": "GUIDJEL",
+          "members_printed": [
+            "Guijel",
+            "Ouled Sabor"
+          ],
+          "kind": "literal_cell"
+        },
+        {
+          "row_in_wilaya": 14,
+          "row_on_page": 4,
+          "source_id": "1991-p14",
+          "column": "right",
+          "seat_printed": "BABOR",
+          "members_printed": [
+            "Babor",
+            "Serdj El Ghoul"
+          ],
+          "kind": "literal_cell"
+        },
+        {
+          "row_in_wilaya": 15,
+          "row_on_page": 5,
+          "source_id": "1991-p14",
+          "column": "right",
+          "seat_printed": "HAMMAM SOKHNA",
+          "members_printed": [
+            "Hammam Sokhna",
+            "Taya",
+            "Telaa"
+          ],
+          "kind": "literal_cell"
+        },
+        {
+          "row_in_wilaya": 16,
+          "row_on_page": 6,
+          "source_id": "1991-p14",
+          "column": "right",
+          "seat_printed": "DJEMILA",
+          "members_printed": [
+            "Djemila",
+            "Beni Foudda"
+          ],
+          "kind": "literal_cell"
+        },
+        {
+          "row_in_wilaya": 17,
+          "row_on_page": 7,
+          "source_id": "1991-p14",
+          "column": "right",
+          "seat_printed": "MAOKLANE",
+          "members_printed": [
+            "Maoklane",
+            "Tala Ifacene"
+          ],
+          "kind": "literal_cell"
+        },
+        {
+          "row_in_wilaya": 18,
+          "row_on_page": 8,
+          "source_id": "1991-p14",
+          "column": "right",
+          "seat_printed": "GUENZET",
+          "members_printed": [
+            "Guenzet",
+            "Harbil"
+          ],
+          "kind": "literal_cell"
+        },
+        {
+          "row_in_wilaya": 19,
+          "row_on_page": 9,
+          "source_id": "1991-p14",
+          "column": "right",
+          "seat_printed": "BIR EL ARCH",
+          "members_printed": [
+            "Bir El Arch",
+            "Belaa",
+            "El Ouldja",
+            "Tachouda"
+          ],
+          "kind": "literal_cell"
+        },
+        {
+          "row_in_wilaya": 20,
+          "row_on_page": 10,
+          "source_id": "1991-p14",
+          "column": "right",
+          "seat_printed": "SETIF",
+          "members_printed": [
+            "Sétif"
+          ],
+          "kind": "literal_cell"
+        }
+      ]
+    }
+  ],
+  "later_markers": [
+    {
+      "marker_id": "21-198-p9-tebessa-mascara",
+      "instrument": "21-198",
+      "source_id": "2021-p9",
+      "column": "left",
+      "locator": "below TAMENGHASSET table, bottom of left column",
+      "marker_printed": "Sans changement de la wilaya de Tébessa à la wilaya de Mascara",
+      "selected_wilayas_within_printed_range": [
+        "15",
+        "19"
+      ],
+      "members_printed": [],
+      "kind": "unchanged_range_marker",
+      "expanded": false
+    },
+    {
+      "marker_id": "26-253-p13-tizi-alger",
+      "instrument": "26-253",
+      "source_id": "2026-p13",
+      "column": "left",
+      "locator": "top of left column before 17 – WILAYA DE DJELFA",
+      "marker_printed": "sans changement de la wilaya de Tizi-Ouzou à la wilaya d’Alger",
+      "selected_wilayas_within_printed_range": [
+        "15"
+      ],
+      "members_printed": [],
+      "kind": "unchanged_range_marker",
+      "expanded": false
+    },
+    {
+      "marker_id": "26-253-p13-jijel-constantine",
+      "instrument": "26-253",
+      "source_id": "2026-p13",
+      "column": "left",
+      "locator": "below DJELFA table and before 26 – WILAYA DE MÉDÉA",
+      "marker_printed": "sans changement de la wilaya de Jijel à la wilaya de Constantine",
+      "selected_wilayas_within_printed_range": [
+        "19"
+      ],
+      "members_printed": [],
+      "kind": "unchanged_range_marker",
+      "expanded": false
+    }
+  ],
+  "literal_reading_notes": [
+    {
+      "wilaya_code_printed": "15",
+      "row_in_wilaya": 11,
+      "note": "Seat BOUZEGUENE and member Bouzeguène preserve distinct case and accent forms; neither supplies a code identity."
+    },
+    {
+      "wilaya_code_printed": "15",
+      "row_in_wilaya": 13,
+      "note": "Aghni Goughrane and Tizi N’talata retained as printed, not normalized to index names."
+    },
+    {
+      "wilaya_code_printed": "15",
+      "row_in_wilaya": 16,
+      "note": "Seat BENNI YENNI and member Béni Yenni are different literal forms; do not copy one into the other."
+    },
+    {
+      "wilaya_code_printed": "19",
+      "row_in_wilaya": 13,
+      "note": "Seat GUIDJEL, member Guijel as read in the scan; missing d is not silently repaired."
+    }
+  ],
+  "limitations": [
+    "Agent visual readings only; independent review pending. Accents, typography and spelling need independent verification.",
+    "No commune-code bindings or identity bridges; wilaya numbers are printed annex headings only.",
+    "No present-day assignments, jo promotions or current-group equivalence inferred from 1991 cells.",
+    "2021 and 2026 unchanged-range markers are not expanded and do not certify the intervening amendment/rectification chain.",
+    "Matching aggregate counts with the frozen null backlog is not proof that each historical name has a current code identity.",
+    "539 active review tasks, 26 historical Oran tasks, 39 packets and frozen 2026.1 remain unchanged."
+  ]
+}

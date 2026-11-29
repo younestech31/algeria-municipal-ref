@@ -5,6 +5,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 RECIPES = [
+    ('data/raw/1991/F1991041.pdf', 11, 1.7, None, 'evidence/dairas/continuity/F1991041-p11.png'),
+    ('data/raw/1991/F1991041.pdf', 12, 1.7, None, 'evidence/dairas/continuity/F1991041-p12.png'),
+    ('data/raw/1991/F1991041.pdf', 14, 1.7, None, 'evidence/dairas/continuity/F1991041-p14.png'),
     ('data/raw/1991/F1991041.pdf', 10, 1.7, None, 'evidence/dairas/continuity/F1991041-p10.png'),
     ('data/raw/1985/F1985044.pdf', 14, 1.7, None, 'evidence/dairas/continuity/F1985044-p14.png'),
     ('data/raw/2026/F2026058.pdf', 16, 1.7, None, 'evidence/dairas/continuity/F2026058-p16.png'),
