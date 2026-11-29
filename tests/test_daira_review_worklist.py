@@ -68,6 +68,12 @@ class ReviewWorklistTests(unittest.TestCase):
             self.assertEqual(worklist.sha((ROOT / path).read_bytes()), digest)
         self.assertTrue(all(t['evidence_paths'] for t in self.queue['tasks']))
 
+    def test_code_free_2018_history_is_context_not_extra_tasks(self):
+        self.assertIn('extraction/constantine-illizi-1991-observations.json', self.queue['legal_context_paths'])
+        self.assertIn('evidence/dairas/continuity/F1991041-p17.png', self.queue['evidence_sha256'])
+        self.assertEqual(len(self.queue['tasks']), 565)
+        self.assertEqual(self.queue['summary']['historical_tasks_outside_acceptance'], 26)
+
     def test_no_generated_attribution_or_review_result_allowed(self):
         for field, value in [('reviewer_name', 'Agent'), ('cell_check', 'agree'), ('notes', 'approved')]:
             queue = copy.deepcopy(self.queue)

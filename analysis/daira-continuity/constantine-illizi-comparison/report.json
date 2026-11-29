@@ -1,0 +1,295 @@
+{
+  "chain_complete": false,
+  "code_bindings_attempted": 0,
+  "comparisons": [
+    {
+      "after_member_printed": "El Khroub",
+      "after_seat_printed": "El Khroub",
+      "after_source": {
+        "evidence_image": "evidence/dairas/continuity/F2018072-p22.png",
+        "evidence_sha256": "96f755e4a3998b748b9654ac9169aca805c94761bc8e2ac20fe57dcb7ccdcfbc",
+        "file": "data/raw/2018/F2018072.pdf",
+        "pdf_page": 22,
+        "printed_page": 22,
+        "row_within_wilaya": 1,
+        "sha256": "f9882f61df57da25e8a901bccef773d61f94a0a4ad0279ee5ab3be2a0f5e90d7"
+      },
+      "before_member_printed": "El Khroub",
+      "before_seat_printed": "EL KHROUB",
+      "before_source": {
+        "evidence_image": "evidence/dairas/continuity/F1991041-p17.png",
+        "evidence_sha256": "906d82d726f55910db1eba0a5c733d0adb3c87c70bf2e644f78703910f2b5f38",
+        "file": "data/raw/1991/F1991041.pdf",
+        "locator": "wilaya:25/right-column/upper-table",
+        "pdf_page": 17,
+        "printed_page": 1307,
+        "sha256": "5bfe8861f54dea0ada45b6db7c71bd406c9503328171aff7ee2f8a03bf993edf",
+        "table_row": 1
+      },
+      "identity_status": "agent_literal_witness_independent_review_pending",
+      "method": "explicit_agent_literal_witness",
+      "relationship": "same_corresponding_group",
+      "wilaya_code": "25"
+    },
+    {
+      "after_member_printed": "Ouled Rahmoun",
+      "after_seat_printed": "El Khroub",
+      "after_source": {
+        "evidence_image": "evidence/dairas/continuity/F2018072-p22.png",
+        "evidence_sha256": "96f755e4a3998b748b9654ac9169aca805c94761bc8e2ac20fe57dcb7ccdcfbc",
+        "file": "data/raw/2018/F2018072.pdf",
+        "pdf_page": 22,
+        "printed_page": 22,
+        "row_within_wilaya": 1,
+        "sha256": "f9882f61df57da25e8a901bccef773d61f94a0a4ad0279ee5ab3be2a0f5e90d7"
+      },
+      "before_member_printed": "Ouled Rahmoun",
+      "before_seat_printed": "EL KHROUB",
+      "before_source": {
+        "evidence_image": "evidence/dairas/continuity/F1991041-p17.png",
+        "evidence_sha256": "906d82d726f55910db1eba0a5c733d0adb3c87c70bf2e644f78703910f2b5f38",
+        "file": "data/raw/1991/F1991041.pdf",
+        "locator": "wilaya:25/right-column/upper-table",
+        "pdf_page": 17,
+        "printed_page": 1307,
+        "sha256": "5bfe8861f54dea0ada45b6db7c71bd406c9503328171aff7ee2f8a03bf993edf",
+        "table_row": 1
+      },
+      "identity_status": "agent_literal_witness_independent_review_pending",
+      "method": "explicit_agent_literal_witness",
+      "relationship": "same_corresponding_group",
+      "wilaya_code": "25"
+    },
+    {
+      "after_member_printed": "Aïn Smara",
+      "after_seat_printed": "Aïn Smara",
+      "after_source": {
+        "evidence_image": "evidence/dairas/continuity/F2018072-p22.png",
+        "evidence_sha256": "96f755e4a3998b748b9654ac9169aca805c94761bc8e2ac20fe57dcb7ccdcfbc",
+        "file": "data/raw/2018/F2018072.pdf",
+        "pdf_page": 22,
+        "printed_page": 22,
+        "row_within_wilaya": 2,
+        "sha256": "f9882f61df57da25e8a901bccef773d61f94a0a4ad0279ee5ab3be2a0f5e90d7"
+      },
+      "before_member_printed": "Aïn Smara",
+      "before_seat_printed": "EL KHROUB",
+      "before_source": {
+        "evidence_image": "evidence/dairas/continuity/F1991041-p17.png",
+        "evidence_sha256": "906d82d726f55910db1eba0a5c733d0adb3c87c70bf2e644f78703910f2b5f38",
+        "file": "data/raw/1991/F1991041.pdf",
+        "locator": "wilaya:25/right-column/upper-table",
+        "pdf_page": 17,
+        "printed_page": 1307,
+        "sha256": "5bfe8861f54dea0ada45b6db7c71bd406c9503328171aff7ee2f8a03bf993edf",
+        "table_row": 1
+      },
+      "identity_status": "agent_literal_witness_independent_review_pending",
+      "method": "explicit_agent_literal_witness",
+      "relationship": "different_observed_group",
+      "wilaya_code": "25"
+    },
+    {
+      "after_member_printed": "In Aménas",
+      "after_seat_printed": "In Aménas",
+      "after_source": {
+        "evidence_image": "evidence/dairas/continuity/F2018072-p23.png",
+        "evidence_sha256": "e2bf767ac00918fdaff97120e7abf027d338b99fba241796c37416d362ee12d6",
+        "file": "data/raw/2018/F2018072.pdf",
+        "pdf_page": 23,
+        "printed_page": 23,
+        "row_within_wilaya": 2,
+        "sha256": "f9882f61df57da25e8a901bccef773d61f94a0a4ad0279ee5ab3be2a0f5e90d7"
+      },
+      "before_member_printed": "In Amenas",
+      "before_seat_printed": "IN AMENAS",
+      "before_source": {
+        "evidence_image": "evidence/dairas/oran-1991/F1991041-p21.png",
+        "evidence_sha256": "7c44a26b5733ed3c66c6a595ce93d156d59db4b1ca59ec7ed7b3269bacf082c7",
+        "file": "data/raw/1991/F1991041.pdf",
+        "locator": "wilaya:33/right-column/lower-table",
+        "pdf_page": 21,
+        "printed_page": 1311,
+        "sha256": "5bfe8861f54dea0ada45b6db7c71bd406c9503328171aff7ee2f8a03bf993edf",
+        "table_row": 2
+      },
+      "identity_status": "agent_literal_witness_independent_review_pending",
+      "method": "explicit_agent_literal_witness",
+      "relationship": "same_corresponding_group",
+      "wilaya_code": "33"
+    },
+    {
+      "after_member_printed": "Bordj Omar Driss",
+      "after_seat_printed": "Bordj Omar Driss",
+      "after_source": {
+        "evidence_image": "evidence/dairas/continuity/F2018072-p23.png",
+        "evidence_sha256": "e2bf767ac00918fdaff97120e7abf027d338b99fba241796c37416d362ee12d6",
+        "file": "data/raw/2018/F2018072.pdf",
+        "pdf_page": 23,
+        "printed_page": 23,
+        "row_within_wilaya": 3,
+        "sha256": "f9882f61df57da25e8a901bccef773d61f94a0a4ad0279ee5ab3be2a0f5e90d7"
+      },
+      "before_member_printed": "Bordj Omar Driss",
+      "before_seat_printed": "IN AMENAS",
+      "before_source": {
+        "evidence_image": "evidence/dairas/oran-1991/F1991041-p21.png",
+        "evidence_sha256": "7c44a26b5733ed3c66c6a595ce93d156d59db4b1ca59ec7ed7b3269bacf082c7",
+        "file": "data/raw/1991/F1991041.pdf",
+        "locator": "wilaya:33/right-column/lower-table",
+        "pdf_page": 21,
+        "printed_page": 1311,
+        "sha256": "5bfe8861f54dea0ada45b6db7c71bd406c9503328171aff7ee2f8a03bf993edf",
+        "table_row": 2
+      },
+      "identity_status": "agent_literal_witness_independent_review_pending",
+      "method": "explicit_agent_literal_witness",
+      "relationship": "different_observed_group",
+      "wilaya_code": "33"
+    },
+    {
+      "after_member_printed": "Debdeb",
+      "after_seat_printed": "Debdeb",
+      "after_source": {
+        "evidence_image": "evidence/dairas/continuity/F2018072-p23.png",
+        "evidence_sha256": "e2bf767ac00918fdaff97120e7abf027d338b99fba241796c37416d362ee12d6",
+        "file": "data/raw/2018/F2018072.pdf",
+        "pdf_page": 23,
+        "printed_page": 23,
+        "row_within_wilaya": 4,
+        "sha256": "f9882f61df57da25e8a901bccef773d61f94a0a4ad0279ee5ab3be2a0f5e90d7"
+      },
+      "before_member_printed": "Debdeb",
+      "before_seat_printed": "IN AMENAS",
+      "before_source": {
+        "evidence_image": "evidence/dairas/oran-1991/F1991041-p21.png",
+        "evidence_sha256": "7c44a26b5733ed3c66c6a595ce93d156d59db4b1ca59ec7ed7b3269bacf082c7",
+        "file": "data/raw/1991/F1991041.pdf",
+        "locator": "wilaya:33/right-column/lower-table",
+        "pdf_page": 21,
+        "printed_page": 1311,
+        "sha256": "5bfe8861f54dea0ada45b6db7c71bd406c9503328171aff7ee2f8a03bf993edf",
+        "table_row": 2
+      },
+      "identity_status": "agent_literal_witness_independent_review_pending",
+      "method": "explicit_agent_literal_witness",
+      "relationship": "different_observed_group",
+      "wilaya_code": "33"
+    },
+    {
+      "after_member_printed": "Illizi",
+      "after_seat_printed": "Illizi",
+      "after_source": {
+        "evidence_image": "evidence/dairas/continuity/F2018072-p23.png",
+        "evidence_sha256": "e2bf767ac00918fdaff97120e7abf027d338b99fba241796c37416d362ee12d6",
+        "file": "data/raw/2018/F2018072.pdf",
+        "pdf_page": 23,
+        "printed_page": 23,
+        "row_within_wilaya": 5,
+        "sha256": "f9882f61df57da25e8a901bccef773d61f94a0a4ad0279ee5ab3be2a0f5e90d7"
+      },
+      "before_member_printed": "Illizi",
+      "before_seat_printed": "ILLIZI",
+      "before_source": {
+        "evidence_image": "evidence/dairas/oran-1991/F1991041-p21.png",
+        "evidence_sha256": "7c44a26b5733ed3c66c6a595ce93d156d59db4b1ca59ec7ed7b3269bacf082c7",
+        "file": "data/raw/1991/F1991041.pdf",
+        "locator": "wilaya:33/right-column/lower-table",
+        "pdf_page": 21,
+        "printed_page": 1311,
+        "sha256": "5bfe8861f54dea0ada45b6db7c71bd406c9503328171aff7ee2f8a03bf993edf",
+        "table_row": 3
+      },
+      "identity_status": "agent_literal_witness_independent_review_pending",
+      "method": "explicit_agent_literal_witness",
+      "relationship": "same_corresponding_group",
+      "wilaya_code": "33"
+    }
+  ],
+  "current_assignment_grade": null,
+  "current_promotions": 0,
+  "independent_review_pending": true,
+  "inputs": {
+    "extraction/constantine-illizi-1991-observations.json": "da3248a386c1d5b8b7c566e93c10e8eec3d3de4039927363bbea450ad6160cc4",
+    "extraction/daira-amendment-observations.json": "d02b3bb3eff02317b8036152a4283491050297f53dfadfac38754fd1b975af88",
+    "tools/compare_2018_annex_observations.py": "7a449af2195a0f59f49dcbcc094d42c9823cbf3bd0f551f24f242f31e77d9aa3"
+  },
+  "limitations": [
+    "The daira annexes print names, not commune codes. No code binding is attempted.",
+    "Only explicitly enumerated 2018 members are compared; unchanged markers are not expanded.",
+    "Differences between observations do not date the first transfer, prove the absence of intervening amendments, or certify current validity.",
+    "Literal member/seat correspondences are agent witnesses, not general accent-folding or alias rules."
+  ],
+  "not_enumerated_members": [
+    {
+      "before_members_not_enumerated_in_after": [
+        "Aïn Abid",
+        "Ben Badis",
+        "Beni Hamidane",
+        "Constantine",
+        "Didouche Mourad",
+        "Hamma Bouziane",
+        "Ibn Ziad",
+        "Messaoud Boudjeriou",
+        "Zighoud Youcef"
+      ],
+      "wilaya_code": "25"
+    },
+    {
+      "before_members_not_enumerated_in_after": [
+        "Bordj El Houasse",
+        "Djanet"
+      ],
+      "wilaya_code": "33"
+    }
+  ],
+  "release_eligible": false,
+  "schema_version": "1.0",
+  "status": "historical_literal_comparison_only",
+  "unexpanded_markers": [
+    {
+      "kind": "unchanged_marker",
+      "marker_printed": "le reste sans changement",
+      "members_printed": [],
+      "pdf_page": 22,
+      "row_within_wilaya": 3,
+      "seat_printed": null,
+      "wilaya_code": "25",
+      "wilaya_code_printed": "25"
+    },
+    {
+      "kind": "unchanged_marker",
+      "marker_printed": "sans changement",
+      "members_printed": [],
+      "pdf_page": 23,
+      "row_within_wilaya": 1,
+      "seat_printed": "Djanet",
+      "wilaya_code": "33",
+      "wilaya_code_printed": "33"
+    }
+  ],
+  "wilaya_summaries": [
+    {
+      "before_groups": 6,
+      "before_members": 12,
+      "before_members_not_enumerated_in_after": 9,
+      "different_observed_group": 1,
+      "explicit_after_groups": 2,
+      "explicit_after_members": 3,
+      "same_corresponding_group": 2,
+      "unchanged_markers_not_expanded": 1,
+      "wilaya_code": "25"
+    },
+    {
+      "before_groups": 3,
+      "before_members": 6,
+      "before_members_not_enumerated_in_after": 2,
+      "different_observed_group": 2,
+      "explicit_after_groups": 4,
+      "explicit_after_members": 4,
+      "same_corresponding_group": 2,
+      "unchanged_markers_not_expanded": 1,
+      "wilaya_code": "33"
+    }
+  ]
+}
