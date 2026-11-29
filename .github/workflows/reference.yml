@@ -13,6 +13,32 @@ jobs:
       - run: python tools/analyze_gazette_differences.py --check
       - run: python tools/validate_daira_reviews.py --check
       - run: python tools/audit_daira_cells.py --check
+      - run: python tools/build_daira_review_worklist.py --check
+      - run: cd validation/independent-review-worklist && sha256sum -c SHA256SUMS
+      - run: python tools/plan_daira_corrections.py --check
+      - run: cd analysis/daira-correction-plan && sha256sum -c SHA256SUMS
+      - run: python tools/screen_identity_secondary_followup.py --check
+      - run: cd analysis/daira-continuity/secondary-followup && sha256sum -c SHA256SUMS
+      - run: python tools/verify_cached_gazette_facsimiles.py --check
+      - run: python tools/compare_cached_rename_bridges.py --check
+      - run: cd analysis/daira-continuity/cached-rename-bridges && sha256sum -c SHA256SUMS
+      - run: python tools/compare_tizi_setif_identities.py --check
+      - run: cd analysis/daira-continuity/tizi-setif-identities && sha256sum -c SHA256SUMS
+      - run: python tools/summarize_null_daira_baselines.py --check
+      - run: cd analysis/daira-continuity/tizi-setif-baselines && sha256sum -c SHA256SUMS
+      - run: python tools/build_null_daira_backlog.py --check
+      - run: cd analysis/null-daira-backlog && sha256sum -c SHA256SUMS
+      # A blank CSV passes structurally with zero reviews; this grants no approval.
+      - run: python tools/lint_daira_review_submission.py validation/independent-review-worklist/active-539.blank.csv
+      - run: python tools/lint_daira_review_submission.py validation/independent-review-worklist/historical-oran-26.blank.csv --scope historical-oran
+      - run: python tools/compare_tlemcen_timeline.py --check
+      - run: cd analysis/daira-continuity/tlemcen-timeline && sha256sum -c SHA256SUMS
+      - run: python tools/compare_2018_annex_observations.py --check
+      - run: cd analysis/daira-continuity/constantine-illizi-comparison && sha256sum -c SHA256SUMS
+      - run: python tools/compare_oran_annexes.py --check
+      - run: cd analysis/daira-continuity/oran-comparison && sha256sum -c SHA256SUMS
+      - run: python tools/build_daira_research_gaps.py --check
+      - run: cd analysis/daira-continuity && sha256sum -c RESEARCH_GAPS_SHA256SUMS
       # Green CI proves that the critical block remains enforced, not production readiness.
       - run: python tools/check_release_readiness.py --expect-blocked
       - run: python -m unittest discover -s tests -v
@@ -28,5 +54,6 @@ jobs:
         with:
           python-version: '3.11'
       - run: python -m pip install -r requirements-evidence.txt
+      - run: python tools/scan_daira_continuity.py --check
       - run: python tools/extract_daira_cells.py --check
       - run: python tools/render_daira_review_evidence.py --check

@@ -1,0 +1,3 @@
+# Literal upstream evidence snapshots: preserve exact bytes / Git blob identities.
+# An upstream extra final blank line is evidence, not a local formatting edit.
+evidence/dairas/secondary-navigation/*.md -text whitespace=-blank-at-eof

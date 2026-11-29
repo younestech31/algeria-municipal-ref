@@ -1,0 +1,184 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:dz-communes:blank-independent-worklist:1.0",
+  "title": "Blank external-review worklist; not reviewer findings or acceptance",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "status",
+    "release_eligible",
+    "independent_review_completed",
+    "chain_complete",
+    "current_promotions",
+    "production_readiness",
+    "queue_id",
+    "reference_sha256",
+    "inputs",
+    "evidence_sha256",
+    "packets",
+    "cells",
+    "legal_context_paths",
+    "summary",
+    "tasks"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "status": {
+      "const": "awaiting_external_review"
+    },
+    "release_eligible": {
+      "const": false
+    },
+    "independent_review_completed": {
+      "const": false
+    },
+    "chain_complete": {
+      "const": false
+    },
+    "current_promotions": {
+      "const": 0
+    },
+    "production_readiness": {
+      "const": "blocked"
+    },
+    "queue_id": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "reference_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "inputs": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^[a-f0-9]{64}$"
+      }
+    },
+    "evidence_sha256": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^[a-f0-9]{64}$"
+      }
+    },
+    "packets": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "object"
+      }
+    },
+    "cells": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "object"
+      }
+    },
+    "legal_context_paths": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      }
+    },
+    "summary": {
+      "type": "object"
+    },
+    "tasks": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "task_id",
+          "packet_id",
+          "code",
+          "scope",
+          "cell_id",
+          "agent_printed_member",
+          "frozen_daira",
+          "agent_comparison_outcome",
+          "identity_context",
+          "evidence_paths",
+          "review"
+        ],
+        "properties": {
+          "task_id": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "packet_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "code": {
+            "type": "string",
+            "pattern": "^[0-9]{4}$"
+          },
+          "scope": {
+            "enum": [
+              "active_non_null_field",
+              "historical_null_not_acceptance"
+            ]
+          },
+          "cell_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "agent_printed_member": {
+            "type": "string",
+            "minLength": 1
+          },
+          "frozen_daira": {
+            "type": [
+              "object",
+              "null"
+            ]
+          },
+          "agent_comparison_outcome": {
+            "enum": [
+              "assignment_conflict",
+              "seat_assignment_matches",
+              "same_membership_different_printed_seat"
+            ]
+          },
+          "identity_context": {
+            "type": "object"
+          },
+          "evidence_paths": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "string"
+            }
+          },
+          "review": {
+            "const": {
+              "reviewer_name": "",
+              "reviewed_at": "",
+              "observed_member": "",
+              "observed_seat": "",
+              "observed_code_basis": "",
+              "legal_continuity_basis": "",
+              "notes": "",
+              "cell_check": "not_reviewed",
+              "identity_check": "not_reviewed",
+              "continuity_check": "not_reviewed"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "chain_complete": false,
+  "classifications": {
+    "lexical_false_positive": 3,
+    "parser_spillover": 2,
+    "preamble_and_parser_spillover": 2,
+    "preamble_reference": 8,
+    "secondary_metadata": 2,
+    "sectoral_rectification_candidate": 1,
+    "sectoral_reference": 5,
+    "sectoral_scope_context": 1,
+    "tourism_zones_amendment_candidate": 1
+  },
+  "conclusions": {
+    "accepted_identities": 0,
+    "active_539_tasks_added": 0,
+    "additional_identity_proposals": 0,
+    "full_target_issue_pdfs_acquired": 0,
+    "nulls_filled": 0,
+    "remaining_historical_members_without_codes": [
+      "Beni Oussine",
+      "Hammam Sokhna"
+    ]
+  },
+  "independent_review_pending": true,
+  "prior_snapshot_not_rewritten": {
+    "distinct_results": 21,
+    "queries": 5,
+    "read_at_original_search": 1,
+    "unreviewed_at_original_search": 20
+  },
+  "rectification_is_not_a_historical_code_bridge": true,
+  "release_eligible": false,
+  "required_primary_sources": [
+    {
+      "issue": "60/2022",
+      "publication_date_hint": "2022-09-18",
+      "purpose": "Original investment-zone list: verify SETIF row and exact legal scope.",
+      "url_hint": "https://www.joradp.dz/FTP/jo-francais/2022/F2022060.pdf"
+    },
+    {
+      "issue": "65/2022",
+      "publication_date_hint": "2022-09-28",
+      "purpose": "Locate rectificatif itself. The corrected page41 is in the original issue, not a verified page locator in JO65.",
+      "url_hint": "https://www.joradp.dz/FTP/jo-francais/2022/F2022065.pdf"
+    }
+  ],
+  "source": "extraction/tizi-setif-secondary-followup.json",
+  "source_sha256": "a874c1271e85572ea1de4524ff1596673892bced76e70ea94a04ac9a7e90b34a",
+  "status": "bounded_secondary_followup_not_acceptance",
+  "summary": {
+    "accepted_identities": 0,
+    "additional_context_fragments_screened": 4,
+    "current_promotions": 0,
+    "new_identity_proposals": 0,
+    "nulls_filled": 0,
+    "primary_target_pdfs_acquired": 0,
+    "prior_distinct_fragments_now_excerpt_screened": 21,
+    "queries_rate_limited_not_zero_hits": 3,
+    "queries_succeeded": 16,
+    "remaining_unbound_members": 2,
+    "repository_trees_listed": 10,
+    "snapshots": 25
+  }
+}

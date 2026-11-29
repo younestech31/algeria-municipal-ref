@@ -1,0 +1,1003 @@
+priority_rank,group_id,wilaya_code,code,current_index_name,excluded_secondary_daira,grade,frozen_daira,historical_oran_witness_not_current
+1,secondary:16:6,16,1620,Dar El Beida,Dar El Beida,secondary,,False
+1,secondary:16:6,16,1621,Bab Ezzouar,Dar El Beida,secondary,,False
+1,secondary:16:6,16,1629,Mohammadia,Dar El Beida,secondary,,False
+1,secondary:16:6,16,1630,Bordj El Kiffan,Dar El Beida,secondary,,False
+1,secondary:16:6,16,1638,Aïn Taya,Dar El Beida,secondary,,False
+1,secondary:16:6,16,1639,Bordj El Bahri,Dar El Beida,secondary,,False
+1,secondary:16:6,16,1640,El Marsa,Dar El Beida,secondary,,False
+2,secondary:10:4,10,1003,Guerrouma,Lakhdaria,secondary,,False
+2,secondary:10:4,10,1013,Lakhdaria,Lakhdaria,secondary,,False
+2,secondary:10:4,10,1014,Maala,Lakhdaria,secondary,,False
+2,secondary:10:4,10,1023,Bouderbala,Lakhdaria,secondary,,False
+2,secondary:10:4,10,1024,El Isseri,Lakhdaria,secondary,,False
+2,secondary:10:4,10,1034,Boukram,Lakhdaria,secondary,,False
+3,secondary:10:7,10,1007,Dirah,Sour El Ghozlane,secondary,,False
+3,secondary:10:7,10,1020,El Morra,Sour El Ghozlane,secondary,,False
+3,secondary:10:7,10,1031,Dechmia,Sour El Ghozlane,secondary,,False
+3,secondary:10:7,10,1032,Ridane,Sour El Ghozlane,secondary,,False
+3,secondary:10:7,10,1038,Sour El Ghozlane,Sour El Ghozlane,secondary,,False
+3,secondary:10:7,10,1039,Maamora,Sour El Ghozlane,secondary,,False
+4,secondary:10:11,10,1006,Hanif,M'chedallah,secondary,,False
+4,secondary:10:11,10,1017,Chorfa,M'chedallah,secondary,,False
+4,secondary:10:11,10,1027,Aghbalou,M'chedallah,secondary,,False
+4,secondary:10:11,10,1030,Saharidj,M'chedallah,secondary,,False
+4,secondary:10:11,10,1037,M’Chedallah,M'chedallah,secondary,,False
+4,secondary:10:11,10,1043,Taourirt,M'chedallah,secondary,,False
+5,secondary:24:1,24,2402,Nechmaya,Guelaat Bousbaa,secondary,,False
+5,secondary:24:1,24,2410,Belkhir,Guelaat Bousbaa,secondary,,False
+5,secondary:24:1,24,2416,Beni Mezline,Guelaat Bousbaa,secondary,,False
+5,secondary:24:1,24,2418,Guelaat Bou Sbaa,Guelaat Bousbaa,secondary,,False
+5,secondary:24:1,24,2431,Boumahra Ahmed,Guelaat Bousbaa,secondary,,False
+5,secondary:24:1,24,2434,Djebaliah Khemissi,Guelaat Bousbaa,secondary,,False
+6,secondary:29:4,29,2931,Mohammadia,Mohammadia,secondary,,False
+6,secondary:29:4,29,2932,Sidi Abdeimouméne,Mohammadia,secondary,,False
+6,secondary:29:4,29,2933,Ferraguig,Mohammadia,secondary,,False
+6,secondary:29:4,29,2934,El Ghomrt,Mohammadia,secondary,,False
+6,secondary:29:4,29,2935,Sédjerara,Mohammadia,secondary,,False
+6,secondary:29:4,29,2936,Moctadouz,Mohammadia,secondary,,False
+7,secondary:06:1,06,0610,Thinabdher,Sidi Aich,secondary,,False
+7,secondary:06:1,06,0614,Tifra,Sidi Aich,secondary,,False
+7,secondary:06:1,06,0621,Sidi Ayad,Sidi Aich,secondary,,False
+7,secondary:06:1,06,0639,Sidi Aich,Sidi Aich,secondary,,False
+7,secondary:06:1,06,0643,Leflaye,Sidi Aich,secondary,,False
+8,secondary:10:8,10,1002,El Asnam,Bechloul,secondary,,False
+8,secondary:10:8,10,1019,El Adjiba,Bechloul,secondary,,False
+8,secondary:10:8,10,1022,Ahl El Ksar,Bechloul,secondary,,False
+8,secondary:10:8,10,1033,Bechloul,Bechloul,secondary,,False
+8,secondary:10:8,10,1040,Ouled Rached,Bechloul,secondary,,False
+9,secondary:15:6,15,1504,Fréha,Azazga,secondary,,False
+9,secondary:15:6,15,1518,Azazga,Azazga,secondary,,False
+9,secondary:15:6,15,1520,Yakouréne,Azazga,secondary,,False
+9,secondary:15:6,15,1523,Zekri,Azazga,secondary,,False
+9,secondary:15:6,15,1541,Ifigha,Azazga,secondary,,False
+10,secondary:16:4,16,1645,Staouali,Zeralda,secondary,,False
+10,secondary:16:4,16,1646,Zéralda,Zeralda,secondary,,False
+10,secondary:16:4,16,1647,Mahelma,Zeralda,secondary,,False
+10,secondary:16:4,16,1648,Rahmania,Zeralda,secondary,,False
+10,secondary:16:4,16,1649,Souidania,Zeralda,secondary,,False
+11,secondary:16:8,16,1605,Bab El Oued,Bab El Oued,secondary,,False
+11,secondary:16:8,16,1606,Bologhine Ibnou Ziri,Bab El Oued,secondary,,False
+11,secondary:16:8,16,1607,Casbah,Bab El Oued,secondary,,False
+11,secondary:16:8,16,1608,Oued Koriche,Bab El Oued,secondary,,False
+11,secondary:16:8,16,1625,Raïs Hamidou,Bab El Oued,secondary,,False
+12,secondary:16:10,16,1609,Bir Mourad Raïs,Bir Mourad Rais,secondary,,False
+12,secondary:16:10,16,1612,Birkhadem,Bir Mourad Rais,secondary,,False
+12,secondary:16:10,16,1626,Djasr Kacentina,Bir Mourad Rais,secondary,,False
+12,secondary:16:10,16,1628,Hydra,Bir Mourad Rais,secondary,,False
+12,secondary:16:10,16,1657,Saoula,Bir Mourad Rais,secondary,,False
+13,secondary:16:11,16,1623,Dély Ibrahim,Cheraga,secondary,,False
+13,secondary:16:11,16,1624,Hammamet,Cheraga,secondary,,False
+13,secondary:16:11,16,1644,Aïn Bénian,Cheraga,secondary,,False
+13,secondary:16:11,16,1650,Chéraga,Cheraga,secondary,,False
+13,secondary:16:11,16,1651,Ouled Fayet,Cheraga,secondary,,False
+14,secondary:16:12,16,1652,El Achour,Draria,secondary,,False
+14,secondary:16:12,16,1653,Draria,Draria,secondary,,False
+14,secondary:16:12,16,1654,Douira,Draria,secondary,,False
+14,secondary:16:12,16,1655,Baba Hassen,Draria,secondary,,False
+14,secondary:16:12,16,1656,Khraïssia,Draria,secondary,,False
+15,secondary:18:11,18,1805,Taher,Taher,secondary,,False
+15,secondary:18:11,18,1806,Emir Abdelkader,Taher,secondary,,False
+15,secondary:18:11,18,1808,Chahna,Taher,secondary,,False
+15,secondary:18:11,18,1819,Boussif Ouled Asker,Taher,secondary,,False
+15,secondary:18:11,18,1828,Ouadjana,Taher,secondary,,False
+16,secondary:19:20,19,1905,Boutaleb,Salah Bey,secondary,,False
+16,secondary:19:20,19,1910,Ouled Tebben,Salah Bey,secondary,,False
+16,secondary:19:20,19,1911,Hamma,Salah Bey,secondary,,False
+16,secondary:19:20,19,1923,Rosfa,Salah Bey,secondary,,False
+16,secondary:19:20,19,1939,Salah Bey,Salah Bey,secondary,,False
+17,secondary:21:4,21,2116,El Harrouch,El Harrouch,secondary,,False
+17,secondary:21:4,21,2117,ZerdaZas,El Harrouch,secondary,,False
+17,secondary:21:4,21,2118,Ouled: Hebaba,El Harrouch,secondary,,False
+17,secondary:21:4,21,2120,Emdjez Edchich,El Harrouch,secondary,,False
+17,secondary:21:4,21,2125,Salah Bouchaour,El Harrouch,secondary,,False
+18,secondary:21:11,21,2104,Azzaba,Azzaba,secondary,,False
+18,secondary:21:11,21,2105,Mohamed,Azzaba,secondary,,False
+18,secondary:21:11,21,2106,Ain Cherchar,Azzaba,secondary,,False
+18,secondary:21:11,21,2109,Es Sebt,Azzaba,secondary,,False
+18,secondary:21:11,21,2133,El Ghedir,Azzaba,secondary,,False
+19,secondary:29:9,29,2905,Maoussa,Ghriss,secondary,,False
+19,secondary:29:9,29,2912,Ghriss,Ghriss,secondary,,False
+19,secondary:29:9,29,2914,Matemore,Ghriss,secondary,,False
+19,secondary:29:9,29,2915,Makdha,Ghriss,secondary,,False
+19,secondary:29:9,29,2916,Sidi Boussald,Ghriss,secondary,,False
+20,secondary:34:5,34,3404,Mansoura,Mansourah,secondary,,False
+20,secondary:34:5,34,3405,El MHir,Mansourah,secondary,,False
+20,secondary:34:5,34,3406,Ben Daoud,Mansourah,secondary,,False
+20,secondary:34:5,34,3423,Ouled Sidi Brahim,Mansourah,secondary,,False
+20,secondary:34:5,34,3434,Haraza,Mansourah,secondary,,False
+21,secondary:34:7,34,3409,Bordj Ghdir,Bordj Ghedir,secondary,,False
+21,secondary:34:7,34,3412,Bélimour,Bordj Ghedir,secondary,,False
+21,secondary:34:7,34,3421,Taglait,Bordj Ghedir,secondary,,False
+21,secondary:34:7,34,3428,Anseur,Bordj Ghedir,secondary,,False
+21,secondary:34:7,34,3432,Ghilassa,Bordj Ghedir,secondary,,False
+22,secondary:35:5,35,3502,Boudouaou,Boudouaou,secondary,,False
+22,secondary:35:5,35,3522,Bouzegza Keddara,Boudouaou,secondary,,False
+22,secondary:35:5,35,3532,Boudouaou El Bahri,Boudouaou,secondary,,False
+22,secondary:35:5,35,3533,Ouled Hedadj,Boudouaou,secondary,,False
+22,secondary:35:5,35,3538,El Kharrouba,Boudouaou,secondary,,False
+23,secondary:46:1,46,4605,Bou Zédjar,El Amria,secondary,,False
+23,secondary:46:1,46,4617,Ouled Boudjemaa,El Amria,secondary,,False
+23,secondary:46:1,46,4619,El Amria,El Amria,secondary,,False
+23,secondary:46:1,46,4620,Hassi E] Ghella,El Amria,secondary,,False
+23,secondary:46:1,46,4628,El Messaid,El Amria,secondary,,False
+24,secondary:04:12,04,0404,Behir Cherguli,Meskiana,secondary,,False
+24,secondary:04:12,04,0407,El Belala,Meskiana,secondary,,False
+24,secondary:04:12,04,0424,Meskiana,Meskiana,secondary,,False
+24,secondary:04:12,04,0426,Rahia,Meskiana,secondary,,False
+25,secondary:06:4,06,0605,Chelata,Akbou,secondary,,False
+25,secondary:06:4,06,0606,Tamokra,Akbou,secondary,,False
+25,secondary:06:4,06,0615,Ighram,Akbou,secondary,,False
+25,secondary:06:4,06,0625,Akbou,Akbou,secondary,,False
+26,secondary:06:5,06,0602,Amizour,Amizour,secondary,,False
+26,secondary:06:5,06,0603,Ferraoun,Amizour,secondary,,False
+26,secondary:06:5,06,0612,Semaoun,Amizour,secondary,,False
+26,secondary:06:5,06,0623,Beni Djellil,Amizour,secondary,,False
+27,secondary:06:7,06,0629,Chemini,Chemini,secondary,,False
+27,secondary:06:7,06,0630,Souk Oufella,Chemini,secondary,,False
+27,secondary:06:7,06,0632,Tibane,Chemini,secondary,,False
+27,secondary:06:7,06,0642,Akfadou,Chemini,secondary,,False
+28,secondary:06:15,06,0609,Sidi Said,Seddouk,secondary,,False
+28,secondary:06:15,06,0616,Amalou,Seddouk,secondary,,False
+28,secondary:06:15,06,0626,Seddouk,Seddouk,secondary,,False
+28,secondary:06:15,06,0637,Bouhamza,Seddouk,secondary,,False
+29,secondary:10:1,10,1011,Mezdour,Bordj Okhriss,secondary,,False
+29,secondary:10:1,10,1018,Bordj Oukhriss,Bordj Okhriss,secondary,,False
+29,secondary:10:1,10,1028,Taguedit,Bordj Okhriss,secondary,,False
+29,secondary:10:1,10,1042,Hadjera Zerga,Bordj Okhriss,secondary,,False
+30,secondary:15:1,15,1510,Draa El Mizan,Draa El Mizan,secondary,,False
+30,secondary:15:1,15,1514,Frikat,Draa El Mizan,secondary,,False
+30,secondary:15:1,15,1525,Ain Zaoula,Draa El Mizan,secondary,,False
+30,secondary:15:1,15,1556,Oued Ksari,Draa El Mizan,secondary,,False
+31,secondary:15:2,15,1536,Ouadhia,Ouadhias,secondary,,False
+31,secondary:15:2,15,1551,Tizi N’Thlata,Ouadhias,secondary,,False
+31,secondary:15:2,15,1561,Aghni Goughran,Ouadhias,secondary,,False
+31,secondary:15:2,15,1565,Ait Bouadou,Ouadhias,secondary,,False
+32,secondary:15:5,15,1502,Ain El Hammam,Ain El Hammam,secondary,,False
+32,secondary:15:5,15,1503,Akbil,Ain El Hammam,secondary,,False
+32,secondary:15:5,15,1527,Ait Yahia,Ain El Hammam,secondary,,False
+32,secondary:15:5,15,1531,Abi Youcef,Ain El Hammam,secondary,,False
+33,secondary:15:7,15,1513,Ait Chaffaa,Azeffoun,secondary,,False
+33,secondary:15:7,15,1537,Azzefoun,Azeffoun,secondary,,False
+33,secondary:15:7,15,1544,Akerrou,Azeffoun,secondary,,False
+33,secondary:15:7,15,1553,Aghrib,Azeffoun,secondary,,False
+34,secondary:15:8,15,1515,Bent Atss!,Beni Douala,secondary,,False
+34,secondary:15:8,15,1516,Beni Zmenzer,Beni Douala,secondary,,False
+34,secondary:15:8,15,1528,Ait Mahmoud,Beni Douala,secondary,,False
+34,secondary:15:8,15,1532,Beni Douala,Beni Douala,secondary,,False
+35,secondary:15:10,15,1506,Mechtrass,Boghni,secondary,,False
+35,secondary:15:10,15,1512,Bounouh,Boghni,secondary,,False
+35,secondary:15:10,15,1540,Boghni,Boghni,secondary,,False
+35,secondary:15:10,15,1566,Assi Youcef,Boghni,secondary,,False
+36,secondary:15:11,15,1519,Noula Oumalou,Bouzeguene,secondary,,False
+36,secondary:15:11,15,1534,Bouzguen,Bouzeguene,secondary,,False
+36,secondary:15:11,15,1546,Beni Ziki,Bouzeguene,secondary,,False
+36,secondary:15:11,15,1549,Idjeur,Bouzeguene,secondary,,False
+37,secondary:15:12,15,1543,Tirmitine,Draa Ben Khedda,secondary,,False
+37,secondary:15:12,15,1547,Dra Ben Khedda,Draa Ben Khedda,secondary,,False
+37,secondary:15:12,15,1559,Sidi Naamane,Draa Ben Khedda,secondary,,False
+37,secondary:15:12,15,1564,Tadmait,Draa Ben Khedda,secondary,,False
+38,secondary:16:3,16,1610,El Biar,Bouzareah,secondary,,False
+38,secondary:16:3,16,1611,Bouzaréah,Bouzareah,secondary,,False
+38,secondary:16:3,16,1622,Ben Aknoun,Bouzareah,secondary,,False
+38,secondary:16:3,16,1632,Béni Messous,Bouzareah,secondary,,False
+39,secondary:16:5,16,1601,Alger-centre,Sidi M'hamed,secondary,,False
+39,secondary:16:5,16,1602,Sidi M'Hamed,Sidi M'hamed,secondary,,False
+39,secondary:16:5,16,1603,El Madania,Sidi M'hamed,secondary,,False
+39,secondary:16:5,16,1627,El Mouradia,Sidi M'hamed,secondary,,False
+40,secondary:16:7,16,1613,El Harrach,El Harrach,secondary,,False
+40,secondary:16:7,16,1615,Oued Smar,El Harrach,secondary,,False
+40,secondary:16:7,16,1616,Bourrouba,El Harrach,secondary,,False
+40,secondary:16:7,16,1619,Bachdjarah,El Harrach,secondary,,False
+41,secondary:16:13,16,1604,Hamma-Annassers,Hussein Dey,secondary,,False
+41,secondary:16:13,16,1617,Hussein Dey,Hussein Dey,secondary,,False
+41,secondary:16:13,16,1618,Kouba,Hussein Dey,secondary,,False
+41,secondary:16:13,16,1631,El Magharia,Hussein Dey,secondary,,False
+42,secondary:18:2,18,1807,Chekfa,Chekfa,secondary,,False
+42,secondary:18:2,18,1813,Sidi Abdelaziz,Chekfa,secondary,,False
+42,secondary:18:2,18,1820,El Kennar Nouchfi,Chekfa,secondary,,False
+42,secondary:18:2,18,1826,Bordj Taher,Chekfa,secondary,,False
+43,secondary:18:3,18,1812,El Ancer,El Ancer,secondary,,False
+43,secondary:18:3,18,1816,Bouraoui Belhadef,El Ancer,secondary,,False
+43,secondary:18:3,18,1823,Keémir Oued Adjoul,El Ancer,secondary,,False
+43,secondary:18:3,18,1825,Djemaa Béni Habibi,El Ancer,secondary,,False
+44,secondary:19:2,19,1914,Ain Abéssa,Ain Arnat,secondary,,False
+44,secondary:19:2,19,1926,Ain Arnat,Ain Arnat,secondary,,False
+44,secondary:19:2,19,1933,Mezloug,Ain Arnat,secondary,,False
+44,secondary:19:2,19,1937,El Ouricta,Ain Arnat,secondary,,False
+45,secondary:19:3,19,1918,Ain Lahdjar,Ain Azel,secondary,,False
+45,secondary:19:3,19,1929,Beidha Bordj,Ain Azel,secondary,,False
+45,secondary:19:3,19,1934,Bir Haddada,Ain Azel,secondary,,False
+45,secondary:19:3,19,1940,Ain Azal,Ain Azel,secondary,,False
+46,secondary:19:4,19,1909,Béni Chébana,Beni Ourtilane,secondary,,False
+46,secondary:19:4,19,1913,Ain Légraj,Beni Ourtilane,secondary,,False
+46,secondary:19:4,19,1922,Béni Ouartilane,Beni Ourtilane,secondary,,False
+46,secondary:19:4,19,1946,Béni Mouhli,Beni Ourtilane,secondary,,False
+47,secondary:19:9,19,1904,Ouled Si Ahmed,Ain Oulmene,secondary,,False
+47,secondary:19:9,19,1928,Ain Oulmane,Ain Oulmene,secondary,,False
+47,secondary:19:9,19,1948,Guelal Boutaleb,Ain Oulmene,secondary,,False
+47,secondary:19:9,19,1952,Ksar El Abtal,Ain Oulmene,secondary,,False
+48,secondary:19:13,19,1908,Bir El Arch,Bir El Arch,secondary,,False
+48,secondary:19:13,19,1925,Bélaa,Bir El Arch,secondary,,False
+48,secondary:19:13,19,1945,Tachouga,Bir El Arch,secondary,,False
+48,secondary:19:13,19,1959,El Ouldja,Bir El Arch,secondary,,False
+49,secondary:19:14,19,1919,Bousselam,Bouandas,secondary,,False
+49,secondary:19:14,19,1930,Bouandas,Bouandas,secondary,,False
+49,secondary:19:14,19,1951,Ait Naoual Mezada,Bouandas,secondary,,False
+49,secondary:19:14,19,1954,Ait Tizt,Bouandas,secondary,,False
+50,secondary:20:2,20,2004,Ouled Khaled,Sidi Boubekeur,secondary,,False
+50,secondary:20:2,20,2007,Hounet,Sidi Boubekeur,secondary,,False
+50,secondary:20:2,20,2008,Sidi Amar,Sidi Boubekeur,secondary,,False
+50,secondary:20:2,20,2009,Sidi Boubekeur,Sidi Boubekeur,secondary,,False
+51,secondary:22:1,22,2211,Tafissour,Merine,secondary,,False
+51,secondary:22:1,22,2222,Merine,Merine,secondary,,False
+51,secondary:22:1,22,2231,Oued Taourira,Merine,secondary,,False
+51,secondary:22:1,22,2249,Taoudmout,Merine,secondary,,False
+52,secondary:22:3,22,2226,M’Cid,Sfisef,secondary,,False
+52,secondary:22:3,22,2229,Sfissef,Sfisef,secondary,,False
+52,secondary:22:3,22,2230,Ain Adden,Sfisef,secondary,,False
+52,secondary:22:3,22,2238,Boudjebaa El] Bordj,Sfisef,secondary,,False
+53,secondary:22:5,22,2203,Sidi Brahim,Ain El Berd,secondary,,False
+53,secondary:22:5,22,2216,Makedra,Ain El Berd,secondary,,False
+53,secondary:22:5,22,2228,Ain El Berd,Ain El Berd,secondary,,False
+53,secondary:22:5,22,2241,Sidi Hamadouche,Ain El Berd,secondary,,False
+54,secondary:22:6,22,2209,Mokrani,Ben Badis,secondary,,False
+54,secondary:22:6,22,2220,Hassi Zehana,Ben Badis,secondary,,False
+54,secondary:22:6,22,2245,Ben Badis,Ben Badis,secondary,,False
+54,secondary:22:6,22,2247,Chetouane Belafla,Ben Badis,secondary,,False
+55,secondary:22:8,22,2208,Sidi Ali Boussidi,Sidi Ali Boussidi,secondary,,False
+55,secondary:22:8,22,2225,Ain Kada,Sidi Ali Boussidi,secondary,,False
+55,secondary:22:8,22,2234,Lamtar,Sidi Ali Boussidi,secondary,,False
+55,secondary:22:8,22,2236,Sidi Dahou De Zairs,Sidi Ali Boussidi,secondary,,False
+56,secondary:22:9,22,2204,Mostefa Ben Brahim,Mostefa Ben Brahim,secondary,,False
+56,secondary:22:9,22,2213,Timount,Mostefa Ben Brahim,secondary,,False
+56,secondary:22:9,22,2233,Zerouala,Mostefa Ben Brahim,secondary,,False
+56,secondary:22:9,22,2242,Belarbi,Mostefa Ben Brahim,secondary,,False
+57,secondary:22:10,22,2212,Amarnas,Sidi Lahcene,secondary,,False
+57,secondary:22:10,22,2214,Sidi Lahcéne,Sidi Lahcene,secondary,,False
+57,secondary:22:10,22,2227,Sidi Khaled,Sidi Lahcene,secondary,,False
+57,secondary:22:10,22,2240,Sidi Yacoub,Sidi Lahcene,secondary,,False
+58,secondary:22:13,22,2205,Telagh,Telagh,secondary,,False
+58,secondary:22:13,22,2206,Mezaourou,Telagh,secondary,,False
+58,secondary:22:13,22,2232,Dhaya,Telagh,secondary,,False
+58,secondary:22:13,22,2244,Teghalimet,Telagh,secondary,,False
+59,secondary:22:14,22,2217,Tenira,Tenira,secondary,,False
+59,secondary:22:14,22,2243,Oued Sefioun,Tenira,secondary,,False
+59,secondary:22:14,22,2251,Benachiba Chelia,Tenira,secondary,,False
+59,secondary:22:14,22,2252,Hassi Dahou,Tenira,secondary,,False
+60,secondary:24:3,24,2408,Ras El Agba,Ain Hessainia,secondary,,False
+60,secondary:24:3,24,2424,Medjez Amar,Ain Hessainia,secondary,,False
+60,secondary:24:3,24,2427,Ain Hessania,Ain Hessainia,secondary,,False
+60,secondary:24:3,24,2429,Salaoua Announa,Ain Hessainia,secondary,,False
+61,secondary:24:5,24,2406,Oued Fragha,Bouchegouf,secondary,,False
+61,secondary:24:5,24,2414,Ain Ben Beida,Bouchegouf,secondary,,False
+61,secondary:24:5,24,2425,Bouchegouf,Bouchegouf,secondary,,False
+61,secondary:24:5,24,2430,Medjez Sfa,Bouchegouf,secondary,,False
+62,secondary:27:1,27,2715,Nekmaria,Achaacha,secondary,,False
+62,secondary:27:1,27,2717,Achaacha,Achaacha,secondary,,False
+62,secondary:27:1,27,2718,Khadra,Achaacha,secondary,,False
+62,secondary:27:1,27,2725,Ouled Boughalem,Achaacha,secondary,,False
+63,secondary:27:2,27,2707,Ain Tadlés,Ain Tedeles,secondary,,False
+63,secondary:27:2,27,2708,Sour,Ain Tedeles,secondary,,False
+63,secondary:27:2,27,2709,Oued El Kheir,Ain Tedeles,secondary,,False
+63,secondary:27:2,27,2710,Sidi Bellater,Ain Tedeles,secondary,,False
+64,secondary:27:3,27,2719,Bouguirat,Bouguirat,secondary,,False
+64,secondary:27:3,27,2720,Sirat,Bouguirat,secondary,,False
+64,secondary:27:3,27,2724,Souaflia,Bouguirat,secondary,,False
+64,secondary:27:3,27,2730,Safsat,Bouguirat,secondary,,False
+65,secondary:27:5,27,2721,Ain Sidi Chérif,Mesra,secondary,,False
+65,secondary:27:5,27,2722,Mesra,Mesra,secondary,,False
+65,secondary:27:5,27,2723,Mansourah,Mesra,secondary,,False
+65,secondary:27:5,27,2731,Touahria,Mesra,secondary,,False
+66,secondary:31:3,31,3111,Oued Tiélat,Oued Tlelat,secondary,,True
+66,secondary:31:3,31,3112,Tafraoul,Oued Tlelat,secondary,,True
+66,secondary:31:3,31,3114,Boufatis,Oued Tlelat,secondary,,True
+66,secondary:31:3,31,3118,El Braya,Oued Tlelat,secondary,,True
+67,secondary:31:5,31,3109,Alin Turk,Ain Turk,secondary,,True
+67,secondary:31:5,31,3110,El Ancar,Ain Turk,secondary,,True
+67,secondary:31:5,31,3115,Mers El Kébir,Ain Turk,secondary,,True
+67,secondary:31:5,31,3116,Bousfer,Ain Turk,secondary,,True
+68,secondary:34:3,34,3415,Djaafra,Djaafra,secondary,,False
+68,secondary:34:3,34,3416,El Main,Djaafra,secondary,,False
+68,secondary:34:3,34,3424,Tafreg,Djaafra,secondary,,False
+68,secondary:34:3,34,3425,Colla,Djaafra,secondary,,False
+69,secondary:34:4,34,3411,\ El Hamadia,El Hamadia,secondary,,False
+69,secondary:34:4,34,3422,Ksour,El Hamadia,secondary,,False
+69,secondary:34:4,34,3427,El Ach,El Hamadia,secondary,,False
+69,secondary:34:4,34,3433,Rabta,El Hamadia,secondary,,False
+70,secondary:34:9,34,3407,El Achir,Medjana,secondary,,False
+70,secondary:34:9,34,3413,Médjana,Medjana,secondary,,False
+70,secondary:34:9,34,3414,Téniet En Nast,Medjana,secondary,,False
+70,secondary:34:9,34,3419,Hasnaoua,Medjana,secondary,,False
+71,secondary:35:2,35,3510,Isser,Isser,secondary,,False
+71,secondary:35:2,35,3512,Si Mustapha,Isser,secondary,,False
+71,secondary:35:2,35,3514,Chabet El Ameur,Isser,secondary,,False
+71,secondary:35:2,35,3518,Timezrit,Isser,secondary,,False
+72,secondary:35:4,35,3505,Bordj Menaïel,Bordj Menaiel,secondary,,False
+72,secondary:35:4,35,3509,Djinet,Bordj Menaiel,secondary,,False
+72,secondary:35:4,35,3511,Zemmouri,Bordj Menaiel,secondary,,False
+72,secondary:35:4,35,3535,Laghata,Bordj Menaiel,secondary,,False
+73,secondary:35:7,35,3520,Ouled Moussa,Khemis El Khechna,secondary,,False
+73,secondary:35:7,35,3521,Larbatache,Khemis El Khechna,secondary,,False
+73,secondary:35:7,35,3536,Hammedi,Khemis El Khechna,secondary,,False
+73,secondary:35:7,35,3537,Khemis El Khechna,Khemis El Khechna,secondary,,False
+74,secondary:35:9,35,3515,Thénia,Thenia,secondary,,False
+74,secondary:35:9,35,3529,Ammal,Thenia,secondary,,False
+74,secondary:35:9,35,3530,Beni Amrane,Thenia,secondary,,False
+74,secondary:35:9,35,3531,Souk El Had,Thenia,secondary,,False
+75,secondary:36:1,36,3602,Bouhadjar,Bouhadjar,secondary,,False
+75,secondary:36:1,36,3621,Ain Kerma,Bouhadjar,secondary,,False
+75,secondary:36:1,36,3622,Oued Zitoun,Bouhadjar,secondary,,False
+75,secondary:36:1,36,3623,Hammam Beni Salah,Bouhadjar,secondary,,False
+76,secondary:36:2,36,3601,El Tarf,El Tarf,secondary,,False
+76,secondary:36:2,36,3604,Bougous,El Tarf,secondary,,False
+76,secondary:36:2,36,3606,Ain El Assel,El Tarf,secondary,,False
+76,secondary:36:2,36,3620,Zitouna,El Tarf,secondary,,False
+77,secondary:36:7,36,3605,El Kala,El Kala,secondary,,False
+77,secondary:36:7,36,3607,El Aioun,El Kala,secondary,,False
+77,secondary:36:7,36,3609,Souarekh,El Kala,secondary,,False
+77,secondary:36:7,36,3624,Raml Souk,El Kala,secondary,,False
+78,secondary:38:1,38,3802,Bordj Bou Naama,Bordj Bounaama,secondary,,False
+78,secondary:38:1,38,3805,Beni Chaih,Bordj Bounaama,secondary,,False
+78,secondary:38:1,38,3820,Sidi Slimane,Bordj Bounaama,secondary,,False
+78,secondary:38:1,38,3822,Beni Lahcéne,Bordj Bounaama,secondary,,False
+79,secondary:38:4,38,3806,Lardjem,Lardjem,secondary,,False
+79,secondary:38:4,38,3807,Melaab,Lardjem,secondary,,False
+79,secondary:38:4,38,3808,Sidi Lantri,Lardjem,secondary,,False
+79,secondary:38:4,38,3819,Tamalaht,Lardjem,secondary,,False
+80,secondary:40:6,40,4008,Bouhmama,Bouhmama,secondary,,False
+80,secondary:40:6,40,4018,M'Sara,Bouhmama,secondary,,False
+80,secondary:40:6,40,4019,Yahous,Bouhmama,secondary,,False
+80,secondary:40:6,40,4021,Chella,Bouhmama,secondary,,False
+81,secondary:40:7,40,4009,El Oueldja,Chechar,secondary,,False
+81,secondary:40:7,40,4011,Cherchar,Chechar,secondary,,False
+81,secondary:40:7,40,4012,Djellal,Chechar,secondary,,False
+81,secondary:40:7,40,4020,Khirane,Chechar,secondary,,False
+82,secondary:40:8,40,4004,Baghal,El Hamma,secondary,,False
+82,secondary:40:8,40,4005,£l Hamma,El Hamma,secondary,,False
+82,secondary:40:8,40,4014,Tamza,El Hamma,secondary,,False
+82,secondary:40:8,40,4015,Ensigha,El Hamma,secondary,,False
+83,secondary:42:1,42,4206,Khemisti,Bou Ismail,secondary,,False
+83,secondary:42:1,42,4217,Aïn Tagourait,Bou Ismail,secondary,,False
+83,secondary:42:1,42,4226,Bou Ismaïl,Bou Ismail,secondary,,False
+83,secondary:42:1,42,4230,Bou Haroun,Bou Ismail,secondary,,False
+84,secondary:42:2,42,4222,Cherchell,Cherchell,secondary,,False
+84,secondary:42:2,42,4232,Sidi Ghilès,Cherchell,secondary,,False
+84,secondary:42:2,42,4240,Sidi Semiane,Cherchell,secondary,,False
+84,secondary:42:2,42,4242,Hadjerat Ennous,Cherchell,secondary,,False
+85,secondary:46:2,46,4604,Hammam Bouhadjar,Hammam Bou Hadjar,secondary,,False
+85,secondary:46:2,46,4606,Oued Berkéche,Hammam Bou Hadjar,secondary,,False
+85,secondary:46:2,46,4611,Chentouf,Hammam Bou Hadjar,secondary,,False
+85,secondary:46:2,46,4621,Hassasna,Hammam Bou Hadjar,secondary,,False
+86,secondary:46:5,46,4603,Ain Kihal,Ain Kihel,secondary,,False
+86,secondary:46:5,46,4607,Aghlal,Ain Kihel,secondary,,False
+86,secondary:46:5,46,4613,Aoubellil,Ain Kihel,secondary,,False
+86,secondary:46:5,46,4618,Ain Tolba,Ain Kihel,secondary,,False
+87,secondary:46:6,46,4609,Ain El Arbaa,Ain Larbaa,secondary,,False
+87,secondary:46:6,46,4610,Tamzoura,Ain Larbaa,secondary,,False
+87,secondary:46:6,46,4615,Sidi Boumediéne,Ain Larbaa,secondary,,False
+87,secondary:46:6,46,4616,Oued Sabah,Ain Larbaa,secondary,,False
+88,secondary:46:8,46,4602,Chiaabet El Ham,El Maleh,secondary,,False
+88,secondary:46:8,46,4608,Terga,El Maleh,secondary,,False
+88,secondary:46:8,46,4614,El Malah,El Maleh,secondary,,False
+88,secondary:46:8,46,4622,Ouled Kihal,El Maleh,secondary,,False
+89,secondary:48:3,48,4802,Oued Rhiou,Oued Rhiou,secondary,,False
+89,secondary:48:3,48,4821,Ouarizane,Oued Rhiou,secondary,,False
+89,secondary:48:3,48,4829,Lahlef,Oued Rhiou,secondary,,False
+89,secondary:48:3,48,4837,Merdja Sidi Abed,Oued Rhiou,secondary,,False
+90,secondary:48:6,48,4805,Ouled Aiche,Ammi Moussa,secondary,,False
+90,secondary:48:6,48,4811,Ammi Moussa,Ammi Moussa,secondary,,False
+90,secondary:48:6,48,4833,El :Hassi,Ammi Moussa,secondary,,False
+90,secondary:48:6,48,4836,El O'uldja,Ammi Moussa,secondary,,False
+91,secondary:48:9,48,4803,Bélaassel Bouzegza,El Matmar,secondary,,False
+91,secondary:48:9,48,4810,Sidi Khettab,El Matmar,secondary,,False
+91,secondary:48:9,48,4817,El Matmar,El Matmar,secondary,,False
+91,secondary:48:9,48,4818,Sidi M'Hamed Ben Aouda,El Matmar,secondary,,False
+92,secondary:48:12,48,4804,Sidi Saada,Yellel,secondary,,False
+92,secondary:48:12,48,4823,Kalaa,Yellel,secondary,,False
+92,secondary:48:12,48,4824,Ain Rahma,Yellel,secondary,,False
+92,secondary:48:12,48,4825,Yellel,Yellel,secondary,,False
+93,secondary:02:2,02,0213,Beni Rached,Oued Fodda,secondary,,False
+93,secondary:02:2,02,0218,Ouled Abbés,Oued Fodda,secondary,,False
+93,secondary:02:2,02,0229,Oued .Fodda,Oued Fodda,secondary,,False
+94,secondary:02:4,02,0210,Ouled Farés,Ouled Fares,secondary,,False
+94,secondary:02:4,02,0224,Chettia,Ouled Fares,secondary,,False
+94,secondary:02:4,02,0228,Labiod Medjadja,Ouled Fares,secondary,,False
+95,secondary:02:6,02,0202,Ténés,Tenes,secondary,,False
+95,secondary:02:6,02,0211,Sidi Akkacha,Tenes,secondary,,False
+95,secondary:02:6,02,0225,Souk El Bagar,Tenes,secondary,,False
+96,secondary:02:8,02,0207,Beni Haoua,Beni Haoua,secondary,,False
+96,secondary:02:8,02,0216,J Oued Goussine,Beni Haoua,secondary,,False
+96,secondary:02:8,02,0234,Breira,Beni Haoua,secondary,,False
+97,secondary:02:9,02,0208,Sobha,Boukadir,secondary,,False
+97,secondary:02:9,02,0212,Boukadir,Boukadir,secondary,,False
+97,secondary:02:9,02,0221,Oued Sly,Boukadir,secondary,,False
+98,secondary:02:10,02,0201,Chief,Chlef,secondary,,False
+98,secondary:02:10,02,0219,Sendjas,Chlef,secondary,,False
+98,secondary:02:10,02,0233,Oum Drou,Chlef,secondary,,False
+99,secondary:02:11,02,0205,Tadjena,Abou El Hassane,secondary,,False
+99,secondary:02:11,02,0214,Talassa,Abou El Hassane,secondary,,False
+99,secondary:02:11,02,0222,Abou El Hassan,Abou El Hassane,secondary,,False
+100,secondary:02:12,02,0204,El Karimia,El Karimia,secondary,,False
+100,secondary:02:12,02,0209,Harchoun,El Karimia,secondary,,False
+100,secondary:02:12,02,0235,Beni Bouateb,El Karimia,secondary,,False
+101,secondary:02:13,02,0203,Benafria,Zeboudja,secondary,,False
+101,secondary:02:13,02,0220,Zeboudja,Zeboudja,secondary,,False
+101,secondary:02:13,02,0231,Bouzeghaia,Zeboudja,secondary,,False
+102,secondary:04:2,04,0417,"Souk, Naamane",Souk Naamane,secondary,,False
+102,secondary:04:2,04,0420,Ouled Zouat,Souk Naamane,secondary,,False
+102,secondary:04:2,04,0421,Bir. Chouhada,Souk Naamane,secondary,,False
+103,secondary:04:5,04,0402,Ain Beida,Ain Beida,secondary,,False
+103,secondary:04:5,04,0409,Berriche,Ain Beida,secondary,,False
+103,secondary:04:5,04,0418,Zorg,Ain Beida,secondary,,False
+104,secondary:04:7,04,0412,Ain Kercha,Ain Kercha,secondary,,False
+104,secondary:04:7,04,0413,Hanchir Toumghanj,Ain Kercha,secondary,,False
+104,secondary:04:7,04,0429,El Harmilia,Ain Kercha,secondary,,False
+105,secondary:04:8,04,0403,"Ain, M’Lila",Ain M'lila,secondary,,False
+105,secondary:04:8,04,0410,Ouled Hamla,Ain M'lila,secondary,,False
+105,secondary:04:8,04,0428,Ouled Gacem,Ain M'lila,secondary,,False
+106,secondary:06:3,06,0604,Taourirt Ighil,Adekar,secondary,,False
+106,secondary:06:3,06,0624,Adékar,Adekar,secondary,,False
+106,secondary:06:3,06,0635,Beni Ksila,Adekar,secondary,,False
+107,secondary:06:6,06,0620,Darguina,Darguina,secondary,,False
+107,secondary:06:6,06,0631,Taskriout,Darguina,secondary,,False
+107,secondary:06:6,06,0647,Ait Smail,Darguina,secondary,,False
+108,secondary:06:11,06,0618,Ifelain Ilmathen,El Kseur,secondary,,False
+108,secondary:06:11,06,0619,Toudja,El Kseur,secondary,,False
+108,secondary:06:11,06,0640,Kseur,El Kseur,secondary,,False
+109,secondary:06:16,06,0608,Souk El Thenine,Souk El Tenine,secondary,,False
+109,secondary:06:16,06,0641,Melbou,Souk El Tenine,secondary,,False
+109,secondary:06:16,06,0646,Tamridjet,Souk El Tenine,secondary,,False
+110,secondary:06:17,06,0627,Tazmalt,Tazmalt,secondary,,False
+110,secondary:06:17,06,0638,Béni Melikéche,Tazmalt,secondary,,False
+110,secondary:06:17,06,0652,Boudjellil,Tazmalt,secondary,,False
+111,secondary:06:18,06,0611,Tichi,Tichy,secondary,,False
+111,secondary:06:18,06,0633,Tala Hamza,Tichy,secondary,,False
+111,secondary:06:18,06,0648,Boukhelifa,Tichy,secondary,,False
+112,secondary:09:1,09,0914,Soumaâ,Boufarik,secondary,,False
+112,secondary:09:1,09,0920,Boufarik,Boufarik,secondary,,False
+112,secondary:09:1,09,0927,Guerrouaou,Boufarik,secondary,,False
+113,secondary:09:2,09,0912,Hammam Melouane,Bougara,secondary,,False
+113,secondary:09:2,09,0919,Ouled Selama,Bougara,secondary,,False
+113,secondary:09:2,09,0926,Bougara,Bougara,secondary,,False
+114,secondary:09:4,09,0904,Oued El Alleug,Oued El Alleug,secondary,,False
+114,secondary:09:4,09,0913,Ben Khelil,Oued El Alleug,secondary,,False
+114,secondary:09:4,09,0923,Béni Tamou,Oued El Alleug,secondary,,False
+115,secondary:09:9,09,0911,Chiffa,Mouzaia,secondary,,False
+115,secondary:09:9,09,0916,Mouzaïa,Mouzaia,secondary,,False
+115,secondary:09:9,09,0928,Aïn Romana,Mouzaia,secondary,,False
+116,secondary:09:10,09,0907,Ouled Yaïch,Ouled Yaich,secondary,,False
+116,secondary:09:10,09,0908,Chréa,Ouled Yaich,secondary,,False
+116,secondary:09:10,09,0925,Béni Mered,Ouled Yaich,secondary,,False
+117,secondary:10:3,10,1005,Kadiria,Kadiria,secondary,,False
+117,secondary:10:3,10,1016,Aomar,Kadiria,secondary,,False
+117,secondary:10:3,10,1026,Djebahia,Kadiria,secondary,,False
+118,secondary:10:5,10,1001,Bouira,Bouira,secondary,,False
+118,secondary:10:5,10,1008,Bezite,Bouira,secondary,,False
+118,secondary:10:5,10,1029,Ain Turk,Bouira,secondary,,False
+119,secondary:10:6,10,1025,Ain El Hadjar,Ain Bessem,secondary,,False
+119,secondary:10:6,10,1035,Ain Bessam,Ain Bessem,secondary,,False
+119,secondary:10:6,10,1041,Ain Laloui,Ain Bessem,secondary,,False
+120,secondary:10:9,10,1010,Raouraoua,Bir Ghbalou,secondary,,False
+120,secondary:10:9,10,1021,El Khebouzgia,Bir Ghbalou,secondary,,False
+120,secondary:10:9,10,1036,Bir Ghbaiou,Bir Ghbalou,secondary,,False
+121,secondary:15:9,15,1545,Yataféne,Benni Yenni,secondary,,False
+121,secondary:15:9,15,1552,Beni Yennt,Benni Yenni,secondary,,False
+121,secondary:15:9,15,1560,Iboudraren,Benni Yenni,secondary,,False
+122,secondary:15:13,15,1517,Iferhounéne,Iferhounene,secondary,,False
+122,secondary:15:13,15,1533,Lililten,Iferhounene,secondary,,False
+122,secondary:15:13,15,1563,Imsouhal,Iferhounene,secondary,,False
+123,secondary:15:14,15,1507,Irdjen,Larbaa Nath Iraten,secondary,,False
+123,secondary:15:14,15,1521,Larba Nath Irathen,Larbaa Nath Iraten,secondary,,False
+123,secondary:15:14,15,1535,Ait Aggouacha,Larbaa Nath Iraten,secondary,,False
+124,secondary:15:17,15,1505,Souamas,Mekla,secondary,,False
+124,secondary:15:17,15,1550,Mekla,Mekla,secondary,,False
+124,secondary:15:17,15,1558,Ait Khelili,Mekla,secondary,,False
+125,secondary:15:18,15,1530,Ait Boumehdl,Ouacif,secondary,,False
+125,secondary:15:18,15,1548,Ouacif,Ouacif,secondary,,False
+125,secondary:15:18,15,1567,Alt Toudert,Ouacif,secondary,,False
+126,secondary:15:19,15,1508,Timizart,Ouaguenoun,secondary,,False
+126,secondary:15:19,15,1524,OQuaguenoun,Ouaguenoun,secondary,,False
+126,secondary:15:19,15,1539,Djebel Alissa Mimoun,Ouaguenoun,secondary,,False
+127,secondary:15:20,15,1538,Tigzirt,Tigzirt,secondary,,False
+127,secondary:15:20,15,1554,Iflissen,Tigzirt,secondary,,False
+127,secondary:15:20,15,1562,Mizrana,Tigzirt,secondary,,False
+128,secondary:16:1,16,1634,Birtouta,Birtouta,secondary,,False
+128,secondary:16:1,16,1635,Tessala El Merdja,Birtouta,secondary,,False
+128,secondary:16:1,16,1636,Ouled Chebel,Birtouta,secondary,,False
+129,secondary:16:2,16,1641,Heraoua,Rouiba,secondary,,False
+129,secondary:16:2,16,1642,Rouiba,Rouiba,secondary,,False
+129,secondary:16:2,16,1643,Réghaïa,Rouiba,secondary,,False
+130,secondary:16:9,16,1614,Baraki,Baraki,secondary,,False
+130,secondary:16:9,16,1633,Les Eucalyptus,Baraki,secondary,,False
+130,secondary:16:9,16,1637,Sidi Moussa,Baraki,secondary,,False
+131,secondary:19:6,19,1932,Oum Ladioul,Hammam Sokhna,secondary,,False
+131,secondary:19:6,19,1958,Taya,Hammam Sokhna,secondary,,False
+131,secondary:19:6,19,1960,Tella,Hammam Sokhna,secondary,,False
+132,secondary:19:8,19,1902,Ain El Kebira,Ain El Kebira,secondary,,False
+132,secondary:19:8,19,1915,Dehamcha,Ain El Kebira,secondary,,False
+132,secondary:19:8,19,1924,Ouled Addouane,Ain El Kebira,secondary,,False
+133,secondary:19:10,19,1927,Amoucha,Amoucha,secondary,,False
+133,secondary:19:10,19,1938,Tizi N’Béchar,Amoucha,secondary,,False
+133,secondary:19:10,19,1957,Oued £1 Barad,Amoucha,secondary,,False
+134,secondary:19:12,19,1903,Béni Aziz,Beni Aziz,secondary,,False
+134,secondary:19:12,19,1912,Maaoula,Beni Aziz,secondary,,False
+134,secondary:19:12,19,1949,Ain Sebt,Beni Aziz,secondary,,False
+135,secondary:19:15,19,1906,Aïn Roua,Bougaa,secondary,,False
+135,secondary:19:15,19,1943,Bougaa,Bougaa,secondary,,False
+135,secondary:19:15,19,1953,Béni Hocine,Bougaa,secondary,,False
+136,secondary:19:17,19,1920,El Eulma,El Eulma,secondary,,False
+136,secondary:19:17,19,1931,Bazer Sakhra,El Eulma,secondary,,False
+136,secondary:19:17,19,1956,Guelta Zerka,El Eulma,secondary,,False
+137,secondary:20:1,20,2010,£l Hassasna,El Hassasna,secondary,,False
+137,secondary:20:1,20,2011,Maamora,El Hassasna,secondary,,False
+137,secondary:20:1,20,2013,Ain Sekhouna,El Hassasna,secondary,,False
+138,secondary:20:5,20,2003,Aïn Abid,Ain El Hadjar,secondary,,False
+138,secondary:20:5,20,2005,Moulay Larbl,Ain El Hadjar,secondary,,False
+138,secondary:20:5,20,2012,Sidi Ahmed,Ain El Hadjar,secondary,,False
+139,secondary:20:6,20,2014,Ouled Bratiim,Ouled Brahim,secondary,,False
+139,secondary:20:6,20,2015,Tireine,Ouled Brahim,secondary,,False
+139,secondary:20:6,20,2016,Ain Soltane,Ouled Brahim,secondary,,False
+140,secondary:21:1,21,2101,Skikda,Skikda,secondary,,False
+140,secondary:21:1,21,2130,Fu Fila,Skikda,secondary,,False
+140,secondary:21:1,21,2137,Hamad! Krouma,Skikda,secondary,,False
+141,secondary:21:2,21,2110,Colle,Collo,secondary,,False
+141,secondary:21:2,21,2111,Bent Zid,Collo,secondary,,False
+141,secondary:21:2,21,2131,Cherala,Collo,secondary,,False
+142,secondary:21:3,21,2102,Ain Zouit,El Hadaiek,secondary,,False
+142,secondary:21:3,21,2103,fl Hadaik,El Hadaiek,secondary,,False
+142,secondary:21:3,21,2134,Bouchtata,El Hadaiek,secondary,,False
+143,secondary:21:5,21,2113,Ouled Attia,Ouled Attia,secondary,,False
+143,secondary:21:5,21,2114,Oued Zehour,Ouled Attia,secondary,,False
+143,secondary:21:5,21,2136,Kheneg Mayoum,Ouled Attia,secondary,,False
+144,secondary:21:8,21,2112,Kerkera,Tamalous,secondary,,False
+144,secondary:21:8,21,2126,Tamalous,Tamalous,secondary,,False
+144,secondary:21:8,21,2129,Bein El Ouiden,Tamalous,secondary,,False
+145,secondary:21:12,21,2107,Bekkouche Lakhdar | | 2107,Ben Azzouz,secondary,,False
+145,secondary:21:12,21,2108,Benazouz,Ben Azzouz,secondary,,False
+145,secondary:21:12,21,2138,El Marsa,Ben Azzouz,secondary,,False
+146,secondary:21:13,21,2119,Sidi Mezghiche,Sidi Mezghiche,secondary,,False
+146,secondary:21:13,21,2121,Beni Oulbane,Sidi Mezghiche,secondary,,False
+146,secondary:21:13,21,2122,Ain Bouziane,Sidi Mezghiche,secondary,,False
+147,secondary:22:2,22,2223,Ras El Ma,Ras El Ma,secondary,,False
+147,secondary:22:2,22,2237,Oued Sbaa,Ras El Ma,secondary,,False
+147,secondary:22:2,22,2250,Redjem Demouche,Ras El Ma,secondary,,False
+148,secondary:22:7,22,2210,Marhoum,Marhoum,secondary,,False
+148,secondary:22:7,22,2235,Sidi Chaib,Marhoum,secondary,,False
+148,secondary:22:7,22,2248,Bir El Hammam,Marhoum,secondary,,False
+149,secondary:22:11,22,2218,Moulay Slissen,Moulay Slissen,secondary,,False
+149,secondary:22:11,22,2219,El Hacafba,Moulay Slissen,secondary,,False
+149,secondary:22:11,22,2224,Ain Tindamine,Moulay Slissen,secondary,,False
+150,secondary:22:12,22,2207,Boukhanafis,Sidi Ali Ben Youb,secondary,,False
+150,secondary:22:12,22,2221,Tabia,Sidi Ali Ben Youb,secondary,,False
+150,secondary:22:12,22,2246,Sidi All Benyoub,Sidi Ali Ben Youb,secondary,,False
+151,secondary:22:15,22,2202,Tessala,Tessala,secondary,,False
+151,secondary:22:15,22,2215,Ain Thrid,Tessala,secondary,,False
+151,secondary:22:15,22,2239,Sehala Thaoura,Tessala,secondary,,False
+152,secondary:23:1,23,2302,Berrahel,Berrahal,secondary,,False
+152,secondary:23:1,23,2306,Oued El Aneb,Berrahal,secondary,,False
+152,secondary:23:1,23,2312,Tréat,Berrahal,secondary,,False
+153,secondary:23:6,23,2304,Eulma,Ain El Berda,secondary,,False
+153,secondary:23:6,23,2307,Cheurfa,Ain El Berda,secondary,,False
+153,secondary:23:6,23,2309,Ain Berda,Ain El Berda,secondary,,False
+154,secondary:24:4,24,2405,Tamlouka,Ain Makhlouf,secondary,,False
+154,secondary:24:4,24,2413,Ain Makhiouf,Ain Makhlouf,secondary,,False
+154,secondary:24:4,24,2423,Ain Larbi,Ain Makhlouf,secondary,,False
+155,secondary:24:6,24,2412,Bou Hamdane,Hammam Debagh,secondary,,False
+155,secondary:24:6,24,2419,Maskhoutine,Hammam Debagh,secondary,,False
+155,secondary:24:6,24,2428,Roknia,Hammam Debagh,secondary,,False
+156,secondary:24:7,24,2409,Dahouara,Hammam N'bails,secondary,,False
+156,secondary:24:7,24,2422,Hammam N’Ball,Hammam N'bails,secondary,,False
+156,secondary:24:7,24,2433,Qued Cheharh,Hammam N'bails,secondary,,False
+157,secondary:24:8,24,2403,Bouati Mahmoud,Heliopolis,secondary,,False
+157,secondary:24:8,24,2420,El Fedjoudj,Heliopolis,secondary,,False
+157,secondary:24:8,24,2426,Héliopolis,Heliopolis,secondary,,False
+158,secondary:24:9,24,2407,Ain Sandel,Khezaras,secondary,,False
+158,secondary:24:9,24,2415,Khezara,Khezaras,secondary,,False
+158,secondary:24:9,24,2417,Bou Hachana,Khezaras,secondary,,False
+159,secondary:24:10,24,2404,Oued Zenati,Oued Zenati,secondary,,False
+159,secondary:24:10,24,2421,Bordj Sabat,Oued Zenati,secondary,,False
+159,secondary:24:10,24,2432,Ain Reggada,Oued Zenati,secondary,,False
+160,secondary:25:2,25,2506,El Khroub,El Khroub,secondary,,False
+160,secondary:25:2,25,2509,Ouled Rahmoune,El Khroub,secondary,,False
+160,secondary:25:2,25,2510,Ain Smara,El Khroub,secondary,,False
+161,secondary:27:4,27,2704,Stidia,Hassi Mameche,secondary,,False
+161,secondary:27:4,27,2706,Hassi Maaméche,Hassi Mameche,secondary,,False
+161,secondary:27:4,27,2727,Mezghrane,Hassi Mameche,secondary,,False
+162,secondary:27:7,27,2703,Fornaka,Ain Nouicy,secondary,,False
+162,secondary:27:7,27,2705,Ain Nouissy,Ain Nouicy,secondary,,False
+162,secondary:27:7,27,2732,El Hassiane,Ain Nouicy,secondary,,False
+163,secondary:27:8,27,2702,Sayada,Kheir Eddine,secondary,,False
+163,secondary:27:8,27,2711,Kheiredine Sos,Kheir Eddine,secondary,,False
+163,secondary:27:8,27,2728,Ain Boudinar,Kheir Eddine,secondary,,False
+164,secondary:27:9,27,2712,Sidi Ali,Sidi Ali,secondary,,False
+164,secondary:27:9,27,2726,Ouled Maalah,Sidi Ali,secondary,,False
+164,secondary:27:9,27,2729,Tazgait,Sidi Ali,secondary,,False
+165,secondary:27:10,27,2713,Ramdane,Sidi Lakhdar,secondary,,False
+165,secondary:27:10,27,2714,Hadjadj,Sidi Lakhdar,secondary,,False
+165,secondary:27:10,27,2716,Sidi Lakhdar,Sidi Lakhdar,secondary,,False
+166,secondary:29:2,29,2919,Bénian,Aouf,secondary,,False
+166,secondary:29:2,29,2923,Aouf,Aouf,secondary,,False
+166,secondary:29:2,29,2941,Gharrous,Aouf,secondary,,False
+167,secondary:29:3,29,2902,Bou Hanifla,Bouhanifia,secondary,,False
+167,secondary:29:3,29,2904,Hacine,Bouhanifia,secondary,,False
+167,secondary:29:3,29,2938,Guettena,Bouhanifia,secondary,,False
+168,secondary:29:5,29,2927,Oggaz,Oggaz,secondary,,False
+168,secondary:29:5,29,2928,Alaimia,Oggaz,secondary,,False
+168,secondary:29:5,29,2944,Ras Ain Amtrouche | 2944,Oggaz,secondary,,False
+169,secondary:29:8,29,2917,El Bordj,El Bordj,secondary,,False
+169,secondary:29:8,29,2920,Khaloula,El Bordj,secondary,,False
+169,secondary:29:8,29,2921,El Menaouer,El Bordj,secondary,,False
+170,secondary:29:10,29,2907,El Hachem,Hachem,secondary,,False
+170,secondary:29:10,29,2909,M’Hamid,Hachem,secondary,,False
+170,secondary:29:10,29,2945,Nesmot,Hachem,secondary,,False
+171,secondary:29:11,29,2910,Oued El Abtal,Oued El Abtal,secondary,,False
+171,secondary:29:11,29,2911,Afn Ferah,Oued El Abtal,secondary,,False
+171,secondary:29:11,29,2946,Sidi Abdeldjebar,Oued El Abtal,secondary,,False
+172,secondary:29:13,29,2926,Sig,Sig,secondary,,False
+172,secondary:29:13,29,2937,Bou Henni,Sig,secondary,,False
+172,secondary:29:13,29,2943,Chorfa,Sig,secondary,,False
+173,secondary:29:14,29,2906,Tighennif,Tighennif,secondary,,False
+173,secondary:29:14,29,2908,Sidi Kada,Tighennif,secondary,,False
+173,secondary:29:14,29,2947,Sehailia,Tighennif,secondary,,False
+174,secondary:29:15,29,2903,Tizi,Tizi,secondary,,False
+174,secondary:29:15,29,2913,Froha,Tizi,secondary,,False
+174,secondary:29:15,29,2940,El Keurt,Tizi,secondary,,False
+175,secondary:31:1,31,3103,Bir El Djir,Bir El Djir,secondary,,True
+175,secondary:31:1,31,3104,Hassi Bounif,Bir El Djir,secondary,,True
+175,secondary:31:1,31,3119,Hassi Ben Okba,Bir El Djir,secondary,,True
+176,secondary:31:2,31,3123,Messerghin,Boutlelis,secondary,,True
+176,secondary:31:2,31,3124,Boutlélis,Boutlelis,secondary,,True
+176,secondary:31:2,31,3125,Ain Kerma,Boutlelis,secondary,,True
+177,secondary:31:7,31,3107,Béthioua,Bethioua,secondary,,True
+177,secondary:31:7,31,3108,Marsat El Hadjadj,Bethioua,secondary,,True
+177,secondary:31:7,31,3126,Ain Biya,Bethioua,secondary,,True
+178,secondary:31:8,31,3105,Es Sénia,Es Senia,secondary,,True
+178,secondary:31:8,31,3113,Sidi Chamf,Es Senia,secondary,,True
+178,secondary:31:8,31,3117,El Karma,Es Senia,secondary,,True
+179,secondary:31:9,31,3102,Gdyel,Gdyel,secondary,,True
+179,secondary:31:9,31,3120,Ben Fréha,Gdyel,secondary,,True
+179,secondary:31:9,31,3121,Hassi Mefsoukh,Gdyel,secondary,,True
+180,secondary:34:6,34,3410,Sidi Embarek,Bir Kasdali,secondary,,False
+180,secondary:34:6,34,3420,Khelil,Bir Kasdali,secondary,,False
+180,secondary:34:6,34,3431,Bir Kasdalf,Bir Kasdali,secondary,,False
+181,secondary:34:8,34,3403,Bordj Zemoura,Bordj Zemmoura,secondary,,False
+181,secondary:34:8,34,3418,Ouled Dahmane,Bordj Zemmoura,secondary,,False
+181,secondary:34:8,34,3429,Tesmart,Bordj Zemmoura,secondary,,False
+182,secondary:34:10,34,3402,Ras El Oued,Ras El Oued,secondary,,False
+182,secondary:34:10,34,3417,Ouled Brahem,Ras El Oued,secondary,,False
+182,secondary:34:10,34,3430,Ain Tesra,Ras El Oued,secondary,,False
+183,secondary:35:1,35,3506,Baghlia,Baghlia,secondary,,False
+183,secondary:35:1,35,3507,Sidi Daoud,Baghlia,secondary,,False
+183,secondary:35:1,35,3525,Taourga,Baghlia,secondary,,False
+184,secondary:35:3,35,3501,Boumerdès,Boumerdes,secondary,,False
+184,secondary:35:3,35,3513,Tidjelabine,Boumerdes,secondary,,False
+184,secondary:35:3,35,3519,Corso,Boumerdes,secondary,,False
+185,secondary:35:6,35,3504,Afir,Dellys,secondary,,False
+185,secondary:35:6,35,3527,Ben Choud,Dellys,secondary,,False
+185,secondary:35:6,35,3528,Dellys,Dellys,secondary,,False
+186,secondary:36:3,36,3603,Ben M’Hidi,Ben M'hidi,secondary,,False
+186,secondary:36:3,36,3610,Berrihane,Ben M'hidi,secondary,,False
+186,secondary:36:3,36,3618,Beni Amar,Ben M'hidi,secondary,,False
+187,secondary:36:4,36,3616,Besbés,Besbes,secondary,,False
+187,secondary:36:4,36,3617,Asfour,Besbes,secondary,,False
+187,secondary:36:4,36,3619,Zerizer,Besbes,secondary,,False
+188,secondary:36:5,36,3608,Bouteldja,Bouteldja,secondary,,False
+188,secondary:36:5,36,3611,Lac des Oiseaux,Bouteldja,secondary,,False
+188,secondary:36:5,36,3612,Chefia,Bouteldja,secondary,,False
+189,secondary:36:6,36,3613,Dréan,Drean,secondary,,False
+189,secondary:36:6,36,3614,Chihant,Drean,secondary,,False
+189,secondary:36:6,36,3615,Chebaita Mokhtar,Drean,secondary,,False
+190,secondary:38:5,38,3804,Lazharia,Lazharia,secondary,,False
+190,secondary:38:5,38,3816,Larbaa,Lazharia,secondary,,False
+190,secondary:38:5,38,3821,Boucaid,Lazharia,secondary,,False
+191,secondary:38:7,38,3813,Ammari,Ammari,secondary,,False
+191,secondary:38:7,38,3817,Maassem,Ammari,secondary,,False
+191,secondary:38:7,38,3818,Sidi Abed,Ammari,secondary,,False
+192,secondary:40:1,40,4003,Kais,Kais,secondary,,False
+192,secondary:40:1,40,4007,Fais,Kais,secondary,,False
+192,secondary:40:1,40,4010,Remila,Kais,secondary,,False
+193,secondary:41:2,41,4114,Bir Bouhouche,Bir Bouhouche,secondary,,False
+193,secondary:41:2,41,4121,Safel El Ouiden,Bir Bouhouche,secondary,,False
+193,secondary:41:2,41,4126,Zouabl,Bir Bouhouche,secondary,,False
+194,secondary:41:3,41,4106,Tiffech,M'daourouche,secondary,,False
+194,secondary:41:3,41,4115,M’Daourouche,M'daourouche,secondary,,False
+194,secondary:41:3,41,4122,Ragouba,M'daourouche,secondary,,False
+195,secondary:41:4,41,4110,Haddada,Haddada,secondary,,False
+195,secondary:41:4,41,4111,Khedara,Haddada,secondary,,False
+195,secondary:41:4,41,4113,Ouled Moumen,Haddada,secondary,,False
+196,secondary:41:6,41,4112,Merahna,Merahna,secondary,,False
+196,secondary:41:6,41,4119,Quillen,Merahna,secondary,,False
+196,secondary:41:6,41,4120,Sidi Fredj,Merahna,secondary,,False
+197,secondary:41:8,41,4116,Oum El Adhaim,Oum El Adhaim,secondary,,False
+197,secondary:41:8,41,4124,Qued Keberit,Oum El Adhaim,secondary,,False
+197,secondary:41:8,41,4125,Terraguelt,Oum El Adhaim,secondary,,False
+198,secondary:41:9,41,4102,Sedrata,Sedrata,secondary,,False
+198,secondary:41:9,41,4118,Ain Soltane,Sedrata,secondary,,False
+198,secondary:41:9,41,4123,Khemissa,Sedrata,secondary,,False
+199,secondary:41:10,41,4107,Zaarouria,Taoura,secondary,,False
+199,secondary:41:10,41,4108,Taoura,Taoura,secondary,,False
+199,secondary:41:10,41,4109,Dryfa,Taoura,secondary,,False
+200,secondary:42:3,42,4203,Larhat,Damous,secondary,,False
+200,secondary:42:3,42,4223,Damous,Damous,secondary,,False
+200,secondary:42:3,42,4241,Béni Milleuk,Damous,secondary,,False
+201,secondary:42:5,42,4210,Aghbal,Gouraya,secondary,,False
+201,secondary:42:5,42,4214,Gouraya,Gouraya,secondary,,False
+201,secondary:42:5,42,4233,Messelmoun,Gouraya,secondary,,False
+202,secondary:42:7,42,4205,Bourkika,Ahmar El Ain,secondary,,False
+202,secondary:42:7,42,4227,Ahmer El Aïn,Ahmar El Ain,secondary,,False
+202,secondary:42:7,42,4234,Sidi Rached,Ahmar El Ain,secondary,,False
+203,secondary:42:8,42,4216,Chaïba,Kolea,secondary,,False
+203,secondary:42:8,42,4235,Koléa,Kolea,secondary,,False
+203,secondary:42:8,42,4236,Attatba,Kolea,secondary,,False
+204,secondary:42:10,42,4202,Menaceur,Sidi Amar,secondary,,False
+204,secondary:42:10,42,4213,Sidi Amar,Sidi Amar,secondary,,False
+204,secondary:42:10,42,4215,Nador,Sidi Amar,secondary,,False
+205,secondary:43:3,43,4310,Oued Endja,Oued Endja,secondary,,False
+205,secondary:43:3,43,4311,Ahmed Rachedi,Oued Endja,secondary,,False
+205,secondary:43:3,43,4328,Zeghaia,Oued Endja,secondary,,False
+206,secondary:43:5,43,4301,Mila,Mila,secondary,,False
+206,secondary:43:5,43,4325,Ain Tine,Mila,secondary,,False
+206,secondary:43:5,43,4327,Sidi Khelifa,Mila,secondary,,False
+207,secondary:43:7,43,4308,Tadjenanet,Tadjenanet,secondary,,False
+207,secondary:43:7,43,4309,Benyahia,Tadjenanet,secondary,,False
+207,secondary:43:7,43,4312,Ouled Khalout,Tadjenanet,secondary,,False
+208,secondary:43:8,43,4303,Chelghoum Laid,Chelghoum Laid,secondary,,False
+208,secondary:43:8,43,4304,Qued Athménia,Chelghoum Laid,secondary,,False
+208,secondary:43:8,43,4305,Ain Mellouk,Chelghoum Laid,secondary,,False
+209,secondary:43:12,43,4316,Tessala Lematat,Terrai Bainen,secondary,,False
+209,secondary:43:12,43,4322,Amira Arras,Terrai Bainen,secondary,,False
+209,secondary:43:12,43,4323,Terrai Bainen,Terrai Bainen,secondary,,False
+210,secondary:43:13,43,4306,Télerghma,Teleghma,secondary,,False
+210,secondary:43:13,43,4307,Oued Seguen,Teleghma,secondary,,False
+210,secondary:43:13,43,4326,El Mechira,Teleghma,secondary,,False
+211,secondary:44:2,44,4407,Djelida,Djelida,secondary,,False
+211,secondary:44:2,44,4409,Bou Rached,Djelida,secondary,,False
+211,secondary:44:2,44,4429,Djemaa Ouled Chikh,Djelida,secondary,,False
+212,secondary:44:3,44,4412,Djendel,Djendel,secondary,,False
+212,secondary:44:3,44,4413,Oued Cheurfa,Djendel,secondary,,False
+212,secondary:44:3,44,4428,Barbouche,Djendel,secondary,,False
+213,secondary:44:4,44,4411,El Abadia,El Abadia,secondary,,False
+213,secondary:44:4,44,4432,Tachta Zegagha,El Abadia,secondary,,False
+213,secondary:44:4,44,4433,Ain Bouyahia,El Abadia,secondary,,False
+214,secondary:44:5,44,4406,Arib,El Amra,secondary,,False
+214,secondary:44:5,44,4408,El Amra,El Amra,secondary,,False
+214,secondary:44:5,44,4430,Lemkhatria,El Amra,secondary,,False
+215,secondary:44:7,44,4405,Hammam Righa,Hammam Righa,secondary,,False
+215,secondary:44:7,44,4423,Ain Torki,Hammam Righa,secondary,,False
+215,secondary:44:7,44,4426,Ain Benian,Hammam Righa,secondary,,False
+216,secondary:44:10,44,4416,Rouina,Rouina,secondary,,False
+216,secondary:44:10,44,4417,Zeadine,Rouina,secondary,,False
+216,secondary:44:10,44,4434,El Main,Rouina,secondary,,False
+217,secondary:44:12,44,4414,Aïn Chiakh,Ain Lechiakh,secondary,,False
+217,secondary:44:12,44,4415,Oued Diemaa,Ain Lechiakh,secondary,,False
+217,secondary:44:12,44,4420,Ain Soltane,Ain Lechiakh,secondary,,False
+218,secondary:44:13,44,4418,Fl Hassania,Bathia,secondary,,False
+218,secondary:44:13,44,4431,Bathia,Bathia,secondary,,False
+218,secondary:44:13,44,4436,Belaas,Bathia,secondary,,False
+219,secondary:44:14,44,4419,Bir Ould Khelifa,Bordj El Emir Khaled,secondary,,False
+219,secondary:44:14,44,4421,Tarik Ibnou Ziad,Bordj El Emir Khaled,secondary,,False
+219,secondary:44:14,44,4422,Bord) El Emir,Bordj El Emir Khaled,secondary,,False
+220,secondary:45:5,45,4502,Mecheria,Mecheria,secondary,,False
+220,secondary:45:5,45,4509,Ain Ben Khelil,Mecheria,secondary,,False
+220,secondary:45:5,45,4512,El Biod,Mecheria,secondary,,False
+221,secondary:46:7,46,4623,Béni Saf,Beni Saf,secondary,,False
+221,secondary:46:7,46,4624,Sidi Safi,Beni Saf,secondary,,False
+221,secondary:46:7,46,4627,El Emir Abdelkader,Beni Saf,secondary,,False
+222,secondary:48:2,48,4806,Sidi Lazreg,Mendes,secondary,,False
+222,secondary:48:2,48,4820,Oued Essalem,Mendes,secondary,,False
+222,secondary:48:2,48,4828,Mendés,Mendes,secondary,,False
+223,secondary:48:7,48,4814,Djidiouia,Djidiouia,secondary,,False
+223,secondary:48:7,48,4816,Hamri,Djidiouia,secondary,,False
+223,secondary:48:7,48,4838,Ouled Sidi Mthoub,Djidiouia,secondary,,False
+224,secondary:48:11,48,4808,"Sidi, M’Hamed Bénali",Sidi M'hamed Ben Ali,secondary,,False
+224,secondary:48:11,48,4809,Médiouna,Sidi M'hamed Ben Ali,secondary,,False
+224,secondary:48:11,48,4830,Bént Zentis,Sidi M'hamed Ben Ali,secondary,,False
+225,secondary:48:13,48,4812,Zemmoura,Zemmoura,secondary,,False
+225,secondary:48:13,48,4813,Béni Dergoun,Zemmoura,secondary,,False
+225,secondary:48:13,48,4832,Diar Ben Abdellah 4832,Zemmoura,secondary,,False
+226,secondary:02:1,02,0223,El Marsa,El Marsa,secondary,,False
+226,secondary:02:1,02,0226,Moussadek,El Marsa,secondary,,False
+227,secondary:02:3,02,0227,El Hadjadj,Ouled Ben Abdelkader,secondary,,False
+227,secondary:02:3,02,0230,Ouled Benabdelkader,Ouled Ben Abdelkader,secondary,,False
+228,secondary:02:5,02,0206,Taougrite,Taougrit,secondary,,False
+228,secondary:02:5,02,0217,Dahra,Taougrit,secondary,,False
+229,secondary:02:7,02,0215,Herenfa,Ain Merane,secondary,,False
+229,secondary:02:7,02,0232,Ain Merane,Ain Merane,secondary,,False
+230,secondary:04:1,04,0405,Amiria,Sigus,secondary,,False
+230,secondary:04:1,04,0406,Sigus,Sigus,secondary,,False
+231,secondary:04:3,04,0401,Oum El! Bouaghi,Oum El Bouaghi,secondary,,False
+231,secondary:04:3,04,0427,Ain Zitoun,Oum El Bouaghi,secondary,,False
+232,secondary:04:4,04,0408,Ain Babouche,Ain Babouche,secondary,,False
+232,secondary:04:4,04,0415,Ain Diss,Ain Babouche,secondary,,False
+233,secondary:04:6,04,0419,Boughrara Saoudi,Ain Fekroun,secondary,,False
+233,secondary:04:6,04,0425,Ain Fakroun,Ain Fekroun,secondary,,False
+234,secondary:04:9,04,0411,Dhala,Dhalaa,secondary,,False
+234,secondary:04:9,04,0414,El Djazia,Dhalaa,secondary,,False
+235,secondary:04:10,04,0416,Fkirina,F'kirina,secondary,,False
+235,secondary:04:10,04,0423,Oued Nini,F'kirina,secondary,,False
+236,secondary:06:2,06,0601,Béjaia,Bejaia,secondary,,False
+236,secondary:06:2,06,0651,Oued Ghir,Bejaia,secondary,,False
+237,secondary:06:8,06,0622,Aokas,Aokas,secondary,,False
+237,secondary:06:8,06,0649,Tizi N’Berber,Aokas,secondary,,False
+238,secondary:06:9,06,0613,Kendira,Barbacha,secondary,,False
+238,secondary:06:9,06,0634,Barbacha,Barbacha,secondary,,False
+239,secondary:06:13,06,0617,Ighil Ali,Ighil Ali,secondary,,False
+239,secondary:06:13,06,0628,Ait Rizine,Ighil Ali,secondary,,False
+240,secondary:06:14,06,0644,Kherrata,Kherrata,secondary,,False
+240,secondary:06:14,06,0645,Draa Kaid,Kherrata,secondary,,False
+241,secondary:09:3,09,0902,Chebli,Bouinan,secondary,,False
+241,secondary:09:3,09,0903,Bouinan,Bouinan,secondary,,False
+242,secondary:09:5,09,0901,Blida,Blida,secondary,,False
+242,secondary:09:5,09,0924,Bouarfa,Blida,secondary,,False
+243,secondary:09:6,09,0910,El Affroun,El Affroun,secondary,,False
+243,secondary:09:6,09,0922,Oued Djer,El Affroun,secondary,,False
+244,secondary:09:7,09,0917,Souhane,Larbaa,secondary,,False
+244,secondary:09:7,09,0921,Larbaâ,Larbaa,secondary,,False
+245,secondary:09:8,09,0918,Meftah,Meftah,secondary,,False
+245,secondary:09:8,09,0929,Djeabra,Meftah,secondary,,False
+246,secondary:10:2,10,1015,El Hachimia,El Hachimia,secondary,,False
+246,secondary:10:2,10,1045,Oued El Berdi,El Hachimia,secondary,,False
+247,secondary:10:10,10,1009,Taghzout,Haizer,secondary,,False
+247,secondary:10:10,10,1012,Haizer,Haizer,secondary,,False
+248,secondary:10:12,10,1004,Souk El Khemis,Souk El Khemis,secondary,,False
+248,secondary:10:12,10,1044,Bl Madjen,Souk El Khemis,secondary,,False
+249,secondary:15:3,15,1511,Tzi Ghenif,Tizi-Ghenif,secondary,,False
+249,secondary:15:3,15,1526,M’Kira,Tizi-Ghenif,secondary,,False
+250,secondary:15:15,15,1529,Maatka,Maatkas,secondary,,False
+250,secondary:15:15,15,1557,Souk El Thenine,Maatkas,secondary,,False
+251,secondary:15:16,15,1509,Makouda,Makouda,secondary,,False
+251,secondary:15:16,15,1555,Boudjima,Makouda,secondary,,False
+252,secondary:15:21,15,1522,Tizi Rached,Tizi Rached,secondary,,False
+252,secondary:15:21,15,1542,Ait Oumalou,Tizi Rached,secondary,,False
+253,secondary:18:4,18,1811,Settara,Settara,secondary,,False
+253,secondary:18:4,18,1815,Ghebala,Settara,secondary,,False
+254,secondary:18:5,18,1810,Sidi Maarouf,Sidi Marouf,secondary,,False
+254,secondary:18:5,18,1827,Ouled Rabah,Sidi Marouf,secondary,,False
+255,secondary:18:6,18,1814,Kaous,Texenna,secondary,,False
+255,secondary:18:6,18,1824,Téxena,Texenna,secondary,,False
+256,secondary:18:7,18,1802,Erraguene,Ziamah Mansouriah,secondary,,False
+256,secondary:18:7,18,1804,Ziamma Mansouriah,Ziamah Mansouriah,secondary,,False
+257,secondary:18:8,18,1817,Djmila,Djimla,secondary,,False
+257,secondary:18:8,18,1822,Boudria Béni Yadjis,Djimla,secondary,,False
+258,secondary:18:9,18,1803,El Aouana,El Aouana,secondary,,False
+258,secondary:18:9,18,1818,Selma Benziada,El Aouana,secondary,,False
+259,secondary:18:10,18,1809,El Milla,El Milia,secondary,,False
+259,secondary:18:10,18,1821,Khadrouch,El Milia,secondary,,False
+260,secondary:19:5,19,1907,Draa Kebila,Hammam Guergour,secondary,,False
+260,secondary:19:5,19,1950,Hammam Guergour,Hammam Guergour,secondary,,False
+261,secondary:19:7,19,1942,Talaifacéne,Maoklane,secondary,,False
+261,secondary:19:7,19,1955,Maouaklane,Maoklane,secondary,,False
+262,secondary:19:11,19,1916,Babor,Babor,secondary,,False
+262,secondary:19:11,19,1935,Serdj El Ghoul,Babor,secondary,,False
+263,secondary:19:16,19,1921,Djemila,Djemila,secondary,,False
+263,secondary:19:16,19,1944,Béni Fouda,Djemila,secondary,,False
+264,secondary:19:18,19,1936,Harbil,Guenzet,secondary,,False
+264,secondary:19:18,19,1941,Guenzet,Guenzet,secondary,,False
+265,secondary:19:19,19,1917,Guidjel,Guidjel,secondary,,False
+265,secondary:19:19,19,1947,Ouled Sabor,Guidjel,secondary,,False
+266,secondary:20:3,20,2002,Dou! Thabet,Youb,secondary,,False
+266,secondary:20:3,20,2006,Youb,Youb,secondary,,False
+267,secondary:21:7,21,2123,Ramdane Djamel,Ramdane Djamel,secondary,,False
+267,secondary:21:7,21,2124,Beni Bachir,Ramdane Djamel,secondary,,False
+268,secondary:21:9,21,2115,Zitouna,Zitouna,secondary,,False
+268,secondary:21:9,21,2132,Kanoua,Zitouna,secondary,,False
+269,secondary:21:10,21,2127,Ain Kechra,Ain Kechra,secondary,,False
+269,secondary:21:10,21,2135,Ouldja Boulbalout,Ain Kechra,secondary,,False
+270,secondary:23:4,23,2303,El Hadjar,El Hadjar,secondary,,False
+270,secondary:23:4,23,2311,Sidi Amer,El Hadjar,secondary,,False
+271,secondary:23:5,23,2301,Annaba,Annaba,secondary,,False
+271,secondary:23:5,23,2308,Seraidi,Annaba,secondary,,False
+272,secondary:24:2,24,2401,Guelma,Guelma,secondary,,False
+272,secondary:24:2,24,2411,Ben Djarah,Guelma,secondary,,False
+273,secondary:25:1,25,2503,El Haria,Ain Abid,secondary,,False
+273,secondary:25:1,25,2507,Ain Abid,Ain Abid,secondary,,False
+274,secondary:25:3,25,2502,Hamma Bouziane,Hamma Bouziane,secondary,,False
+274,secondary:25:3,25,2505,Didouche Mourad,Hamma Bouziane,secondary,,False
+275,secondary:25:4,25,2511,Ain Kerma,Ibn Ziad,secondary,,False
+275,secondary:25:4,25,2512,Ibn Ziad,Ibn Ziad,secondary,,False
+276,secondary:25:5,25,2504,Zighoud Youcef,Zighoud Youcef,secondary,,False
+276,secondary:25:5,25,2508,Beni Hamiden,Zighoud Youcef,secondary,,False
+277,secondary:29:1,29,2918,Ain Fekan,Ain Fekan,secondary,,False
+277,secondary:29:1,29,2925,Aln Frass,Ain Fekan,secondary,,False
+278,secondary:29:7,29,2924,Ain Farés,Ain Fares,secondary,,False
+278,secondary:29:7,29,2939,El Mamounla,Ain Fares,secondary,,False
+279,secondary:29:12,29,2922,Oued Taria,Oued Taria,secondary,,False
+279,secondary:29:12,29,2942,Guerdjoum,Oued Taria,secondary,,False
+280,secondary:29:16,29,2929,El Gaada,Zahana,secondary,,False
+280,secondary:29:16,29,2930,Zahana,Zahana,secondary,,False
+281,secondary:31:6,31,3106,Arew,Arzew,secondary,,True
+281,secondary:31:6,31,3122,Sidi Ben Yabka,Arzew,secondary,,True
+282,secondary:34:2,34,3408,Ain Taghrout,Ain Taghrout,secondary,,False
+282,secondary:34:2,34,3426,Tixter,Ain Taghrout,secondary,,False
+283,secondary:35:8,35,3508,Naciria,Naciria,secondary,,False
+283,secondary:35:8,35,3526,Ouled Aïssa,Naciria,secondary,,False
+284,secondary:37:1,37,3701,Tindout,Tindouf,secondary,,False
+284,secondary:37:1,37,3702,Oum El Assel,Tindouf,secondary,,False
+285,secondary:38:2,38,3809,Bordj El emir,Bordj Emir Abdelkader,secondary,,False
+285,secondary:38:2,38,3814,Oued El Gharfa,Bordj Emir Abdelkader,secondary,,False
+286,secondary:38:3,38,3810,Layoune,Khemisti,secondary,,False
+286,secondary:38:3,38,3811,Khemisti,Khemisti,secondary,,False
+287,secondary:38:6,38,3801,Tissemsilt,Tissemsilt,secondary,,False
+287,secondary:38:6,38,3812,OQuled Bessem,Tissemsilt,secondary,,False
+288,secondary:38:8,38,3803,Theniet El Had,Theniet El Had,secondary,,False
+288,secondary:38:8,38,3815,Sidi Boutouchent,Theniet El Had,secondary,,False
+289,secondary:40:2,40,4016,Ouled Rechache,Ouled Rechache,secondary,,False
+289,secondary:40:2,40,4017,£1 Mahmal,Ouled Rechache,secondary,,False
+290,secondary:40:4,40,4002,M’Toussa,Ain Touila,secondary,,False
+290,secondary:40:4,40,4006,Ain Touila,Ain Touila,secondary,,False
+291,secondary:41:5,41,4103,Hanancha,Mechroha,secondary,,False
+291,secondary:41:5,41,4104,Mechroha,Mechroha,secondary,,False
+292,secondary:41:7,41,4105,Ouled Driss,Ouled Driss,secondary,,False
+292,secondary:41:7,41,4117,Ain Zana,Ouled Driss,secondary,,False
+293,secondary:42:4,42,4204,Douaouda,Fouka,secondary,,False
+293,secondary:42:4,42,4225,Fouka,Fouka,secondary,,False
+294,secondary:42:9,42,4212,Hadjout,Hadjout,secondary,,False
+294,secondary:42:9,42,4224,Meurad,Hadjout,secondary,,False
+295,secondary:43:1,43,4329,Elayadi Barbés,Ain Beida Harriche,secondary,,False
+295,secondary:43:1,43,4330,Ain Beida Harriche,Ain Beida Harriche,secondary,,False
+296,secondary:43:2,43,4314,Bouhatem,Bouhatem,secondary,,False
+296,secondary:43:2,43,4320,Derradji Bousselah,Bouhatem,secondary,,False
+297,secondary:43:4,43,4313,Tiberguent,Rouached,secondary,,False
+297,secondary:43:4,43,4315,Rouached,Rouached,secondary,,False
+298,secondary:43:6,43,4318,Sidi Merouane,Sidi Merouane,secondary,,False
+298,secondary:43:6,43,4332,Chigara,Sidi Merouane,secondary,,False
+299,secondary:43:9,43,4302,Ferdjioua,Ferdjioua,secondary,,False
+299,secondary:43:9,43,4331,Yahia Beniguecha,Ferdjioua,secondary,,False
+300,secondary:43:10,43,4319,Tassadane Haddada,Tassadane Haddada,secondary,,False
+300,secondary:43:10,43,4321,Minar Zarza,Tassadane Haddada,secondary,,False
+301,secondary:43:11,43,4317,Grarem Gouga,Grarem Gouga,secondary,,False
+301,secondary:43:11,43,4324,Hamala,Grarem Gouga,secondary,,False
+302,secondary:44:1,44,4403,Moumedfa,Boumedfaa,secondary,,False
+302,secondary:44:1,44,4427,Hoceinia,Boumedfaa,secondary,,False
+303,secondary:44:6,44,4410,El Attaf,El Attaf,secondary,,False
+303,secondary:44:6,44,4435,Tiberkanine,El Attaf,secondary,,False
+304,secondary:44:8,44,4404,Khemis Miliana,Khemis,secondary,,False
+304,secondary:44:8,44,4424,Sidi Lakhdar,Khemis,secondary,,False
+305,secondary:44:9,44,4402,Miliana,Miliana,secondary,,False
+305,secondary:44:9,44,4425,Ben Allel,Miliana,secondary,,False
+306,secondary:45:1,45,4503,in Sefra,Ain Sefra,secondary,,False
+306,secondary:45:1,45,4504,Tiout,Ain Sefra,secondary,,False
+307,secondary:45:2,45,4506,Moghrar,Moghrar,secondary,,False
+307,secondary:45:2,45,4508,Djeniane Bourzeg,Moghrar,secondary,,False
+308,secondary:45:7,45,4510,Makman Ben Amer,Mekmen Ben Amar,secondary,,False
+308,secondary:45:7,45,4511,Kasdir,Mekmen Ben Amar,secondary,,False
+309,secondary:46:3,46,4625,Oulhaca El Ghéraba,Oulhassa Gheraba,secondary,,False
+309,secondary:46:3,46,4626,Tadmaya,Oulhassa Gheraba,secondary,,False
+310,secondary:46:4,46,4601,Ain Témouchent,Ain Temouchent,secondary,,False
+310,secondary:46:4,46,4612,Sidi Ben Adda,Ain Temouchent,secondary,,False
+311,secondary:48:1,48,4815,El Guettar,Mazouna,secondary,,False
+311,secondary:48:1,48,4822,Mazouna,Mazouna,secondary,,False
+312,secondary:48:4,48,4801,Relizane,Relizane,secondary,,False
+312,secondary:48:4,48,4835,Ben daoud,Relizane,secondary,,False
+313,secondary:48:5,48,4819,Aïn Tarek,Ain Tarek,secondary,,False
+313,secondary:48:5,48,4834,Hat Echkala,Ain Tarek,secondary,,False
+314,secondary:48:8,48,4807,El Hamadna,El H'madna,secondary,,False
+314,secondary:48:8,48,4826,Oued El Djemaa,El H'madna,secondary,,False
+315,secondary:48:10,48,4827,Ramka,Ramka,secondary,,False
+315,secondary:48:10,48,4831,S.guk El Haad,Ramka,secondary,,False
+316,secondary:04:11,04,0422,Ksar Sbahi,Ksar Sbahi,secondary,,False
+317,secondary:06:10,06,0650,Beni Maouch,Beni Maouche,secondary,,False
+318,secondary:06:12,06,0636,Ouzallaguen,Ifri Ouzellaguene,secondary,,False
+319,secondary:06:19,06,0607,Timzrit,Timezrit,secondary,,False
+320,secondary:15:4,15,1501,Tizi Ouzou,Tizi Ouzou,secondary,,False
+321,secondary:18:1,18,1801,Jijel,Jijel,secondary,,False
+322,secondary:19:1,19,1901,Sétif,Setif,secondary,,False
+323,secondary:20:4,20,2001,Saida,Saida,secondary,,False
+324,secondary:21:6,21,2128,Oum Toub,Oum Toub,secondary,,False
+325,secondary:22:4,22,2201,Sidi Bel Abbés,Sidi Bel Abbes,secondary,,False
+326,secondary:23:2,23,2310,Chetaibi,Chetaibi,secondary,,False
+327,secondary:23:3,23,2305,El Bount,El Bouni,secondary,,False
+328,secondary:25:6,25,2501,Constantine,Constantine,secondary,,False
+329,secondary:27:6,27,2701,Mostagahem,Mostaganem,secondary,,False
+330,secondary:29:6,29,2901,Mascara,Mascara,secondary,,False
+331,secondary:31:4,31,3101,Oran,Oran,secondary,,True
+332,secondary:34:1,34,3401,Bordj Bou Arréridj,Bordj Bou Arreridj,secondary,,False
+333,secondary:40:3,40,4001,Khenchela,Khenchela,secondary,,False
+334,secondary:40:5,40,4013,Babar,Babar,secondary,,False
+335,secondary:41:1,41,4101,Souk Ahras,Souk Ahras,secondary,,False
+336,secondary:42:6,42,4201,Tipaza,Tipaza,secondary,,False
+337,secondary:44:11,44,4401,Ain Defla,Ain Defla,secondary,,False
+338,secondary:45:3,45,4501,Naama,Naama,secondary,,False
+339,secondary:45:4,45,4507,Assela,Asla,secondary,,False
+340,secondary:45:6,45,4505,Sfissifa,Sfissifa,secondary,,False

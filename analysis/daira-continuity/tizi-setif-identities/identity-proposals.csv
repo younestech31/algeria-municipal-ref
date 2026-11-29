@@ -1,0 +1,128 @@
+wilaya_code_printed,annex_row_in_wilaya,annex_member_ordinal,annex_member_printed,annex_seat_printed,index_1985_code_proposal_not_accepted,index_commune_name_printed,status
+15,1,1,Ouacif,OUACIF,1548,Ouacif,agent_proposal_independent_review_pending
+15,1,2,Aït Boumahdi,OUACIF,1530,Aït Boumehdi,agent_proposal_independent_review_pending
+15,1,3,Aït Toudert,OUACIF,1567,Aït Toudert,agent_proposal_independent_review_pending
+15,2,1,Aïn El Hammam,AIN EL HAMMAM,1502,Aïn El Hammam,agent_proposal_independent_review_pending
+15,2,2,Aït Yahia,AIN EL HAMMAM,1527,Aït Yahia,agent_proposal_independent_review_pending
+15,2,3,Akbil,AIN EL HAMMAM,1503,Akbil,agent_proposal_independent_review_pending
+15,2,4,Abi Youcef,AIN EL HAMMAM,1531,Abi Youcef,agent_proposal_independent_review_pending
+15,3,1,Azzazga,AZZAZGA,1518,Azazga,agent_proposal_independent_review_pending
+15,3,2,Fréha,AZZAZGA,1504,Fréha,agent_proposal_independent_review_pending
+15,3,3,Zekri,AZZAZGA,1523,Zekri,agent_proposal_independent_review_pending
+15,3,4,Yakourène,AZZAZGA,1520,Yakourène,agent_proposal_independent_review_pending
+15,3,5,Ifigha,AZZAZGA,1541,Ifigha,agent_proposal_independent_review_pending
+15,4,1,Boghni,BOGHNI,1540,Boghni,agent_proposal_independent_review_pending
+15,4,2,Mechtras,BOGHNI,1506,Mechtrass,agent_proposal_independent_review_pending
+15,4,3,Bounouh,BOGHNI,1512,Bounouh,agent_proposal_independent_review_pending
+15,4,4,Assi Youcef,BOGHNI,1566,Assi Youcef,agent_proposal_independent_review_pending
+15,5,1,Draa El Mizan,DRAA EL MIZAN,1510,Draa El Mizan,agent_proposal_independent_review_pending
+15,5,2,Frikat,DRAA EL MIZAN,1514,Frikat,agent_proposal_independent_review_pending
+15,5,3,Aïn Zaouia,DRAA EL MIZAN,1525,Aïn Zaouia,agent_proposal_independent_review_pending
+15,5,4,Aït Yahia Moussa,DRAA EL MIZAN,,,identity_unresolved_no_code_binding
+15,6,1,Ouaguenoun,OUAGUENOUN,1524,Ouaguenoun,agent_proposal_independent_review_pending
+15,6,2,Timizart,OUAGUENOUN,1508,Timizart,agent_proposal_independent_review_pending
+15,6,3,Djebel Aïssa Mimoun,OUAGUENOUN,1539,Djebel Aïssa Mimoun,agent_proposal_independent_review_pending
+15,7,1,Larbaa Nath Iraten,LARBAA NATH IRATEN,1521,Larba Nath Irathen,agent_proposal_independent_review_pending
+15,7,2,Aït Agouacha,LARBAA NATH IRATEN,1535,Aït Aggouacha,agent_proposal_independent_review_pending
+15,7,3,Irdjen,LARBAA NATH IRATEN,1507,Irdjen,agent_proposal_independent_review_pending
+15,7,4,Aït Oumalou,LARBAA NATH IRATEN,1542,Aït Oumalou,agent_proposal_independent_review_pending
+15,8,1,Azzefoun,AZZEFOUN,1537,Azzefoun,agent_proposal_independent_review_pending
+15,8,2,Akerrou,AZZEFOUN,1544,Akerrou,agent_proposal_independent_review_pending
+15,8,3,Aït Chaffa,AZZEFOUN,1513,Aït Chaffaa,agent_proposal_independent_review_pending
+15,8,4,Aghrib,AZZEFOUN,1553,Aghrib,agent_proposal_independent_review_pending
+15,9,1,Draa Ben Khedda,DRAA BEN KHEDDA,1547,Dra Ben Khedda,agent_proposal_independent_review_pending
+15,9,2,Tadmaït,DRAA BEN KHEDDA,1564,Tadmaït,agent_proposal_independent_review_pending
+15,9,3,Sidi Naamane,DRAA BEN KHEDDA,1559,Sidi Naamane,agent_proposal_independent_review_pending
+15,9,4,Tirmitine,DRAA BEN KHEDDA,1543,Tirmitine,agent_proposal_independent_review_pending
+15,10,1,Tigzirt,TIGZIRT,1538,Tigzirt,agent_proposal_independent_review_pending
+15,10,2,Iflissen,TIGZIRT,1554,Iflissen,agent_proposal_independent_review_pending
+15,10,3,Mizrana,TIGZIRT,1562,Mizrana,agent_proposal_independent_review_pending
+15,11,1,Bouzeguène,BOUZEGUENE,1534,Bouzguen,agent_proposal_independent_review_pending
+15,11,2,Idjeur,BOUZEGUENE,1549,Idjeur,agent_proposal_independent_review_pending
+15,11,3,Illoula Oumalou,BOUZEGUENE,1519,Iloula Oumalou,agent_proposal_independent_review_pending
+15,11,4,Béni Zeki,BOUZEGUENE,1546,Beni Ziki,agent_proposal_independent_review_pending
+15,12,1,Béni Douala,BENI DOUALA,1532,Beni Douala,agent_proposal_independent_review_pending
+15,12,2,Aït Mahmoud,BENI DOUALA,1528,Aït Mahmoud,agent_proposal_independent_review_pending
+15,12,3,Béni Aïssi,BENI DOUALA,1515,Beni Aïssi,agent_proposal_independent_review_pending
+15,12,4,Béni Zmenzer,BENI DOUALA,1516,Beni Zmenzer,agent_proposal_independent_review_pending
+15,13,1,Ouadhia,OUADHIA,1536,Ouadhia,agent_proposal_independent_review_pending
+15,13,2,Aghni Goughrane,OUADHIA,1561,Aghni Goughran,agent_proposal_independent_review_pending
+15,13,3,Tizi N’talata,OUADHIA,1551,Tizi N’Thlata,agent_proposal_independent_review_pending
+15,13,4,Aït Bouaddou,OUADHIA,1565,Aït Bouadou,agent_proposal_independent_review_pending
+15,14,1,Maatka,MAATKA,1529,Maatka,agent_proposal_independent_review_pending
+15,14,2,Souk El Tenine,MAATKA,1557,Souk El Thenine,agent_proposal_independent_review_pending
+15,15,1,Mekla,MEKLA,1550,Mekla,agent_proposal_independent_review_pending
+15,15,2,Aït Khelili,MEKLA,1558,Aït Khelili,agent_proposal_independent_review_pending
+15,15,3,Souamaa,MEKLA,1505,Souamaa,agent_proposal_independent_review_pending
+15,16,1,Béni Yenni,BENNI YENNI,1552,Beni Yenni,agent_proposal_independent_review_pending
+15,16,2,Yatafène,BENNI YENNI,1545,Yatafène,agent_proposal_independent_review_pending
+15,16,3,Iboudrarène,BENNI YENNI,1560,Iboudraren,agent_proposal_independent_review_pending
+15,17,1,Iferhounène,IFERHOUNENE,1517,Iferhounène,agent_proposal_independent_review_pending
+15,17,2,Imsouhal,IFERHOUNENE,1563,Imsouhal,agent_proposal_independent_review_pending
+15,17,3,Illilten,IFERHOUNENE,1533,Illilten,agent_proposal_independent_review_pending
+15,18,1,Tizi Rached,TIZI RACHED,1522,Tizi Rached,agent_proposal_independent_review_pending
+15,19,1,Tizi Ghenif,TIZI GHENIF,1511,Tizi Ghenif,agent_proposal_independent_review_pending
+15,19,2,M’Kira,TIZI GHENIF,1526,M’Kira,agent_proposal_independent_review_pending
+15,20,1,Makouda,MAKOUDA,1509,Makouda,agent_proposal_independent_review_pending
+15,20,2,Boudjima,MAKOUDA,1555,Boudjima,agent_proposal_independent_review_pending
+15,21,1,Tizi Ouzou,TIZI OUZOU,1501,Tizi Ouzou,agent_proposal_independent_review_pending
+19,1,1,Aïn Arnat,AIN ARNAT,1926,Aïn Arnat,agent_proposal_independent_review_pending
+19,1,2,Aïn Abessa,AIN ARNAT,1914,Aïn Abéssa,agent_proposal_independent_review_pending
+19,1,3,El Ouricia,AIN ARNAT,1937,El Ouricia,agent_proposal_independent_review_pending
+19,1,4,Mezloug,AIN ARNAT,1933,Mezloug,agent_proposal_independent_review_pending
+19,2,1,Beni Aziz,BENI AZIZ,1903,Béni Aziz,agent_proposal_independent_review_pending
+19,2,2,Aïn Sebt,BENI AZIZ,1949,Aïn Sebt,agent_proposal_independent_review_pending
+19,2,3,Maaouia,BENI AZIZ,1912,Maaouia,agent_proposal_independent_review_pending
+19,3,1,Beni Ourtilane,BENI OURTILANE,1922,Béni Ouartilane,agent_proposal_independent_review_pending
+19,3,2,Aïn Legradj,BENI OURTILANE,1913,Aïn Légraj,agent_proposal_independent_review_pending
+19,3,3,Beni Chebana,BENI OURTILANE,1909,Béni Chébana,agent_proposal_independent_review_pending
+19,3,4,Beni Mouhli,BENI OURTILANE,1946,Béni Mouhli,agent_proposal_independent_review_pending
+19,4,1,Bouandas,BOUANDAS,1930,Bouandas,agent_proposal_independent_review_pending
+19,4,2,Bousselam,BOUANDAS,1919,Bousselam,agent_proposal_independent_review_pending
+19,4,3,Aït Tizi,BOUANDAS,1954,Aït Tizi,agent_proposal_independent_review_pending
+19,4,4,Aït Naoual M’Zada,BOUANDAS,1951,Aït Naoual Mezada,agent_proposal_independent_review_pending
+19,5,1,Aïn Oulmène,AIN OULMENE,1928,Aïn Oulmane,agent_proposal_independent_review_pending
+19,5,2,Ouled Si Ahmed,AIN OULMENE,1904,Ouled Si Ahmed,agent_proposal_independent_review_pending
+19,5,3,Ksar El Abtal,AIN OULMENE,1952,Ksar El Abtal,agent_proposal_independent_review_pending
+19,5,4,Guellal,AIN OULMENE,,,identity_unresolved_no_code_binding
+19,6,1,Aïn Azel,AIN AZEL,1940,Aïn Azal,agent_proposal_independent_review_pending
+19,6,2,Beida Bordj,AIN AZEL,1929,Beidha Bordj,agent_proposal_independent_review_pending
+19,6,3,Aïn Lahdjar,AIN AZEL,1918,Aïn Lahdjar,agent_proposal_independent_review_pending
+19,6,4,Bir Haddada,AIN AZEL,1934,Bir Haddada,agent_proposal_independent_review_pending
+19,7,1,El Eulma,EL EULMA,1920,El Eulma,agent_proposal_independent_review_pending
+19,7,2,Bazer Sakra,EL EULMA,1931,Bazer Sakhra,agent_proposal_independent_review_pending
+19,7,3,Guelta Zerga,EL EULMA,1956,Guelta Zerka,agent_proposal_independent_review_pending
+19,8,1,Bougaa,BOUGAA,1943,Bougaa,agent_proposal_independent_review_pending
+19,8,2,Beni Oussine,BOUGAA,,,identity_unresolved_no_code_binding
+19,8,3,Aïn Roua,BOUGAA,1906,Aïn Roua,agent_proposal_independent_review_pending
+19,9,1,Aïn El Kebira,AIN EL KEBIRA,1902,Aïn El Kebira,agent_proposal_independent_review_pending
+19,9,2,Dehamcha,AIN EL KEBIRA,1915,Dehamcha,agent_proposal_independent_review_pending
+19,9,3,Ouled Addouane,AIN EL KEBIRA,1924,Ouled Addouane,agent_proposal_independent_review_pending
+19,10,1,Salah Bey,SALAH BEY,1939,Salah Bey,agent_proposal_independent_review_pending
+19,10,2,Hamma,SALAH BEY,1911,Hamma,agent_proposal_independent_review_pending
+19,10,3,Ouled Tebben,SALAH BEY,1910,Ouled Tebben,agent_proposal_independent_review_pending
+19,10,4,Rasfa,SALAH BEY,1923,Rosfa,agent_proposal_independent_review_pending
+19,10,5,Boutaleb,SALAH BEY,1905,Boutaleb,agent_proposal_independent_review_pending
+19,11,1,Hammam Guergour,HAMMAM GUERGOUR,1950,Hammam Guergour,agent_proposal_independent_review_pending
+19,11,2,Draa Kebila,HAMMAM GUERGOUR,1907,Draa Kebila,agent_proposal_independent_review_pending
+19,12,1,Amoucha,AMOUCHA,1927,Amoucha,agent_proposal_independent_review_pending
+19,12,2,Tizi N’Bchar,AMOUCHA,1938,Tizi N’Béchar,agent_proposal_independent_review_pending
+19,12,3,Oued Bared,AMOUCHA,1957,Oued Él Barad,agent_proposal_independent_review_pending
+19,13,1,Guijel,GUIDJEL,1917,Guidjel,agent_proposal_independent_review_pending
+19,13,2,Ouled Sabor,GUIDJEL,1947,Ouled Sabor,agent_proposal_independent_review_pending
+19,14,1,Babor,BABOR,1916,Babor,agent_proposal_independent_review_pending
+19,14,2,Serdj El Ghoul,BABOR,1935,Serdj El Ghoul,agent_proposal_independent_review_pending
+19,15,1,Hammam Sokhna,HAMMAM SOKHNA,,,identity_unresolved_no_code_binding
+19,15,2,Taya,HAMMAM SOKHNA,1958,Taya,agent_proposal_independent_review_pending
+19,15,3,Telaa,HAMMAM SOKHNA,1960,Tella,agent_proposal_independent_review_pending
+19,16,1,Djemila,DJEMILA,1921,Djemila,agent_proposal_independent_review_pending
+19,16,2,Beni Foudda,DJEMILA,1944,Béni Fouda,agent_proposal_independent_review_pending
+19,17,1,Maoklane,MAOKLANE,1955,Maouaklane,agent_proposal_independent_review_pending
+19,17,2,Tala Ifacene,MAOKLANE,1942,Talaïfacène,agent_proposal_independent_review_pending
+19,18,1,Guenzet,GUENZET,1941,Guenzet,agent_proposal_independent_review_pending
+19,18,2,Harbil,GUENZET,1936,Harbil,agent_proposal_independent_review_pending
+19,19,1,Bir El Arch,BIR EL ARCH,1908,Bir El Arch,agent_proposal_independent_review_pending
+19,19,2,Belaa,BIR EL ARCH,1925,Bélaa,agent_proposal_independent_review_pending
+19,19,3,El Ouldja,BIR EL ARCH,1959,El Ouldja,agent_proposal_independent_review_pending
+19,19,4,Tachouda,BIR EL ARCH,1945,Tachouda,agent_proposal_independent_review_pending
+19,20,1,Sétif,SETIF,1901,Sétif,agent_proposal_independent_review_pending

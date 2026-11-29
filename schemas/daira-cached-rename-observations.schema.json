@@ -1,0 +1,317 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Pending-only cached rename observations, not official PDF or acceptance",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "status",
+    "release_eligible",
+    "chain_complete",
+    "independent_review_pending",
+    "current_assignment_grade",
+    "accepted_identities",
+    "bridges",
+    "arabic_1985_context",
+    "limitations"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "status": {
+      "const": "agent_observed_cached_rename_bridges_only"
+    },
+    "release_eligible": {
+      "const": false
+    },
+    "chain_complete": {
+      "const": false
+    },
+    "independent_review_pending": {
+      "const": true
+    },
+    "current_assignment_grade": {
+      "type": "null"
+    },
+    "accepted_identities": {
+      "const": 0
+    },
+    "bridges": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": [
+          "bridge_id",
+          "wilaya_code_printed",
+          "index_code_1985",
+          "index_name_fr_1985",
+          "annex_member_fr_1991",
+          "annex_row_in_wilaya",
+          "annex_member_ordinal",
+          "instrument_kind",
+          "instrument_date",
+          "issue_year",
+          "issue_number",
+          "publication_date",
+          "old_fr_printed",
+          "new_fr_printed",
+          "old_ar_printed",
+          "new_ar_printed",
+          "fr_page_asset",
+          "ar_page_asset",
+          "issue_cover_asset",
+          "fr_locator",
+          "ar_locator",
+          "article_observed",
+          "register_code_printed_in_rename_act",
+          "valid_from",
+          "index_to_act_old_label_relation",
+          "independent_review_pending",
+          "accepted_identity"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "bridge_id": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "wilaya_code_printed": {
+            "enum": [
+              "15",
+              "19"
+            ]
+          },
+          "index_code_1985": {
+            "enum": [
+              "1556",
+              "1948"
+            ]
+          },
+          "index_name_fr_1985": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "annex_member_fr_1991": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "annex_row_in_wilaya": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "annex_member_ordinal": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "instrument_kind": {
+            "const": "arrêté"
+          },
+          "instrument_date": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "issue_year": {
+            "enum": [
+              1988,
+              1990
+            ]
+          },
+          "issue_number": {
+            "enum": [
+              4,
+              9
+            ]
+          },
+          "publication_date": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "old_fr_printed": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "new_fr_printed": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "old_ar_printed": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "new_ar_printed": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "fr_page_asset": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "ar_page_asset": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "issue_cover_asset": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "fr_locator": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "ar_locator": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "article_observed": {
+            "const": "1"
+          },
+          "register_code_printed_in_rename_act": {
+            "type": "null"
+          },
+          "valid_from": {
+            "type": "null"
+          },
+          "index_to_act_old_label_relation": {
+            "enum": [
+              "same_literal",
+              "distinct_literals_explicit_agent_proposal"
+            ]
+          },
+          "independent_review_pending": {
+            "const": true
+          },
+          "accepted_identity": {
+            "const": false
+          }
+        }
+      },
+      "maxItems": 2
+    },
+    "arabic_1985_context": {
+      "type": "object",
+      "required": [
+        "source",
+        "rows"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "source": {
+          "type": "object",
+          "required": [
+            "file",
+            "sha256",
+            "pdf_page",
+            "printed_page",
+            "evidence_image",
+            "evidence_sha256"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "file": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "sha256": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            "pdf_page": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "printed_page": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "evidence_image": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "evidence_sha256": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            }
+          }
+        },
+        "rows": {
+          "type": "array",
+          "minItems": 3,
+          "items": {
+            "type": "object",
+            "required": [
+              "code_printed",
+              "column",
+              "row_within_wilaya_on_page",
+              "commune_name_ar_printed",
+              "municipal_seat_ar_printed",
+              "purpose"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "code_printed": {
+                "enum": [
+                  "1932",
+                  "1948",
+                  "1953"
+                ]
+              },
+              "column": {
+                "enum": [
+                  "left",
+                  "right"
+                ]
+              },
+              "row_within_wilaya_on_page": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "commune_name_ar_printed": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "municipal_seat_ar_printed": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "purpose": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              }
+            }
+          },
+          "maxItems": 3
+        }
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "\\S"
+      }
+    }
+  }
+}

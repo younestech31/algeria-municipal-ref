@@ -1,0 +1,51 @@
+{
+  "release_eligible": false,
+  "requirement": "These are two unpaired sets, not a rename mapping. Obtain explicit primary identity evidence; municipal seat Sokhna is not a commune-name change.",
+  "status": "primary_identity_evidence_pending",
+  "unpaired_1985_index_rows_not_assigned": [
+    {
+      "code_printed": "1932",
+      "column": "left",
+      "commune_name_printed": "Oum Ladioul",
+      "frozen_1985_name_literal": "Oum Ladioul",
+      "frozen_name_comparison": "same_literal",
+      "row_in_wilaya": 32,
+      "row_on_page": 6,
+      "source": {
+        "evidence_image": "evidence/dairas/continuity/F1985044-p18.png",
+        "evidence_sha256": "77746c3abea020901c9ed48443f71a74729b7963df393abdfec4da3b1056e820",
+        "file": "data/raw/1985/F1985044.pdf",
+        "pdf_page": 18,
+        "printed_page": 1062,
+        "sha256": "bc9f42cbf3d7bb1fc576383ea8d7194d6ae7a06945003b5ede31581e9a48daf2"
+      },
+      "source_id": "index-1985-p18",
+      "table_location": "upper-table",
+      "wilaya_code_printed": "19"
+    },
+    {
+      "code_printed": "1953",
+      "column": "left",
+      "commune_name_printed": "Béni Hocine",
+      "frozen_1985_name_literal": "Béni Hocine",
+      "frozen_name_comparison": "same_literal",
+      "row_in_wilaya": 53,
+      "row_on_page": 27,
+      "source": {
+        "evidence_image": "evidence/dairas/continuity/F1985044-p18.png",
+        "evidence_sha256": "77746c3abea020901c9ed48443f71a74729b7963df393abdfec4da3b1056e820",
+        "file": "data/raw/1985/F1985044.pdf",
+        "pdf_page": 18,
+        "printed_page": 1062,
+        "sha256": "bc9f42cbf3d7bb1fc576383ea8d7194d6ae7a06945003b5ede31581e9a48daf2"
+      },
+      "source_id": "index-1985-p18",
+      "table_location": "upper-table",
+      "wilaya_code_printed": "19"
+    }
+  ],
+  "unresolved_1991_names_not_code_bound": [
+    "Beni Oussine",
+    "Hammam Sokhna"
+  ]
+}

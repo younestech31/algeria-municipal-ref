@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "status": "agent_observed_cached_rename_bridges_only",
+  "release_eligible": false,
+  "chain_complete": false,
+  "independent_review_pending": true,
+  "current_assignment_grade": null,
+  "accepted_identities": 0,
+  "bridges": [
+    {
+      "bridge_id": "oued-ksari-1989",
+      "wilaya_code_printed": "15",
+      "index_code_1985": "1556",
+      "index_name_fr_1985": "Oued Ksari",
+      "annex_member_fr_1991": "Aït Yahia Moussa",
+      "annex_row_in_wilaya": 5,
+      "annex_member_ordinal": 4,
+      "instrument_kind": "arrêté",
+      "instrument_date": "1989-11-12",
+      "issue_year": 1990,
+      "issue_number": 4,
+      "publication_date": "1990-01-24",
+      "old_fr_printed": "Oued Ksari",
+      "new_fr_printed": "Aït Yahia Moussa",
+      "old_ar_printed": "وادي قصاري",
+      "new_ar_printed": "آيت يحي موسى",
+      "fr_page_asset": "evidence/dairas/cached-facsimiles/F1990004_p25.png",
+      "ar_page_asset": "evidence/dairas/cached-facsimiles/A1990004_pg29.png",
+      "issue_cover_asset": "evidence/dairas/cached-facsimiles/F1990004_p01.png",
+      "fr_locator": "left-column/title and article 1 before Oued Gherga act",
+      "ar_locator": "left-column/title and article 1 below Ministry of Interior heading",
+      "article_observed": "1",
+      "register_code_printed_in_rename_act": null,
+      "valid_from": null,
+      "index_to_act_old_label_relation": "same_literal",
+      "independent_review_pending": true,
+      "accepted_identity": false
+    },
+    {
+      "bridge_id": "guellal-1987",
+      "wilaya_code_printed": "19",
+      "index_code_1985": "1948",
+      "index_name_fr_1985": "Guelal Boutaleb",
+      "annex_member_fr_1991": "Guellal",
+      "annex_row_in_wilaya": 5,
+      "annex_member_ordinal": 4,
+      "instrument_kind": "arrêté",
+      "instrument_date": "1987-11-11",
+      "issue_year": 1988,
+      "issue_number": 9,
+      "publication_date": "1988-03-02",
+      "old_fr_printed": "Guellal Boutaleb",
+      "new_fr_printed": "Guellal",
+      "old_ar_printed": "قلال بوطالب",
+      "new_ar_printed": "قلال",
+      "fr_page_asset": "evidence/dairas/cached-facsimiles/F1988009_p14.png",
+      "ar_page_asset": "evidence/dairas/cached-facsimiles/A1988009_pg19.png",
+      "issue_cover_asset": "evidence/dairas/cached-facsimiles/F1988009_p01.png",
+      "fr_locator": "left-column/top title and article 1 before Souk El Begar act",
+      "ar_locator": "title lower right column; preamble continuation and article 1 upper/middle left column",
+      "article_observed": "1",
+      "register_code_printed_in_rename_act": null,
+      "valid_from": null,
+      "index_to_act_old_label_relation": "distinct_literals_explicit_agent_proposal",
+      "independent_review_pending": true,
+      "accepted_identity": false
+    }
+  ],
+  "arabic_1985_context": {
+    "source": {
+      "file": "data/raw/1985/A1985044.pdf",
+      "sha256": "a90f0306f236fea45956377b8eb5944c07f7e3b995db971edaf35fd6bff4bc59",
+      "pdf_page": 25,
+      "printed_page": 1625,
+      "evidence_image": "evidence/dairas/continuity/A1985044-p25.png",
+      "evidence_sha256": "c0a5dcb6e49d5d041fc97e12cdf804cc545a359aafcc80de999a34052b4387ee"
+    },
+    "rows": [
+      {
+        "code_printed": "1932",
+        "column": "right",
+        "row_within_wilaya_on_page": 15,
+        "commune_name_ar_printed": "أم العجول",
+        "municipal_seat_ar_printed": "سخنة",
+        "purpose": "Municipal-seat context only; not a legal rename from Oum Ladioul to Hammam Sokhna."
+      },
+      {
+        "code_printed": "1948",
+        "column": "right",
+        "row_within_wilaya_on_page": 31,
+        "commune_name_ar_printed": "قلال بوطالب",
+        "municipal_seat_ar_printed": "قلال بوطالب",
+        "purpose": "Separate 1985 code/name witness; no code is printed in the 1987 rename act."
+      },
+      {
+        "code_printed": "1953",
+        "column": "left",
+        "row_within_wilaya_on_page": 4,
+        "commune_name_ar_printed": "بني حسين",
+        "municipal_seat_ar_printed": "بني حسين",
+        "purpose": "Preserve the observed old Arabic name; no rename or transliteration bridge to Beni Oussine established."
+      }
+    ]
+  },
+  "limitations": [
+    "These are incremental unaccepted identity proposals supported by cached page facsimiles, not independent approval.",
+    "No complete official PDF binary or government-origin authentication acquired for 1988/1990. PNG hashes never stand in for PDF hashes.",
+    "Instrument dates and publication dates are distinct; no field-level valid_from or four-digit register-code change is inferred.",
+    "Guelal Boutaleb (1985 index) versus Guellal Boutaleb (1987 act) is preserved as a distinct-literal agent proposal, not normalized silently.",
+    "Arabic 1985 context does not promote the deferred Arabic 2026.2 layer or any secondary names.",
+    "The two remaining 1991 names Beni Oussine and Hammam Sokhna stay code-unbound; do not pair by elimination with 1932/1953 or convert municipal seats to commune renames.",
+    "No daira transfer, current assignment or complete 1991–2026 amendment chain is established by a commune-name change.",
+    "Frozen 2026.1, 39 review packets, 539 active tasks and 26 historical Oran tasks are not expanded or accepted."
+  ]
+}

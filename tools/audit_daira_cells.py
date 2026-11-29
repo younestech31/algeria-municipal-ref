@@ -10,9 +10,15 @@ import hashlib
 import io
 import json
 import re
-import unicodedata
 from collections import Counter, defaultdict
 from pathlib import Path
+
+try:  # CLI scripts and importlib-based tests use different import roots.
+    from daira_review_common import (IDENTITIES, PACKET_REGISTRY, identity_sources, identity_binding,
+                                     validate_identity_review, load_packet_paths, norm)
+except ModuleNotFoundError:
+    from tools.daira_review_common import (IDENTITIES, PACKET_REGISTRY, identity_sources, identity_binding,
+                                           validate_identity_review, load_packet_paths, norm)
 
 ROOT = Path(__file__).resolve().parents[1]
 SNAPSHOT = 'extraction/candidates/daira_cells_v1.json'
@@ -25,11 +31,6 @@ def sha(data):
 
 def encoded(obj):
     return (json.dumps(obj, ensure_ascii=False, sort_keys=True, indent=2) + '\n').encode()
-
-
-def norm(text):
-    return ''.join(c.lower() for c in unicodedata.normalize('NFKD', text)
-                   if c.isalpha() and not unicodedata.combining(c))
 
 
 def add_name(index, name, binding):
@@ -65,6 +66,8 @@ def name_indexes(reference, aliases, packets):
             continue
         for group in packet['groups']:
             for commune in group['communes']:
+                if commune.get('identity_basis', {}).get('method') == 'agent_parallel_gazette_identity_bridge_independent_review_pending':
+                    continue  # Consume separately validated explicit bridges, never self-seed them from a packet.
                 final_code = commune['code']
                 if final_code not in expected[year, wilaya]:
                     raise ValueError('Reviewed crosswalk is outside its source-stage wilaya')
@@ -72,8 +75,16 @@ def name_indexes(reference, aliases, packets):
                 add_name(indexes[year, wilaya], commune['name_printed'],
                          {'source_code': event['code']['value'], 'final_code': final_code,
                           'method': 'agent_visual_crosswalk_independent_review_pending',
-                          'basis': [{'file': path, 'pdf_page': packet['source']['pdf_page'], 'table_row': group['table_row']}]})
+                          'basis': [{'file': path, 'pdf_page': group.get('basis', packet['source'])['pdf_page'], 'table_row': group['table_row']}]})
     return indexes, expected
+
+
+def add_identity_bridges(indexes, bridges):
+    for item in bridges:
+        index = indexes[item['year'], item['wilaya_code']]
+        if index.get(norm(item['daira_member_fr'])):
+            raise ValueError('Explicit bridge must not override an existing name binding')
+        add_name(index, item['daira_member_fr'], identity_binding(item))
 
 
 def split_members(cell, index):
@@ -144,10 +155,18 @@ def build(root=ROOT):
         inputs[path] = actual
     aliases = {a['code']: a for a in read('validation/alias_152.json')['resolved']}
     packets = []
-    for path in ('extraction/reviewed_dairas/adrar_2021_fr.json', 'extraction/reviewed_dairas/oran_1991_fr.json',
-                 'extraction/reviewed_dairas/laghouat_2026_fr.json'):
+    read(PACKET_REGISTRY)
+    for path in load_packet_paths(root):
         packets.append((path, read(path)))
+    identity_review = read(IDENTITIES)
+    read('schemas/daira-identity-review.schema.json')
+    bridges = validate_identity_review(identity_review, reference, snapshot)
+    for item in identity_review['records']:
+        for basis in identity_sources(item).values():
+            for artifact in (basis['file'], basis['evidence_image']):
+                inputs[artifact] = sha((root / artifact).read_bytes())
     indexes, expected = name_indexes(reference, aliases, packets)
+    add_identity_bridges(indexes, bridges)
     groups, by_source, issues = [], defaultdict(list), []
     for table in snapshot['tables']:
         key = table['year'], table['wilaya_code']
@@ -182,6 +201,23 @@ def build(root=ROOT):
             for member in group['members']:
                 if member['binding']:
                     candidates_by_final[member['binding']['final_code']].append((group, member, reconciliation))
+    # Check every reviewed group, not only already reported conflicting codes.
+    # A visual packet seeded by candidates is separate evidence, not independent approval.
+    for path, packet in packets:
+        key = packet['source']['year'], packet['wilaya_code']
+        if key not in by_source:
+            continue  # e.g. the historical Oran 1991 packet
+        if len(packet['groups']) != len(by_source[key]):
+            raise ValueError(f'Machine/visual group count disagreement: {path}')
+        for visual in packet['groups']:
+            page = visual.get('basis', packet['source'])['pdf_page']
+            hits = [g for g in by_source[key] if g['source_file'] == packet['source']['file'] and g['pdf_page'] == page and
+                    norm(g['seat_printed']) == norm(visual['seat_printed'])]
+            if len(hits) != 1 or [(m['binding']['final_code'] if m['binding'] else None, norm(m['name_printed']))
+                                 for m in hits[0]['members']] != [(c['code'], norm(c['name_printed'])) for c in visual['communes']]:
+                raise ValueError(f'Machine cells disagree with stored visual group: {path}/{visual["table_row"]}')
+            if 'basis' in visual and visual['basis']['locator'] != f"table:{hits[0]['table_id']}/row:{hits[0]['row']}":
+                raise ValueError(f'Visual group has the wrong source locator: {path}/{visual["table_row"]}')
     confirmed = {code for issue in status['issues'] if issue['state'] == 'open' for code in issue['confirmed_codes']}
     confirmed_seats = {c['code']: g['seat_printed'] for _, p in packets
                        for g in p['groups'] for c in g['communes'] if c['code'] in confirmed}
@@ -219,6 +255,10 @@ def build(root=ROOT):
     if sum(r['status'] == 'visually_documented_conflict_independent_review_pending' for r in audit) != len(confirmed):
         raise ValueError('Known confirmed conflicts must remain represented explicitly')
     counts = dict(Counter(r['status'] for r in audit))
+    visual_codes = {c['code'] for _, packet in packets for g in packet['groups'] for c in g['communes']
+                    if reference['communes'][c['code']]['daira'] is not None and
+                    any(b['file'] == packet['source']['file'] for b in reference['communes'][c['code']]['daira']['basis'])}
+
     active_pairs = {(r['published_source'], r['wilaya_code']) for r in audit}
     active_source_rows = sum((g['source_file'], g['wilaya_code']) in active_pairs for g in groups)
     wilaya_summary = []
@@ -226,20 +266,26 @@ def build(root=ROOT):
         rows = [r for r in audit if r['wilaya_code'] == wilaya]
         wilaya_summary.append({'wilaya_code': wilaya, 'assignments': len(rows),
                                'statuses': dict(Counter(r['status'] for r in rows))})
+    inputs['tools/daira_review_common.py'] = sha((root / 'tools/daira_review_common.py').read_bytes())
     inputs['tools/audit_daira_cells.py'] = sha((root / 'tools/audit_daira_cells.py').read_bytes())
     report = {'schema_version': '1.0', 'version': reference['version'], 'disclaimer': reference['disclaimer'],
               'production_readiness': 'blocked', 'reference_sha256': manifest['reference_sha256'],
               'inputs': inputs, 'machine_snapshot': SNAPSHOT,
               'counts': {'published_fields_in_scope': 539, 'excluded_null_fields': 1002,
+                         'visual_packet_non_null_fields': len(visual_codes),
+                         'non_null_fields_without_full_visual_packet': len(audit) - len(visual_codes),
+                         'candidate_identity_bridges': len(bridges),
                          'source_tables': len(snapshot['tables']), 'source_rows_including_superseded': len(groups),
                          'active_source_rows': active_source_rows,
                          'source_stage_wilaya_pairs': len(by_source),
                          'active_wilayas': len({r['wilaya_code'] for r in audit}),
                          'candidate_statuses': counts, 'current_grade_promotions': 0},
+              'identity_review': identity_review,
               'source_reconciliation': reconciliations, 'wilaya_summary': wilaya_summary, 'assignments': audit,
-              'limitations': ['Candidate differences beyond the existing visual packet are not confirmed errors.',
+              'limitations': ['All 539 non-null fields have agent visual packets, not independent reviewer approval or proven amendment continuity.',
+                              'Parallel Arabic identity bridges bind candidate identities only; they do not certify full table grouping, add Arabic release fields, or prove current continuity.',
                               'Unique name bindings, including documented secondary bridges, are reconstruction candidates, not official printed codes.',
-                              'Cell grouping, multiline seats, and inferred continuations require visual review.',
+                              'Agent-read cell groupings, combined/multiline seats, and inferred continuations still require independent review; Silet Abalessa is retained literally, not legally disambiguated.',
                               'No amendment-continuity search or independent reviewer approval is asserted.']}
     stream = io.StringIO(newline='')
     columns = list(audit[0])
@@ -257,23 +303,26 @@ def build(root=ROOT):
 
 def render(report):
     c = report['counts']
-    lines = ['# تدقيق هندسي مرشح لطبقة الدوائر', '',
-             '> **الإنتاج ما زال محجوباً.** هذه مقارنة آلية بحدود خلايا الجداول، لا إصداراً مصححاً ولا مراجعة بصرية شاملة.', '',
+    lines = ['# تدقيق خلايا الدوائر ومراجعة الوكيل', '',
+             '> **الإنتاج ما زال محجوباً.** هذه مقارنة هندسية موصولة بحزم قراءة للوكيل، لا إصداراً مصححاً ولا مراجعة مستقلة أو توثيقاً وطنياً لجميع الإسنادات.', '',
              report['disclaimer'], '',
              f"شمل التدقيق الإسنادات غير الفارغة الـ**{c['published_fields_in_scope']}** جميعها، في **{c['active_wilayas']} ولاية**. "
-             'لم تُرقَّ أي قيمة ولم يُعدّل الإصدار أو التحذير السابق.', '',
+             'لم تُرقَّ أي قيمة ولم يُعدّل الإصدار؛ التحذير ملف مستقل.', '',
+             f"تغطي حزم القراءة البصرية الكاملة **{c['visual_packet_non_null_fields']} إسناداً** من هذه الحقول؛ "
+             f"يبقى **{c['non_null_fields_without_full_visual_packet']} إسناداً** خارج هذه الحزم. "
+             'اكتمال جسور الهوية لا يساوي اعتماد حدود خلايا جميع الولايات.', '',
              '## نتائج المقارنة، بدرجاتها لا كأخطاء مؤكدة جميعاً', '', '| التصنيف | العدد |', '|---|---:|']
     for key, count in sorted(c['candidate_statuses'].items()):
         lines.append(f'| `{key}` | {count} |')
     confirmed_count = c['candidate_statuses'].get('visually_documented_conflict_independent_review_pending', 0)
-    lines += ['', f'التعارضات المقروءة بصرياً هي {confirmed_count} من حزمتي أدرار والأغواط، وتظل مراجعتها المستقلة معلقة. '
-              'بقية الاختلافات **مرشحات تحتاج تدقيقاً بصرياً**، وليست ترقيات آلية إلى تصحيحات JO.', '',
+    lines += ['', f'التعارضات المقروءة بصرياً هي {confirmed_count} من حزم القراءة المسجلة، وتظل مراجعتها المستقلة معلقة. '
+              'اكتمال القراءة البصرية للوكيل ليس مراجعة مستقلة، ولا ترقية آلية إلى تصحيحات JO.', '',
               '## الطريقة', '',
               '- استخراج خلايا ذات عمودين وفق الخطوط المرسومة من PDF باستخدام إصدار مثبت من PyMuPDF؛ '
               'لا تجميع البلديات وفق أول اسم يشبه المقر.',
-              '- حفظ النص الخام والصفحة والمستطيل لكل صف ولكل خلية. حدود الخلايا آلية وغير معتمدة بعد.',
+              '- حفظ النص الخام والصفحة والمستطيل لكل صف ولكل خلية. الحدود الأولية آلية، وقورنت بحزم الوكيل دون اعتماد مستقل.',
               '- العنوان الأقرب رأسياً في العمود هو مرشح الولاية. استكمال الجدول بلا عنوان في أعلى العمود '
-              'موسوم `reading_order_continuation_needs_review`، لا حقيقة مؤكدة.',
+              'يبقى موسوماً بعلم المرشح الأولي `reading_order_continuation_needs_review`؛ القراءة اللاحقة للوكيل في الحزمة لا تمحو هذا العلم ولا تحل محل المراجعة المستقلة.',
               '- الربط بالرمز داخل ولاية وطبقة زمنية محددتين، دون fuzzy أو قاعدة «الوحيد المتبقي». '
               'ألياس المصدر الثانوي أو الربط البصري يُذكر صراحةً في `binding_method/binding_basis`، ولا يصبح رمزاً رسمياً مطبوعاً.',
               '- صفوف 2021 الخاصة ببسكرة محفوظة في الاستخراج لكنها لا تغلب ملحق 2026 عند مقارنة الإصدار. '
@@ -292,6 +341,16 @@ def render(report):
               '|---|---|---:|---:|---:|---:|---|']
     for r in report['source_reconciliation']:
         lines.append(f"| {r['year']} | {r['wilaya_code']} | {r['groups']} | {r['expected_communes']} | {r['unique_bound_members']} | {len(r['unresolved'])} | {r['complete_unique_name_binding']} |")
+    lines += ['', '## جسور الهوية من الطبعتين — ليست ترقيات حقول', '',
+              'رُبطت الهويات الست مرشحاً بأسانيد صريحة من الطبعتين. خمس منها بالتطابق العربي بين ملحقي 2021/2026؛ '
+              'أما 5303 فبالتطابق مع مؤشر 1985 الذي يطبع «فقارات الزاوية / 1110»، وبالاسم الفرنسي الحرفي نفسه '
+              'في مؤشري 1985 و2021 (1110 ← 5303). لم نحذف فرق المفرد/الجمع في المؤشر الأحدث. '
+              'القراءة للوكيل والمراجعة المستقلة معلقة؛ لا fuzzy ولا قاعدة المتبقي، ولا اعتماد لتجميع الولاية كلها.', '',
+              '| الرمز | قراءة ملحق الدوائر FR | العربية في الدوائر | العربية في المؤشر | الحالة | الأسانيد المصورة |',
+              '|---|---|---|---|---|---|']
+    for item in report['identity_review']['records']:
+        links = ' · '.join(f"[{kind} ص{basis['pdf_page']}](../../{basis['evidence_image']})" for kind, basis in identity_sources(item).items())
+        lines.append(f"| {item['code']} | {item['daira_member_fr']} | {item['daira_member_ar']} | {item['index_name_ar']} | `{item['status']}` | {links} |")
     unresolved = [r for r in report['source_reconciliation'] if r['unresolved']]
     if unresolved:
         lines += ['', '### أسماء لم تُحسم آلياً', '']
@@ -307,7 +366,7 @@ def render(report):
               'المخرجات: `assignments.csv` (صف لكل إسناد)، `groups.json` (خلايا وربط مرشح)، '
               '`report.json` (التغطية والبصمات)، و`SHA256SUMS`.', '',
               '## شرط المتابعة', '',
-              'مراجعة مرئية للخلايا المعنية، ثم حسم الأسماء دون تحويل مطابقة ثانوية إلى دليل رسمي، '
+              'مراجعة مستقلة لحزم الخلايا وجسور الهوية دون تحويل مطابقة ثانوية إلى دليل رسمي، '
               'ومراجعة حالات المقار متعددة الأسطر والاستكمال بين الأعمدة. لا يُرفع التحذير ولا يُنشر إصدار مصحح بمجرد نجاح هذه المقارنة.', '']
     return '\n'.join(lines)
 

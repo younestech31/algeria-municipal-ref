@@ -1,0 +1,297 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Code-free agent historical Tizi Ouzou and Setif baseline observations (not approval)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "status",
+    "release_eligible",
+    "chain_complete",
+    "independent_review_pending",
+    "current_assignment_grade",
+    "instrument",
+    "instrument_date",
+    "gazette_date",
+    "scope",
+    "sources",
+    "wilayas",
+    "later_markers",
+    "literal_reading_notes",
+    "limitations"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "status": {
+      "const": "agent_historical_literal_observations_only"
+    },
+    "release_eligible": {
+      "const": false
+    },
+    "chain_complete": {
+      "const": false
+    },
+    "independent_review_pending": {
+      "const": true
+    },
+    "current_assignment_grade": {
+      "type": "null"
+    },
+    "instrument": {
+      "const": "91-306"
+    },
+    "instrument_date": {
+      "const": "1991-08-24"
+    },
+    "gazette_date": {
+      "const": "1991-09-04"
+    },
+    "scope": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "sources": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "file",
+          "pdf_page",
+          "printed_page",
+          "evidence_image",
+          "sha256",
+          "evidence_sha256"
+        ],
+        "properties": {
+          "file": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "pdf_page": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "printed_page": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "evidence_image": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "evidence_sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        }
+      },
+      "minProperties": 5,
+      "maxProperties": 5
+    },
+    "wilayas": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "wilaya_code_printed",
+          "wilaya_name_printed",
+          "groups"
+        ],
+        "properties": {
+          "wilaya_code_printed": {
+            "enum": [
+              "15",
+              "19"
+            ]
+          },
+          "wilaya_name_printed": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "groups": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "row_in_wilaya",
+                "row_on_page",
+                "source_id",
+                "column",
+                "seat_printed",
+                "members_printed",
+                "kind"
+              ],
+              "properties": {
+                "row_in_wilaya": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "row_on_page": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "source_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "\\S"
+                },
+                "column": {
+                  "enum": [
+                    "left",
+                    "right"
+                  ]
+                },
+                "seat_printed": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "\\S"
+                },
+                "members_printed": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "uniqueItems": true
+                },
+                "kind": {
+                  "const": "literal_cell"
+                }
+              }
+            }
+          }
+        }
+      },
+      "maxItems": 2
+    },
+    "later_markers": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "marker_id",
+          "instrument",
+          "source_id",
+          "column",
+          "locator",
+          "marker_printed",
+          "selected_wilayas_within_printed_range",
+          "members_printed",
+          "kind",
+          "expanded"
+        ],
+        "properties": {
+          "marker_id": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "instrument": {
+            "enum": [
+              "21-198",
+              "26-253"
+            ]
+          },
+          "source_id": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "column": {
+            "const": "left"
+          },
+          "locator": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "marker_printed": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "selected_wilayas_within_printed_range": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "enum": [
+                "15",
+                "19"
+              ]
+            },
+            "uniqueItems": true
+          },
+          "members_printed": {
+            "type": "array",
+            "maxItems": 0
+          },
+          "kind": {
+            "const": "unchanged_range_marker"
+          },
+          "expanded": {
+            "const": false
+          }
+        }
+      },
+      "maxItems": 3
+    },
+    "literal_reading_notes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "wilaya_code_printed",
+          "row_in_wilaya",
+          "note"
+        ],
+        "properties": {
+          "wilaya_code_printed": {
+            "enum": [
+              "15",
+              "19"
+            ]
+          },
+          "row_in_wilaya": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "note": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        }
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "\\S"
+      }
+    }
+  }
+}

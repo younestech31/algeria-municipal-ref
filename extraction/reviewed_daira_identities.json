@@ -1,0 +1,289 @@
+{
+  "schema_version": "1.0",
+  "review_method": "agent_visual_parallel_gazette_transcription",
+  "independent_review_pending": true,
+  "release_eligible": false,
+  "current_assignment_grade": null,
+  "records": [
+    {
+      "code": "1105",
+      "year": 2021,
+      "wilaya_code": "11",
+      "group_id": "2021:9:3:2",
+      "status": "matched_parallel_arabic",
+      "daira_member_fr": "Idelès",
+      "daira_seat_fr": "Tazrouk",
+      "daira_member_ar": "إدلس",
+      "index_name_ar": "إدلس",
+      "index_name_fr": "Idlès",
+      "sources": {
+        "daira_fr": {
+          "file": "data/raw/2021/F2021038.pdf",
+          "pdf_page": 9,
+          "printed_page": 9,
+          "evidence_image": "evidence/dairas/identity-research/F2021038-p09.png",
+          "locator": "2021:9:3:2"
+        },
+        "daira_ar": {
+          "file": "data/raw/2021/A2021038.pdf",
+          "pdf_page": 10,
+          "printed_page": 10,
+          "evidence_image": "evidence/dairas/identity-research/A2021038-p10.png",
+          "locator": "wilaya:11/member:إدلس"
+        },
+        "index_ar": {
+          "file": "data/raw/2021/A2021079.pdf",
+          "pdf_page": 17,
+          "printed_page": 17,
+          "evidence_image": "evidence/dairas/identity-research/A2021079-p17.png",
+          "locator": "commune:1105"
+        },
+        "index_fr": {
+          "file": "data/raw/2021/F2021079.pdf",
+          "pdf_page": 15,
+          "printed_page": 15,
+          "evidence_image": "evidence/dairas/identity-research/F2021079-p15.png",
+          "locator": "commune:1105"
+        }
+      },
+      "note": "Exact Arabic member identity through the parallel daira annex and explicit printed code in the Arabic municipal index, cross-checked against the French municipal-index code. This binds identity only; no independent approval or legal continuity."
+    },
+    {
+      "code": "5210",
+      "year": 2021,
+      "wilaya_code": "52",
+      "group_id": "2021:10:6:1",
+      "status": "matched_parallel_arabic",
+      "daira_member_fr": "Tamter",
+      "daira_seat_fr": "Beni Abbès",
+      "daira_member_ar": "تامترت",
+      "index_name_ar": "تامترت",
+      "index_name_fr": "Tamtert",
+      "sources": {
+        "daira_fr": {
+          "file": "data/raw/2021/F2021038.pdf",
+          "pdf_page": 10,
+          "printed_page": 10,
+          "evidence_image": "evidence/dairas/identity-research/F2021038-p10.png",
+          "locator": "2021:10:6:1"
+        },
+        "daira_ar": {
+          "file": "data/raw/2021/A2021038.pdf",
+          "pdf_page": 11,
+          "printed_page": 11,
+          "evidence_image": "evidence/dairas/identity-research/A2021038-p11.png",
+          "locator": "wilaya:52/member:تامترت"
+        },
+        "index_ar": {
+          "file": "data/raw/2021/A2021079.pdf",
+          "pdf_page": 20,
+          "printed_page": 20,
+          "evidence_image": "evidence/dairas/identity-research/A2021079-p20.png",
+          "locator": "commune:5210"
+        },
+        "index_fr": {
+          "file": "data/raw/2021/F2021079.pdf",
+          "pdf_page": 18,
+          "printed_page": 18,
+          "evidence_image": "evidence/dairas/identity-research/F2021079-p18.png",
+          "locator": "commune:5210"
+        }
+      },
+      "note": "Exact Arabic member identity through the parallel daira annex and explicit printed code in the Arabic municipal index, cross-checked against the French municipal-index code. This binds identity only; no independent approval or legal continuity."
+    },
+    {
+      "code": "5303",
+      "year": 2021,
+      "wilaya_code": "53",
+      "group_id": "2021:10:7:1",
+      "status": "matched_parallel_arabic_historical_index",
+      "daira_member_fr": "Fouggaret Ezzaouia",
+      "daira_seat_fr": "In Salah",
+      "daira_member_ar": "فقارات الزاوية",
+      "index_name_ar": "فقارة الزاوية",
+      "index_name_fr": "Foggaret Ezzaouia",
+      "sources": {
+        "daira_fr": {
+          "file": "data/raw/2021/F2021038.pdf",
+          "pdf_page": 10,
+          "printed_page": 10,
+          "evidence_image": "evidence/dairas/identity-research/F2021038-p10.png",
+          "locator": "2021:10:7:1"
+        },
+        "daira_ar": {
+          "file": "data/raw/2021/A2021038.pdf",
+          "pdf_page": 11,
+          "printed_page": 11,
+          "evidence_image": "evidence/dairas/identity-research/A2021038-p11.png",
+          "locator": "wilaya:53/member:فقارات الزاوية"
+        },
+        "index_ar": {
+          "file": "data/raw/2021/A2021079.pdf",
+          "pdf_page": 21,
+          "printed_page": 21,
+          "evidence_image": "evidence/dairas/identity-research/A2021079-p21.png",
+          "locator": "commune:5303"
+        },
+        "index_fr": {
+          "file": "data/raw/2021/F2021079.pdf",
+          "pdf_page": 18,
+          "printed_page": 18,
+          "evidence_image": "evidence/dairas/identity-research/F2021079-p18.png",
+          "locator": "commune:5303"
+        }
+      },
+      "note": "The 2021 Arabic daira member فقارات الزاوية matches the 1985 Arabic municipal-index name literally, printed with code 1110 (PDF p19 / printed1619). The parallel 1985 French index prints Foggaret Ezzaouia /1110 (PDF p13 / printed1057); the 2021 French index prints the identical French name /5303. This is an explicit historical bilingual name/code bridge, not singularization of the differing 2021 Arabic index, not fuzzy matching, not a legacy-daira inference. All six citations and the 1985-to-2021 indexed code history remain auditable; independent review and continuity are still pending.",
+      "historical_index": {
+        "year": 1985,
+        "source_code": "1110",
+        "index_name_ar": "فقارات الزاوية",
+        "index_name_fr": "Foggaret Ezzaouia",
+        "sources": {
+          "index_ar": {
+            "file": "data/raw/1985/A1985044.pdf",
+            "pdf_page": 19,
+            "printed_page": 1619,
+            "evidence_image": "evidence/dairas/identity-research/A1985044-p19.png",
+            "locator": "commune:1110"
+          },
+          "index_fr": {
+            "file": "data/raw/1985/F1985044.pdf",
+            "pdf_page": 13,
+            "printed_page": 1057,
+            "evidence_image": "evidence/dairas/identity-research/F1985044-p13.png",
+            "locator": "commune:1110"
+          }
+        }
+      }
+    },
+    {
+      "code": "5509",
+      "year": 2021,
+      "wilaya_code": "55",
+      "group_id": "2021:11:1:4",
+      "status": "matched_parallel_arabic",
+      "daira_member_fr": "Temacine",
+      "daira_seat_fr": "Temacine",
+      "daira_member_ar": "تماسين",
+      "index_name_ar": "تماسين",
+      "index_name_fr": "Tamacine",
+      "sources": {
+        "daira_fr": {
+          "file": "data/raw/2021/F2021038.pdf",
+          "pdf_page": 11,
+          "printed_page": 11,
+          "evidence_image": "evidence/dairas/identity-research/F2021038-p11.png",
+          "locator": "2021:11:1:4"
+        },
+        "daira_ar": {
+          "file": "data/raw/2021/A2021038.pdf",
+          "pdf_page": 12,
+          "printed_page": 12,
+          "evidence_image": "evidence/dairas/identity-research/A2021038-p12.png",
+          "locator": "wilaya:55/member:تماسين"
+        },
+        "index_ar": {
+          "file": "data/raw/2021/A2021079.pdf",
+          "pdf_page": 21,
+          "printed_page": 21,
+          "evidence_image": "evidence/dairas/identity-research/A2021079-p21.png",
+          "locator": "commune:5509"
+        },
+        "index_fr": {
+          "file": "data/raw/2021/F2021079.pdf",
+          "pdf_page": 19,
+          "printed_page": 19,
+          "evidence_image": "evidence/dairas/identity-research/F2021079-p19.png",
+          "locator": "commune:5509"
+        }
+      },
+      "note": "Exact Arabic member identity through the parallel daira annex and explicit printed code in the Arabic municipal index, cross-checked against the French municipal-index code. This binds identity only; no independent approval or legal continuity."
+    },
+    {
+      "code": "5602",
+      "year": 2021,
+      "wilaya_code": "56",
+      "group_id": "2021:11:2:1",
+      "status": "matched_parallel_arabic",
+      "daira_member_fr": "Bordj El Houasse",
+      "daira_seat_fr": "Djanet",
+      "daira_member_ar": "برج الحواس",
+      "index_name_ar": "برج الحواس",
+      "index_name_fr": "Bordj El Haouasse",
+      "sources": {
+        "daira_fr": {
+          "file": "data/raw/2021/F2021038.pdf",
+          "pdf_page": 11,
+          "printed_page": 11,
+          "evidence_image": "evidence/dairas/identity-research/F2021038-p11.png",
+          "locator": "2021:11:2:1"
+        },
+        "daira_ar": {
+          "file": "data/raw/2021/A2021038.pdf",
+          "pdf_page": 12,
+          "printed_page": 12,
+          "evidence_image": "evidence/dairas/identity-research/A2021038-p12.png",
+          "locator": "wilaya:56/member:برج الحواس"
+        },
+        "index_ar": {
+          "file": "data/raw/2021/A2021079.pdf",
+          "pdf_page": 22,
+          "printed_page": 22,
+          "evidence_image": "evidence/dairas/identity-research/A2021079-p22.png",
+          "locator": "commune:5602"
+        },
+        "index_fr": {
+          "file": "data/raw/2021/F2021079.pdf",
+          "pdf_page": 19,
+          "printed_page": 19,
+          "evidence_image": "evidence/dairas/identity-research/F2021079-p19.png",
+          "locator": "commune:5602"
+        }
+      },
+      "note": "Exact Arabic member identity through the parallel daira annex and explicit printed code in the Arabic municipal index, cross-checked against the French municipal-index code. This binds identity only; no independent approval or legal continuity."
+    },
+    {
+      "code": "1727",
+      "year": 2026,
+      "wilaya_code": "17",
+      "group_id": "2026:13:1:6",
+      "status": "matched_parallel_arabic",
+      "daira_member_fr": "Béni Yaagoub",
+      "daira_seat_fr": "Charef",
+      "daira_member_ar": "بن يعقوب",
+      "index_name_ar": "بن يعقوب",
+      "index_name_fr": "Ben Yaagoub",
+      "sources": {
+        "daira_fr": {
+          "file": "data/raw/2026/F2026052.pdf",
+          "pdf_page": 13,
+          "printed_page": 13,
+          "evidence_image": "evidence/dairas/identity-research/F2026052-p13.png",
+          "locator": "2026:13:1:6"
+        },
+        "daira_ar": {
+          "file": "data/raw/2026/A2026052.pdf",
+          "pdf_page": 14,
+          "printed_page": 14,
+          "evidence_image": "evidence/dairas/identity-research/A2026052-p14.png",
+          "locator": "wilaya:17/member:بن يعقوب"
+        },
+        "index_ar": {
+          "file": "data/raw/2026/A2026058.pdf",
+          "pdf_page": 17,
+          "printed_page": 17,
+          "evidence_image": "evidence/dairas/identity-research/A2026058-p17.png",
+          "locator": "commune:1727"
+        },
+        "index_fr": {
+          "file": "data/raw/2026/F2026058.pdf",
+          "pdf_page": 18,
+          "printed_page": 18,
+          "evidence_image": "evidence/dairas/identity-research/F2026058-p18.png",
+          "locator": "commune:1727"
+        }
+      },
+      "note": "Exact Arabic member identity through the parallel daira annex and explicit printed code in the Arabic municipal index, cross-checked against the French municipal-index code. This binds identity only; no independent approval or legal continuity."
+    }
+  ]
+}

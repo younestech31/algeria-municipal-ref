@@ -1,0 +1,19 @@
+{
+  "no_code_bindings_or_identity_approval": true,
+  "release_eligible": false,
+  "requests": [
+    {
+      "issue": "60/2022",
+      "publication_date_hint": "2022-09-18",
+      "purpose": "Original investment-zone list: verify SETIF row and exact legal scope.",
+      "url_hint": "https://www.joradp.dz/FTP/jo-francais/2022/F2022060.pdf"
+    },
+    {
+      "issue": "65/2022",
+      "publication_date_hint": "2022-09-28",
+      "purpose": "Locate rectificatif itself. The corrected page41 is in the original issue, not a verified page locator in JO65.",
+      "url_hint": "https://www.joradp.dz/FTP/jo-francais/2022/F2022065.pdf"
+    }
+  ],
+  "status": "primary_acquisition_pending"
+}

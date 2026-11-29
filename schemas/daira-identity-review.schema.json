@@ -1,0 +1,369 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:dz-communes:daira-identity-review:1.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "review_method",
+    "independent_review_pending",
+    "release_eligible",
+    "current_assignment_grade",
+    "records"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "review_method": {
+      "const": "agent_visual_parallel_gazette_transcription"
+    },
+    "independent_review_pending": {
+      "const": true
+    },
+    "release_eligible": {
+      "const": false
+    },
+    "current_assignment_grade": {
+      "type": "null"
+    },
+    "records": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "code",
+          "year",
+          "wilaya_code",
+          "group_id",
+          "status",
+          "daira_member_fr",
+          "daira_seat_fr",
+          "daira_member_ar",
+          "index_name_ar",
+          "index_name_fr",
+          "note",
+          "sources"
+        ],
+        "properties": {
+          "code": {
+            "type": "string",
+            "pattern": "^[0-9]{4}$"
+          },
+          "year": {
+            "enum": [
+              2021,
+              2026
+            ]
+          },
+          "wilaya_code": {
+            "type": "string",
+            "pattern": "^[0-9]{2}$"
+          },
+          "group_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "enum": [
+              "matched_parallel_arabic",
+              "pending_additional_identity_evidence",
+              "matched_parallel_arabic_historical_index"
+            ]
+          },
+          "daira_member_fr": {
+            "type": "string",
+            "minLength": 1
+          },
+          "daira_seat_fr": {
+            "type": "string",
+            "minLength": 1
+          },
+          "daira_member_ar": {
+            "type": "string",
+            "minLength": 1
+          },
+          "index_name_ar": {
+            "type": "string",
+            "minLength": 1
+          },
+          "index_name_fr": {
+            "type": "string",
+            "minLength": 1
+          },
+          "note": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sources": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "daira_fr",
+              "daira_ar",
+              "index_fr",
+              "index_ar"
+            ],
+            "properties": {
+              "daira_fr": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "file",
+                  "pdf_page",
+                  "printed_page",
+                  "evidence_image",
+                  "locator"
+                ],
+                "properties": {
+                  "file": {
+                    "type": "string",
+                    "pattern": "^data/raw/.+\\.pdf$"
+                  },
+                  "pdf_page": {
+                    "type": "integer",
+                    "minimum": 1
+                  },
+                  "printed_page": {
+                    "type": "integer",
+                    "minimum": 1
+                  },
+                  "evidence_image": {
+                    "type": "string",
+                    "pattern": "^evidence/dairas/identity-research/.+\\.png$"
+                  },
+                  "locator": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                }
+              },
+              "daira_ar": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "file",
+                  "pdf_page",
+                  "printed_page",
+                  "evidence_image",
+                  "locator"
+                ],
+                "properties": {
+                  "file": {
+                    "type": "string",
+                    "pattern": "^data/raw/.+\\.pdf$"
+                  },
+                  "pdf_page": {
+                    "type": "integer",
+                    "minimum": 1
+                  },
+                  "printed_page": {
+                    "type": "integer",
+                    "minimum": 1
+                  },
+                  "evidence_image": {
+                    "type": "string",
+                    "pattern": "^evidence/dairas/identity-research/.+\\.png$"
+                  },
+                  "locator": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                }
+              },
+              "index_fr": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "file",
+                  "pdf_page",
+                  "printed_page",
+                  "evidence_image",
+                  "locator"
+                ],
+                "properties": {
+                  "file": {
+                    "type": "string",
+                    "pattern": "^data/raw/.+\\.pdf$"
+                  },
+                  "pdf_page": {
+                    "type": "integer",
+                    "minimum": 1
+                  },
+                  "printed_page": {
+                    "type": "integer",
+                    "minimum": 1
+                  },
+                  "evidence_image": {
+                    "type": "string",
+                    "pattern": "^evidence/dairas/identity-research/.+\\.png$"
+                  },
+                  "locator": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                }
+              },
+              "index_ar": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "file",
+                  "pdf_page",
+                  "printed_page",
+                  "evidence_image",
+                  "locator"
+                ],
+                "properties": {
+                  "file": {
+                    "type": "string",
+                    "pattern": "^data/raw/.+\\.pdf$"
+                  },
+                  "pdf_page": {
+                    "type": "integer",
+                    "minimum": 1
+                  },
+                  "printed_page": {
+                    "type": "integer",
+                    "minimum": 1
+                  },
+                  "evidence_image": {
+                    "type": "string",
+                    "pattern": "^evidence/dairas/identity-research/.+\\.png$"
+                  },
+                  "locator": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                }
+              }
+            }
+          },
+          "historical_index": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "year",
+              "source_code",
+              "index_name_ar",
+              "index_name_fr",
+              "sources"
+            ],
+            "properties": {
+              "year": {
+                "type": "integer",
+                "minimum": 1900
+              },
+              "source_code": {
+                "type": "string",
+                "pattern": "^[0-9]{4}$"
+              },
+              "index_name_ar": {
+                "type": "string",
+                "minLength": 1
+              },
+              "index_name_fr": {
+                "type": "string",
+                "minLength": 1
+              },
+              "sources": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "index_fr",
+                  "index_ar"
+                ],
+                "properties": {
+                  "index_fr": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "file",
+                      "pdf_page",
+                      "printed_page",
+                      "evidence_image",
+                      "locator"
+                    ],
+                    "properties": {
+                      "file": {
+                        "type": "string",
+                        "pattern": "^data/raw/.+\\.pdf$"
+                      },
+                      "pdf_page": {
+                        "type": "integer",
+                        "minimum": 1
+                      },
+                      "printed_page": {
+                        "type": "integer",
+                        "minimum": 1
+                      },
+                      "evidence_image": {
+                        "type": "string",
+                        "pattern": "^evidence/dairas/identity-research/.+\\.png$"
+                      },
+                      "locator": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    }
+                  },
+                  "index_ar": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "file",
+                      "pdf_page",
+                      "printed_page",
+                      "evidence_image",
+                      "locator"
+                    ],
+                    "properties": {
+                      "file": {
+                        "type": "string",
+                        "pattern": "^data/raw/.+\\.pdf$"
+                      },
+                      "pdf_page": {
+                        "type": "integer",
+                        "minimum": 1
+                      },
+                      "printed_page": {
+                        "type": "integer",
+                        "minimum": 1
+                      },
+                      "evidence_image": {
+                        "type": "string",
+                        "pattern": "^evidence/dairas/identity-research/.+\\.png$"
+                      },
+                      "locator": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "status": {
+                  "const": "matched_parallel_arabic_historical_index"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "historical_index"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

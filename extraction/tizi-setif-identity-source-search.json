@@ -1,0 +1,230 @@
+{
+  "schema_version": "1.0",
+  "status": "bounded_secondary_navigation_only",
+  "release_eligible": false,
+  "chain_complete": false,
+  "independent_review_pending": true,
+  "primary_identity_evidence_found": false,
+  "repository": "lexifina/algeria-law",
+  "as_of": "2026-11-28",
+  "queries": [
+    {
+      "query": "repo:lexifina/algeria-law \"Oued Ksari\"",
+      "total_count": 0,
+      "returned_count": 0,
+      "incomplete_results": false,
+      "results": []
+    },
+    {
+      "query": "repo:lexifina/algeria-law \"Guelal Boutaleb\"",
+      "total_count": 1,
+      "returned_count": 1,
+      "incomplete_results": false,
+      "results": [
+        {
+          "path": "decret-executif/2014/14-136/art-001.md",
+          "git_blob_sha": "c5027e731c6b9d2c2aba782fc5fe62ef60be1962",
+          "git_blob_api_url": "https://api.github.com/repos/lexifina/algeria-law/git/blobs/c5027e731c6b9d2c2aba782fc5fe62ef60be1962",
+          "html_url_at_search": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/decret-executif/2014/14-136/art-001.md",
+          "classification": "reviewed_secondary_sectoral_reference_not_rename_bridge",
+          "primary_verified": false,
+          "content_sha256": "971b42091f23bf51beaafa096b324dbada0b3c9f006e89ac8aeb925a800199a0",
+          "excerpt": "le présent décret a pour objet de déclarer d'utilité publique l'opération relative à la réalisation de lignes hautes et très hautes tensions",
+          "matched_context": "186. Coupure à Guelal Boutaleb 2 de la ligne 60 kV Sétif Sud - Ain Oulmène.",
+          "review_scope": "Only this secondary article text was read; not a primary gazette or full-instrument legal review."
+        }
+      ]
+    },
+    {
+      "query": "repo:lexifina/algeria-law \"dénomination\" \"communes\"",
+      "total_count": 16,
+      "returned_count": 16,
+      "incomplete_results": false,
+      "results": [
+        {
+          "path": "decret-executif/2023/23-91/art-002.md",
+          "git_blob_sha": "01831f9e0487d691900f7bf8420b36dd3ebf33c3",
+          "git_blob_api_url": "https://api.github.com/repos/lexifina/algeria-law/git/blobs/01831f9e0487d691900f7bf8420b36dd3ebf33c3",
+          "html_url_at_search": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/decret-executif/2023/23-91/art-002.md",
+          "classification": "unreviewed_secondary_search_hit_not_identity_evidence",
+          "primary_verified": false
+        },
+        {
+          "path": "arrete/2019/08/20-portant-declaration-et-delimitation-des-parcs/texte.md",
+          "git_blob_sha": "56156a2852f60602c7f0c522a5f63b41f6f2640e",
+          "git_blob_api_url": "https://api.github.com/repos/lexifina/algeria-law/git/blobs/56156a2852f60602c7f0c522a5f63b41f6f2640e",
+          "html_url_at_search": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/arrete/2019/08/20-portant-declaration-et-delimitation-des-parcs/texte.md",
+          "classification": "unreviewed_secondary_search_hit_not_identity_evidence",
+          "primary_verified": false
+        },
+        {
+          "path": "decret-executif/2024/24-74/visas.md",
+          "git_blob_sha": "d77dca77503231210e1dac84c4d250ae42d623f1",
+          "git_blob_api_url": "https://api.github.com/repos/lexifina/algeria-law/git/blobs/d77dca77503231210e1dac84c4d250ae42d623f1",
+          "html_url_at_search": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/decret-executif/2024/24-74/visas.md",
+          "classification": "unreviewed_secondary_search_hit_not_identity_evidence",
+          "primary_verified": false
+        },
+        {
+          "path": "decret-executif/2021/21-224/art-008.md",
+          "git_blob_sha": "3d25b3b04342436a64b346fa1c815ef89584fec3",
+          "git_blob_api_url": "https://api.github.com/repos/lexifina/algeria-law/git/blobs/3d25b3b04342436a64b346fa1c815ef89584fec3",
+          "html_url_at_search": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/decret-executif/2021/21-224/art-008.md",
+          "classification": "unreviewed_secondary_search_hit_not_identity_evidence",
+          "primary_verified": false
+        },
+        {
+          "path": "arrete/2009/02/17-fixant-les-procedures-de-traitement-et-la/art-014.md",
+          "git_blob_sha": "4c5e19bc7411d540de107bff3cbcfca07635cc5b",
+          "git_blob_api_url": "https://api.github.com/repos/lexifina/algeria-law/git/blobs/4c5e19bc7411d540de107bff3cbcfca07635cc5b",
+          "html_url_at_search": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/arrete/2009/02/17-fixant-les-procedures-de-traitement-et-la/art-014.md",
+          "classification": "unreviewed_secondary_search_hit_not_identity_evidence",
+          "primary_verified": false
+        },
+        {
+          "path": "arrete/2004/12/25-modifiant-et-completant-l-arrete/visas.md",
+          "git_blob_sha": "8005b23280750c7cbf2c54225e5af6118bb59026",
+          "git_blob_api_url": "https://api.github.com/repos/lexifina/algeria-law/git/blobs/8005b23280750c7cbf2c54225e5af6118bb59026",
+          "html_url_at_search": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/arrete/2004/12/25-modifiant-et-completant-l-arrete/visas.md",
+          "classification": "unreviewed_secondary_search_hit_not_identity_evidence",
+          "primary_verified": false
+        },
+        {
+          "path": "arrete/2013/12/05-fixant-la-liste-des-etablissements-publics/visas.md",
+          "git_blob_sha": "893461721bd8bf82359f5491e17e545667944148",
+          "git_blob_api_url": "https://api.github.com/repos/lexifina/algeria-law/git/blobs/893461721bd8bf82359f5491e17e545667944148",
+          "html_url_at_search": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/arrete/2013/12/05-fixant-la-liste-des-etablissements-publics/visas.md",
+          "classification": "unreviewed_secondary_search_hit_not_identity_evidence",
+          "primary_verified": false
+        },
+        {
+          "path": "arrete/2005/10/30-modifiant-et-completant-l-arrete/visas.md",
+          "git_blob_sha": "96d0a6bd7e6f3fe2d48a49b9dc86c09f7f690ccf",
+          "git_blob_api_url": "https://api.github.com/repos/lexifina/algeria-law/git/blobs/96d0a6bd7e6f3fe2d48a49b9dc86c09f7f690ccf",
+          "html_url_at_search": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/arrete/2005/10/30-modifiant-et-completant-l-arrete/visas.md",
+          "classification": "unreviewed_secondary_search_hit_not_identity_evidence",
+          "primary_verified": false
+        },
+        {
+          "path": "arrete/2022/01/25-fixant-la-liste-des-etablissements-publics-de/visas.md",
+          "git_blob_sha": "ac1d0a76e4a848ef21fbbc41f2cab028ba3e1f19",
+          "git_blob_api_url": "https://api.github.com/repos/lexifina/algeria-law/git/blobs/ac1d0a76e4a848ef21fbbc41f2cab028ba3e1f19",
+          "html_url_at_search": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/arrete/2022/01/25-fixant-la-liste-des-etablissements-publics-de/visas.md",
+          "classification": "unreviewed_secondary_search_hit_not_identity_evidence",
+          "primary_verified": false
+        },
+        {
+          "path": "arrete/2009/09/16-fixant-la-liste-des-etablissements-publics/visas.md",
+          "git_blob_sha": "0049717783d39295520323eb468b98ecd577ef36",
+          "git_blob_api_url": "https://api.github.com/repos/lexifina/algeria-law/git/blobs/0049717783d39295520323eb468b98ecd577ef36",
+          "html_url_at_search": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/arrete/2009/09/16-fixant-la-liste-des-etablissements-publics/visas.md",
+          "classification": "unreviewed_secondary_search_hit_not_identity_evidence",
+          "primary_verified": false
+        },
+        {
+          "path": "arrete/2007/02/18-modifiant-et-completant-l-arrete-du-9-dhou-el/art-010.md",
+          "git_blob_sha": "5b9426cb8fe7a78389926b858e89d46d16c70075",
+          "git_blob_api_url": "https://api.github.com/repos/lexifina/algeria-law/git/blobs/5b9426cb8fe7a78389926b858e89d46d16c70075",
+          "html_url_at_search": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/arrete/2007/02/18-modifiant-et-completant-l-arrete-du-9-dhou-el/art-010.md",
+          "classification": "unreviewed_secondary_search_hit_not_identity_evidence",
+          "primary_verified": false
+        },
+        {
+          "path": "arrete/2004/03/03-fixant-le-cadre-d-organisation-de-la-formation/visas.md",
+          "git_blob_sha": "53731f9132d4f5550687fb7d403ff20498fac2ca",
+          "git_blob_api_url": "https://api.github.com/repos/lexifina/algeria-law/git/blobs/53731f9132d4f5550687fb7d403ff20498fac2ca",
+          "html_url_at_search": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/arrete/2004/03/03-fixant-le-cadre-d-organisation-de-la-formation/visas.md",
+          "classification": "unreviewed_secondary_search_hit_not_identity_evidence",
+          "primary_verified": false
+        },
+        {
+          "path": "arrete/2004/03/01-fixant-le-cadre-d-organisation-de-la-formation-2/visas.md",
+          "git_blob_sha": "ce40923554831079beaad5c3c63daa9b29057f14",
+          "git_blob_api_url": "https://api.github.com/repos/lexifina/algeria-law/git/blobs/ce40923554831079beaad5c3c63daa9b29057f14",
+          "html_url_at_search": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/arrete/2004/03/01-fixant-le-cadre-d-organisation-de-la-formation-2/visas.md",
+          "classification": "unreviewed_secondary_search_hit_not_identity_evidence",
+          "primary_verified": false
+        },
+        {
+          "path": "arrete/2004/02/03-fixant-le-cadre-d-organisation-de-la-formation/visas.md",
+          "git_blob_sha": "2c910a63a2d0684a16ce48e2f31343795280a0fc",
+          "git_blob_api_url": "https://api.github.com/repos/lexifina/algeria-law/git/blobs/2c910a63a2d0684a16ce48e2f31343795280a0fc",
+          "html_url_at_search": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/arrete/2004/02/03-fixant-le-cadre-d-organisation-de-la-formation/visas.md",
+          "classification": "unreviewed_secondary_search_hit_not_identity_evidence",
+          "primary_verified": false
+        },
+        {
+          "path": "arrete/2007/11/05-determinant-les-caracteristiques-techniques-du/art-003.md",
+          "git_blob_sha": "88e806c780fc6acf192a49e3f7318f76d9830660",
+          "git_blob_api_url": "https://api.github.com/repos/lexifina/algeria-law/git/blobs/88e806c780fc6acf192a49e3f7318f76d9830660",
+          "html_url_at_search": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/arrete/2007/11/05-determinant-les-caracteristiques-techniques-du/art-003.md",
+          "classification": "unreviewed_secondary_search_hit_not_identity_evidence",
+          "primary_verified": false
+        },
+        {
+          "path": "arrete/2021/06/16-portant-homologation-des-indices-des-salaires/art-002.md",
+          "git_blob_sha": "464ea98ad90f4c347bf14014b4208090cb6e3ec5",
+          "git_blob_api_url": "https://api.github.com/repos/lexifina/algeria-law/git/blobs/464ea98ad90f4c347bf14014b4208090cb6e3ec5",
+          "html_url_at_search": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/arrete/2021/06/16-portant-homologation-des-indices-des-salaires/art-002.md",
+          "classification": "unreviewed_secondary_search_hit_not_identity_evidence",
+          "primary_verified": false
+        }
+      ]
+    },
+    {
+      "query": "repo:lexifina/algeria-law \"Hocine\" \"commune\"",
+      "total_count": 4,
+      "returned_count": 4,
+      "incomplete_results": false,
+      "results": [
+        {
+          "path": "decret-executif/2013/13-323/art-002.md",
+          "git_blob_sha": "a607ce74f89639b15df88fd3dd1efc3eb63db908",
+          "git_blob_api_url": "https://api.github.com/repos/lexifina/algeria-law/git/blobs/a607ce74f89639b15df88fd3dd1efc3eb63db908",
+          "html_url_at_search": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/decret-executif/2013/13-323/art-002.md",
+          "classification": "unreviewed_secondary_search_hit_not_identity_evidence",
+          "primary_verified": false
+        },
+        {
+          "path": "arrete/2017/06/17-portant-ouverture-d-instance-de-classement-de-l/art-002.md",
+          "git_blob_sha": "f35751e11e9013c4f8eec8a1eddf22d159ef0372",
+          "git_blob_api_url": "https://api.github.com/repos/lexifina/algeria-law/git/blobs/f35751e11e9013c4f8eec8a1eddf22d159ef0372",
+          "html_url_at_search": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/arrete/2017/06/17-portant-ouverture-d-instance-de-classement-de-l/art-002.md",
+          "classification": "unreviewed_secondary_search_hit_not_identity_evidence",
+          "primary_verified": false
+        },
+        {
+          "path": "arrete/1999/01/02-fixant-les-modalites-d-application-des/art-002.md",
+          "git_blob_sha": "7db4681b3a5b0b2f6adff0b995abbc389eb31e63",
+          "git_blob_api_url": "https://api.github.com/repos/lexifina/algeria-law/git/blobs/7db4681b3a5b0b2f6adff0b995abbc389eb31e63",
+          "html_url_at_search": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/arrete/1999/01/02-fixant-les-modalites-d-application-des/art-002.md",
+          "classification": "unreviewed_secondary_search_hit_not_identity_evidence",
+          "primary_verified": false
+        },
+        {
+          "path": "arrete/2017/10/30-portant-approbation-des-plans-d-amenagement/visas.md",
+          "git_blob_sha": "b10d6e7b0467c07c024ee7bf1293b106b3f6fb2e",
+          "git_blob_api_url": "https://api.github.com/repos/lexifina/algeria-law/git/blobs/b10d6e7b0467c07c024ee7bf1293b106b3f6fb2e",
+          "html_url_at_search": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/arrete/2017/10/30-portant-approbation-des-plans-d-amenagement/visas.md",
+          "classification": "unreviewed_secondary_search_hit_not_identity_evidence",
+          "primary_verified": false
+        }
+      ]
+    },
+    {
+      "query": "repo:lexifina/algeria-law \"Oum Ladioul\"",
+      "total_count": 0,
+      "returned_count": 0,
+      "incomplete_results": false,
+      "results": []
+    }
+  ],
+  "limitations": [
+    "Queries are bounded lexical searches, not a catalogue, chronology or completeness audit. No hits does not prove no rename exists.",
+    "Search metadata records only returned files; GitHub search matching is not proof that all query words or legal identities occur literally.",
+    "Only one returned blob (14-136 article 1) was read; the other twenty hits remain unreviewed navigation and are not classified as operative rename laws.",
+    "Search html links may follow the repository branch; immutable Git blob SHAs/API URLs identify the returned content objects.",
+    "Prior pinned publisher scope warns of most pre-2002 material and rectification exclusions: see extraction/daira-continuity-research.json. The target 1985–1991 identity period is not certified covered.",
+    "No new primary PDF, name-change instrument or accepted identity bridge was acquired; the four historical members remain code-unbound."
+  ]
+}

@@ -1,9 +1,12 @@
+import copy
 import csv
 import hashlib
 import importlib.util
 import io
 import json
 import unittest
+
+from jsonschema import Draft202012Validator
 from collections import Counter
 from pathlib import Path
 
@@ -35,8 +38,8 @@ class DairaCellTests(unittest.TestCase):
         expected = {c for c, r in self.reference['communes'].items() if r['daira'] is not None}
         self.assertEqual({r['code'] for r in rows}, expected)
         self.assertEqual(Counter(r['status'] for r in rows), {
-            'candidate_matches_published': 252, 'candidate_differs_from_published': 266,
-            'unresolved_identity': 6, 'visually_documented_conflict_independent_review_pending': 15})
+            'candidate_matches_published': 256,
+            'visually_documented_conflict_independent_review_pending': 283})
         self.assertEqual(self.report['counts']['active_wilayas'], 38)
         self.assertEqual(len(self.report['wilaya_summary']), 38)
         self.assertEqual(sum(w['assignments'] for w in self.report['wilaya_summary']), 539)
@@ -45,6 +48,9 @@ class DairaCellTests(unittest.TestCase):
         self.assertTrue(all(r['current_grade_promoted'] is False and r['release_eligible'] is False for r in rows))
         self.assertEqual(self.report['production_readiness'], 'blocked')
         self.assertEqual(self.report['counts']['excluded_null_fields'], 1002)
+        self.assertEqual(self.report['counts']['visual_packet_non_null_fields'], 539)
+        self.assertEqual(self.report['counts']['non_null_fields_without_full_visual_packet'], 0)
+        self.assertEqual(self.report['counts']['candidate_identity_bridges'], 6)
 
     def test_snapshot_geometry_tables_counts_and_continuations_are_explicit(self):
         self.assertEqual(self.snapshot['producer_version'], '1.28.2')
@@ -86,23 +92,28 @@ class DairaCellTests(unittest.TestCase):
         self.assertEqual(old['expected_communes'], 27)
         self.assertEqual(self.report['counts']['source_rows_including_superseded'], 220)
 
-    def test_machine_groups_agree_with_both_agent_visual_packets_without_calling_it_independent_review(self):
+    def test_machine_groups_agree_with_agent_visual_packets_without_calling_it_independent_review(self):
         checked = 0
-        for filename in ('adrar_2021_fr.json', 'laghouat_2026_fr.json'):
-            packet = json.loads((ROOT / 'extraction/reviewed_dairas' / filename).read_text())
+        for path in audit.load_packet_paths(ROOT):
+            packet = json.loads((ROOT / path).read_text())
+            if packet['source']['year'] == 1991:
+                continue
             for group in packet['groups']:
                 for commune in group['communes']:
                     row = next(r for r in self.report['assignments'] if r['code'] == commune['code'])
                     self.assertEqual(audit.norm(row['candidate_seat']), audit.norm(group['seat_printed']))
-                    self.assertEqual(row['candidate_basis']['pdf_page'], packet['source']['pdf_page'])
+                    self.assertEqual(row['candidate_basis']['pdf_page'], group.get('basis', packet['source'])['pdf_page'])
                     self.assertFalse(row['release_eligible'])
                     checked += 1
-        self.assertEqual(checked, 28)
-        self.assertEqual(sum(r['status'].startswith('visually_documented') for r in self.report['assignments']), 15)
+        self.assertEqual(checked, 539)
+        self.assertEqual(sum(r['status'].startswith('visually_documented') for r in self.report['assignments']), 283)
 
     def test_unresolved_identities_are_not_fuzzy_matched_or_filled_by_elimination(self):
         unresolved = {r['code'] for r in self.report['assignments'] if r['status'] == 'unresolved_identity'}
-        self.assertEqual(unresolved, {'1105', '5210', '5303', '5509', '5602', '1727'})
+        self.assertEqual(unresolved, set())
+        old = next(r for r in self.report['source_reconciliation'] if r['year'] == 2021 and r['wilaya_code'] == '07')
+        self.assertEqual(old['missing_final_codes'], ['6105'])
+        self.assertEqual(old['unresolved'][0]['name_printed'], 'Djemourah')
         for r in self.report['assignments']:
             if r['status'] == 'unresolved_identity':
                 self.assertIsNone(r['candidate_seat'])
@@ -113,6 +124,87 @@ class DairaCellTests(unittest.TestCase):
         result = audit.split_members('Name', ambiguous)
         self.assertEqual(result[0]['binding_status'], 'ambiguous_identity')
         self.assertIsNone(result[0]['binding'])
+
+    def test_parallel_identity_bridges_require_exact_arabic_and_explicit_printed_code(self):
+        review = json.loads((ROOT / audit.IDENTITIES).read_text())
+        schema = json.loads((ROOT / 'schemas/daira-identity-review.schema.json').read_text())
+        Draft202012Validator.check_schema(schema)
+        Draft202012Validator(schema).validate(review)
+        bridges = audit.validate_identity_review(review, self.reference, self.snapshot)
+        expected = {'1105', '5210', '5303', '5509', '5602', '1727'}
+        self.assertEqual({r['code'] for r in bridges}, expected)
+        self.assertEqual({r['code'] for r in review['records']}, expected | {'5303'})
+        for row in self.report['assignments']:
+            if row['code'] in expected:
+                self.assertEqual(row['binding_method'], 'agent_parallel_gazette_identity_bridge_independent_review_pending')
+                self.assertEqual(row['binding_basis'][0]['file'], audit.IDENTITIES)
+                self.assertFalse(row['release_eligible'])
+                self.assertFalse(row['current_grade_promoted'])
+        # A manual assertion is not allowed to erase the singular/plural difference.
+        invalid = copy.deepcopy(review)
+        next(r for r in invalid['records'] if r['code'] == '5303')['status'] = 'matched_parallel_arabic'
+        with self.assertRaisesRegex(ValueError, 'exact Arabic equality'):
+            audit.validate_identity_review(invalid, self.reference, self.snapshot)
+        for mutate in (
+            lambda p: p['records'][0].update(code='1106'),
+            lambda p: p['records'][0].update(daira_member_fr='Ideles'),
+            lambda p: p['records'][0]['sources']['index_fr'].update(pdf_page=16),
+            lambda p: p['records'][0]['sources']['index_ar'].update(locator='commune:1106'),
+            lambda p: p['records'][0]['sources']['index_fr'].update(locator='commune:1106'),
+            lambda p: p.update(release_eligible=True),
+            lambda p: p.update(independent_review_pending=False),
+        ):
+            invalid = copy.deepcopy(review)
+            mutate(invalid)
+            with self.assertRaises(ValueError):
+                audit.validate_identity_review(invalid, self.reference, self.snapshot)
+        tamter = next(r for r in self.report['assignments'] if r['code'] == '5210')
+        self.assertEqual(tamter['candidate_seat'], 'Beni Abbès')
+        self.assertEqual(tamter['published_seat'], 'Kerzaz')
+        # A full Beni Abbes cell packet now separately documents the grouping too.
+        self.assertEqual(tamter['status'], 'visually_documented_conflict_independent_review_pending')
+
+    def test_5303_historical_bridge_needs_literal_old_names_and_printed_old_code(self):
+        review = json.loads((ROOT / audit.IDENTITIES).read_text())
+        item = next(r for r in review['records'] if r['code'] == '5303')
+        self.assertNotEqual(item['daira_member_ar'], item['index_name_ar'])
+        self.assertEqual(item['daira_member_ar'], item['historical_index']['index_name_ar'])
+        self.assertEqual(item['historical_index']['source_code'], '1110')
+        self.assertEqual(item['historical_index']['index_name_fr'], item['index_name_fr'])
+        witnesses = audit.identity_sources(item)
+        self.assertEqual(len(witnesses), 6)
+        self.assertEqual(witnesses['historical_index_ar']['pdf_page'], 19)
+        self.assertEqual(witnesses['historical_index_ar']['printed_page'], 1619)
+        self.assertEqual(witnesses['historical_index_fr']['pdf_page'], 13)
+        self.assertEqual(witnesses['historical_index_fr']['printed_page'], 1057)
+        row = next(r for r in self.report['assignments'] if r['code'] == '5303')
+        self.assertEqual((row['published_seat'], row['candidate_seat']), ('In Ghar', 'In Salah'))
+        self.assertEqual(row['status'], 'visually_documented_conflict_independent_review_pending')
+        self.assertEqual(len(row['binding_basis']), 7)
+        for mutate in (
+            lambda r: r.pop('historical_index'),
+            lambda r: r['historical_index'].update(source_code='1108'),
+            lambda r: r['historical_index'].update(year=2021),
+            lambda r: r['historical_index'].update(index_name_ar='فقارة الزاوية'),
+            lambda r: r['historical_index'].update(index_name_fr='Fouggaret Ezzaouia'),
+            lambda r: r['historical_index']['sources']['index_fr'].update(locator='commune:5303'),
+        ):
+            invalid = copy.deepcopy(review)
+            mutate(next(r for r in invalid['records'] if r['code'] == '5303'))
+            with self.assertRaises(ValueError):
+                audit.validate_identity_review(invalid, self.reference, self.snapshot)
+
+    def test_visual_packets_do_not_self_seed_the_six_explicit_identity_bridges(self):
+        packets = [(p, json.loads((ROOT / p).read_text())) for p in audit.load_packet_paths(ROOT)]
+        indexes, _ = audit.name_indexes(self.reference, {}, packets)
+        # Full visual packets carry provenance, but cannot make their own alias proof.
+        for year, wilaya, name in [(2021, '53', 'Fouggaret Ezzaouia'), (2021, '52', 'Tamter'),
+                                   (2026, '17', 'Béni Yaagoub')]:
+            self.assertNotIn(audit.norm(name), indexes[year, wilaya])
+        bridges = audit.validate_identity_review(json.loads((ROOT / audit.IDENTITIES).read_text()),
+                                                self.reference, self.snapshot)
+        audit.add_identity_bridges(indexes, bridges)
+        self.assertIn(audit.norm('Fouggaret Ezzaouia'), indexes[2021, '53'])
 
     def test_bullet_boundaries_wrapped_lines_and_ambiguous_segmentation(self):
         def one(code):

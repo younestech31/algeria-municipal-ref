@@ -1,0 +1,287 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Pending-only explicit 1985-index / 1991-annex identity proposals",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "status",
+    "release_eligible",
+    "chain_complete",
+    "independent_review_pending",
+    "current_assignment_grade",
+    "index_year",
+    "annex_year",
+    "index_gazette_date",
+    "index_instrument_date",
+    "index_instrument",
+    "sources",
+    "index_rows",
+    "identity_proposals",
+    "unresolved_annex_members",
+    "unpaired_index_codes_not_assigned",
+    "limitations"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "status": {
+      "const": "agent_historical_identity_proposals_only"
+    },
+    "release_eligible": {
+      "const": false
+    },
+    "chain_complete": {
+      "const": false
+    },
+    "independent_review_pending": {
+      "const": true
+    },
+    "current_assignment_grade": {
+      "type": "null"
+    },
+    "index_year": {
+      "const": 1985
+    },
+    "annex_year": {
+      "const": 1991
+    },
+    "index_gazette_date": {
+      "const": "1985-10-23"
+    },
+    "index_instrument_date": {
+      "const": "1985-06-22"
+    },
+    "index_instrument": {
+      "const": "arrêté interministériel du 22 juin 1985"
+    },
+    "sources": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "file",
+          "pdf_page",
+          "printed_page",
+          "evidence_image",
+          "sha256",
+          "evidence_sha256"
+        ],
+        "properties": {
+          "file": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "pdf_page": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "printed_page": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "evidence_image": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "evidence_sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        }
+      },
+      "minProperties": 5,
+      "maxProperties": 5
+    },
+    "index_rows": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "wilaya_code_printed",
+          "code_printed",
+          "commune_name_printed",
+          "source_id",
+          "column",
+          "table_location",
+          "row_in_wilaya",
+          "row_on_page"
+        ],
+        "properties": {
+          "wilaya_code_printed": {
+            "enum": [
+              "15",
+              "19"
+            ]
+          },
+          "code_printed": {
+            "type": "string",
+            "pattern": "^(15|19)[0-9]{2}$"
+          },
+          "commune_name_printed": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "source_id": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "column": {
+            "enum": [
+              "left",
+              "right"
+            ]
+          },
+          "table_location": {
+            "enum": [
+              "upper-table",
+              "lower-table",
+              "full-column-table"
+            ]
+          },
+          "row_in_wilaya": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "row_on_page": {
+            "type": "integer",
+            "minimum": 1
+          }
+        }
+      },
+      "minItems": 127,
+      "maxItems": 127
+    },
+    "identity_proposals": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "wilaya_code_printed",
+          "annex_row_in_wilaya",
+          "annex_member_ordinal",
+          "annex_member_printed",
+          "index_code_printed",
+          "index_commune_name_printed",
+          "method",
+          "independent_review_pending"
+        ],
+        "properties": {
+          "wilaya_code_printed": {
+            "enum": [
+              "15",
+              "19"
+            ]
+          },
+          "annex_row_in_wilaya": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "annex_member_ordinal": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "annex_member_printed": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "index_code_printed": {
+            "type": "string",
+            "pattern": "^(15|19)[0-9]{2}$"
+          },
+          "index_commune_name_printed": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "method": {
+            "const": "explicit_agent_literal_identity_proposal"
+          },
+          "independent_review_pending": {
+            "const": true
+          }
+        }
+      },
+      "minItems": 123,
+      "maxItems": 123
+    },
+    "unresolved_annex_members": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "wilaya_code_printed",
+          "annex_row_in_wilaya",
+          "annex_member_ordinal",
+          "annex_member_printed",
+          "status",
+          "reason"
+        ],
+        "properties": {
+          "wilaya_code_printed": {
+            "enum": [
+              "15",
+              "19"
+            ]
+          },
+          "annex_row_in_wilaya": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "annex_member_ordinal": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "annex_member_printed": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "status": {
+            "const": "identity_unresolved_no_code_binding"
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        }
+      },
+      "minItems": 4,
+      "maxItems": 4
+    },
+    "unpaired_index_codes_not_assigned": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^(15|19)[0-9]{2}$"
+      },
+      "minItems": 4,
+      "maxItems": 4,
+      "uniqueItems": true
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "\\S"
+      },
+      "minItems": 1
+    }
+  }
+}

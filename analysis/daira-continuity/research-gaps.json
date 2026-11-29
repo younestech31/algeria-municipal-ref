@@ -1,0 +1,1077 @@
+{
+  "chain_complete": false,
+  "independent_review_pending": true,
+  "inputs": {
+    "analysis/daira-continuity/local-text-search.json": "7e1824c7dc8c76f19d02eb3e1f87c8dc9db02d75c2755b6e071e1ddedccd607e",
+    "extraction/daira-continuity-research.json": "ecc48909982e14932454d074e9fe0afe25b5298594e04a8d24df3f6304af699c",
+    "tools/build_daira_research_gaps.py": "b8d3474371ec37e0901fc27dbe0f2be16fd20a314ddc3fa67d36875bfd09789f"
+  },
+  "limitations": [
+    "Filename issue identifiers are unverified planning hints, not a complete gazette catalogue.",
+    "Different editions, excerpts and mirrors of one issue do not increase distinct issue coverage.",
+    "Page totals include duplicate copies; no annual completeness denominator is known.",
+    "Years with files are still incomplete; no identified file is not proof of no legal act."
+  ],
+  "open_tasks": [
+    {
+      "action": "Obtain complete annual issue catalogues including supplements and rectifications; reconcile issue identifiers and publication dates. No annual coverage certified.",
+      "id": "annual-catalogues",
+      "priority": 1,
+      "scope": "1991–2026",
+      "status": "open"
+    },
+    {
+      "action": "Locate possible amendments/rectifications in scanned gazettes using catalogues and bounded OCR followed by visual checks; secondary text mirror cannot cover this gap.",
+      "id": "early-scans",
+      "priority": 1,
+      "scope": "1991–2001",
+      "status": "open"
+    },
+    {
+      "action": "Verify intervening and later instruments before current use of the Oran 2018 memberships; unchanged markers alone are not chain certification.",
+      "id": "oran-chain",
+      "priority": 1,
+      "scope": "1991→2018→2021→2026",
+      "status": "open"
+    },
+    {
+      "action": "Retrieve primary issues for any legally relevant lead; preamble/extraction context does not prove an annex amendment.",
+      "id": "secondary-primary",
+      "priority": 2,
+      "scope": "Secondary leads incl. 23-91/2023 and 2004/2009/2010/2012 citations",
+      "status": "open"
+    },
+    {
+      "action": "Trace Grand Algiers administrative-district regime and later changes separately; do not map its 12 rows automatically to current dairas.",
+      "id": "algiers-regime",
+      "priority": 2,
+      "scope": "97-292/1997 and subsequent instruments",
+      "status": "open"
+    },
+    {
+      "action": "Independent reviewer checks articles, annex cells, identity/codes, temporal scope and explicit unresolved gaps.",
+      "id": "independent-review",
+      "priority": 1,
+      "scope": "All proposed current bindings",
+      "status": "open"
+    }
+  ],
+  "outside_period_files": [
+    "data/raw/1985/A1985044.pdf",
+    "data/raw/1985/A1985045.pdf",
+    "data/raw/1985/F1985007.pdf",
+    "data/raw/1985/F1985008.pdf",
+    "data/raw/1985/F1985009.pdf",
+    "data/raw/1985/F1985010.pdf",
+    "data/raw/1985/F1985011.pdf",
+    "data/raw/1985/F1985012.pdf",
+    "data/raw/1985/F1985044.pdf",
+    "data/raw/external/algerie-decoupage/sources/jo/1984-02-07_JO006_loi_84-09.pdf",
+    "data/raw/external/algerie-decoupage/sources/jo/1984-05-08_JO019_loi_84-09_rectificatif.pdf"
+  ],
+  "period": {
+    "first_year": 1991,
+    "last_year": 2026
+  },
+  "release_eligible": false,
+  "schema_version": "1.0",
+  "status": "research_gaps_open",
+  "summary": {
+    "distinct_issue_hints": 74,
+    "in_period_identified_pdf_paths": 85,
+    "local_pdf_paths": 99,
+    "outside_period_pdf_paths": 11,
+    "unassigned_pdf_paths": 3,
+    "years": 36,
+    "years_certified_complete": 0,
+    "years_without_identified_issue_file": 26
+  },
+  "unassigned_files": [
+    "data/raw/1985/gazettes44.pdf",
+    "data/raw/1998/gazettes51_1998.pdf",
+    "data/raw/ons_armature_urbaine_2008.pdf"
+  ],
+  "years": [
+    {
+      "catalogue_complete": false,
+      "distinct_issue_hints": 7,
+      "empty_text_pages": 289,
+      "issue_identifiers_from_filenames": [
+        30,
+        32,
+        34,
+        35,
+        36,
+        37,
+        41
+      ],
+      "issues": [
+        {
+          "files": [
+            "data/raw/1991/F1991030.pdf"
+          ],
+          "issue": 30
+        },
+        {
+          "files": [
+            "data/raw/1991/F1991032.pdf"
+          ],
+          "issue": 32
+        },
+        {
+          "files": [
+            "data/raw/1991/F1991034.pdf"
+          ],
+          "issue": 34
+        },
+        {
+          "files": [
+            "data/raw/1991/F1991035.pdf"
+          ],
+          "issue": 35
+        },
+        {
+          "files": [
+            "data/raw/1991/F1991036.pdf"
+          ],
+          "issue": 36
+        },
+        {
+          "files": [
+            "data/raw/1991/F1991037.pdf"
+          ],
+          "issue": 37
+        },
+        {
+          "files": [
+            "data/raw/1991/F1991041.pdf",
+            "data/raw/external/algerie-decoupage/sources/jo/1991-09-04_JO041_decret_91-306_dairas.pdf"
+          ],
+          "issue": 41
+        }
+      ],
+      "matching_pages": 0,
+      "pages": 289,
+      "pdf_paths": 8,
+      "status": "selected_issue_files_only",
+      "year": 1991
+    },
+    {
+      "catalogue_complete": false,
+      "distinct_issue_hints": 2,
+      "empty_text_pages": 44,
+      "issue_identifiers_from_filenames": [
+        7,
+        8
+      ],
+      "issues": [
+        {
+          "files": [
+            "data/raw/1992/F1992007.pdf"
+          ],
+          "issue": 7
+        },
+        {
+          "files": [
+            "data/raw/1992/F1992008.pdf"
+          ],
+          "issue": 8
+        }
+      ],
+      "matching_pages": 0,
+      "pages": 44,
+      "pdf_paths": 2,
+      "status": "selected_issue_files_only",
+      "year": 1992
+    },
+    {
+      "catalogue_complete": false,
+      "distinct_issue_hints": 0,
+      "empty_text_pages": 0,
+      "issue_identifiers_from_filenames": [],
+      "issues": [],
+      "matching_pages": 0,
+      "pages": 0,
+      "pdf_paths": 0,
+      "status": "no_identified_issue_file",
+      "year": 1993
+    },
+    {
+      "catalogue_complete": false,
+      "distinct_issue_hints": 0,
+      "empty_text_pages": 0,
+      "issue_identifiers_from_filenames": [],
+      "issues": [],
+      "matching_pages": 0,
+      "pages": 0,
+      "pdf_paths": 0,
+      "status": "no_identified_issue_file",
+      "year": 1994
+    },
+    {
+      "catalogue_complete": false,
+      "distinct_issue_hints": 0,
+      "empty_text_pages": 0,
+      "issue_identifiers_from_filenames": [],
+      "issues": [],
+      "matching_pages": 0,
+      "pages": 0,
+      "pdf_paths": 0,
+      "status": "no_identified_issue_file",
+      "year": 1995
+    },
+    {
+      "catalogue_complete": false,
+      "distinct_issue_hints": 0,
+      "empty_text_pages": 0,
+      "issue_identifiers_from_filenames": [],
+      "issues": [],
+      "matching_pages": 0,
+      "pages": 0,
+      "pdf_paths": 0,
+      "status": "no_identified_issue_file",
+      "year": 1996
+    },
+    {
+      "catalogue_complete": false,
+      "distinct_issue_hints": 1,
+      "empty_text_pages": 16,
+      "issue_identifiers_from_filenames": [
+        51
+      ],
+      "issues": [
+        {
+          "files": [
+            "data/raw/external/algerie-decoupage/sources/jo/1997-08-06_JO051_decret_97-292_grand_alger.pdf"
+          ],
+          "issue": 51
+        }
+      ],
+      "matching_pages": 0,
+      "pages": 16,
+      "pdf_paths": 1,
+      "status": "selected_issue_files_only",
+      "year": 1997
+    },
+    {
+      "catalogue_complete": false,
+      "distinct_issue_hints": 8,
+      "empty_text_pages": 209,
+      "issue_identifiers_from_filenames": [
+        20,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      "issues": [
+        {
+          "files": [
+            "data/raw/1998/F1998020.pdf"
+          ],
+          "issue": 20
+        },
+        {
+          "files": [
+            "data/raw/1998/F1998022.pdf"
+          ],
+          "issue": 22
+        },
+        {
+          "files": [
+            "data/raw/1998/A1998023.pdf",
+            "data/raw/1998/F1998023.pdf"
+          ],
+          "issue": 23
+        },
+        {
+          "files": [
+            "data/raw/1998/F1998024.pdf"
+          ],
+          "issue": 24
+        },
+        {
+          "files": [
+            "data/raw/1998/F1998025.pdf"
+          ],
+          "issue": 25
+        },
+        {
+          "files": [
+            "data/raw/1998/F1998026.pdf"
+          ],
+          "issue": 26
+        },
+        {
+          "files": [
+            "data/raw/1998/F1998027.pdf"
+          ],
+          "issue": 27
+        },
+        {
+          "files": [
+            "data/raw/1998/F1998028.pdf"
+          ],
+          "issue": 28
+        }
+      ],
+      "matching_pages": 0,
+      "pages": 209,
+      "pdf_paths": 9,
+      "status": "selected_issue_files_only",
+      "year": 1998
+    },
+    {
+      "catalogue_complete": false,
+      "distinct_issue_hints": 0,
+      "empty_text_pages": 0,
+      "issue_identifiers_from_filenames": [],
+      "issues": [],
+      "matching_pages": 0,
+      "pages": 0,
+      "pdf_paths": 0,
+      "status": "no_identified_issue_file",
+      "year": 1999
+    },
+    {
+      "catalogue_complete": false,
+      "distinct_issue_hints": 0,
+      "empty_text_pages": 0,
+      "issue_identifiers_from_filenames": [],
+      "issues": [],
+      "matching_pages": 0,
+      "pages": 0,
+      "pdf_paths": 0,
+      "status": "no_identified_issue_file",
+      "year": 2000
+    },
+    {
+      "catalogue_complete": false,
+      "distinct_issue_hints": 0,
+      "empty_text_pages": 0,
+      "issue_identifiers_from_filenames": [],
+      "issues": [],
+      "matching_pages": 0,
+      "pages": 0,
+      "pdf_paths": 0,
+      "status": "no_identified_issue_file",
+      "year": 2001
+    },
+    {
+      "catalogue_complete": false,
+      "distinct_issue_hints": 0,
+      "empty_text_pages": 0,
+      "issue_identifiers_from_filenames": [],
+      "issues": [],
+      "matching_pages": 0,
+      "pages": 0,
+      "pdf_paths": 0,
+      "status": "no_identified_issue_file",
+      "year": 2002
+    },
+    {
+      "catalogue_complete": false,
+      "distinct_issue_hints": 0,
+      "empty_text_pages": 0,
+      "issue_identifiers_from_filenames": [],
+      "issues": [],
+      "matching_pages": 0,
+      "pages": 0,
+      "pdf_paths": 0,
+      "status": "no_identified_issue_file",
+      "year": 2003
+    },
+    {
+      "catalogue_complete": false,
+      "distinct_issue_hints": 0,
+      "empty_text_pages": 0,
+      "issue_identifiers_from_filenames": [],
+      "issues": [],
+      "matching_pages": 0,
+      "pages": 0,
+      "pdf_paths": 0,
+      "status": "no_identified_issue_file",
+      "year": 2004
+    },
+    {
+      "catalogue_complete": false,
+      "distinct_issue_hints": 0,
+      "empty_text_pages": 0,
+      "issue_identifiers_from_filenames": [],
+      "issues": [],
+      "matching_pages": 0,
+      "pages": 0,
+      "pdf_paths": 0,
+      "status": "no_identified_issue_file",
+      "year": 2005
+    },
+    {
+      "catalogue_complete": false,
+      "distinct_issue_hints": 0,
+      "empty_text_pages": 0,
+      "issue_identifiers_from_filenames": [],
+      "issues": [],
+      "matching_pages": 0,
+      "pages": 0,
+      "pdf_paths": 0,
+      "status": "no_identified_issue_file",
+      "year": 2006
+    },
+    {
+      "catalogue_complete": false,
+      "distinct_issue_hints": 0,
+      "empty_text_pages": 0,
+      "issue_identifiers_from_filenames": [],
+      "issues": [],
+      "matching_pages": 0,
+      "pages": 0,
+      "pdf_paths": 0,
+      "status": "no_identified_issue_file",
+      "year": 2007
+    },
+    {
+      "catalogue_complete": false,
+      "distinct_issue_hints": 0,
+      "empty_text_pages": 0,
+      "issue_identifiers_from_filenames": [],
+      "issues": [],
+      "matching_pages": 0,
+      "pages": 0,
+      "pdf_paths": 0,
+      "status": "no_identified_issue_file",
+      "year": 2008
+    },
+    {
+      "catalogue_complete": false,
+      "distinct_issue_hints": 0,
+      "empty_text_pages": 0,
+      "issue_identifiers_from_filenames": [],
+      "issues": [],
+      "matching_pages": 0,
+      "pages": 0,
+      "pdf_paths": 0,
+      "status": "no_identified_issue_file",
+      "year": 2009
+    },
+    {
+      "catalogue_complete": false,
+      "distinct_issue_hints": 0,
+      "empty_text_pages": 0,
+      "issue_identifiers_from_filenames": [],
+      "issues": [],
+      "matching_pages": 0,
+      "pages": 0,
+      "pdf_paths": 0,
+      "status": "no_identified_issue_file",
+      "year": 2010
+    },
+    {
+      "catalogue_complete": false,
+      "distinct_issue_hints": 0,
+      "empty_text_pages": 0,
+      "issue_identifiers_from_filenames": [],
+      "issues": [],
+      "matching_pages": 0,
+      "pages": 0,
+      "pdf_paths": 0,
+      "status": "no_identified_issue_file",
+      "year": 2011
+    },
+    {
+      "catalogue_complete": false,
+      "distinct_issue_hints": 0,
+      "empty_text_pages": 0,
+      "issue_identifiers_from_filenames": [],
+      "issues": [],
+      "matching_pages": 0,
+      "pages": 0,
+      "pdf_paths": 0,
+      "status": "no_identified_issue_file",
+      "year": 2012
+    },
+    {
+      "catalogue_complete": false,
+      "distinct_issue_hints": 0,
+      "empty_text_pages": 0,
+      "issue_identifiers_from_filenames": [],
+      "issues": [],
+      "matching_pages": 0,
+      "pages": 0,
+      "pdf_paths": 0,
+      "status": "no_identified_issue_file",
+      "year": 2013
+    },
+    {
+      "catalogue_complete": false,
+      "distinct_issue_hints": 0,
+      "empty_text_pages": 0,
+      "issue_identifiers_from_filenames": [],
+      "issues": [],
+      "matching_pages": 0,
+      "pages": 0,
+      "pdf_paths": 0,
+      "status": "no_identified_issue_file",
+      "year": 2014
+    },
+    {
+      "catalogue_complete": false,
+      "distinct_issue_hints": 1,
+      "empty_text_pages": 0,
+      "issue_identifiers_from_filenames": [
+        29
+      ],
+      "issues": [
+        {
+          "files": [
+            "data/raw/2015/F2015029.pdf"
+          ],
+          "issue": 29
+        }
+      ],
+      "matching_pages": 1,
+      "pages": 28,
+      "pdf_paths": 1,
+      "status": "selected_issue_files_only",
+      "year": 2015
+    },
+    {
+      "catalogue_complete": false,
+      "distinct_issue_hints": 0,
+      "empty_text_pages": 0,
+      "issue_identifiers_from_filenames": [],
+      "issues": [],
+      "matching_pages": 0,
+      "pages": 0,
+      "pdf_paths": 0,
+      "status": "no_identified_issue_file",
+      "year": 2016
+    },
+    {
+      "catalogue_complete": false,
+      "distinct_issue_hints": 0,
+      "empty_text_pages": 0,
+      "issue_identifiers_from_filenames": [],
+      "issues": [],
+      "matching_pages": 0,
+      "pages": 0,
+      "pdf_paths": 0,
+      "status": "no_identified_issue_file",
+      "year": 2017
+    },
+    {
+      "catalogue_complete": false,
+      "distinct_issue_hints": 1,
+      "empty_text_pages": 0,
+      "issue_identifiers_from_filenames": [
+        72
+      ],
+      "issues": [
+        {
+          "files": [
+            "data/raw/2018/F2018072.pdf",
+            "data/raw/2018/jo72_2018_douane.pdf"
+          ],
+          "issue": 72
+        }
+      ],
+      "matching_pages": 3,
+      "pages": 42,
+      "pdf_paths": 2,
+      "status": "selected_issue_files_only",
+      "year": 2018
+    },
+    {
+      "catalogue_complete": false,
+      "distinct_issue_hints": 6,
+      "empty_text_pages": 0,
+      "issue_identifiers_from_filenames": [
+        71,
+        72,
+        73,
+        74,
+        76,
+        78
+      ],
+      "issues": [
+        {
+          "files": [
+            "data/raw/2019/F2019071.pdf"
+          ],
+          "issue": 71
+        },
+        {
+          "files": [
+            "data/raw/2019/F2019072.pdf"
+          ],
+          "issue": 72
+        },
+        {
+          "files": [
+            "data/raw/2019/F2019073.pdf"
+          ],
+          "issue": 73
+        },
+        {
+          "files": [
+            "data/raw/2019/F2019074.pdf"
+          ],
+          "issue": 74
+        },
+        {
+          "files": [
+            "data/raw/2019/F2019076.pdf"
+          ],
+          "issue": 76
+        },
+        {
+          "files": [
+            "data/raw/2019/F2019078.pdf",
+            "data/raw/external/algerie-decoupage/sources/jo/2019-12-18_JO078_loi_19-12.pdf"
+          ],
+          "issue": 78
+        }
+      ],
+      "matching_pages": 0,
+      "pages": 213,
+      "pdf_paths": 7,
+      "status": "selected_issue_files_only",
+      "year": 2019
+    },
+    {
+      "catalogue_complete": false,
+      "distinct_issue_hints": 0,
+      "empty_text_pages": 0,
+      "issue_identifiers_from_filenames": [],
+      "issues": [],
+      "matching_pages": 0,
+      "pages": 0,
+      "pdf_paths": 0,
+      "status": "no_identified_issue_file",
+      "year": 2020
+    },
+    {
+      "catalogue_complete": false,
+      "distinct_issue_hints": 38,
+      "empty_text_pages": 0,
+      "issue_identifiers_from_filenames": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        36,
+        37,
+        38,
+        39,
+        40,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82
+      ],
+      "issues": [
+        {
+          "files": [
+            "data/raw/2021/F2021030.pdf"
+          ],
+          "issue": 30
+        },
+        {
+          "files": [
+            "data/raw/2021/F2021031.pdf"
+          ],
+          "issue": 31
+        },
+        {
+          "files": [
+            "data/raw/2021/F2021032.pdf"
+          ],
+          "issue": 32
+        },
+        {
+          "files": [
+            "data/raw/2021/F2021033.pdf"
+          ],
+          "issue": 33
+        },
+        {
+          "files": [
+            "data/raw/2021/F2021034.pdf"
+          ],
+          "issue": 34
+        },
+        {
+          "files": [
+            "data/raw/2021/F2021036.pdf"
+          ],
+          "issue": 36
+        },
+        {
+          "files": [
+            "data/raw/2021/F2021037.pdf"
+          ],
+          "issue": 37
+        },
+        {
+          "files": [
+            "data/raw/2021/A2021038.pdf",
+            "data/raw/2021/F2021038.pdf"
+          ],
+          "issue": 38
+        },
+        {
+          "files": [
+            "data/raw/2021/F2021039.pdf"
+          ],
+          "issue": 39
+        },
+        {
+          "files": [
+            "data/raw/2021/F2021040.pdf"
+          ],
+          "issue": 40
+        },
+        {
+          "files": [
+            "data/raw/2021/F2021055.pdf"
+          ],
+          "issue": 55
+        },
+        {
+          "files": [
+            "data/raw/2021/F2021056.pdf"
+          ],
+          "issue": 56
+        },
+        {
+          "files": [
+            "data/raw/2021/F2021057.pdf"
+          ],
+          "issue": 57
+        },
+        {
+          "files": [
+            "data/raw/2021/F2021058.pdf"
+          ],
+          "issue": 58
+        },
+        {
+          "files": [
+            "data/raw/2021/F2021059.pdf"
+          ],
+          "issue": 59
+        },
+        {
+          "files": [
+            "data/raw/2021/F2021060.pdf"
+          ],
+          "issue": 60
+        },
+        {
+          "files": [
+            "data/raw/2021/F2021061.pdf"
+          ],
+          "issue": 61
+        },
+        {
+          "files": [
+            "data/raw/2021/F2021062.pdf"
+          ],
+          "issue": 62
+        },
+        {
+          "files": [
+            "data/raw/2021/F2021063.pdf"
+          ],
+          "issue": 63
+        },
+        {
+          "files": [
+            "data/raw/2021/F2021064.pdf"
+          ],
+          "issue": 64
+        },
+        {
+          "files": [
+            "data/raw/2021/F2021065.pdf"
+          ],
+          "issue": 65
+        },
+        {
+          "files": [
+            "data/raw/2021/F2021066.pdf"
+          ],
+          "issue": 66
+        },
+        {
+          "files": [
+            "data/raw/2021/F2021067.pdf"
+          ],
+          "issue": 67
+        },
+        {
+          "files": [
+            "data/raw/2021/F2021068.pdf"
+          ],
+          "issue": 68
+        },
+        {
+          "files": [
+            "data/raw/2021/F2021069.pdf"
+          ],
+          "issue": 69
+        },
+        {
+          "files": [
+            "data/raw/2021/F2021070.pdf"
+          ],
+          "issue": 70
+        },
+        {
+          "files": [
+            "data/raw/2021/F2021071.pdf"
+          ],
+          "issue": 71
+        },
+        {
+          "files": [
+            "data/raw/2021/F2021072.pdf"
+          ],
+          "issue": 72
+        },
+        {
+          "files": [
+            "data/raw/2021/F2021073.pdf"
+          ],
+          "issue": 73
+        },
+        {
+          "files": [
+            "data/raw/2021/F2021074.pdf"
+          ],
+          "issue": 74
+        },
+        {
+          "files": [
+            "data/raw/2021/F2021075.pdf"
+          ],
+          "issue": 75
+        },
+        {
+          "files": [
+            "data/raw/2021/F2021076.pdf"
+          ],
+          "issue": 76
+        },
+        {
+          "files": [
+            "data/raw/2021/F2021077.pdf"
+          ],
+          "issue": 77
+        },
+        {
+          "files": [
+            "data/raw/2021/F2021078.pdf"
+          ],
+          "issue": 78
+        },
+        {
+          "files": [
+            "data/raw/2021/A2021079.pdf",
+            "data/raw/2021/F2021079.pdf"
+          ],
+          "issue": 79
+        },
+        {
+          "files": [
+            "data/raw/2021/F2021080.pdf"
+          ],
+          "issue": 80
+        },
+        {
+          "files": [
+            "data/raw/2021/F2021081.pdf"
+          ],
+          "issue": 81
+        },
+        {
+          "files": [
+            "data/raw/2021/F2021082.pdf"
+          ],
+          "issue": 82
+        }
+      ],
+      "matching_pages": 2,
+      "pages": 1200,
+      "pdf_paths": 40,
+      "status": "selected_issue_files_only",
+      "year": 2021
+    },
+    {
+      "catalogue_complete": false,
+      "distinct_issue_hints": 0,
+      "empty_text_pages": 0,
+      "issue_identifiers_from_filenames": [],
+      "issues": [],
+      "matching_pages": 0,
+      "pages": 0,
+      "pdf_paths": 0,
+      "status": "no_identified_issue_file",
+      "year": 2022
+    },
+    {
+      "catalogue_complete": false,
+      "distinct_issue_hints": 0,
+      "empty_text_pages": 0,
+      "issue_identifiers_from_filenames": [],
+      "issues": [],
+      "matching_pages": 0,
+      "pages": 0,
+      "pdf_paths": 0,
+      "status": "no_identified_issue_file",
+      "year": 2023
+    },
+    {
+      "catalogue_complete": false,
+      "distinct_issue_hints": 0,
+      "empty_text_pages": 0,
+      "issue_identifiers_from_filenames": [],
+      "issues": [],
+      "matching_pages": 0,
+      "pages": 0,
+      "pdf_paths": 0,
+      "status": "no_identified_issue_file",
+      "year": 2024
+    },
+    {
+      "catalogue_complete": false,
+      "distinct_issue_hints": 1,
+      "empty_text_pages": 0,
+      "issue_identifiers_from_filenames": [
+        15
+      ],
+      "issues": [
+        {
+          "files": [
+            "data/raw/2025/F2025015.pdf"
+          ],
+          "issue": 15
+        }
+      ],
+      "matching_pages": 2,
+      "pages": 20,
+      "pdf_paths": 1,
+      "status": "selected_issue_files_only",
+      "year": 2025
+    },
+    {
+      "catalogue_complete": false,
+      "distinct_issue_hints": 9,
+      "empty_text_pages": 0,
+      "issue_identifiers_from_filenames": [
+        25,
+        40,
+        41,
+        43,
+        44,
+        49,
+        51,
+        52,
+        58
+      ],
+      "issues": [
+        {
+          "files": [
+            "data/raw/2026/A2026025.pdf",
+            "data/raw/2026/F2026025.pdf",
+            "data/raw/external/algerie-decoupage/sources/jo/2026-04-05_JO025_loi_26-06.pdf"
+          ],
+          "issue": 25
+        },
+        {
+          "files": [
+            "data/raw/2026/A2026040.pdf",
+            "data/raw/2026/F2026040.pdf"
+          ],
+          "issue": 40
+        },
+        {
+          "files": [
+            "data/raw/2026/F2026041.pdf"
+          ],
+          "issue": 41
+        },
+        {
+          "files": [
+            "data/raw/2026/F2026043.pdf"
+          ],
+          "issue": 43
+        },
+        {
+          "files": [
+            "data/raw/2026/F2026044.pdf"
+          ],
+          "issue": 44
+        },
+        {
+          "files": [
+            "data/raw/2026/F2026049.pdf"
+          ],
+          "issue": 49
+        },
+        {
+          "files": [
+            "data/raw/2026/F2026051.pdf"
+          ],
+          "issue": 51
+        },
+        {
+          "files": [
+            "data/raw/2026/A2026052.pdf",
+            "data/raw/2026/F2026052.pdf"
+          ],
+          "issue": 52
+        },
+        {
+          "files": [
+            "data/raw/2026/A2026058.pdf",
+            "data/raw/2026/F2026058.pdf"
+          ],
+          "issue": 58
+        }
+      ],
+      "matching_pages": 4,
+      "pages": 391,
+      "pdf_paths": 14,
+      "status": "selected_issue_files_only",
+      "year": 2026
+    }
+  ]
+}

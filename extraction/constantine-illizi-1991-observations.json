@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.0",
+  "status": "agent_historical_literal_observations_only",
+  "release_eligible": false,
+  "chain_complete": false,
+  "independent_review_pending": true,
+  "current_assignment_grade": null,
+  "scope": "1991 Constantine and Illizi literal cells and explicit comparison witnesses for the 2018 annex; no commune-code crosswalk or present-day assignment.",
+  "before_instrument": "91-306",
+  "after_instrument": "18-302",
+  "wilayas": [
+    {
+      "wilaya_code": "25",
+      "source": {
+        "file": "data/raw/1991/F1991041.pdf",
+        "sha256": "5bfe8861f54dea0ada45b6db7c71bd406c9503328171aff7ee2f8a03bf993edf",
+        "pdf_page": 17,
+        "printed_page": 1307,
+        "evidence_image": "evidence/dairas/continuity/F1991041-p17.png",
+        "evidence_sha256": "906d82d726f55910db1eba0a5c733d0adb3c87c70bf2e644f78703910f2b5f38"
+      },
+      "source_locator": "wilaya:25/right-column/upper-table",
+      "groups": [
+        {
+          "table_row": 1,
+          "seat_printed": "EL KHROUB",
+          "members_printed": [
+            "El Khroub",
+            "Ouled Rahmoun",
+            "Aïn Smara"
+          ]
+        },
+        {
+          "table_row": 2,
+          "seat_printed": "ZIGHOUD YOUCEF",
+          "members_printed": [
+            "Zighoud Youcef",
+            "Beni Hamidane"
+          ]
+        },
+        {
+          "table_row": 3,
+          "seat_printed": "AIN ABID",
+          "members_printed": [
+            "Aïn Abid",
+            "Ben Badis"
+          ]
+        },
+        {
+          "table_row": 4,
+          "seat_printed": "HAMMA BOUZIANE",
+          "members_printed": [
+            "Hamma Bouziane",
+            "Didouche Mourad"
+          ]
+        },
+        {
+          "table_row": 5,
+          "seat_printed": "IBN ZIAD",
+          "members_printed": [
+            "Ibn Ziad",
+            "Messaoud Boudjeriou"
+          ]
+        },
+        {
+          "table_row": 6,
+          "seat_printed": "CONSTANTINE",
+          "members_printed": [
+            "Constantine"
+          ]
+        }
+      ],
+      "member_witnesses": [
+        {
+          "before_member_printed": "El Khroub",
+          "after_member_printed": "El Khroub",
+          "method": "explicit_agent_literal_witness"
+        },
+        {
+          "before_member_printed": "Ouled Rahmoun",
+          "after_member_printed": "Ouled Rahmoun",
+          "method": "explicit_agent_literal_witness"
+        },
+        {
+          "before_member_printed": "Aïn Smara",
+          "after_member_printed": "Aïn Smara",
+          "method": "explicit_agent_literal_witness"
+        }
+      ],
+      "seat_correspondences": [
+        {
+          "before_seat_printed": "EL KHROUB",
+          "after_seat_printed": "El Khroub",
+          "method": "explicit_agent_literal_witness"
+        }
+      ]
+    },
+    {
+      "wilaya_code": "33",
+      "source": {
+        "file": "data/raw/1991/F1991041.pdf",
+        "sha256": "5bfe8861f54dea0ada45b6db7c71bd406c9503328171aff7ee2f8a03bf993edf",
+        "pdf_page": 21,
+        "printed_page": 1311,
+        "evidence_image": "evidence/dairas/oran-1991/F1991041-p21.png",
+        "evidence_sha256": "7c44a26b5733ed3c66c6a595ce93d156d59db4b1ca59ec7ed7b3269bacf082c7"
+      },
+      "source_locator": "wilaya:33/right-column/lower-table",
+      "groups": [
+        {
+          "table_row": 1,
+          "seat_printed": "DJANET",
+          "members_printed": [
+            "Djanet",
+            "Bordj El Houasse"
+          ]
+        },
+        {
+          "table_row": 2,
+          "seat_printed": "IN AMENAS",
+          "members_printed": [
+            "In Amenas",
+            "Bordj Omar Driss",
+            "Debdeb"
+          ]
+        },
+        {
+          "table_row": 3,
+          "seat_printed": "ILLIZI",
+          "members_printed": [
+            "Illizi"
+          ]
+        }
+      ],
+      "member_witnesses": [
+        {
+          "before_member_printed": "In Amenas",
+          "after_member_printed": "In Aménas",
+          "method": "explicit_agent_literal_witness"
+        },
+        {
+          "before_member_printed": "Bordj Omar Driss",
+          "after_member_printed": "Bordj Omar Driss",
+          "method": "explicit_agent_literal_witness"
+        },
+        {
+          "before_member_printed": "Debdeb",
+          "after_member_printed": "Debdeb",
+          "method": "explicit_agent_literal_witness"
+        },
+        {
+          "before_member_printed": "Illizi",
+          "after_member_printed": "Illizi",
+          "method": "explicit_agent_literal_witness"
+        }
+      ],
+      "seat_correspondences": [
+        {
+          "before_seat_printed": "IN AMENAS",
+          "after_seat_printed": "In Aménas",
+          "method": "explicit_agent_literal_witness"
+        },
+        {
+          "before_seat_printed": "ILLIZI",
+          "after_seat_printed": "Illizi",
+          "method": "explicit_agent_literal_witness"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "The daira annexes print names, not commune codes. No code binding is attempted.",
+    "Only explicitly enumerated 2018 members are compared; unchanged markers are not expanded.",
+    "Differences between observations do not date the first transfer, prove the absence of intervening amendments, or certify current validity.",
+    "Literal member/seat correspondences are agent witnesses, not general accent-folding or alias rules."
+  ]
+}

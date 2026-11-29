@@ -1,0 +1,251 @@
+{
+  "schema_version": "1.0",
+  "status": "agent_visual_observations_only",
+  "chain_complete": false,
+  "release_eligible": false,
+  "independent_review_pending": true,
+  "scope": "New 2015/2018/2025 observations only; existing 1991/2021/2026 review packets remain separate. Rows are literal annex observations, not current code assignments.",
+  "observations": [
+    {
+      "instrument": "18-302",
+      "instrument_date": "2018-12-04",
+      "publication_date": "2018-12-05",
+      "issue": 72,
+      "source_file": "data/raw/2018/F2018072.pdf",
+      "source_sha256": "f9882f61df57da25e8a901bccef773d61f94a0a4ad0279ee5ab3be2a0f5e90d7",
+      "edition": "French translation",
+      "classification": "annex_amendment",
+      "article_scope": "Article 1: modifies/completes the 91-306 annex for Constantine, Oran and Illizi.",
+      "pages": [
+        {
+          "pdf_page": 22,
+          "printed_page": 22,
+          "evidence_image": "evidence/dairas/continuity/F2018072-p22.png"
+        },
+        {
+          "pdf_page": 23,
+          "printed_page": 23,
+          "evidence_image": "evidence/dairas/continuity/F2018072-p23.png"
+        }
+      ],
+      "annex_rows": [
+        {
+          "wilaya_code_printed": "25",
+          "pdf_page": 22,
+          "seat_printed": "El Khroub",
+          "kind": "literal_members",
+          "members_printed": [
+            "El Khroub",
+            "Ouled Rahmoun"
+          ],
+          "marker_printed": null
+        },
+        {
+          "wilaya_code_printed": "25",
+          "pdf_page": 22,
+          "seat_printed": "Aïn Smara",
+          "kind": "literal_members",
+          "members_printed": [
+            "Aïn Smara"
+          ],
+          "marker_printed": null
+        },
+        {
+          "wilaya_code_printed": "25",
+          "pdf_page": 22,
+          "seat_printed": null,
+          "kind": "unchanged_marker",
+          "members_printed": [],
+          "marker_printed": "le reste sans changement"
+        },
+        {
+          "wilaya_code_printed": "31",
+          "pdf_page": 22,
+          "seat_printed": "Es Senia",
+          "kind": "literal_members",
+          "members_printed": [
+            "Es Senia",
+            "El Kerma",
+            "Sidi Chahmi",
+            "Misserghin"
+          ],
+          "marker_printed": null
+        },
+        {
+          "wilaya_code_printed": "31",
+          "pdf_page": 22,
+          "seat_printed": "Aïn Turk",
+          "kind": "unchanged_marker",
+          "members_printed": [],
+          "marker_printed": "sans changement"
+        },
+        {
+          "wilaya_code_printed": "31",
+          "pdf_page": 22,
+          "seat_printed": "Arzew",
+          "kind": "unchanged_marker",
+          "members_printed": [],
+          "marker_printed": "sans changement"
+        },
+        {
+          "wilaya_code_printed": "31",
+          "pdf_page": 22,
+          "seat_printed": "Boutlelis",
+          "kind": "literal_members",
+          "members_printed": [
+            "Boutlelis",
+            "Aïn El Karma"
+          ],
+          "marker_printed": null
+        },
+        {
+          "wilaya_code_printed": "31",
+          "pdf_page": 22,
+          "seat_printed": null,
+          "kind": "unchanged_marker",
+          "members_printed": [],
+          "marker_printed": "le reste sans changement"
+        },
+        {
+          "wilaya_code_printed": "33",
+          "pdf_page": 23,
+          "seat_printed": "Djanet",
+          "kind": "unchanged_marker",
+          "members_printed": [],
+          "marker_printed": "sans changement"
+        },
+        {
+          "wilaya_code_printed": "33",
+          "pdf_page": 23,
+          "seat_printed": "In Aménas",
+          "kind": "literal_members",
+          "members_printed": [
+            "In Aménas"
+          ],
+          "marker_printed": null
+        },
+        {
+          "wilaya_code_printed": "33",
+          "pdf_page": 23,
+          "seat_printed": "Bordj Omar Driss",
+          "kind": "literal_members",
+          "members_printed": [
+            "Bordj Omar Driss"
+          ],
+          "marker_printed": null
+        },
+        {
+          "wilaya_code_printed": "33",
+          "pdf_page": 23,
+          "seat_printed": "Debdeb",
+          "kind": "literal_members",
+          "members_printed": [
+            "Debdeb"
+          ],
+          "marker_printed": null
+        },
+        {
+          "wilaya_code_printed": "33",
+          "pdf_page": 23,
+          "seat_printed": "Illizi",
+          "kind": "literal_members",
+          "members_printed": [
+            "Illizi"
+          ],
+          "marker_printed": null
+        }
+      ]
+    },
+    {
+      "instrument": "25-87",
+      "instrument_date": "2025-02-24",
+      "publication_date": "2025-03-06",
+      "issue": 15,
+      "source_file": "data/raw/2025/F2025015.pdf",
+      "source_sha256": "bcaac43f5171c2de9c0c084be13014b86faec2a34b303fffd75346399dcd4ce9",
+      "edition": "French translation",
+      "classification": "annex_amendment",
+      "article_scope": "Article 1: modifies/completes the 91-306 annex for Tlemcen.",
+      "pages": [
+        {
+          "pdf_page": 6,
+          "printed_page": 6,
+          "evidence_image": "evidence/dairas/continuity/F2025015-p06.png"
+        }
+      ],
+      "annex_rows": [
+        {
+          "wilaya_code_printed": "13",
+          "pdf_page": 6,
+          "seat_printed": null,
+          "kind": "unchanged_marker",
+          "members_printed": [],
+          "marker_printed": "sans changement"
+        },
+        {
+          "wilaya_code_printed": "13",
+          "pdf_page": 6,
+          "seat_printed": "Sebdou",
+          "kind": "literal_members",
+          "members_printed": [
+            "Sebdou"
+          ],
+          "marker_printed": null
+        },
+        {
+          "wilaya_code_printed": "13",
+          "pdf_page": 6,
+          "seat_printed": "El Aricha",
+          "kind": "literal_members",
+          "members_printed": [
+            "El Aricha",
+            "El Gor"
+          ],
+          "marker_printed": null
+        },
+        {
+          "wilaya_code_printed": "13",
+          "pdf_page": 6,
+          "seat_printed": "Bab El Assa",
+          "kind": "unchanged_marker",
+          "members_printed": [],
+          "marker_printed": "sans changement"
+        },
+        {
+          "wilaya_code_printed": "13",
+          "pdf_page": 6,
+          "seat_printed": null,
+          "kind": "unchanged_marker",
+          "members_printed": [],
+          "marker_printed": "le reste sans changement"
+        }
+      ]
+    },
+    {
+      "instrument": "15-141",
+      "instrument_date": "2015-05-28",
+      "publication_date": "2015-05-31",
+      "issue": 29,
+      "source_file": "data/raw/2015/F2015029.pdf",
+      "source_sha256": "168774c2d8986be7d6d1a45dc39f7bcf6301ffa9307bf11692d2a51e8aac83ee",
+      "edition": "French translation",
+      "classification": "preamble_reference_only_on_reviewed_page",
+      "article_scope": "Reviewed page: cites 91-306 in the preamble; article 1 concerns organization/functioning of the administrative district. Not classified as a 91-306 annex amendment from this citation.",
+      "pages": [
+        {
+          "pdf_page": 6,
+          "printed_page": 6,
+          "evidence_image": "evidence/dairas/continuity/F2015029-p06.png"
+        }
+      ],
+      "annex_rows": []
+    }
+  ],
+  "duplicate_source_note": {
+    "file": "data/raw/2018/jo72_2018_douane.pdf",
+    "pdf_page": 10,
+    "same_issue_as": "data/raw/2018/F2018072.pdf",
+    "same_printed_page": 22,
+    "independent_corroboration": false
+  }
+}
