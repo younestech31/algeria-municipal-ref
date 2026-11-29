@@ -13,6 +13,7 @@ import argparse
 import csv
 import io
 import json
+import hashlib
 import re
 import shutil
 import sys
@@ -36,6 +37,7 @@ WILAYA_HEADER = (
     "wilaya_ar_source",
 )
 LEGACY_WILAYA_HEADER = WILAYA_HEADER[:-1]
+SOURCE_STATUS_FILE = "SOURCE-STATUS.json"
 ALIAS_HEADER = (
     "code", "ref_fr", "alias_fr_2026", "ref_ar", "repo_ar", "evidence",
 )
@@ -67,6 +69,59 @@ def _read_json(path: Path):
             return json.load(stream)
     except (OSError, UnicodeError, json.JSONDecodeError) as error:
         raise InvalidExport(f"{path.name}: cannot read valid UTF-8 JSON") from error
+
+
+def source_status(root: Path = ROOT) -> dict:
+    """Bind this candidate export to the repository's open critical daira advisory."""
+    advisory = _read_json(root / "release-status.json")
+    manifest = _read_json(root / "releases/2026.1/manifest.json")
+    reference = root / "releases/2026.1/reference.json"
+    try:
+        digest = hashlib.sha256(reference.read_bytes()).hexdigest()
+    except OSError as error:
+        raise InvalidExport("2026.1 frozen reference bytes are unavailable") from error
+
+    if (advisory.get("version") != "2026.1"
+            or manifest.get("version") != "2026.1"
+            or digest != advisory.get("reference_sha256")
+            or digest != manifest.get("reference_sha256")):
+        raise InvalidExport("release-status advisory is not bound to the current immutable 2026.1 reference")
+    critical = [
+        issue for issue in advisory.get("issues", [])
+        if issue.get("state") == "open" and issue.get("severity") == "critical"
+    ]
+    issue = next((item for item in critical if item.get("id") == "DAIRA-2026.1-001"), None)
+    if (advisory.get("production_readiness") != "blocked"
+            or "daira" not in advisory.get("affected_fields", [])
+            or issue is None):
+        raise InvalidExport("daira readiness status changed; a fresh independent source review is required")
+
+    audit = _read_json(root / "analysis/daira-cell-audit/report.json")
+    counts = audit.get("counts", {})
+    return {
+        "schemaVersion": 1,
+        "status": "CANDIDATE_ONLY_BLOCKED",
+        "releaseVersion": "2026.1",
+        "referenceSha256": digest,
+        "productionReadiness": "blocked",
+        "affectedFields": ["daira"],
+        "criticalIssue": {
+            "id": issue["id"],
+            "state": issue["state"],
+            "confirmedVisualConflicts": issue.get("confirmed_count"),
+            "potentialAuditScope": issue.get("potential_scope"),
+        },
+        "cellAuditCounts": {
+            "candidateDiffersFromPublished": counts.get("candidate_differs_from_published"),
+            "candidateMatchesPublished": counts.get("candidate_matches_published"),
+            "unresolvedIdentity": counts.get("unresolved_identity"),
+            "visuallyDocumentedConflictIndependentReviewPending": counts.get(
+                "visually_documented_conflict_independent_review_pending"
+            ),
+        },
+        "warning": "These CSVs are structural candidates only. Do not package, stage, activate, or serve the daira fields until an independently reviewed successor dataset closes DAIRA-2026.1-001.",
+        "sourceReadback": "REPOSITORY_PAYLOADS_NOT_GOOGLE_SHEETS",
+    }
 
 
 def _cell(value: object, location: str, *, allow_blank: bool = False) -> str:
@@ -226,7 +281,7 @@ def build_exports(root: Path = ROOT) -> dict[str, bytes]:
     }
 
 
-def write_exports(exports: dict[str, bytes], output: Path) -> None:
+def write_exports(exports: dict[str, bytes], output: Path, status: dict) -> None:
     """Write to a new directory only; never overwrite an earlier operator export."""
     output.mkdir(parents=False, exist_ok=False)
     complete = False
@@ -236,6 +291,10 @@ def write_exports(exports: dict[str, bytes], output: Path) -> None:
             with (output / name).open("xb") as stream:
                 stream.write(raw)
                 stream.flush()
+        status_raw = (json.dumps(status, ensure_ascii=False, indent=2, sort_keys=True) + "\\n").encode("utf-8")
+        with (output / SOURCE_STATUS_FILE).open("xb") as stream:
+            stream.write(status_raw)
+            stream.flush()
         complete = True
     finally:
         if not complete:
@@ -245,16 +304,21 @@ def write_exports(exports: dict[str, bytes], output: Path) -> None:
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, required=True,
-                        help="new, non-existing directory for three UTF-8 CSV files")
+                        help="new, non-existing directory for candidate CSVs and a blocking source-status marker")
+    parser.add_argument("--candidate-only", action="store_true",
+                        help="required acknowledgement: output remains blocked and is NOT an import package")
     args = parser.parse_args(argv)
     try:
+        if not args.candidate_only:
+            raise InvalidExport("source daira readiness is blocked; pass --candidate-only only for offline review outputs")
+        status = source_status()
         exports = build_exports()
-        write_exports(exports, args.output)
+        write_exports(exports, args.output, status)
         commune_rows = list(csv.DictReader(io.StringIO(exports["communes.csv"].decode("utf-8"))))
         observed_pairs = len({(row["wilaya_code"], row["daira_fr"], row["daira_ar"])
                               for row in commune_rows})
         print(json.dumps({
-            "status": "STRUCTURALLY_VALIDATED_EXPORTS",
+            "status": "CANDIDATE_ONLY_BLOCKED",
             "outputs": {name: {"bytes": len(raw)} for name, raw in exports.items()},
             "communes": EXPECTED_COMMUNES,
             "wilayas": EXPECTED_WILAYAS,
@@ -262,6 +326,8 @@ def main(argv: list[str] | None = None) -> int:
             "declaredDairas": EXPECTED_DECLARED_DAIRAS,
             "observedDairaPairs": observed_pairs,
             "sourceReadback": "REPOSITORY_PAYLOADS_NOT_GOOGLE_SHEETS",
+            "sourceStatusFile": SOURCE_STATUS_FILE,
+            "productionReadiness": "blocked",
         }, ensure_ascii=False, indent=2))
         return 0
     except (InvalidExport, OSError) as error:
