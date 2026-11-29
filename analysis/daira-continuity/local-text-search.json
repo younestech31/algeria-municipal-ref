@@ -1,0 +1,1773 @@
+{
+  "chain_complete": false,
+  "corpus": [
+    {
+      "empty_text_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "file": "data/raw/1985/A1985044.pdf",
+      "matching_pages": [],
+      "page_count": 40,
+      "sha256": "a90f0306f236fea45956377b8eb5944c07f7e3b995db971edaf35fd6bff4bc59"
+    },
+    {
+      "empty_text_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "file": "data/raw/1985/A1985045.pdf",
+      "matching_pages": [],
+      "page_count": 31,
+      "sha256": "08510e5ce621233bec8044dbd420cabc38f3199e59600f3c3acea6eb876440a3"
+    },
+    {
+      "empty_text_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "file": "data/raw/1985/F1985007.pdf",
+      "matching_pages": [],
+      "page_count": 20,
+      "sha256": "dadd2c672e5de89e28147577b0d7258f30c1e4c1bfc62327ba8d3a2f1c4d7393"
+    },
+    {
+      "empty_text_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "file": "data/raw/1985/F1985008.pdf",
+      "matching_pages": [],
+      "page_count": 20,
+      "sha256": "6e50438bdfcb2f7c5f2fa391af7b4a414514205492328e4588d37749b51aac03"
+    },
+    {
+      "empty_text_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "file": "data/raw/1985/F1985009.pdf",
+      "matching_pages": [],
+      "page_count": 20,
+      "sha256": "7a59b064e09e9db49fe0c89fccf0fe185b271e6f57abbf28b104bfa1aa9dd341"
+    },
+    {
+      "empty_text_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "file": "data/raw/1985/F1985010.pdf",
+      "matching_pages": [],
+      "page_count": 20,
+      "sha256": "b4530d94d905ba9208deb6be25c2d230fedaec6c706f9cbd9299d651e83fdee0"
+    },
+    {
+      "empty_text_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "file": "data/raw/1985/F1985011.pdf",
+      "matching_pages": [],
+      "page_count": 20,
+      "sha256": "29659b6126a14537298b4c47027ec01737cf3ed7d39cb0087cfce63e524620d5"
+    },
+    {
+      "empty_text_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "file": "data/raw/1985/F1985012.pdf",
+      "matching_pages": [],
+      "page_count": 20,
+      "sha256": "eed417d9eed9c3bd5647ef78feb73d9d9f063bedd43b6d14a1077100cfb9d25a"
+    },
+    {
+      "empty_text_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "file": "data/raw/1985/F1985044.pdf",
+      "matching_pages": [],
+      "page_count": 30,
+      "sha256": "bc9f42cbf3d7bb1fc576383ea8d7194d6ae7a06945003b5ede31581e9a48daf2"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/1985/gazettes44.pdf",
+      "matching_pages": [],
+      "page_count": 30,
+      "sha256": "4b56dfc4844b4a032fde21d7e52622506e0ddd11e6bf3cbd8457416ab5537531"
+    },
+    {
+      "empty_text_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "file": "data/raw/1991/F1991030.pdf",
+      "matching_pages": [],
+      "page_count": 8,
+      "sha256": "560ceb786f7ab54aec305766409e20969dbef7afb0c82fa1dddd718bf0ccd3cb"
+    },
+    {
+      "empty_text_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "file": "data/raw/1991/F1991032.pdf",
+      "matching_pages": [],
+      "page_count": 20,
+      "sha256": "f3e02c57bb725b8a9d4691a24f33f0fe93ee806885473cec46a704dec8dcd183"
+    },
+    {
+      "empty_text_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54
+      ],
+      "file": "data/raw/1991/F1991034.pdf",
+      "matching_pages": [],
+      "page_count": 54,
+      "sha256": "d3f3f9ddd547a710b6278c0cc23f248748c976d3fd76d869139ef97fa96c6f5d"
+    },
+    {
+      "empty_text_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "file": "data/raw/1991/F1991035.pdf",
+      "matching_pages": [],
+      "page_count": 57,
+      "sha256": "9227fb56502212a40fb03ad66118ad09a5c16fafd2a8c6671668b54dc1b144ac"
+    },
+    {
+      "empty_text_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "file": "data/raw/1991/F1991036.pdf",
+      "matching_pages": [],
+      "page_count": 41,
+      "sha256": "320a006b56ab6406460de2b0ec56f6b4c2ada3cfb128965673fb6b44e6b682df"
+    },
+    {
+      "empty_text_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      "file": "data/raw/1991/F1991037.pdf",
+      "matching_pages": [],
+      "page_count": 49,
+      "sha256": "c03bcfb212ade0c35e116abf51aac325db07bf5c37783246c3ddc27029d77826"
+    },
+    {
+      "empty_text_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "file": "data/raw/1991/F1991041.pdf",
+      "matching_pages": [],
+      "page_count": 30,
+      "sha256": "5bfe8861f54dea0ada45b6db7c71bd406c9503328171aff7ee2f8a03bf993edf"
+    },
+    {
+      "empty_text_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "file": "data/raw/1992/F1992007.pdf",
+      "matching_pages": [],
+      "page_count": 32,
+      "sha256": "6a858829f6b8a0fafe13ba12feab0334a8128502e0f1873f5afe7ef93b92f7d3"
+    },
+    {
+      "empty_text_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "file": "data/raw/1992/F1992008.pdf",
+      "matching_pages": [],
+      "page_count": 12,
+      "sha256": "1f69c506b73c49f60e41432f7f6c30c5f8eb36bd408c75fcdb2133877971955d"
+    },
+    {
+      "empty_text_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "file": "data/raw/1998/A1998023.pdf",
+      "matching_pages": [],
+      "page_count": 31,
+      "sha256": "50fb657098ac30e1ddc939483140b94fbb3a96413629898d871452d26d230362"
+    },
+    {
+      "empty_text_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "file": "data/raw/1998/F1998020.pdf",
+      "matching_pages": [],
+      "page_count": 23,
+      "sha256": "5227af41bbbe5751d860d4014986b3b0f7a445c580f7d7619f471598c6f0191a"
+    },
+    {
+      "empty_text_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "file": "data/raw/1998/F1998022.pdf",
+      "matching_pages": [],
+      "page_count": 23,
+      "sha256": "9fedab3c009c26457b95ea3465922804f109d9bb2dd7964039dc021c9b8f6ee1"
+    },
+    {
+      "empty_text_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "file": "data/raw/1998/F1998023.pdf",
+      "matching_pages": [],
+      "page_count": 24,
+      "sha256": "e618f876aca7d27e7b60e0efe650343942c2b80e9c51e6425d4e223513ef5c8c"
+    },
+    {
+      "empty_text_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "file": "data/raw/1998/F1998024.pdf",
+      "matching_pages": [],
+      "page_count": 18,
+      "sha256": "ae89119805055e24ed0fcc5709506b302d7fc347c05a49bf6c2d6d2d4fd02d8a"
+    },
+    {
+      "empty_text_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      "file": "data/raw/1998/F1998025.pdf",
+      "matching_pages": [],
+      "page_count": 28,
+      "sha256": "fdd5339125009b92e735e654ff2a22df6c3c7f2e277c74b893206f0872435024"
+    },
+    {
+      "empty_text_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      "file": "data/raw/1998/F1998026.pdf",
+      "matching_pages": [],
+      "page_count": 28,
+      "sha256": "e494bc6fabc63ed8402735e66182481c7dccda866159254f734baff127612ea3"
+    },
+    {
+      "empty_text_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "file": "data/raw/1998/F1998027.pdf",
+      "matching_pages": [],
+      "page_count": 19,
+      "sha256": "436e30ba9ac3e86ef4704501214e0cb3e0d205a7bbf203337fce7d5234fff44d"
+    },
+    {
+      "empty_text_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "file": "data/raw/1998/F1998028.pdf",
+      "matching_pages": [],
+      "page_count": 15,
+      "sha256": "d0546d0251834b76d21ab11d46ad5c9f8fcde627796b6f891925fca82c8bc916"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/1998/gazettes51_1998.pdf",
+      "matching_pages": [],
+      "page_count": 19,
+      "sha256": "e87e52b88d75555c5addbe1fd4fb5ec94bd5494299d181f03c6d1327f00aae50"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2015/F2015029.pdf",
+      "matching_pages": [
+        {
+          "hits": [
+            {
+              "context": "ministratives dans certaines wilayas, et fixant les règles particulières qui leur sont liées ; Vu le décret exécutif n° 91-306 du 24 août 1991, modifié, fixant la liste des communes animées par chaque chef de daïra ; Vu le décret exécutif n° 94-215 du 14 Safar 1415 correspondant au 23 juillet 1994 déterminant les organes et ",
+              "matched": "91-306"
+            }
+          ],
+          "pdf_page": 6
+        }
+      ],
+      "page_count": 28,
+      "sha256": "168774c2d8986be7d6d1a45dc39f7bcf6301ffa9307bf11692d2a51e8aac83ee"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2018/F2018072.pdf",
+      "matching_pages": [
+        {
+          "hits": [
+            {
+              "context": "utif n° 18-302 du 26 Rabie El Aouel 1440 correspondant au 4 décembre 2018 modifiant et complétant le décret exécutif n° 91-306 du 24 août 1991 fixant la liste des communes animées par chaque chef de daïra.......................................................... ARRETES, DECISIONS ET AVIS MINISTERE DE L’INTERIEUR, DES COLLEC",
+              "matched": "91-306"
+            }
+          ],
+          "pdf_page": 2
+        },
+        {
+          "hits": [
+            {
+              "context": "utif n° 18-302 du 26 Rabie El Aouel 1440 correspondant au 4 décembre 2018 modifiant et complétant le décret exécutif n° 91-306 du 24 août 1991 fixant la liste des communes animées par chaque chef de daïra. ———— Le Premier ministre, Sur le rapport du ministre de l’intérieur, des collectivités locales et de l’aménagement du te",
+              "matched": "91-306"
+            },
+            {
+              "context": "atutaires particulières aux emplois et fonctions supérieurs de l’administration territoriale ; Vu le décret exécutif n° 91-306 du 24 août 1991, modifié, fixant la liste des communes animées par chaque chef de daïra ; Vu le décret exécutif n° 94-215 du 14 Safar 1415 correspondant au 23 juillet 1994 déterminant les organes et ",
+              "matched": "91-306"
+            },
+            {
+              "context": " wilaya ; Décrète : Article 1er. — La liste des communes animées par chaque chef de daïra annexée au décret exécutif n° 91-306 du 24 août 1991, susvisé, est modifiée et complétée pour les wilayas de Constantine, d’Oran et d’Illizi conformément à l’annexe jointe au présent décret. Art. 2. — Le présent décret sera publié au Jo",
+              "matched": "91-306"
+            }
+          ],
+          "pdf_page": 22
+        }
+      ],
+      "page_count": 32,
+      "sha256": "f9882f61df57da25e8a901bccef773d61f94a0a4ad0279ee5ab3be2a0f5e90d7"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2018/jo72_2018_douane.pdf",
+      "matching_pages": [
+        {
+          "hits": [
+            {
+              "context": "utif n° 18-302 du 26 Rabie El Aouel 1440 correspondant au 4 décembre 2018 modifiant et complétant le décret exécutif n° 91-306 du 24 août 1991 fixant la liste des communes animées par chaque chef de daïra. ———— Le Premier ministre, Sur le rapport du ministre de l’intérieur, des collectivités locales et de l’aménagement du te",
+              "matched": "91-306"
+            },
+            {
+              "context": "atutaires particulières aux emplois et fonctions supérieurs de l’administration territoriale ; Vu le décret exécutif n° 91-306 du 24 août 1991, modifié, fixant la liste des communes animées par chaque chef de daïra ; Vu le décret exécutif n° 94-215 du 14 Safar 1415 correspondant au 23 juillet 1994 déterminant les organes et ",
+              "matched": "91-306"
+            },
+            {
+              "context": " wilaya ; Décrète : Article 1er. — La liste des communes animées par chaque chef de daïra annexée au décret exécutif n° 91-306 du 24 août 1991, susvisé, est modifiée et complétée pour les wilayas de Constantine, d’Oran et d’Illizi conformément à l’annexe jointe au présent décret. Art. 2. — Le présent décret sera publié au Jo",
+              "matched": "91-306"
+            }
+          ],
+          "pdf_page": 10
+        }
+      ],
+      "page_count": 10,
+      "sha256": "4df1d1560fb5405b6e48b8a94b711a6b2ebf1c8eab9b4901a206ec44a0ae2f4c"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2019/F2019071.pdf",
+      "matching_pages": [],
+      "page_count": 31,
+      "sha256": "d10d49fba4d473e8ec2327bd20bdc49989981583d10b895cbdcb21d7389e7419"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2019/F2019072.pdf",
+      "matching_pages": [],
+      "page_count": 57,
+      "sha256": "aaa0e4806528db8dd76569ec4757eba5f7e1808efb1f2e0390762967242b57ec"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2019/F2019073.pdf",
+      "matching_pages": [],
+      "page_count": 31,
+      "sha256": "890e6737327b8569cd30758fbe79c98b8adb3f832136ce63c917a11c87cfcc65"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2019/F2019074.pdf",
+      "matching_pages": [],
+      "page_count": 20,
+      "sha256": "68ba8c1562c2046303d90babffd9fb36c424d568e55b4bfed2d877394c5283b6"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2019/F2019076.pdf",
+      "matching_pages": [],
+      "page_count": 26,
+      "sha256": "d8826826fe10c89a30334f32fb58bc2cd234d800e09e841620276dbc7275f75d"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2019/F2019078.pdf",
+      "matching_pages": [],
+      "page_count": 24,
+      "sha256": "5a31159713aa60e49a56e2fb1a22cd33c00432ddc0f3082200f84218cb22669d"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2021/A2021038.pdf",
+      "matching_pages": [],
+      "page_count": 32,
+      "sha256": "f620dd380a32ca561a8279af1be9f5123235e0fa875517e5a75e94c658ea2d3f"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2021/A2021079.pdf",
+      "matching_pages": [],
+      "page_count": 27,
+      "sha256": "288ea0da7013d8c18530a5b03c22a91cb25f40d9fe7ea7c356ecc0fc2b4433da"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2021/F2021030.pdf",
+      "matching_pages": [],
+      "page_count": 24,
+      "sha256": "e07c3bc04056293a30e371cd13ae708319e75180ea5c7bfc5c204b271405cd07"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2021/F2021031.pdf",
+      "matching_pages": [],
+      "page_count": 29,
+      "sha256": "71145e17245bb1562a7177a64f3f3dddc980c1b89b1a5f73eb4aedea42a3de9f"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2021/F2021032.pdf",
+      "matching_pages": [],
+      "page_count": 27,
+      "sha256": "101ffcdae78ce317dfed371efd4c772290e933a8562e01b3ebd25ef0dca8d266"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2021/F2021033.pdf",
+      "matching_pages": [],
+      "page_count": 68,
+      "sha256": "a1c435d914e9e1db3ace6a77beee807fb1893bd3072409b8a88ce514ec5b42ff"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2021/F2021034.pdf",
+      "matching_pages": [],
+      "page_count": 38,
+      "sha256": "90b3af87674860e98d3003febe73be01a2608bb15186b0564c501e97c6ceb7be"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2021/F2021036.pdf",
+      "matching_pages": [],
+      "page_count": 42,
+      "sha256": "4e03b5af2ae0c5847e6fa8cca1ab17c464c3f2e57d1f0088a46255f016514ffd"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2021/F2021037.pdf",
+      "matching_pages": [],
+      "page_count": 30,
+      "sha256": "83daa04d341a985d7a5939ec93b4bcd9bfde376904b8f13bdaeb7aa6f2ad8e4b"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2021/F2021038.pdf",
+      "matching_pages": [
+        {
+          "hits": [
+            {
+              "context": "écret exécutif n° 21-198 du 29 Ramadhan 1442 correspondant au 11 mai 2021 modifiant et complétant le décret exécutif n° 91-306 du 24 août 1991 fixant la liste des communes animées par chaque chef de daïra....................................................... Décret exécutif n° 21-199 du 29 Ramadhan 1442 correspondant au 11 ",
+              "matched": "91-306"
+            }
+          ],
+          "pdf_page": 2
+        },
+        {
+          "hits": [
+            {
+              "context": "écret exécutif n° 21-198 du 29 Ramadhan 1442 correspondant au 11 mai 2021 modifiant et complétant le décret exécutif n° 91-306 du 24 août 1991 fixant la liste des communes animées par chaque chef de daïra. ———— Le Premier ministre, Sur le rapport du ministre de l'intérieur, des collectivités locales et de l’aménagement du te",
+              "matched": "91-306"
+            },
+            {
+              "context": "atutaires particulières aux emplois et fonctions supérieurs de l'administration territoriale ; Vu le décret exécutif n° 91-306 du 24 août 1991, modifié et complété, fixant la liste des communes animées par chaque chef de daïra ; Vu le décret exécutif n° 94-215 du 14 Safar 1415 correspondant au 23 juillet 1994 déterminant les",
+              "matched": "91-306"
+            },
+            {
+              "context": " wilaya ; Décrète : Article 1er. — La liste des communes animées par chaque chef de daïra annexée au décret exécutif n° 91-306 du 24 août 1991, modifié et complété, susvisé, est modifiée et complétée conformément à la liste jointe au présent décret. Art. 2. — Le présent décret sera publié au Journal officiel de la République",
+              "matched": "91-306"
+            }
+          ],
+          "pdf_page": 8
+        }
+      ],
+      "page_count": 30,
+      "sha256": "87bb51e23bc027b16155c8682c425c8b26ceaf411f34c2d8ba6c4716b3068e6c"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2021/F2021039.pdf",
+      "matching_pages": [],
+      "page_count": 34,
+      "sha256": "c803f7b162c167ac690a04ad104036c0533c5f7698a84f57f04fea07614c4724"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2021/F2021040.pdf",
+      "matching_pages": [],
+      "page_count": 24,
+      "sha256": "658d6af9946ea1d7384653d41c4e297fa1405a99e4103b9f466944bc79e99417"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2021/F2021055.pdf",
+      "matching_pages": [],
+      "page_count": 30,
+      "sha256": "b0b4a9832929331f1935f2f0beea67ec4f70f0ad57dcd508b527060dd345e8fe"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2021/F2021056.pdf",
+      "matching_pages": [],
+      "page_count": 27,
+      "sha256": "85e6b3b62c5162f02fffcdae143d4def56410a8998bba381f13e5470bd3a3483"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2021/F2021057.pdf",
+      "matching_pages": [],
+      "page_count": 26,
+      "sha256": "417dd2d6cdc00289b78035de338b9a9a59dc7abd103c7b32223f63cfd536e9e1"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2021/F2021058.pdf",
+      "matching_pages": [],
+      "page_count": 24,
+      "sha256": "7c8f94589054aac044b4407bc1bc2bc15651ee442f4e7f9359353af826a9d33d"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2021/F2021059.pdf",
+      "matching_pages": [],
+      "page_count": 27,
+      "sha256": "245706ec6bbce3da2401c8f6949316801196959f4677505f89d168d5b618765c"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2021/F2021060.pdf",
+      "matching_pages": [],
+      "page_count": 32,
+      "sha256": "4c1a395fdacccccd32f25edb6d8d8ccf3b3ca20c9333f2c55ce0e510346feecd"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2021/F2021061.pdf",
+      "matching_pages": [],
+      "page_count": 27,
+      "sha256": "55af0b20eb9ccac70f165bfc337f68047ecd7081bb3cf791de2594e10d85ad19"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2021/F2021062.pdf",
+      "matching_pages": [],
+      "page_count": 27,
+      "sha256": "ad74d34873ddfa7df6fbeed0e11b456c8793af1ca62bf7286bc17d57eaf0cabe"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2021/F2021063.pdf",
+      "matching_pages": [],
+      "page_count": 32,
+      "sha256": "b8cbacf234beea21b5751e6ad181bc5bb02c0ed0c3813cce317a9a040c6c034d"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2021/F2021064.pdf",
+      "matching_pages": [],
+      "page_count": 30,
+      "sha256": "d48567d576ebcc517dc9d8190fb19d13d4b25a52d8d647d1f05797d4cb3b3cc7"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2021/F2021065.pdf",
+      "matching_pages": [],
+      "page_count": 28,
+      "sha256": "3834c90f36e4fbe282f7c16a39e563b5eefa6a95802fb76e241b95fbf99e8150"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2021/F2021066.pdf",
+      "matching_pages": [],
+      "page_count": 31,
+      "sha256": "e0fc127a3291e50a2e62d8916932ff8d806f2fe50e91f2f974acd7ff5a9b1ed3"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2021/F2021067.pdf",
+      "matching_pages": [],
+      "page_count": 26,
+      "sha256": "13282da4d96cbf5b1e13a711267789cfac0e5193d45a94820bb6bd835e788ac9"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2021/F2021068.pdf",
+      "matching_pages": [],
+      "page_count": 36,
+      "sha256": "3fb84b615f9e61787ffe3de4557a7433c3668a3362df2f40616ccee0f3f07e4e"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2021/F2021069.pdf",
+      "matching_pages": [],
+      "page_count": 31,
+      "sha256": "a6492cc369d3991e894d335dc0d9970d24782ca11521a573fd4c873fde30da94"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2021/F2021070.pdf",
+      "matching_pages": [],
+      "page_count": 34,
+      "sha256": "db032d2299993f9dea7c7ba17b9e35fdac4123b99a337b61fb506971767ba6f3"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2021/F2021071.pdf",
+      "matching_pages": [],
+      "page_count": 24,
+      "sha256": "136e3b64f35196f6e87c0d2760e0da3b91aca24f2f0636017fe530d96fe75117"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2021/F2021072.pdf",
+      "matching_pages": [],
+      "page_count": 47,
+      "sha256": "966e03e94f2f7d731bc66c5a1eaf8b3da24e140b10fdbcf9abafd03e3ab9aa6c"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2021/F2021073.pdf",
+      "matching_pages": [],
+      "page_count": 28,
+      "sha256": "1a25c48b0c84e532ba659d4d0961367672051abfce141c07fe1a8fc2dc3e835c"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2021/F2021074.pdf",
+      "matching_pages": [],
+      "page_count": 28,
+      "sha256": "e5b05a2365d17fb864807589354be6a6992394076a19ef0be4a554b5c1061dd0"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2021/F2021075.pdf",
+      "matching_pages": [],
+      "page_count": 26,
+      "sha256": "d828b580ddfc68bfe08b84aef97e2c377b55406915f72f9e6f5b43cc5cbc8490"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2021/F2021076.pdf",
+      "matching_pages": [],
+      "page_count": 28,
+      "sha256": "7091e2438bfa0e3c1958446204575fd7e9e8b1a516291b4b4481c5ec376a8c16"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2021/F2021077.pdf",
+      "matching_pages": [],
+      "page_count": 27,
+      "sha256": "ee904376d54daea00a9f4e00dbfe6edda3bd5696dde837c7f96192a95c6a70e6"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2021/F2021078.pdf",
+      "matching_pages": [],
+      "page_count": 24,
+      "sha256": "066b0563fe6e23f1506a841883de733b95f58f224d4f1814d9d97d231fcc9294"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2021/F2021079.pdf",
+      "matching_pages": [],
+      "page_count": 24,
+      "sha256": "7ca010b9856fea63d4bd8c90cadaa088bbe0e9194d1e0f8edb64e507c57a984e"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2021/F2021080.pdf",
+      "matching_pages": [],
+      "page_count": 24,
+      "sha256": "cfa804c2af07d6aff5ac626f5917195a8c8fbb0ebfc0f701036e50e9b6aa4cf7"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2021/F2021081.pdf",
+      "matching_pages": [],
+      "page_count": 24,
+      "sha256": "e641f9357fa905b3d4d0c3218291f59a3cf00ac64c3545205b4e0ec22d0ec23d"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2021/F2021082.pdf",
+      "matching_pages": [],
+      "page_count": 23,
+      "sha256": "4c6486a007682a785ef1aa7ed298acdba58321e64a1046ade9acb17ff1f4765f"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2025/F2025015.pdf",
+      "matching_pages": [
+        {
+          "hits": [
+            {
+              "context": "et exécutif n° 25-87 du 25 Chaâbane 1446 correspondant au 24 février 2025 modifiant et complétant le décret exécutif n° 91-306 du 24 août 1991 fixant la liste des communes animées par chaque chef de daïra.............................................................................................. DECISIONS INDIVIDUELLES Déc",
+              "matched": "91-306"
+            }
+          ],
+          "pdf_page": 2
+        },
+        {
+          "hits": [
+            {
+              "context": "6 correspondant au 18 novembre 2024, modifié, portant nomination des membres du Gouvernement ; Vu le décret exécutif n° 91-306 du 24 août 1991, modifié et complété, fixant la liste des communes animées par chaque chef de daïra ; Vu le décret exécutif n° 94-215 du 14 Safar 1415 correspondant au 23 juillet 1994, modifié et com",
+              "matched": "91-306"
+            },
+            {
+              "context": " wilaya ; Décrète : Article 1er. — La liste des communes animées par chaque chef de daïra annexée au décret exécutif n° 91-306 du 24 août 1991, modifié et complété, susvisé, est modifiée et complétée pour la wilaya de Tlemcen, conformément à l'annexe jointe au présent décret. Art. 2. — Le présent décret sera publié au Journa",
+              "matched": "91-306"
+            },
+            {
+              "context": "et exécutif n° 25-87 du 25 Chaâbane 1446 correspondant au 24 février 2025 modifiant et complétant le décret exécutif n° 91-306 du 24 août 1991 fixant la liste des communes animées par chaque chef de daïra. ———— Le Premier ministre, Sur le rapport du ministre de l'intérieur, des collectivités locales et de l'aménagement du te",
+              "matched": "91-306"
+            }
+          ],
+          "pdf_page": 6
+        }
+      ],
+      "page_count": 20,
+      "sha256": "bcaac43f5171c2de9c0c084be13014b86faec2a34b303fffd75346399dcd4ce9"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2026/A2026025.pdf",
+      "matching_pages": [],
+      "page_count": 32,
+      "sha256": "e21760367ac5ccf4bacc155873560460fddf5502c32af685aad459507ae48e87"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2026/A2026040.pdf",
+      "matching_pages": [],
+      "page_count": 32,
+      "sha256": "a4552b3ad93f79321093aef76ae3ca9733c0c63f6783a715afcd8ce13c943f6d"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2026/A2026052.pdf",
+      "matching_pages": [
+        {
+          "hits": [
+            {
+              "context": "ﻡ ﺗﻨﻔﻴـﺬﻱ ﺭﻗـﻢ 26 - 253 ﻣـﺆﺭ ﺥ ﰲ 30 ﻣﺤـﺮّﻡ ﻋـﺎﻡ 1448 ﺍﳌﻮﺍﻓـﻖ 15 ﻳﻮﻟﻴـﻮ ﺳﻨـﺔ 2026 ، ﻳﻌـﺪّﻝ ﻭﻳﺘﻤـﻢ ﺍﳌﺮﺳـﻮﻡ ﺍﻟﺘﻨﻔﻴـﺬﻱ ﺭﻗـﻢ 91 - 306 ﺍﳌﺆﺭﺥ ﰲ 14 ﺻﻔﺮ ﻋﺎﻡ 1412 ﺍﳌﻮﺍﻓﻖ 24 ﻏﺸﺖ ﺳﻨﺔ 1991 ﺍﻟﺬﻱ ﻳﺤﺪﺩ ﻗﺎﺋﻤﺔ ﺍﻟﺒﻠﺪﻳﺎﺕ ﺍﻟﺘﻲ ﻳﻨﺸﻄﻬﺎ ﻛﻞ ﺭﺋﻴﺲ ﺩﺍﺋـﺮﺓ........................ ﻣﺮﺳـﻮﻡ ﺗﻨﻔﻴـﺬﻱ ﺭﻗـﻢ 26 - 254 ﻣـﺆﺭ ﺥ ﰲ 30 ﻣﺤــﺮّﻡ ﻋــﺎﻡ 1448 ﺍﳌـﻮﺍﻓــﻖ 15 ﻳﻮﻟ",
+              "matched": "91 - 306"
+            }
+          ],
+          "pdf_page": 2
+        },
+        {
+          "hits": [
+            {
+              "context": "ﺥ ﰲ 30 ﻣﺤـــﺮّﻡ ﻋـــﺎﻡ 1448 ﺍﳌﻮﺍﻓـــﻖ 15 ﻳﻮﻟﻴـــﻮ ﺳﻨـــﺔ 2026 ، ﻳﻌـــﺪّﻝ ﻭﻳﺘﻤـــﻢ ﺍﳌﺮﺳـــﻮﻡ ﺍﻟﺘﻨﻔﻴـــــــﺬﻱ ﺭﻗــــــــﻢ 91 - 306 ﺍﳌﺆﺭﺥ ﰲ 14 ﺻﻔــﺮ ﻋــﺎﻡ 1412 ﺍﳌﻮﺍﻓــﻖ 24 ﻏﺸــﺖ ﺳﻨــﺔ 1991 ﺍﻟــﺬﻱ ﻳﺤــﺪﺩ ﻗﺎﺋﻤــﺔ ﺍﻟﺒﻠﺪﻳــﺎﺕ ﺍﻟﺘــﻲ ﻳﻨﺸﻄﻬــﺎ ﻛــﻞ ﺭﺋﻴــﺲ ﺩﺍﺋﺮﺓ. –––––––––––– ﺇﻥّ ﺍﻟﻮﺯﻳﺮ ﺍﻷﻭ ﻝ، – ﺑﻨــﺎء ﻋﲆ ﺗﻘﺮﻳــﺮ ﻭﺯﻳـــﺮ ﺍﻟﺪﺍﺧﻠﻴـــﺔ ﻭﺍﳉ",
+              "matched": "91 - 306"
+            },
+            {
+              "context": " ﺍﻷﻭﻝ ﻋــــﺎﻡ 1447 ﺍﳌﻮﺍﻓــــﻖ 14 ﺳﺒﺘﻤﺒــــﺮ ﺳﻨــــﺔ 2025 ﻭﺍﳌﺘﻀﻤﻦ ﺗﻌﻴﲔ ﺃﻋﻀﺎء ﺍﳊﻜﻮﻣﺔ، ﺍﳌﻌﺪﻝ، – ﻭﲟﻘﺘﻀﻰ ﺍﳌﺮﺳﻮﻡ ﺍﻟﺘﻨﻔﻴﺬﻱ ﺭﻗﻢ 91 - 306 ﺍﳌﺆﺭﺥ ﰲ 14 ﺻﻔﺮ ﻋﺎﻡ 1412 ﺍﳌﻮﺍﻓﻖ 24 ﻏﺸﺖ ﺳﻨﺔ 1991 ﺍﻟﺬﻱ ﻳﺤﺪﺩ ﻗﺎﺋﻤﺔ ﺍﻟﺒﻠﺪﻳﺎﺕ ﺍﻟﺘﻲ ﻳﻨﺸﻄﻬﺎ ﻛﻞ ﺭﺋﻴﺲ ﺩﺍﺋﺮﺓ، ﺍﳌﻌﺪﻝ ﻭﺍﳌﺘﻤّﻢ، – ﻭﲟﻘﺘﻀـﻰ ﺍﳌﺮﺳـﻮﻡ ﺍﻟﺘﻨﻔﻴـﺬﻱ ﺭﻗـﻢ 94 - 215 ﺍﳌﺆﺭﺥ ﰲ 14 ﺻﻔﺮ ﻋﺎﻡ 1415 ﺍﳌﻮﺍﻓﻖ 23 ﻳﻮﻟﻴﻮ ﺳﻨﺔ",
+              "matched": "91 - 306"
+            },
+            {
+              "context": "ﻭﱃ : ﺗﻌﺪﻝ ﻭﺗﺘﻤﻢ ﻗﺎﺋﻤﺔ ﺍﻟﺒﻠﺪﻳـﺎﺕ ﺍﻟﺘـﻲ ﻳﻨﺸﻄﻬـﺎ ﻛـــﻞ ﺭﺋــﻴـــﺲ ﺩﺍﺋـــﺮﺓ، ﺍﳌﻠﺤــﻘـــﺔ ﺑــﺎﳌﺮﺳـــﻮﻡ ﺍﻟﺘﻨﻔــﻴــــﺬﻱ ﺭﻗــــﻢ 91 - 306 ﺍﳌـــﺆﺭﺥ ﰲ 14 ﺻــــﻔـــﺮ ﻋـــﺎﻡ 1412 ﺍﳌﻮﺍﻓــــﻖ 24 ﻏﺸـــــﺖ ﺳﻨــــﺔ 1991 ﻭﺍﳌﺬﻛــــﻮﺭ ﺃﻋﻼﻩ، ﻭﻓﻘــــﺎ ﻟﻠﻤﻠﺤــــﻖ ﺍﳌﺮﻓــــﻖ ﺑﻬــــﺬﺍ ﺍﳌﺮﺳﻮﻡ. ﺍﳌﺎﺩﺓ 2 : ﻳﻨﺸــــــﺮ ﻫـﺬﺍ ﺍﳌﺮﺳــــــﻮﻡ ﰲ ﺍﳉﺮﻳـﺪﺓ ﺍﻟﺮّ ﺳﻤﻴــــ",
+              "matched": "91 - 306"
+            }
+          ],
+          "pdf_page": 10
+        }
+      ],
+      "page_count": 26,
+      "sha256": "440f9006de7b633214bfdb74af31a7256bd731b29853a0694ea56d0770077cbf"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2026/A2026058.pdf",
+      "matching_pages": [],
+      "page_count": 28,
+      "sha256": "b1f68aa2794b751b8234a8ff5f9c2dfc1479b996dced2620e9b6f254cf6a889c"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2026/F2026025.pdf",
+      "matching_pages": [],
+      "page_count": 28,
+      "sha256": "f6d7f5261e997e490d54a1a061648a5635d3263e1f19aed50e5cd1e5ad01e46f"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2026/F2026040.pdf",
+      "matching_pages": [],
+      "page_count": 32,
+      "sha256": "7cc0cf26f944d20138b24f7894332f2cc4c5cba260dc2303d4ba75d8c8b8f9b0"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2026/F2026041.pdf",
+      "matching_pages": [],
+      "page_count": 31,
+      "sha256": "156cd8580e85302b108695f0af3543f6c26a36afcd1bba4673a1cf5ea65a828d"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2026/F2026043.pdf",
+      "matching_pages": [],
+      "page_count": 27,
+      "sha256": "06becb73cf8716ec94f7ee24bd174c48c1a1a8da5ceda40a9601fc19fcd305d4"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2026/F2026044.pdf",
+      "matching_pages": [],
+      "page_count": 24,
+      "sha256": "47103b8c25b160699334ea1dbb01425371b19c49d31b9887a223f1414e4773c9"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2026/F2026049.pdf",
+      "matching_pages": [],
+      "page_count": 27,
+      "sha256": "75ea0c3ca6e617e7d2a68fa0363a2fb58e09b0a6155dbaefb1d35ed3341b7700"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2026/F2026051.pdf",
+      "matching_pages": [],
+      "page_count": 24,
+      "sha256": "93c47d916c48d4f48f4bd2c99aec411a95f176e03d9c9ec0b4f13fe37e2ee1e3"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2026/F2026052.pdf",
+      "matching_pages": [
+        {
+          "hits": [
+            {
+              "context": "t exécutif n° 26-253 du 30 Moharram 1448 correspondant au 15 juillet 2026 modifiant et complétant le décret exécutif n° 91-306 du 24 août 1991 fixant la liste des communes animées par chaque chef de daïra......................................................... Décret exécutif n° 26-254 du 30 Moharram 1448 correspondant au 1",
+              "matched": "91-306"
+            }
+          ],
+          "pdf_page": 2
+        },
+        {
+          "hits": [
+            {
+              "context": "t exécutif n° 26-253 du 30 Moharram 1448 correspondant au 15 juillet 2026 modifiant et complétant le décret exécutif n° 91-306 du 24 août 1991 fixant la liste des communes animées par chaque chef de daïra. ———— Le Premier ministre, Sur le rapport du ministre de l'intérieur, des collectivités locales et des transports, Vu la ",
+              "matched": "91-306"
+            },
+            {
+              "context": " correspondant au 14 septembre 2025, modifié, portant nomination des membres du Gouvernement ; Vu le décret exécutif n° 91-306 du 24 août 1991, modifié et complété, fixant la liste des communes animées par chaque chef de daïra ; Vu le décret exécutif n° 94-215 du 14 Safar 1415 correspondant au 23 juillet 1994, modifié, déter",
+              "matched": "91-306"
+            },
+            {
+              "context": " wilaya ; Décrète : Article 1er. — La liste des communes animées par chaque chef de daïra annexée au décret exécutif n° 91-306 du 24 août 1991 susvisé, est modifiée et complétée conformément à l’annexe jointe au présent décret. Art. 2. — Le présent décret sera publié au Journal officiel de la République algérienne démocratiq",
+              "matched": "91-306"
+            }
+          ],
+          "pdf_page": 9
+        }
+      ],
+      "page_count": 24,
+      "sha256": "438d83be0a5b82d646a1ba1035f2ec13cbcb6b92e300e08f4887c4f4ee78d268"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/2026/F2026058.pdf",
+      "matching_pages": [],
+      "page_count": 28,
+      "sha256": "6a1e59f7c0e8396115657c6376dabeb3fa07543ac8a7036ee3003af6a415aad6"
+    },
+    {
+      "empty_text_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "file": "data/raw/external/algerie-decoupage/sources/jo/1984-02-07_JO006_loi_84-09.pdf",
+      "matching_pages": [],
+      "page_count": 32,
+      "sha256": "d14ebe0fc3c6c806f9431c96f2bff463f58db78b572378c72d277671e28ab3ff"
+    },
+    {
+      "empty_text_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      "file": "data/raw/external/algerie-decoupage/sources/jo/1984-05-08_JO019_loi_84-09_rectificatif.pdf",
+      "matching_pages": [],
+      "page_count": 28,
+      "sha256": "44914f5e191600d3a135dc6ae6c999ecc64512b2cee904e6b590dd26cca4518a"
+    },
+    {
+      "empty_text_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "file": "data/raw/external/algerie-decoupage/sources/jo/1991-09-04_JO041_decret_91-306_dairas.pdf",
+      "matching_pages": [],
+      "page_count": 30,
+      "sha256": "5bfe8861f54dea0ada45b6db7c71bd406c9503328171aff7ee2f8a03bf993edf"
+    },
+    {
+      "empty_text_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "file": "data/raw/external/algerie-decoupage/sources/jo/1997-08-06_JO051_decret_97-292_grand_alger.pdf",
+      "matching_pages": [],
+      "page_count": 16,
+      "sha256": "5377e92f210a8b47ca68db70fa4ac1eeadc12bddb830e0f2dd0a728846b3d276"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/external/algerie-decoupage/sources/jo/2019-12-18_JO078_loi_19-12.pdf",
+      "matching_pages": [],
+      "page_count": 24,
+      "sha256": "3e80610fa91f900ae9f41b6c5312aaf64ceee7fdf377c182d731682be03115bd"
+    },
+    {
+      "empty_text_pages": [],
+      "file": "data/raw/external/algerie-decoupage/sources/jo/2026-04-05_JO025_loi_26-06.pdf",
+      "matching_pages": [],
+      "page_count": 28,
+      "sha256": "f6d7f5261e997e490d54a1a061648a5635d3263e1f19aed50e5cd1e5ad01e46f"
+    },
+    {
+      "empty_text_pages": [
+        13,
+        22,
+        24,
+        26,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        76,
+        184
+      ],
+      "file": "data/raw/ons_armature_urbaine_2008.pdf",
+      "matching_pages": [],
+      "page_count": 214,
+      "sha256": "87c91a181e0686671abe818b865aeb10b8dab0f6c245928bbaabff9a2adad227"
+    }
+  ],
+  "independent_review_pending": true,
+  "inputs": {
+    "extraction/daira-amendment-observations.json": "d02b3bb3eff02317b8036152a4283491050297f53dfadfac38754fd1b975af88",
+    "tools/scan_daira_continuity.py": "f79e70cd7565e0a010195b145436a36dfab3b0e73fdc3b08ec2613b7f710fc42"
+  },
+  "limitations": [
+    "Local corpus is selected, not every gazette from 1991 through 2026.",
+    "No match is not proof of no amendment; missing, scanned, Arabic-digit or differently encoded text can evade this regex.",
+    "A match can be a contents entry or preamble, not an operative amendment.",
+    "Duplicate files, excerpts and language editions are not independent corroboration.",
+    "Visual observations are agent work, not independent legal approval."
+  ],
+  "method": {
+    "engine": "PyMuPDF",
+    "ocr": false,
+    "page_numbers": "one-based PDF pages",
+    "regex": "91\\s*[-–—‑−]\\s*306",
+    "version": "1.28.2"
+  },
+  "release_eligible": false,
+  "schema_version": "1.0",
+  "status": "bounded_text_layer_search_only",
+  "summary": {
+    "empty_text_pages": 852,
+    "matching_pages": 12,
+    "matching_pdf_paths": 7,
+    "pdf_paths": 99
+  }
+}

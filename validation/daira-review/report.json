@@ -11401,8 +11401,8 @@
     "tools/check_release_readiness.py": "3052b64869fa518f2a77aac67539f8ba9ee20cde35561830de0c7137e7c27817",
     "tools/daira_review_common.py": "981e614644a18548a936924f6235e811a0ea774f32e39691740bddaf0f2a87a9",
     "tools/parse_dairas_decrees.py": "707a5ec97a698498ea8ec0f522f91d5023eb21506fc1d6c24e2cbe3b9e32def4",
-    "tools/render_daira_review_evidence.py": "e6e217735c02aff042a213c02dab9fa9be9b000cacb6d5b8f6d5ce5bfec5d2fe",
-    "tools/validate_daira_reviews.py": "9f1e1593a7430d2c2042e587d14c5ede4c9b1963a2678a7cc9185830f32dc803"
+    "tools/render_daira_review_evidence.py": "6559a55d8ca0ad815e94763234049d3d2a753529d045d32ef82362dd1b0396ca",
+    "tools/validate_daira_reviews.py": "117e21c66eb6c2077172b5a0d267c59b5bb567f3f0db14dd46d502c921223b2b"
   },
   "issues": [
     {

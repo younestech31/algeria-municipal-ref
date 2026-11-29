@@ -28,5 +28,6 @@ jobs:
         with:
           python-version: '3.11'
       - run: python -m pip install -r requirements-evidence.txt
+      - run: python tools/scan_daira_continuity.py --check
       - run: python tools/extract_daira_cells.py --check
       - run: python tools/render_daira_review_evidence.py --check
