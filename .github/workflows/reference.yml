@@ -15,6 +15,13 @@ jobs:
       - run: python tools/audit_daira_cells.py --check
       - run: python tools/build_daira_review_worklist.py --check
       - run: cd validation/independent-review-worklist && sha256sum -c SHA256SUMS
+      - run: python tools/plan_daira_corrections.py --check
+      - run: cd analysis/daira-correction-plan && sha256sum -c SHA256SUMS
+      - run: python tools/build_null_daira_backlog.py --check
+      - run: cd analysis/null-daira-backlog && sha256sum -c SHA256SUMS
+      # A blank CSV passes structurally with zero reviews; this grants no approval.
+      - run: python tools/lint_daira_review_submission.py validation/independent-review-worklist/active-539.blank.csv
+      - run: python tools/lint_daira_review_submission.py validation/independent-review-worklist/historical-oran-26.blank.csv --scope historical-oran
       - run: python tools/compare_tlemcen_timeline.py --check
       - run: cd analysis/daira-continuity/tlemcen-timeline && sha256sum -c SHA256SUMS
       - run: python tools/compare_2018_annex_observations.py --check

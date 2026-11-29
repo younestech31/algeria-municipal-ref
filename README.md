@@ -197,6 +197,16 @@ python tools/audit_daira_cells.py --check
 .venv/bin/python tools/render_daira_review_evidence.py --check
 ```
 
+## تجهيز ما قبل القبول دون تغيير المرجع
+
+[دليل أدوات التجهيز](docs/DAIRA_REVIEW_PLANNING.md) يربط:
+
+- [خطة قيم غير مقبولة](analysis/daira-correction-plan/REPORT.md): 283 اقتراح تغيير و256 قيمة محتفظ بها دون اعتماد، بلا أمر تطبيق.
+- [قائمة اكتساب مصادر](analysis/null-daira-backlog/REPORT.md): 1002 حقل null في340 مجموعة ثانوية/31 ولاية؛ ترتيب حسب عدد الأعضاء لا قوة الدليل، ولا ملء حقول.
+- `tools/lint_daira_review_submission.py`: فحص شكلي لنسخ CSV خارجية، يكشف النقص والتكرار وتغير اللقطة؛ لا يثبت الاستقلال أو يمنح قبولاً ولو نجح.
+
+تبقى 2026.1 مجمدة والإنتاج محجوباً وصفر ترقيات؛ الحقول الفارغة خارج نطاق قبول الـ539.
+
 ## ما بعد الإغلاق
 
 المسارات المقترحة للقراءة فقط: `/wilayas`، `/wilayas/{code}/communes`،
