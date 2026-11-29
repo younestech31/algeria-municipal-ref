@@ -9,11 +9,18 @@ operational import package.
 The current [2026.1 source advisory](../release-status.json) records an open
 critical issue, `DAIRA-2026.1-001`, and blocks production use of the daira field.
 The review concerns the 539 non-null JO-sourced daira assignments in that
-release's extraction pipeline: 15 visually documented conflicts are pending
-independent review, six identities remain unresolved, and the broader cell
-audit found 266 candidate differences and 252 candidate matches. The 266
-differences are review candidates, not 266 confirmed errors. The frozen release
-and source outputs have not been silently rewritten.
+release's extraction pipeline. The completed agent-level audit now documents
+283 visual conflicts pending independent review and 256 candidate matches, with
+no remaining `candidate_differs_from_published` or `unresolved_identity` entries
+in this 539-assignment scope. These replace the earlier partial snapshot of
+15 conflicts / 266 candidate differences / 252 matches / six unresolved identities;
+they do not represent independent approval or legal-continuity acceptance.
+The separate 125 unaccepted historical identity proposals and two code-unbound
+names are outside this 539-field acceptance scope. The frozen release and source
+outputs have not been silently rewritten by the review tooling.
+
+A [portable blank review kit](DAIRA_REVIEW_EXPORT.md) can now be prepared for an
+independent reviewer; preparing it does not mean it was delivered or reviewed.
 
 The separate operational v3 export also contains 1,002 daira assignments from
 a secondary/community source. They must not be presented as Official-Journal

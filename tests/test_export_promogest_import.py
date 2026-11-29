@@ -21,11 +21,15 @@ class PromoGestImportExportTests(unittest.TestCase):
         self.assertEqual(status["status"], "CANDIDATE_ONLY_BLOCKED")
         self.assertEqual(status["productionReadiness"], "blocked")
         self.assertEqual(status["criticalIssue"]["id"], "DAIRA-2026.1-001")
-        self.assertEqual(status["criticalIssue"]["confirmedVisualConflicts"], 15)
+        # PR5 completed the agent-level 539-cell audit, not independent acceptance.
+        self.assertEqual(status["criticalIssue"]["confirmedVisualConflicts"], 283)
         self.assertEqual(status["cellAuditCounts"]["totalAssignmentsAudited"], 539)
-        self.assertEqual(status["cellAuditCounts"]["candidateDiffersFromPublished"], 266)
-        self.assertEqual(status["cellAuditCounts"]["candidateMatchesPublished"], 252)
-        self.assertEqual(status["cellAuditCounts"]["unresolvedIdentity"], 6)
+        self.assertEqual(status["cellAuditCounts"]["candidateDiffersFromPublished"], 0)
+        self.assertEqual(status["cellAuditCounts"]["candidateMatchesPublished"], 256)
+        self.assertEqual(status["cellAuditCounts"]["unresolvedIdentity"], 0)
+        self.assertEqual(
+            status["cellAuditCounts"]["visuallyDocumentedConflictIndependentReviewPending"], 283
+        )
 
     def test_exact_three_csv_contract_and_counts(self):
         exports = module.build_exports(ROOT)
