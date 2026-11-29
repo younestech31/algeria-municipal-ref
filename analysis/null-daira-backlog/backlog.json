@@ -1,4 +1,12 @@
 {
+  "cached_rename_overlay_navigation": {
+    "accepted_identities": 0,
+    "file": "extraction/tizi-setif-cached-rename-observations.json",
+    "nulls_filled": 0,
+    "report": "analysis/daira-continuity/cached-rename-bridges/REPORT.md",
+    "scope": "Two incremental facsimile-supported proposals, not independent approval; two names remain code-unbound.",
+    "sha256": "6617343b5bbca5fb612a224568a11f5c54d50ef5eded571013d430741654e403"
+  },
   "chain_complete": false,
   "current_promotions": 0,
   "groups": [
@@ -66863,7 +66871,7 @@
     "file": "extraction/tizi-setif-1985-1991-identity-witnesses.json",
     "nulls_filled": 0,
     "report": "analysis/daira-continuity/tizi-setif-identities/REPORT.md",
-    "scope": "Unaccepted agent proposals only; four historical members remain code-unbound.",
+    "scope": "Original 123-proposal/four-unresolved snapshot only; see the later cached-rename overlay.",
     "sha256": "3ab50be3a452c07bcdecc17a5073583ec9e0ff87a0783ec0f16b8cd3a33ddabc"
   },
   "independent_review_completed": false,
@@ -66872,7 +66880,7 @@
     "extraction/reviewed_dairas/oran_1991_fr.json": "69676b0f1905f8fdff1884fc64104cfeb197a18ec1f50473ed12e29e7f1f3f78",
     "releases/2026.1/audit.json": "60d4c138aae26641ea93adef8da34d1c5779c1a73135756aa94009fe6a130528",
     "releases/2026.1/reference.json": "61b1a10909dcd51134fc1ff0d0389d7854fc5ef8e45f1f1f302f41f55396add7",
-    "tools/build_null_daira_backlog.py": "67c8233ff56c6c0c9c715dd1e15371a2e3efaa04ced7efcf5bbf13cc3ab49804",
+    "tools/build_null_daira_backlog.py": "ca9ea25c9c93e92857e8e467c4dcc279e76389ad7e75f6a223e2dbe54fda5610",
     "tools/review_planning_common.py": "ff28537c892f9df854f325ceb339bc79b83359f94dde481bb7c9a78da2a4e7eb"
   },
   "limitations": [

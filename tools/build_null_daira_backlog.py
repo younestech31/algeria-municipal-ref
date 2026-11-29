@@ -109,7 +109,13 @@ def build(root=ROOT):
     report['historical_identity_navigation'] = {
         'file': identity_path, 'sha256': sha((root / identity_path).read_bytes()),
         'report': 'analysis/daira-continuity/tizi-setif-identities/REPORT.md',
-        'scope': 'Unaccepted agent proposals only; four historical members remain code-unbound.',
+        'scope': 'Original 123-proposal/four-unresolved snapshot only; see the later cached-rename overlay.',
+        'accepted_identities': 0, 'nulls_filled': 0}
+    rename_path = 'extraction/tizi-setif-cached-rename-observations.json'
+    report['cached_rename_overlay_navigation'] = {
+        'file': rename_path, 'sha256': sha((root / rename_path).read_bytes()),
+        'report': 'analysis/daira-continuity/cached-rename-bridges/REPORT.md',
+        'scope': 'Two incremental facsimile-supported proposals, not independent approval; two names remain code-unbound.',
         'accepted_identities': 0, 'nulls_filled': 0}
     report['source_acquisition_leads'] = [{'file': 'data/raw/1991/F1991041.pdf',
         'sha256': sha((root / 'data/raw/1991/F1991041.pdf').read_bytes()),
@@ -140,6 +146,7 @@ def build(root=ROOT):
     lines += ['', '## تقدم اكتساب تاريخي — بلا ربط رموز', '',
               '[تيزي وزو وسطيف1991](../daira-continuity/tizi-setif-baselines/REPORT.md): 41 خلية كاملة /127 عضواً تاريخياً من ثلاث صفحات أصلية، مع ثلاث علامات نطاق لاحقة لا نوسعها. هذه ليست127 إسناداً حالياً موثقاً؛ لا ربط رموز ولا ملء null، والأعداد1002/340/31 لا تتناقص.', '',
               '[شواهد مؤشر1985](../daira-continuity/tizi-setif-identities/REPORT.md): 127 صفاً مقروءاً و123 اقتراح هوية غير مقبول، مع4 أعضاء1991 دون ربط رموز. لا نقابل الأسماء بالاستبعاد أو بمقار البلديات في عمود SIEGES؛ يلزم سند أولي للهويات المعلقة ومراجعة مستقلة واستمرارية قبل أي ملء null.', '',
+              'تحديث لاحق منفصل: [صور قراري تغيير الاسم](../daira-continuity/cached-rename-bridges/REPORT.md) تضيف مقترحين غير مقبولين ليصبح الإجمالي125، مع اسمين بلا ربط. ست صور مسترجعة من مرآة غير حكومية، وليست ملفات PDF كاملة لعددي1988/1990؛ لا موافقة مستقلة أو ملء null.', '',
               '## خطوات كل مجموعة', '',
               '1. تحديد خلية أصلية بمقرها وجميع أعضائها ومحدد الصفحة/الصف، لا مطابقة اسم المقر وحده.',
               '2. ربط الأعضاء بالمؤشر المناسب وتاريخ الرمز؛ لا إسقاط رمز حالي على ملحق قديم.',

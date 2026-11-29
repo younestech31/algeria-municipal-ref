@@ -9017,7 +9017,7 @@
     "releases/2026.1/reference.json": "61b1a10909dcd51134fc1ff0d0389d7854fc5ef8e45f1f1f302f41f55396add7",
     "schemas/daira-historical-identity-proposals.schema.json": "b508ec4bb5a8a0b87b4307b2a53d95ff5876e136e1de1fd73a9ac80a113724d4",
     "schemas/daira-historical-null-baseline.schema.json": "1e385595a5478cc9ab7428c38ec0483d055873adb80586c5c4c545020175003e",
-    "tools/compare_tizi_setif_identities.py": "ea3f3978d15bca11904882774b8f8714afdefcaedee4bcf4241ca0a4d31a1eea",
+    "tools/compare_tizi_setif_identities.py": "84787ac9f92b4d1e403a8c1d5432046f38fbbe46c93fdd5810d36f3bb08e0df4",
     "tools/review_planning_common.py": "ff28537c892f9df854f325ceb339bc79b83359f94dde481bb7c9a78da2a4e7eb",
     "tools/summarize_null_daira_baselines.py": "3c66d694f2dfe857ddc3deb75984f714e6004ecf540da7503ba8e0f5e494a26b"
   },

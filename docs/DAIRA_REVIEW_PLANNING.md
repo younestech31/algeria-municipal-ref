@@ -69,6 +69,23 @@ python tools/compare_tizi_setif_identities.py --check
 (cd analysis/daira-continuity/tizi-setif-identities && sha256sum -c SHA256SUMS)
 ```
 
+### طبقة استكمال لاحقة من صور قرارين
+
+[المقارنة الإضافية](../analysis/daira-continuity/cached-rename-bridges/REPORT.md) تضيف مقترحين
+إلى123 سابقة:125 اقتراحاً غير مقبول، مع بقاء Beni Oussine وHammam Sokhna بلا رموز.
+صور قراري التسمية وغلافي العددين من مرآة عامة غير حكومية؛ لا تضع بصمة PNG في خانةPDF
+أو تستنتج رقم PDF من اسم الملف. [الدليل المتخصص](CACHED_GAZETTE_FACSIMILES.md) يوضح
+البصمات وحدود المصدر والاسترجاع، ويفصل مقار البلديات عن أسمائها وإسنادات الدوائر.
+
+```sh
+python tools/verify_cached_gazette_facsimiles.py --check
+python tools/compare_cached_rename_bridges.py --check
+```
+
+هذه الطبقة لا تغير مشاهدات1991 أو سجل123/4 الأصلي أو الحزم، ولا تستورد موافقة أو
+تغلق السريان. إضافة وصفة الصورة المحلية العربية تجدّد معرفات اللقطة التابعة فقط؛
+الصور الست المسترجعة منفصلة عن وصفات التوليد المحلية.
+
 ## 3. تدقيق شكلي لنسخة CSV خارجية
 
 انسخ القالب كما في [دليل المراجع](INDEPENDENT_REVIEW_WORKLIST.md)، واحتفظ بالرموز كنص. لا تكتب النتائج في القالب الأصلي ولا تستبدل الأدلة المثبتة بتفسيراتك؛ سجّل اعتراضك في حقول القراءة والملاحظات.
