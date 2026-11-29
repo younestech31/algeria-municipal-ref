@@ -29,7 +29,8 @@ EMPTY_REVIEW = {'reviewer_name': '', 'reviewed_at': '', 'observed_member': '', '
 CONTEXT_PATHS = ['extraction/reviewed_daira_identities.json',
                  'extraction/daira-amendment-observations.json', 'extraction/daira-continuity-research.json',
                  'extraction/oran-temporal-comparison.json',
-                 'extraction/constantine-illizi-1991-observations.json']
+                 'extraction/constantine-illizi-1991-observations.json',
+                 'extraction/tlemcen-1991-2025-2026-observations.json']
 
 
 def encode(value):

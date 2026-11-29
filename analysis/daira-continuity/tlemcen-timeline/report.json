@@ -1,0 +1,278 @@
+{
+  "chain_complete": false,
+  "comparisons": [
+    {
+      "annex_1991_seat": "SEBDOU",
+      "annex_2025_row": 2,
+      "annex_2025_seat": "Sebdou",
+      "annex_2026_locator": "table:2026:12:1/row:2",
+      "annex_2026_seat": "Sebdou",
+      "annex_2026_source": "annex_2026_tlemcen",
+      "existing_agent_outcome": "seat_assignment_matches",
+      "frozen_daira": {
+        "basis": [
+          {
+            "extraction": "extraction/dairas_2026.json",
+            "file": "data/raw/2026/F2026052.pdf",
+            "issue": 52,
+            "kind": "gazette",
+            "locator": "wilaya:13/seat:Sebdou",
+            "page": null,
+            "page_numbering": "pdf_1_based",
+            "page_scope": "annex_range",
+            "pages": [
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16
+            ],
+            "year": 2026
+          }
+        ],
+        "grade": "jo",
+        "value": "Sebdou"
+      },
+      "frozen_reference_code": "1335",
+      "identity_status": "agent_exact_literal_witness_independent_review_pending",
+      "index_code_witnesses": {
+        "1985": {
+          "code_printed": "1335",
+          "locator": "commune:1335",
+          "source": "index_1985"
+        },
+        "2026": {
+          "code_printed": "1335",
+          "locator": "commune:1335",
+          "source": "index_2026_tlemcen"
+        }
+      },
+      "name_printed": "Sebdou",
+      "observed_1991_to_2025": "same_corresponding_group",
+      "observed_2025_to_2026": "same_literal_seat_and_member_set"
+    },
+    {
+      "annex_1991_seat": "SEBDOU",
+      "annex_2025_row": 3,
+      "annex_2025_seat": "El Aricha",
+      "annex_2026_locator": "table:2026:15:4/row:1",
+      "annex_2026_seat": "El Aricha",
+      "annex_2026_source": "annex_2026_el_aricha",
+      "existing_agent_outcome": "seat_assignment_matches",
+      "frozen_daira": {
+        "basis": [
+          {
+            "extraction": "extraction/dairas_2026.json",
+            "file": "data/raw/2026/F2026052.pdf",
+            "issue": 52,
+            "kind": "gazette",
+            "locator": "wilaya:63/seat:El Aricha",
+            "page": null,
+            "page_numbering": "pdf_1_based",
+            "page_scope": "annex_range",
+            "pages": [
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16
+            ],
+            "year": 2026
+          }
+        ],
+        "grade": "jo",
+        "value": "El Aricha"
+      },
+      "frozen_reference_code": "6301",
+      "identity_status": "agent_exact_literal_witness_independent_review_pending",
+      "index_code_witnesses": {
+        "1985": {
+          "code_printed": "1332",
+          "locator": "commune:1332",
+          "source": "index_1985"
+        },
+        "2026": {
+          "code_printed": "6301",
+          "locator": "commune:6301",
+          "source": "index_2026_el_aricha"
+        }
+      },
+      "name_printed": "El Aricha",
+      "observed_1991_to_2025": "different_observed_group",
+      "observed_2025_to_2026": "same_literal_seat_and_member_set"
+    },
+    {
+      "annex_1991_seat": "SEBDOU",
+      "annex_2025_row": 3,
+      "annex_2025_seat": "El Aricha",
+      "annex_2026_locator": "table:2026:15:4/row:1",
+      "annex_2026_seat": "El Aricha",
+      "annex_2026_source": "annex_2026_el_aricha",
+      "existing_agent_outcome": "assignment_conflict",
+      "frozen_daira": {
+        "basis": [
+          {
+            "extraction": "extraction/dairas_2026.json",
+            "file": "data/raw/2026/F2026052.pdf",
+            "issue": 52,
+            "kind": "gazette",
+            "locator": "wilaya:63/seat:Sidi Djillali",
+            "page": null,
+            "page_numbering": "pdf_1_based",
+            "page_scope": "annex_range",
+            "pages": [
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16
+            ],
+            "year": 2026
+          }
+        ],
+        "grade": "jo",
+        "value": "Sidi Djillali"
+      },
+      "frozen_reference_code": "6302",
+      "identity_status": "agent_exact_literal_witness_independent_review_pending",
+      "index_code_witnesses": {
+        "1985": {
+          "code_printed": "1310",
+          "locator": "commune:1310",
+          "source": "index_1985"
+        },
+        "2026": {
+          "code_printed": "6302",
+          "locator": "commune:6302",
+          "source": "index_2026_el_aricha"
+        }
+      },
+      "name_printed": "El Gor",
+      "observed_1991_to_2025": "different_observed_group",
+      "observed_2025_to_2026": "same_literal_seat_and_member_set"
+    }
+  ],
+  "current_assignment_grade": null,
+  "independent_review_pending": true,
+  "inputs": {
+    "extraction/daira-amendment-observations.json": "d02b3bb3eff02317b8036152a4283491050297f53dfadfac38754fd1b975af88",
+    "extraction/reviewed_dairas/el_aricha_2026_fr.json": "e16fbd989141f842ebb73d2f81b6db32129959a253a65b3e1157f8d0bd59fa85",
+    "extraction/reviewed_dairas/tlemcen_2026_fr.json": "d08e04d4d8c231528eacbb0eb18bd5a9d1921430f914adfdd8dc9aaf1c3504f3",
+    "extraction/tlemcen-1991-2025-2026-observations.json": "9bc488eefc1138eff926510cc5ddf182aa8086bad8f3a9d88f3aab501002b58d",
+    "releases/2026.1/reference.json": "61b1a10909dcd51134fc1ff0d0389d7854fc5ef8e45f1f1f302f41f55396add7",
+    "tools/compare_tlemcen_timeline.py": "1fa31f0462ea47aca4b2254d9cec2783700d04cfb3b2af2a8f41ea0080a64164",
+    "validation/daira-review/report.json": "c2a37ba25320f6e27ab9f6ad92cbcb81b3914b8d0dcb2ac55d8d681b3be78b95"
+  },
+  "limitations": [
+    "No commune codes are printed in the 1991, 2025 or 2026 daira membership cells.",
+    "Index witnesses are from 1985 and 2026, not a printed 2025 code list; no code is assigned to a 2025 annex cell here.",
+    "Observed group differences do not prove the first legal transfer or creation date or absence of intervening amendments.",
+    "Matching 2025/2026 member groups does not certify uninterrupted validity or current acceptance.",
+    "Unchanged markers are not expanded. No full historical Tlemcen list is reconstructed.",
+    "2026 comparisons are existing agent claims within the 539-field scope, not new conflict discoveries or independent approval."
+  ],
+  "release_eligible": false,
+  "schema_version": "1.0",
+  "sources": {
+    "annex_1991": {
+      "evidence_image": "evidence/dairas/continuity/F1991041-p10.png",
+      "evidence_sha256": "5f984308339ea58c4fe647892eb4665063a457cd0f91eb45b0e286e90a98e89c",
+      "file": "data/raw/1991/F1991041.pdf",
+      "pdf_page": 10,
+      "printed_page": 1300,
+      "sha256": "5bfe8861f54dea0ada45b6db7c71bd406c9503328171aff7ee2f8a03bf993edf"
+    },
+    "annex_2025": {
+      "evidence_image": "evidence/dairas/continuity/F2025015-p06.png",
+      "evidence_sha256": "e4887f61ad16ce06b30069eb29903762049a8f476a0d2b9365a4364ed785ad2f",
+      "file": "data/raw/2025/F2025015.pdf",
+      "pdf_page": 6,
+      "printed_page": 6,
+      "sha256": "bcaac43f5171c2de9c0c084be13014b86faec2a34b303fffd75346399dcd4ce9"
+    },
+    "annex_2026_el_aricha": {
+      "evidence_image": "evidence/dairas/batch-2026/F2026052-p15.png",
+      "evidence_sha256": "6937cc292f9f0b71de5977e7ce3e659e686e8e2000af5e4f917c7534e32647ad",
+      "file": "data/raw/2026/F2026052.pdf",
+      "pdf_page": 15,
+      "printed_page": 15,
+      "sha256": "438d83be0a5b82d646a1ba1035f2ec13cbcb6b92e300e08f4887c4f4ee78d268"
+    },
+    "annex_2026_tlemcen": {
+      "evidence_image": "evidence/dairas/batch-2026/F2026052-p12.png",
+      "evidence_sha256": "6c3c61a55b6c075ff42bddfaf53e8f2350237046677f3e276654c503c90d6da0",
+      "file": "data/raw/2026/F2026052.pdf",
+      "pdf_page": 12,
+      "printed_page": 12,
+      "sha256": "438d83be0a5b82d646a1ba1035f2ec13cbcb6b92e300e08f4887c4f4ee78d268"
+    },
+    "index_1985": {
+      "evidence_image": "evidence/dairas/continuity/F1985044-p14.png",
+      "evidence_sha256": "8ee55203aea0fbc4f3f2531de24f647b87115e423cd9f4189a6d83785121917c",
+      "file": "data/raw/1985/F1985044.pdf",
+      "pdf_page": 14,
+      "printed_page": 1058,
+      "sha256": "bc9f42cbf3d7bb1fc576383ea8d7194d6ae7a06945003b5ede31581e9a48daf2"
+    },
+    "index_2026_el_aricha": {
+      "evidence_image": "evidence/dairas/continuity/F2026058-p22.png",
+      "evidence_sha256": "cafc675afcaddbff78c031fc9d3327727d252f77d5e4e2eb3906efe0e7c81c12",
+      "file": "data/raw/2026/F2026058.pdf",
+      "pdf_page": 22,
+      "printed_page": 22,
+      "sha256": "6a1e59f7c0e8396115657c6376dabeb3fa07543ac8a7036ee3003af6a415aad6"
+    },
+    "index_2026_tlemcen": {
+      "evidence_image": "evidence/dairas/continuity/F2026058-p16.png",
+      "evidence_sha256": "8b7cea005b882fa4fadb879607b5e1edddb142942e03453f2f44ed71c2b48431",
+      "file": "data/raw/2026/F2026058.pdf",
+      "pdf_page": 16,
+      "printed_page": 16,
+      "sha256": "6a1e59f7c0e8396115657c6376dabeb3fa07543ac8a7036ee3003af6a415aad6"
+    }
+  },
+  "status": "bounded_historical_timeline_only",
+  "summary": {
+    "codes_assigned_to_2025_annex": 0,
+    "current_promotions": 0,
+    "different_index_code_1985_2026": 2,
+    "different_observed_1991_2025_group": 2,
+    "existing_agent_conflicts_referenced": 1,
+    "members_compared": 3,
+    "new_active_conflicts_added": 0,
+    "same_observed_2025_2026_seat_and_members": 3,
+    "unchanged_markers_not_expanded": 3
+  },
+  "unexpanded_markers": [
+    {
+      "kind": "unchanged_marker",
+      "marker_printed": "sans changement",
+      "members_printed": [],
+      "pdf_page": 6,
+      "seat_printed": null,
+      "wilaya_code_printed": "13"
+    },
+    {
+      "kind": "unchanged_marker",
+      "marker_printed": "sans changement",
+      "members_printed": [],
+      "pdf_page": 6,
+      "seat_printed": "Bab El Assa",
+      "wilaya_code_printed": "13"
+    },
+    {
+      "kind": "unchanged_marker",
+      "marker_printed": "le reste sans changement",
+      "members_printed": [],
+      "pdf_page": 6,
+      "seat_printed": null,
+      "wilaya_code_printed": "13"
+    }
+  ]
+}

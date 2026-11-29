@@ -1,0 +1,153 @@
+{
+  "schema_version": "1.0",
+  "status": "agent_tlemcen_timeline_observations_only",
+  "release_eligible": false,
+  "chain_complete": false,
+  "independent_review_pending": true,
+  "current_assignment_grade": null,
+  "scope": "Only the three members of the 1991 SEBDOU cell, the explicitly enumerated 2025 cells and their 2026 packet observations. Code witnesses are separate municipal-index observations, not codes printed in daira annexes.",
+  "sources": {
+    "annex_1991": {
+      "file": "data/raw/1991/F1991041.pdf",
+      "sha256": "5bfe8861f54dea0ada45b6db7c71bd406c9503328171aff7ee2f8a03bf993edf",
+      "pdf_page": 10,
+      "printed_page": 1300,
+      "evidence_image": "evidence/dairas/continuity/F1991041-p10.png",
+      "evidence_sha256": "5f984308339ea58c4fe647892eb4665063a457cd0f91eb45b0e286e90a98e89c"
+    },
+    "annex_2025": {
+      "file": "data/raw/2025/F2025015.pdf",
+      "sha256": "bcaac43f5171c2de9c0c084be13014b86faec2a34b303fffd75346399dcd4ce9",
+      "pdf_page": 6,
+      "printed_page": 6,
+      "evidence_image": "evidence/dairas/continuity/F2025015-p06.png",
+      "evidence_sha256": "e4887f61ad16ce06b30069eb29903762049a8f476a0d2b9365a4364ed785ad2f"
+    },
+    "annex_2026_tlemcen": {
+      "file": "data/raw/2026/F2026052.pdf",
+      "sha256": "438d83be0a5b82d646a1ba1035f2ec13cbcb6b92e300e08f4887c4f4ee78d268",
+      "pdf_page": 12,
+      "printed_page": 12,
+      "evidence_image": "evidence/dairas/batch-2026/F2026052-p12.png",
+      "evidence_sha256": "6c3c61a55b6c075ff42bddfaf53e8f2350237046677f3e276654c503c90d6da0"
+    },
+    "annex_2026_el_aricha": {
+      "file": "data/raw/2026/F2026052.pdf",
+      "sha256": "438d83be0a5b82d646a1ba1035f2ec13cbcb6b92e300e08f4887c4f4ee78d268",
+      "pdf_page": 15,
+      "printed_page": 15,
+      "evidence_image": "evidence/dairas/batch-2026/F2026052-p15.png",
+      "evidence_sha256": "6937cc292f9f0b71de5977e7ce3e659e686e8e2000af5e4f917c7534e32647ad"
+    },
+    "index_1985": {
+      "file": "data/raw/1985/F1985044.pdf",
+      "sha256": "bc9f42cbf3d7bb1fc576383ea8d7194d6ae7a06945003b5ede31581e9a48daf2",
+      "pdf_page": 14,
+      "printed_page": 1058,
+      "evidence_image": "evidence/dairas/continuity/F1985044-p14.png",
+      "evidence_sha256": "8ee55203aea0fbc4f3f2531de24f647b87115e423cd9f4189a6d83785121917c"
+    },
+    "index_2026_tlemcen": {
+      "file": "data/raw/2026/F2026058.pdf",
+      "sha256": "6a1e59f7c0e8396115657c6376dabeb3fa07543ac8a7036ee3003af6a415aad6",
+      "pdf_page": 16,
+      "printed_page": 16,
+      "evidence_image": "evidence/dairas/continuity/F2026058-p16.png",
+      "evidence_sha256": "8b7cea005b882fa4fadb879607b5e1edddb142942e03453f2f44ed71c2b48431"
+    },
+    "index_2026_el_aricha": {
+      "file": "data/raw/2026/F2026058.pdf",
+      "sha256": "6a1e59f7c0e8396115657c6376dabeb3fa07543ac8a7036ee3003af6a415aad6",
+      "pdf_page": 22,
+      "printed_page": 22,
+      "evidence_image": "evidence/dairas/continuity/F2026058-p22.png",
+      "evidence_sha256": "cafc675afcaddbff78c031fc9d3327727d252f77d5e4e2eb3906efe0e7c81c12"
+    }
+  },
+  "before_cell": {
+    "source": "annex_1991",
+    "wilaya_code_printed": "13",
+    "locator": "wilaya:13/left-column/row:6",
+    "seat_printed": "SEBDOU",
+    "members_printed": [
+      "Sebdou",
+      "El Gor",
+      "El Aricha"
+    ]
+  },
+  "seat_correspondence": {
+    "before_seat_printed": "SEBDOU",
+    "after_seat_printed": "Sebdou",
+    "method": "explicit_agent_literal_witness"
+  },
+  "member_witnesses": [
+    {
+      "name_printed_in_all_selected_sources": "Sebdou",
+      "index_1985": {
+        "source": "index_1985",
+        "code_printed": "1335",
+        "locator": "commune:1335"
+      },
+      "index_2026": {
+        "source": "index_2026_tlemcen",
+        "code_printed": "1335",
+        "locator": "commune:1335"
+      },
+      "packet_2026": {
+        "file": "extraction/reviewed_dairas/tlemcen_2026_fr.json",
+        "packet_id": "tlemcen_2026_fr",
+        "table_row": 7,
+        "code": "1335"
+      },
+      "identity_status": "agent_exact_literal_witness_independent_review_pending"
+    },
+    {
+      "name_printed_in_all_selected_sources": "El Aricha",
+      "index_1985": {
+        "source": "index_1985",
+        "code_printed": "1332",
+        "locator": "commune:1332"
+      },
+      "index_2026": {
+        "source": "index_2026_el_aricha",
+        "code_printed": "6301",
+        "locator": "commune:6301"
+      },
+      "packet_2026": {
+        "file": "extraction/reviewed_dairas/el_aricha_2026_fr.json",
+        "packet_id": "el_aricha_2026_fr",
+        "table_row": 1,
+        "code": "6301"
+      },
+      "identity_status": "agent_exact_literal_witness_independent_review_pending"
+    },
+    {
+      "name_printed_in_all_selected_sources": "El Gor",
+      "index_1985": {
+        "source": "index_1985",
+        "code_printed": "1310",
+        "locator": "commune:1310"
+      },
+      "index_2026": {
+        "source": "index_2026_el_aricha",
+        "code_printed": "6302",
+        "locator": "commune:6302"
+      },
+      "packet_2026": {
+        "file": "extraction/reviewed_dairas/el_aricha_2026_fr.json",
+        "packet_id": "el_aricha_2026_fr",
+        "table_row": 1,
+        "code": "6302"
+      },
+      "identity_status": "agent_exact_literal_witness_independent_review_pending"
+    }
+  ],
+  "limitations": [
+    "No commune codes are printed in the 1991, 2025 or 2026 daira membership cells.",
+    "Index witnesses are from 1985 and 2026, not a printed 2025 code list; no code is assigned to a 2025 annex cell here.",
+    "Observed group differences do not prove the first legal transfer or creation date or absence of intervening amendments.",
+    "Matching 2025/2026 member groups does not certify uninterrupted validity or current acceptance.",
+    "Unchanged markers are not expanded. No full historical Tlemcen list is reconstructed.",
+    "2026 comparisons are existing agent claims within the 539-field scope, not new conflict discoveries or independent approval."
+  ]
+}

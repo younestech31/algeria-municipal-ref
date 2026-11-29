@@ -74,6 +74,13 @@ class ReviewWorklistTests(unittest.TestCase):
         self.assertEqual(len(self.queue['tasks']), 565)
         self.assertEqual(self.queue['summary']['historical_tasks_outside_acceptance'], 26)
 
+    def test_tlemcen_timeline_context_does_not_duplicate_active_tasks(self):
+        self.assertIn('extraction/tlemcen-1991-2025-2026-observations.json', self.queue['legal_context_paths'])
+        self.assertIn('evidence/dairas/continuity/F1985044-p14.png', self.queue['evidence_sha256'])
+        for code in ('1335', '6301', '6302'):
+            self.assertEqual(sum(t['code'] == code for t in self.queue['tasks']), 1)
+        self.assertEqual(self.queue['summary']['active_agent_conflicts'], 283)
+
     def test_no_generated_attribution_or_review_result_allowed(self):
         for field, value in [('reviewer_name', 'Agent'), ('cell_check', 'agree'), ('notes', 'approved')]:
             queue = copy.deepcopy(self.queue)
