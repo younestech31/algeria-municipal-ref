@@ -16,7 +16,10 @@ PACKETS = ('extraction/reviewed_dairas/adrar_2021_fr.json',
            'extraction/reviewed_dairas/laghouat_2026_fr.json',
            'extraction/reviewed_dairas/batna_2026_fr.json',
            'extraction/reviewed_dairas/medea_2026_fr.json',
-           'extraction/reviewed_dairas/tlemcen_2026_fr.json')
+           'extraction/reviewed_dairas/tlemcen_2026_fr.json',
+           'extraction/reviewed_dairas/tiaret_2026_fr.json',
+           'extraction/reviewed_dairas/msila_2026_fr.json',
+           'extraction/reviewed_dairas/biskra_2026_fr.json')
 
 
 def encode(data):
@@ -190,7 +193,7 @@ def render(report, packets):
              '> **حالة الإنتاج: محجوب لحقول الدوائر في 2026.1.** سلامة البصمة والأعداد ليست إثباتاً لصحة الإسناد.', '',
              report['disclaimer'], '',
              '## تعارضات موثقة بصرياً — مراجعة مستقلة معلقة', '',
-             'أدرار: ج.ر 38/2021، ص8. الأغواط وباتنة: ج.ر 52/2026، ص10؛ المدية: ص13؛ تلمسان: ص11–12. '
+             'أدرار: ج.ر 38/2021، ص8. الأغواط وباتنة: ج.ر 52/2026، ص10؛ المدية: ص13؛ تلمسان: ص11–12؛ تيارت: ص12؛ المسيلة: ص14؛ بسكرة: ص11. '
              'هذه مقارنة بالملحق الذي أحال إليه الحقل المنشور، لا إثباتاً لاستمرار الحكم دون تعديلات لاحقة.', '',
              'الخلل في `seat_match`: يبدأ المقطع عند مؤشر البحث السابق (`ptr`) بدلاً من موضع المقر الحالي (`idx`). '
              'فتنزاح البلديات التالية للمقر إلى المجموعة المجاورة، مع بقاء المجموع والتفرد صحيحين. '

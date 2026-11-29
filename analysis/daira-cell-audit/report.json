@@ -4789,7 +4789,7 @@
       "release_eligible": false,
       "review_flags": [],
       "source_wilaya_reconciled": true,
-      "status": "candidate_differs_from_published",
+      "status": "visually_documented_conflict_independent_review_pending",
       "version": "2026.1",
       "wilaya_code": "07"
     },
@@ -4846,7 +4846,7 @@
       "release_eligible": false,
       "review_flags": [],
       "source_wilaya_reconciled": true,
-      "status": "candidate_differs_from_published",
+      "status": "visually_documented_conflict_independent_review_pending",
       "version": "2026.1",
       "wilaya_code": "07"
     },
@@ -5017,7 +5017,7 @@
       "release_eligible": false,
       "review_flags": [],
       "source_wilaya_reconciled": true,
-      "status": "candidate_differs_from_published",
+      "status": "visually_documented_conflict_independent_review_pending",
       "version": "2026.1",
       "wilaya_code": "07"
     },
@@ -5074,7 +5074,7 @@
       "release_eligible": false,
       "review_flags": [],
       "source_wilaya_reconciled": true,
-      "status": "candidate_differs_from_published",
+      "status": "visually_documented_conflict_independent_review_pending",
       "version": "2026.1",
       "wilaya_code": "07"
     },
@@ -5188,7 +5188,7 @@
       "release_eligible": false,
       "review_flags": [],
       "source_wilaya_reconciled": true,
-      "status": "candidate_differs_from_published",
+      "status": "visually_documented_conflict_independent_review_pending",
       "version": "2026.1",
       "wilaya_code": "07"
     },
@@ -5302,7 +5302,7 @@
       "release_eligible": false,
       "review_flags": [],
       "source_wilaya_reconciled": true,
-      "status": "candidate_differs_from_published",
+      "status": "visually_documented_conflict_independent_review_pending",
       "version": "2026.1",
       "wilaya_code": "07"
     },
@@ -5359,7 +5359,7 @@
       "release_eligible": false,
       "review_flags": [],
       "source_wilaya_reconciled": true,
-      "status": "candidate_differs_from_published",
+      "status": "visually_documented_conflict_independent_review_pending",
       "version": "2026.1",
       "wilaya_code": "07"
     },
@@ -5473,7 +5473,7 @@
       "release_eligible": false,
       "review_flags": [],
       "source_wilaya_reconciled": true,
-      "status": "candidate_differs_from_published",
+      "status": "visually_documented_conflict_independent_review_pending",
       "version": "2026.1",
       "wilaya_code": "07"
     },
@@ -5587,7 +5587,7 @@
       "release_eligible": false,
       "review_flags": [],
       "source_wilaya_reconciled": true,
-      "status": "candidate_differs_from_published",
+      "status": "visually_documented_conflict_independent_review_pending",
       "version": "2026.1",
       "wilaya_code": "07"
     },
@@ -5644,7 +5644,7 @@
       "release_eligible": false,
       "review_flags": [],
       "source_wilaya_reconciled": true,
-      "status": "candidate_differs_from_published",
+      "status": "visually_documented_conflict_independent_review_pending",
       "version": "2026.1",
       "wilaya_code": "07"
     },
@@ -5701,7 +5701,7 @@
       "release_eligible": false,
       "review_flags": [],
       "source_wilaya_reconciled": true,
-      "status": "candidate_differs_from_published",
+      "status": "visually_documented_conflict_independent_review_pending",
       "version": "2026.1",
       "wilaya_code": "07"
     },
@@ -5758,7 +5758,7 @@
       "release_eligible": false,
       "review_flags": [],
       "source_wilaya_reconciled": true,
-      "status": "candidate_differs_from_published",
+      "status": "visually_documented_conflict_independent_review_pending",
       "version": "2026.1",
       "wilaya_code": "07"
     },
@@ -5815,7 +5815,7 @@
       "release_eligible": false,
       "review_flags": [],
       "source_wilaya_reconciled": true,
-      "status": "candidate_differs_from_published",
+      "status": "visually_documented_conflict_independent_review_pending",
       "version": "2026.1",
       "wilaya_code": "07"
     },
@@ -5872,7 +5872,7 @@
       "release_eligible": false,
       "review_flags": [],
       "source_wilaya_reconciled": true,
-      "status": "candidate_differs_from_published",
+      "status": "visually_documented_conflict_independent_review_pending",
       "version": "2026.1",
       "wilaya_code": "07"
     },
@@ -5929,7 +5929,7 @@
       "release_eligible": false,
       "review_flags": [],
       "source_wilaya_reconciled": true,
-      "status": "candidate_differs_from_published",
+      "status": "visually_documented_conflict_independent_review_pending",
       "version": "2026.1",
       "wilaya_code": "07"
     },
@@ -11227,7 +11227,7 @@
       "release_eligible": false,
       "review_flags": [],
       "source_wilaya_reconciled": true,
-      "status": "candidate_differs_from_published",
+      "status": "visually_documented_conflict_independent_review_pending",
       "version": "2026.1",
       "wilaya_code": "14"
     },
@@ -11284,7 +11284,7 @@
       "release_eligible": false,
       "review_flags": [],
       "source_wilaya_reconciled": true,
-      "status": "candidate_differs_from_published",
+      "status": "visually_documented_conflict_independent_review_pending",
       "version": "2026.1",
       "wilaya_code": "14"
     },
@@ -11341,7 +11341,7 @@
       "release_eligible": false,
       "review_flags": [],
       "source_wilaya_reconciled": true,
-      "status": "candidate_differs_from_published",
+      "status": "visually_documented_conflict_independent_review_pending",
       "version": "2026.1",
       "wilaya_code": "14"
     },
@@ -11455,7 +11455,7 @@
       "release_eligible": false,
       "review_flags": [],
       "source_wilaya_reconciled": true,
-      "status": "candidate_differs_from_published",
+      "status": "visually_documented_conflict_independent_review_pending",
       "version": "2026.1",
       "wilaya_code": "14"
     },
@@ -11512,7 +11512,7 @@
       "release_eligible": false,
       "review_flags": [],
       "source_wilaya_reconciled": true,
-      "status": "candidate_differs_from_published",
+      "status": "visually_documented_conflict_independent_review_pending",
       "version": "2026.1",
       "wilaya_code": "14"
     },
@@ -11569,7 +11569,7 @@
       "release_eligible": false,
       "review_flags": [],
       "source_wilaya_reconciled": true,
-      "status": "candidate_differs_from_published",
+      "status": "visually_documented_conflict_independent_review_pending",
       "version": "2026.1",
       "wilaya_code": "14"
     },
@@ -11626,7 +11626,7 @@
       "release_eligible": false,
       "review_flags": [],
       "source_wilaya_reconciled": true,
-      "status": "candidate_differs_from_published",
+      "status": "visually_documented_conflict_independent_review_pending",
       "version": "2026.1",
       "wilaya_code": "14"
     },
@@ -11683,7 +11683,7 @@
       "release_eligible": false,
       "review_flags": [],
       "source_wilaya_reconciled": true,
-      "status": "candidate_differs_from_published",
+      "status": "visually_documented_conflict_independent_review_pending",
       "version": "2026.1",
       "wilaya_code": "14"
     },
@@ -11968,7 +11968,7 @@
       "release_eligible": false,
       "review_flags": [],
       "source_wilaya_reconciled": true,
-      "status": "candidate_differs_from_published",
+      "status": "visually_documented_conflict_independent_review_pending",
       "version": "2026.1",
       "wilaya_code": "14"
     },
@@ -12025,7 +12025,7 @@
       "release_eligible": false,
       "review_flags": [],
       "source_wilaya_reconciled": true,
-      "status": "candidate_differs_from_published",
+      "status": "visually_documented_conflict_independent_review_pending",
       "version": "2026.1",
       "wilaya_code": "14"
     },
@@ -12082,7 +12082,7 @@
       "release_eligible": false,
       "review_flags": [],
       "source_wilaya_reconciled": true,
-      "status": "candidate_differs_from_published",
+      "status": "visually_documented_conflict_independent_review_pending",
       "version": "2026.1",
       "wilaya_code": "14"
     },
@@ -12253,7 +12253,7 @@
       "release_eligible": false,
       "review_flags": [],
       "source_wilaya_reconciled": true,
-      "status": "candidate_differs_from_published",
+      "status": "visually_documented_conflict_independent_review_pending",
       "version": "2026.1",
       "wilaya_code": "14"
     },
@@ -12310,7 +12310,7 @@
       "release_eligible": false,
       "review_flags": [],
       "source_wilaya_reconciled": true,
-      "status": "candidate_differs_from_published",
+      "status": "visually_documented_conflict_independent_review_pending",
       "version": "2026.1",
       "wilaya_code": "14"
     },
@@ -12367,7 +12367,7 @@
       "release_eligible": false,
       "review_flags": [],
       "source_wilaya_reconciled": true,
-      "status": "candidate_differs_from_published",
+      "status": "visually_documented_conflict_independent_review_pending",
       "version": "2026.1",
       "wilaya_code": "14"
     },
@@ -12424,7 +12424,7 @@
       "release_eligible": false,
       "review_flags": [],
       "source_wilaya_reconciled": true,
-      "status": "candidate_differs_from_published",
+      "status": "visually_documented_conflict_independent_review_pending",
       "version": "2026.1",
       "wilaya_code": "14"
     },
@@ -12481,7 +12481,7 @@
       "release_eligible": false,
       "review_flags": [],
       "source_wilaya_reconciled": true,
-      "status": "candidate_differs_from_published",
+      "status": "visually_documented_conflict_independent_review_pending",
       "version": "2026.1",
       "wilaya_code": "14"
     },
@@ -12652,7 +12652,7 @@
       "release_eligible": false,
       "review_flags": [],
       "source_wilaya_reconciled": true,
-      "status": "candidate_differs_from_published",
+      "status": "visually_documented_conflict_independent_review_pending",
       "version": "2026.1",
       "wilaya_code": "14"
     },
@@ -12709,7 +12709,7 @@
       "release_eligible": false,
       "review_flags": [],
       "source_wilaya_reconciled": true,
-      "status": "candidate_differs_from_published",
+      "status": "visually_documented_conflict_independent_review_pending",
       "version": "2026.1",
       "wilaya_code": "14"
     },
@@ -12937,7 +12937,7 @@
       "release_eligible": false,
       "review_flags": [],
       "source_wilaya_reconciled": true,
-      "status": "candidate_differs_from_published",
+      "status": "visually_documented_conflict_independent_review_pending",
       "version": "2026.1",
       "wilaya_code": "14"
     },
@@ -12994,7 +12994,7 @@
       "release_eligible": false,
       "review_flags": [],
       "source_wilaya_reconciled": true,
-      "status": "candidate_differs_from_published",
+      "status": "visually_documented_conflict_independent_review_pending",
       "version": "2026.1",
       "wilaya_code": "14"
     },
@@ -13051,7 +13051,7 @@
       "release_eligible": false,
       "review_flags": [],
       "source_wilaya_reconciled": true,
-      "status": "candidate_differs_from_published",
+      "status": "visually_documented_conflict_independent_review_pending",
       "version": "2026.1",
       "wilaya_code": "14"
     },
@@ -13108,7 +13108,7 @@
       "release_eligible": false,
       "review_flags": [],
       "source_wilaya_reconciled": true,
-      "status": "candidate_differs_from_published",
+      "status": "visually_documented_conflict_independent_review_pending",
       "version": "2026.1",
       "wilaya_code": "14"
     },
@@ -16783,7 +16783,7 @@
       "release_eligible": false,
       "review_flags": [],
       "source_wilaya_reconciled": true,
-      "status": "candidate_differs_from_published",
+      "status": "visually_documented_conflict_independent_review_pending",
       "version": "2026.1",
       "wilaya_code": "28"
     },
@@ -16954,7 +16954,7 @@
       "release_eligible": false,
       "review_flags": [],
       "source_wilaya_reconciled": true,
-      "status": "candidate_differs_from_published",
+      "status": "visually_documented_conflict_independent_review_pending",
       "version": "2026.1",
       "wilaya_code": "28"
     },
@@ -17011,7 +17011,7 @@
       "release_eligible": false,
       "review_flags": [],
       "source_wilaya_reconciled": true,
-      "status": "candidate_differs_from_published",
+      "status": "visually_documented_conflict_independent_review_pending",
       "version": "2026.1",
       "wilaya_code": "28"
     },
@@ -17125,7 +17125,7 @@
       "release_eligible": false,
       "review_flags": [],
       "source_wilaya_reconciled": true,
-      "status": "candidate_differs_from_published",
+      "status": "visually_documented_conflict_independent_review_pending",
       "version": "2026.1",
       "wilaya_code": "28"
     },
@@ -17239,7 +17239,7 @@
       "release_eligible": false,
       "review_flags": [],
       "source_wilaya_reconciled": true,
-      "status": "candidate_differs_from_published",
+      "status": "visually_documented_conflict_independent_review_pending",
       "version": "2026.1",
       "wilaya_code": "28"
     },
@@ -17296,7 +17296,7 @@
       "release_eligible": false,
       "review_flags": [],
       "source_wilaya_reconciled": true,
-      "status": "candidate_differs_from_published",
+      "status": "visually_documented_conflict_independent_review_pending",
       "version": "2026.1",
       "wilaya_code": "28"
     },
@@ -17353,7 +17353,7 @@
       "release_eligible": false,
       "review_flags": [],
       "source_wilaya_reconciled": true,
-      "status": "candidate_differs_from_published",
+      "status": "visually_documented_conflict_independent_review_pending",
       "version": "2026.1",
       "wilaya_code": "28"
     },
@@ -17410,7 +17410,7 @@
       "release_eligible": false,
       "review_flags": [],
       "source_wilaya_reconciled": true,
-      "status": "candidate_differs_from_published",
+      "status": "visually_documented_conflict_independent_review_pending",
       "version": "2026.1",
       "wilaya_code": "28"
     },
@@ -17638,7 +17638,7 @@
       "release_eligible": false,
       "review_flags": [],
       "source_wilaya_reconciled": true,
-      "status": "candidate_differs_from_published",
+      "status": "visually_documented_conflict_independent_review_pending",
       "version": "2026.1",
       "wilaya_code": "28"
     },
@@ -17695,7 +17695,7 @@
       "release_eligible": false,
       "review_flags": [],
       "source_wilaya_reconciled": true,
-      "status": "candidate_differs_from_published",
+      "status": "visually_documented_conflict_independent_review_pending",
       "version": "2026.1",
       "wilaya_code": "28"
     },
@@ -17752,7 +17752,7 @@
       "release_eligible": false,
       "review_flags": [],
       "source_wilaya_reconciled": true,
-      "status": "candidate_differs_from_published",
+      "status": "visually_documented_conflict_independent_review_pending",
       "version": "2026.1",
       "wilaya_code": "28"
     },
@@ -17809,7 +17809,7 @@
       "release_eligible": false,
       "review_flags": [],
       "source_wilaya_reconciled": true,
-      "status": "candidate_differs_from_published",
+      "status": "visually_documented_conflict_independent_review_pending",
       "version": "2026.1",
       "wilaya_code": "28"
     },
@@ -17866,7 +17866,7 @@
       "release_eligible": false,
       "review_flags": [],
       "source_wilaya_reconciled": true,
-      "status": "candidate_differs_from_published",
+      "status": "visually_documented_conflict_independent_review_pending",
       "version": "2026.1",
       "wilaya_code": "28"
     },
@@ -17923,7 +17923,7 @@
       "release_eligible": false,
       "review_flags": [],
       "source_wilaya_reconciled": true,
-      "status": "candidate_differs_from_published",
+      "status": "visually_documented_conflict_independent_review_pending",
       "version": "2026.1",
       "wilaya_code": "28"
     },
@@ -17980,7 +17980,7 @@
       "release_eligible": false,
       "review_flags": [],
       "source_wilaya_reconciled": true,
-      "status": "candidate_differs_from_published",
+      "status": "visually_documented_conflict_independent_review_pending",
       "version": "2026.1",
       "wilaya_code": "28"
     },
@@ -18037,7 +18037,7 @@
       "release_eligible": false,
       "review_flags": [],
       "source_wilaya_reconciled": true,
-      "status": "candidate_differs_from_published",
+      "status": "visually_documented_conflict_independent_review_pending",
       "version": "2026.1",
       "wilaya_code": "28"
     },
@@ -23091,7 +23091,7 @@
       "published_source": "data/raw/2021/F2021038.pdf",
       "release_eligible": false,
       "review_flags": [],
-      "source_wilaya_reconciled": false,
+      "source_wilaya_reconciled": true,
       "status": "candidate_matches_published",
       "version": "2026.1",
       "wilaya_code": "53"
@@ -23148,16 +23148,88 @@
       "published_source": "data/raw/2021/F2021038.pdf",
       "release_eligible": false,
       "review_flags": [],
-      "source_wilaya_reconciled": false,
+      "source_wilaya_reconciled": true,
       "status": "candidate_matches_published",
       "version": "2026.1",
       "wilaya_code": "53"
     },
     {
-      "binding_basis": null,
-      "binding_method": null,
-      "candidate_basis": null,
-      "candidate_seat": null,
+      "binding_basis": [
+        {
+          "file": "extraction/reviewed_daira_identities.json",
+          "locator": "code:5303"
+        },
+        {
+          "evidence_image": "evidence/dairas/identity-research/F2021038-p10.png",
+          "file": "data/raw/2021/F2021038.pdf",
+          "locator": "2021:10:7:1",
+          "pdf_page": 10,
+          "printed_page": 10
+        },
+        {
+          "evidence_image": "evidence/dairas/identity-research/A2021038-p11.png",
+          "file": "data/raw/2021/A2021038.pdf",
+          "locator": "wilaya:53/member:فقارات الزاوية",
+          "pdf_page": 11,
+          "printed_page": 11
+        },
+        {
+          "evidence_image": "evidence/dairas/identity-research/A2021079-p21.png",
+          "file": "data/raw/2021/A2021079.pdf",
+          "locator": "commune:5303",
+          "pdf_page": 21,
+          "printed_page": 21
+        },
+        {
+          "evidence_image": "evidence/dairas/identity-research/F2021079-p18.png",
+          "file": "data/raw/2021/F2021079.pdf",
+          "locator": "commune:5303",
+          "pdf_page": 18,
+          "printed_page": 18
+        },
+        {
+          "evidence_image": "evidence/dairas/identity-research/A1985044-p19.png",
+          "file": "data/raw/1985/A1985044.pdf",
+          "locator": "commune:1110",
+          "pdf_page": 19,
+          "printed_page": 1619
+        },
+        {
+          "evidence_image": "evidence/dairas/identity-research/F1985044-p13.png",
+          "file": "data/raw/1985/F1985044.pdf",
+          "locator": "commune:1110",
+          "pdf_page": 13,
+          "printed_page": 1057
+        }
+      ],
+      "binding_method": "agent_parallel_gazette_identity_bridge_independent_review_pending",
+      "candidate_basis": {
+        "bbox": [
+          310.338,
+          612.355,
+          547.925,
+          643.355
+        ],
+        "cell_bboxes": [
+          [
+            310.338,
+            612.355,
+            404.339,
+            643.355
+          ],
+          [
+            404.339,
+            612.355,
+            547.925,
+            643.355
+          ]
+        ],
+        "file": "data/raw/2021/F2021038.pdf",
+        "pdf_page": 10,
+        "row": 1,
+        "table_id": "2021:10:7"
+      },
+      "candidate_seat": "In Salah",
       "code": "5303",
       "current_grade_promoted": false,
       "disclaimer": "إعادة بناء من الجريدة الرسمية حتى التقسيم الإداري المؤرّخ 05/05/2026 (ج.ر 58). ليست نشراً حكومياً موحّداً. الحقول من الدرجة secondary ليست تسمية رسمية.",
@@ -23165,8 +23237,8 @@
       "published_source": "data/raw/2021/F2021038.pdf",
       "release_eligible": false,
       "review_flags": [],
-      "source_wilaya_reconciled": false,
-      "status": "unresolved_identity",
+      "source_wilaya_reconciled": true,
+      "status": "candidate_differs_from_published",
       "version": "2026.1",
       "wilaya_code": "53"
     },
@@ -31004,18 +31076,20 @@
   "counts": {
     "active_source_rows": 210,
     "active_wilayas": 38,
+    "candidate_identity_bridges": 6,
     "candidate_statuses": {
-      "candidate_differs_from_published": 179,
+      "candidate_differs_from_published": 127,
       "candidate_matches_published": 256,
-      "unresolved_identity": 1,
-      "visually_documented_conflict_independent_review_pending": 103
+      "visually_documented_conflict_independent_review_pending": 156
     },
     "current_grade_promotions": 0,
     "excluded_null_fields": 1002,
+    "non_null_fields_without_full_visual_packet": 284,
     "published_fields_in_scope": 539,
     "source_rows_including_superseded": 220,
     "source_stage_wilaya_pairs": 39,
-    "source_tables": 46
+    "source_tables": 46,
+    "visual_packet_non_null_fields": 255
   },
   "disclaimer": "إعادة بناء من الجريدة الرسمية حتى التقسيم الإداري المؤرّخ 05/05/2026 (ج.ر 58). ليست نشراً حكومياً موحّداً. الحقول من الدرجة secondary ليست تسمية رسمية.",
   "identity_review": {
@@ -31114,9 +31188,31 @@
         "daira_member_fr": "Fouggaret Ezzaouia",
         "daira_seat_fr": "In Salah",
         "group_id": "2021:10:7:1",
+        "historical_index": {
+          "index_name_ar": "فقارات الزاوية",
+          "index_name_fr": "Foggaret Ezzaouia",
+          "source_code": "1110",
+          "sources": {
+            "index_ar": {
+              "evidence_image": "evidence/dairas/identity-research/A1985044-p19.png",
+              "file": "data/raw/1985/A1985044.pdf",
+              "locator": "commune:1110",
+              "pdf_page": 19,
+              "printed_page": 1619
+            },
+            "index_fr": {
+              "evidence_image": "evidence/dairas/identity-research/F1985044-p13.png",
+              "file": "data/raw/1985/F1985044.pdf",
+              "locator": "commune:1110",
+              "pdf_page": 13,
+              "printed_page": 1057
+            }
+          },
+          "year": 1985
+        },
         "index_name_ar": "فقارة الزاوية",
         "index_name_fr": "Foggaret Ezzaouia",
-        "note": "Both editions differ: Fouggaret/Foggaret and فقارات/فقارة. Do not silently singularize or use the only missing code. Need another explicit official name/code bridge or authoritative correction.",
+        "note": "The 2021 Arabic daira member فقارات الزاوية matches the 1985 Arabic municipal-index name literally, printed with code 1110 (PDF p19 / printed1619). The parallel 1985 French index prints Foggaret Ezzaouia /1110 (PDF p13 / printed1057); the 2021 French index prints the identical French name /5303. This is an explicit historical bilingual name/code bridge, not singularization of the differing 2021 Arabic index, not fuzzy matching, not a legacy-daira inference. All six citations and the 1985-to-2021 indexed code history remain auditable; independent review and continuity are still pending.",
         "sources": {
           "daira_ar": {
             "evidence_image": "evidence/dairas/identity-research/A2021038-p11.png",
@@ -31147,7 +31243,7 @@
             "printed_page": 18
           }
         },
-        "status": "pending_additional_identity_evidence",
+        "status": "matched_parallel_arabic_historical_index",
         "wilaya_code": "53",
         "year": 2021
       },
@@ -31286,6 +31382,8 @@
     "schema_version": "1.0"
   },
   "inputs": {
+    "data/raw/1985/A1985044.pdf": "a90f0306f236fea45956377b8eb5944c07f7e3b995db971edaf35fd6bff4bc59",
+    "data/raw/1985/F1985044.pdf": "bc9f42cbf3d7bb1fc576383ea8d7194d6ae7a06945003b5ede31581e9a48daf2",
     "data/raw/2021/A2021038.pdf": "f620dd380a32ca561a8279af1be9f5123235e0fa875517e5a75e94c658ea2d3f",
     "data/raw/2021/A2021079.pdf": "288ea0da7013d8c18530a5b03c22a91cb25f40d9fe7ea7c356ecc0fc2b4433da",
     "data/raw/2021/F2021038.pdf": "87bb51e23bc027b16155c8682c425c8b26ceaf411f34c2d8ba6c4716b3068e6c",
@@ -31294,6 +31392,7 @@
     "data/raw/2026/A2026058.pdf": "b1f68aa2794b751b8234a8ff5f9c2dfc1479b996dced2620e9b6f254cf6a889c",
     "data/raw/2026/F2026052.pdf": "438d83be0a5b82d646a1ba1035f2ec13cbcb6b92e300e08f4887c4f4ee78d268",
     "data/raw/2026/F2026058.pdf": "6a1e59f7c0e8396115657c6376dabeb3fa07543ac8a7036ee3003af6a415aad6",
+    "evidence/dairas/identity-research/A1985044-p19.png": "1394018b5891c13718e0497e0ac26057a85016e358995457cc4bff4682d3e2ae",
     "evidence/dairas/identity-research/A2021038-p10.png": "bbff6e713a196ec53b41be2513221655ab6da2afe63f9e6c9f7baf944ea1a932",
     "evidence/dairas/identity-research/A2021038-p11.png": "7dfa3b865b2f436f454eb0b0586a619c95af8645f23a5b422d92c4b3eb52423a",
     "evidence/dairas/identity-research/A2021038-p12.png": "e495778fa18ac469db3dda4ddc017655afdc676d95acf33d9ee2e16f8ea46ba5",
@@ -31303,6 +31402,7 @@
     "evidence/dairas/identity-research/A2021079-p22.png": "53bb6a6f8e48793facad2ae6d225ed81941a91ce97087a90a990541d384ec7aa",
     "evidence/dairas/identity-research/A2026052-p14.png": "2387b24f8316280a064945def19bbc456409eb213503e4053e4ccc951c135300",
     "evidence/dairas/identity-research/A2026058-p17.png": "5e6d37fb6cf6d7b925bfc0835590f7458c2841f1c0f03963ac09a48e0396410c",
+    "evidence/dairas/identity-research/F1985044-p13.png": "861dc740402738c1e8fc1d90e8b3b25da7af8a705ce8f7ca4c073ed5ba7c2e4c",
     "evidence/dairas/identity-research/F2021038-p09.png": "d02deef047c35414fc2417f1c93a0cde41e4c7fdc26698f70ce1768c3a58b64e",
     "evidence/dairas/identity-research/F2021038-p10.png": "75ea61f96935dd5691fbae9616b75aa5aa90fe4b450a1ef6b121343dac3288c5",
     "evidence/dairas/identity-research/F2021038-p11.png": "16201cb14344009f6f6b43de5ed316a8e702916c8a5baeb0839599814dcff14d",
@@ -31312,18 +31412,21 @@
     "evidence/dairas/identity-research/F2026052-p13.png": "8f7517543fe9c7a8f8005343d8b033484fcbddcb5ee2ee1a4f8c472318e56d46",
     "evidence/dairas/identity-research/F2026058-p18.png": "d05c3657cd3356d3d7c9cc235ac3805078fd80f067959961904317cf09edb039",
     "extraction/candidates/daira_cells_v1.json": "461f87e796997eebaa85bdeb8a4c972f550b3c27ac3de066317a5f79a4f9437e",
-    "extraction/reviewed_daira_identities.json": "7ba192c232292070e965324886c7976a0bd1968dd2bc76b2f65e3799589d7e7f",
+    "extraction/reviewed_daira_identities.json": "d4c786d1bb44704983266482a642d840023685bae9f18659a8181c6d5f3dc43b",
     "extraction/reviewed_dairas/adrar_2021_fr.json": "57b2d65de6b721130819e52065aab2bb4a4a0af298c9dc2e4c37a628857e7b2e",
     "extraction/reviewed_dairas/batna_2026_fr.json": "61003783c4f6856978be4ed93b316dc62a3b4fb86773583a75fa29fe84d88889",
+    "extraction/reviewed_dairas/biskra_2026_fr.json": "3c6448beea36d6e8fa053f5ec1a39244366543e045d2de1c9db9b174bad8190d",
     "extraction/reviewed_dairas/laghouat_2026_fr.json": "0fe3fde9c9191049d88640787d58e35438f36845547d2916390467b0b0e4d528",
     "extraction/reviewed_dairas/medea_2026_fr.json": "87b8552884bd8e0fed627f570b9b296b4b4e2e05d33275c93bb9f16e91dfaab5",
+    "extraction/reviewed_dairas/msila_2026_fr.json": "cc7df31e7692febe404c994f663b48923303cfc41972fdee99c57e270cc89f62",
     "extraction/reviewed_dairas/oran_1991_fr.json": "69676b0f1905f8fdff1884fc64104cfeb197a18ec1f50473ed12e29e7f1f3f78",
+    "extraction/reviewed_dairas/tiaret_2026_fr.json": "6e08c60f51fd55d554470b59fa4b2f2597f4521cce6eeaa5d9248670621a5f58",
     "extraction/reviewed_dairas/tlemcen_2026_fr.json": "d08e04d4d8c231528eacbb0eb18bd5a9d1921430f914adfdd8dc9aaf1c3504f3",
-    "release-status.json": "ce951d6a8cf2a90842c0bc28b7708973e15a38d9f2bec7ae1de90c4263e36aaf",
+    "release-status.json": "1697d47cfc188eed0971e198529417d37e3eeea9ab94a0e6fd7284ca1ecbdab6",
     "releases/2026.1/manifest.json": "2cc83b9e8ad0ad8e0fdf941b2caf84ddb409e0a4acc85e0064bc3b9666b66892",
     "releases/2026.1/reference.json": "61b1a10909dcd51134fc1ff0d0389d7854fc5ef8e45f1f1f302f41f55396add7",
-    "schemas/daira-identity-review.schema.json": "92e7066bcd477b0aa072a04936d063ae1dc185236cf8a6d76dfa74e690ec12bc",
-    "tools/audit_daira_cells.py": "26128add2dbb8ea76e54bd0e1d395a91dc5be8f091c75eab520008956621bc87",
+    "schemas/daira-identity-review.schema.json": "9454e55cf233078fc8ede607d4c94a99fe7c73cc2fffa9e7b7b6faa7a9c2809e",
+    "tools/audit_daira_cells.py": "4d21d76be5720363502cd442f92e940ff41b271fc93fadc26753f41ff8dc7398",
     "tools/extract_daira_cells.py": "4f2014ed66dd2c52159ac9b86422bcd932570f1d3a9737871f37784422570325",
     "validation/alias_152.json": "7534f23898bbb2bcf0feaa857c777d0fb7ac2c05a25769b22fc3ffdfe9d8e2cc"
   },
@@ -31492,22 +31595,14 @@
       "year": 2021
     },
     {
-      "bound_members": 2,
-      "complete_unique_name_binding": false,
+      "bound_members": 3,
+      "complete_unique_name_binding": true,
       "duplicate_codes": [],
       "expected_communes": 3,
       "groups": 2,
-      "missing_final_codes": [
-        "5303"
-      ],
-      "unique_bound_members": 2,
-      "unresolved": [
-        {
-          "group_id": "2021:10:7:1",
-          "name_printed": "Fouggaret Ezzaouia",
-          "status": "unresolved_identity"
-        }
-      ],
+      "missing_final_codes": [],
+      "unique_bound_members": 3,
+      "unresolved": [],
       "wilaya_code": "53",
       "year": 2021
     },
@@ -31853,8 +31948,8 @@
     {
       "assignments": 22,
       "statuses": {
-        "candidate_differs_from_published": 15,
-        "candidate_matches_published": 7
+        "candidate_matches_published": 7,
+        "visually_documented_conflict_independent_review_pending": 15
       },
       "wilaya_code": "07"
     },
@@ -31893,8 +31988,8 @@
     {
       "assignments": 36,
       "statuses": {
-        "candidate_differs_from_published": 22,
-        "candidate_matches_published": 14
+        "candidate_matches_published": 14,
+        "visually_documented_conflict_independent_review_pending": 22
       },
       "wilaya_code": "14"
     },
@@ -31917,8 +32012,8 @@
     {
       "assignments": 24,
       "statuses": {
-        "candidate_differs_from_published": 16,
-        "candidate_matches_published": 8
+        "candidate_matches_published": 8,
+        "visually_documented_conflict_independent_review_pending": 16
       },
       "wilaya_code": "28"
     },
@@ -31995,8 +32090,8 @@
     {
       "assignments": 3,
       "statuses": {
-        "candidate_matches_published": 2,
-        "unresolved_identity": 1
+        "candidate_differs_from_published": 1,
+        "candidate_matches_published": 2
       },
       "wilaya_code": "53"
     },

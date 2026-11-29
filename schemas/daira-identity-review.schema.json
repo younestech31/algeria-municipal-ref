@@ -69,7 +69,8 @@
           "status": {
             "enum": [
               "matched_parallel_arabic",
-              "pending_additional_identity_evidence"
+              "pending_additional_identity_evidence",
+              "matched_parallel_arabic_historical_index"
             ]
           },
           "daira_member_fr": {
@@ -239,8 +240,129 @@
                 }
               }
             }
+          },
+          "historical_index": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "year",
+              "source_code",
+              "index_name_ar",
+              "index_name_fr",
+              "sources"
+            ],
+            "properties": {
+              "year": {
+                "type": "integer",
+                "minimum": 1900
+              },
+              "source_code": {
+                "type": "string",
+                "pattern": "^[0-9]{4}$"
+              },
+              "index_name_ar": {
+                "type": "string",
+                "minLength": 1
+              },
+              "index_name_fr": {
+                "type": "string",
+                "minLength": 1
+              },
+              "sources": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "index_fr",
+                  "index_ar"
+                ],
+                "properties": {
+                  "index_fr": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "file",
+                      "pdf_page",
+                      "printed_page",
+                      "evidence_image",
+                      "locator"
+                    ],
+                    "properties": {
+                      "file": {
+                        "type": "string",
+                        "pattern": "^data/raw/.+\\.pdf$"
+                      },
+                      "pdf_page": {
+                        "type": "integer",
+                        "minimum": 1
+                      },
+                      "printed_page": {
+                        "type": "integer",
+                        "minimum": 1
+                      },
+                      "evidence_image": {
+                        "type": "string",
+                        "pattern": "^evidence/dairas/identity-research/.+\\.png$"
+                      },
+                      "locator": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    }
+                  },
+                  "index_ar": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "file",
+                      "pdf_page",
+                      "printed_page",
+                      "evidence_image",
+                      "locator"
+                    ],
+                    "properties": {
+                      "file": {
+                        "type": "string",
+                        "pattern": "^data/raw/.+\\.pdf$"
+                      },
+                      "pdf_page": {
+                        "type": "integer",
+                        "minimum": 1
+                      },
+                      "printed_page": {
+                        "type": "integer",
+                        "minimum": 1
+                      },
+                      "evidence_image": {
+                        "type": "string",
+                        "pattern": "^evidence/dairas/identity-research/.+\\.png$"
+                      },
+                      "locator": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    }
+                  }
+                }
+              }
+            }
           }
-        }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "status": {
+                  "const": "matched_parallel_arabic_historical_index"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "historical_index"
+              ]
+            }
+          }
+        ]
       }
     }
   }

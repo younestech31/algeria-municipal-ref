@@ -6,11 +6,11 @@
 
 ## تعارضات موثقة بصرياً — مراجعة مستقلة معلقة
 
-أدرار: ج.ر 38/2021، ص8. الأغواط وباتنة: ج.ر 52/2026، ص10؛ المدية: ص13؛ تلمسان: ص11–12. هذه مقارنة بالملحق الذي أحال إليه الحقل المنشور، لا إثباتاً لاستمرار الحكم دون تعديلات لاحقة.
+أدرار: ج.ر 38/2021، ص8. الأغواط وباتنة: ج.ر 52/2026، ص10؛ المدية: ص13؛ تلمسان: ص11–12؛ تيارت: ص12؛ المسيلة: ص14؛ بسكرة: ص11. هذه مقارنة بالملحق الذي أحال إليه الحقل المنشور، لا إثباتاً لاستمرار الحكم دون تعديلات لاحقة.
 
 الخلل في `seat_match`: يبدأ المقطع عند مؤشر البحث السابق (`ptr`) بدلاً من موضع المقر الحالي (`idx`). فتنزاح البلديات التالية للمقر إلى المجموعة المجاورة، مع بقاء المجموع والتفرد صحيحين. الاختبارات السابقة أثبتت البنية وإعادة الإنتاج، لا صحة جميع حدود خلايا الجدول.
 
-ثُبتت **103 إسنادات مخالفة** في الصفحات المقروءة. الإصلاح التالي مرشح موثق للمراجعة، وليس استبدالاً صامتاً ولا شهادة بسريان جميع الإسنادات حتى 2026.
+ثُبتت **156 إسنادات مخالفة** في الصفحات المقروءة. الإصلاح التالي مرشح موثق للمراجعة، وليس استبدالاً صامتاً ولا شهادة بسريان جميع الإسنادات حتى 2026.
 
 | البلدية | الرمز | في الإصدار | في خلية الملحق المشار إليه |
 |---|---|---|---|
@@ -117,6 +117,59 @@
 | Ain Fetah | 1331 | Ain Tallout | Fellaoucène |
 | Ain Nehala | 1325 | Bensekrane | Ain Tallout |
 | Sidi Abdelli | 1334 | Hennaya | Bensekrane |
+| Aïn Bouchekif | 1403 | Sougueur | Dahmouni |
+| Tousnina | 1426 | Frenda | Sougueur |
+| Sidi Abdelghani | 1417 | Frenda | Sougueur |
+| Faïdja | 1441 | Frenda | Sougueur |
+| Aïn El Hadid | 1418 | Mahdia | Frenda |
+| Takhemaret | 1437 | Mahdia | Frenda |
+| Sebaïne | 1425 | Rahouia | Mahdia |
+| Aïn Dzarit | 1405 | Rahouia | Mahdia |
+| Nadorah | 1431 | Rahouia | Mahdia |
+| Guertoufa | 1422 | Aïn Kermes | Rahouia |
+| Médrissa | 1408 | Mechraa Sfa | Aïn Kermes |
+| Sidi Abderrahmane | 1438 | Mechraa Sfa | Aïn Kermes |
+| Djebilet Rosfa | 1419 | Mechraa Sfa | Aïn Kermes |
+| Madna | 1410 | Mechraa Sfa | Aïn Kermes |
+| Djileli Ben Amar | 1424 | Oued Lili | Mechraa Sfa |
+| Tagdemt | 1432 | Oued Lili | Mechraa Sfa |
+| Sidi Ali Mellal | 1404 | Medroussa | Oued Lili |
+| Tidda | 1442 | Medroussa | Oued Lili |
+| Sidi Bakhti | 1407 | Meghila | Medroussa |
+| Mellakou | 1412 | Meghila | Medroussa |
+| Sebt | 1411 | Aïn Deheb | Meghila |
+| Sidi Hosni | 1423 | Aïn Deheb | Meghila |
+| Ouanougha | 2819 | Ouled Derradj | Hammam Dhalaa |
+| Tarmount | 2805 | Ouled Derradj | Hammam Dhalaa |
+| Ouled Mansour | 2828 | Ouled Derradj | Hammam Dhalaa |
+| Maadid | 2802 | Sidi Aïssa | Ouled Derradj |
+| Souamaa | 2840 | Sidi Aïssa | Ouled Derradj |
+| M’Tarfa | 2806 | Sidi Aïssa | Ouled Derradj |
+| Ouled Addi Guebala | 2814 | Sidi Aïssa | Ouled Derradj |
+| Béni Ilmane | 2845 | Magra | Sidi Aïssa |
+| Bouti Sayah | 2831 | Magra | Sidi Aïssa |
+| Belaïba | 2815 | Chellal | Magra |
+| Berhoum | 2812 | Chellal | Magra |
+| Aïn Khadra | 2813 | Chellal | Magra |
+| Dehahna | 2830 | Chellal | Magra |
+| Ouled Madhi | 2810 | Aïn El Hadjel | Chellal |
+| Khetouti Sed El Djir | 2832 | Aïn El Hadjel | Chellal |
+| Maarif | 2829 | Aïn El Hadjel | Chellal |
+| El Hadjeb | 0732 | Sidi Okba | Biskra |
+| El Haouch | 0713 | Tolga | Sidi Okba |
+| Chetma | 0704 | Tolga | Sidi Okba |
+| Aïn Naga | 0714 | Tolga | Sidi Okba |
+| Bouchagroun | 0729 | Ourlal | Tolga |
+| Lichana | 0723 | Ourlal | Tolga |
+| Bordj Ben Azzouz | 0727 | Ourlal | Tolga |
+| Oumache | 0702 | Zeribet El Oued | Ourlal |
+| Lioua | 0722 | Zeribet El Oued | Ourlal |
+| M’Lili | 0725 | Zeribet El Oued | Ourlal |
+| Mekhadma | 0730 | Zeribet El Oued | Ourlal |
+| El Feidh | 0716 | Foughala | Zeribet El Oued |
+| Khangat Sidi Nadji | 0733 | Foughala | Zeribet El Oued |
+| Meziraa | 0728 | Foughala | Zeribet El Oued |
+| El Ghrous | 0731 | M’Chounèche | Foughala |
 
 ## تجربة وهران — ج.ر 41/1991، صفحة PDF 21 / مطبوعة 1311
 
@@ -230,6 +283,50 @@
 | 17 | [ص12](../../evidence/dairas/batch-2026/F2026052-p12.png) / `table:2026:12:1/row:12` | Ain Tallout | 1303 Ain Tallout؛ 1325 Ain Nehala |
 | 18 | [ص12](../../evidence/dairas/batch-2026/F2026052-p12.png) / `table:2026:12:1/row:13` | Bensekrane | 1324 Bensekrane؛ 1334 Sidi Abdelli |
 | 19 | [ص12](../../evidence/dairas/batch-2026/F2026052-p12.png) / `table:2026:12:1/row:14` | Hennaya | 1326 Hennaya؛ 1316 Zenata؛ 1346 Ouled Riyah |
+### tiaret_2026_fr
+
+[صفحة الدليل](../../evidence/dairas/batch-2026/F2026052-p12.png) · [PDF](../../data/raw/2026/F2026052.pdf#page=12)
+
+| صف الحزمة | صفحة PDF / صف المصدر | المقر كما قرئ | البلديات: رمز التتبع / الاسم المطبوع |
+|---|---|---|---|
+| 1 | [ص12](../../evidence/dairas/batch-2026/F2026052-p12.png) / `table:2026:12:2/row:1` | Tiaret | 1401 Tiaret |
+| 2 | [ص12](../../evidence/dairas/batch-2026/F2026052-p12.png) / `table:2026:12:2/row:2` | Dahmouni | 1413 Dahmouni؛ 1403 Aïn Bouchekif |
+| 3 | [ص12](../../evidence/dairas/batch-2026/F2026052-p12.png) / `table:2026:12:2/row:3` | Sougueur | 1416 Sougueur؛ 1426 Tousnina؛ 1417 Sidi Abdelghani؛ 1441 Faïdja |
+| 4 | [ص12](../../evidence/dairas/batch-2026/F2026052-p12.png) / `table:2026:12:2/row:4` | Frenda | 1427 Frenda؛ 1418 Aïn El Hadid؛ 1437 Takhemaret |
+| 5 | [ص12](../../evidence/dairas/batch-2026/F2026052-p12.png) / `table:2026:12:2/row:5` | Mahdia | 1415 Mahdia؛ 1425 Sebaïne؛ 1405 Aïn Dzarit؛ 1431 Nadorah |
+| 6 | [ص12](../../evidence/dairas/batch-2026/F2026052-p12.png) / `table:2026:12:2/row:6` | Rahouia | 1414 Rahouia؛ 1422 Guertoufa |
+| 7 | [ص12](../../evidence/dairas/batch-2026/F2026052-p12.png) / `table:2026:12:2/row:7` | Aïn Kermes | 1428 Aïn Kermes؛ 1408 Médrissa؛ 1438 Sidi Abderrahmane؛ 1419 Djebilet Rosfa؛ 1410 Madna |
+| 8 | [ص12](../../evidence/dairas/batch-2026/F2026052-p12.png) / `table:2026:12:2/row:8` | Mechraa Sfa | 1434 Mechraa Sfa؛ 1424 Djileli Ben Amar؛ 1432 Tagdemt |
+| 9 | [ص12](../../evidence/dairas/batch-2026/F2026052-p12.png) / `table:2026:12:2/row:9` | Oued Lili | 1433 Oued Lili؛ 1404 Sidi Ali Mellal؛ 1442 Tidda |
+| 10 | [ص12](../../evidence/dairas/batch-2026/F2026052-p12.png) / `table:2026:12:2/row:10` | Medroussa | 1402 Medroussa؛ 1407 Sidi Bakhti؛ 1412 Mellakou |
+| 11 | [ص12](../../evidence/dairas/batch-2026/F2026052-p12.png) / `table:2026:12:2/row:11` | Meghila | 1421 Meghila؛ 1411 Sebt؛ 1423 Sidi Hosni |
+| 12 | [ص12](../../evidence/dairas/batch-2026/F2026052-p12.png) / `table:2026:12:2/row:12` | Aïn Deheb | 1406 Aïn Deheb؛ 1436 Chehaïma؛ 1420 Naïma |
+### msila_2026_fr
+
+[صفحة الدليل](../../evidence/dairas/batch-2026/F2026052-p14.png) · [PDF](../../data/raw/2026/F2026052.pdf#page=14)
+
+| صف الحزمة | صفحة PDF / صف المصدر | المقر كما قرئ | البلديات: رمز التتبع / الاسم المطبوع |
+|---|---|---|---|
+| 1 | [ص14](../../evidence/dairas/batch-2026/F2026052-p14.png) / `table:2026:14:1/row:1` | M’Sila | 2801 M’Sila |
+| 2 | [ص14](../../evidence/dairas/batch-2026/F2026052-p14.png) / `table:2026:14:1/row:2` | Hammam Dhalaa | 2803 Hammam Dhalaa؛ 2819 Ouanougha؛ 2805 Tarmount؛ 2828 Ouled Mansour |
+| 3 | [ص14](../../evidence/dairas/batch-2026/F2026052-p14.png) / `table:2026:14:1/row:3` | Ouled Derradj | 2804 Ouled Derradj؛ 2802 Maadid؛ 2840 Souamaa؛ 2806 M’Tarfa؛ 2814 Ouled Addi Guebala |
+| 4 | [ص14](../../evidence/dairas/batch-2026/F2026052-p14.png) / `table:2026:14:1/row:4` | Sidi Aïssa | 2816 Sidi Aïssa؛ 2845 Béni Ilmane؛ 2831 Bouti Sayah |
+| 5 | [ص14](../../evidence/dairas/batch-2026/F2026052-p14.png) / `table:2026:14:1/row:5` | Magra | 2811 Magra؛ 2815 Belaïba؛ 2812 Berhoum؛ 2813 Aïn Khadra؛ 2830 Dehahna |
+| 6 | [ص14](../../evidence/dairas/batch-2026/F2026052-p14.png) / `table:2026:14:1/row:6` | Chellal | 2809 Chellal؛ 2810 Ouled Madhi؛ 2832 Khetouti Sed El Djir؛ 2829 Maarif |
+| 7 | [ص14](../../evidence/dairas/batch-2026/F2026052-p14.png) / `table:2026:14:1/row:7` | Aïn El Hadjel | 2817 Aïn El Hadjel؛ 2818 Sidi Hadjerès |
+### biskra_2026_fr
+
+[صفحة الدليل](../../evidence/dairas/batch-2026/F2026052-p11.png) · [PDF](../../data/raw/2026/F2026052.pdf#page=11)
+
+| صف الحزمة | صفحة PDF / صف المصدر | المقر كما قرئ | البلديات: رمز التتبع / الاسم المطبوع |
+|---|---|---|---|
+| 1 | [ص11](../../evidence/dairas/batch-2026/F2026052-p11.png) / `table:2026:11:1/row:1` | Biskra | 0701 Biskra؛ 0732 El Hadjeb |
+| 2 | [ص11](../../evidence/dairas/batch-2026/F2026052-p11.png) / `table:2026:11:1/row:2` | Sidi Okba | 0711 Sidi Okba؛ 0713 El Haouch؛ 0704 Chetma؛ 0714 Aïn Naga |
+| 3 | [ص11](../../evidence/dairas/batch-2026/F2026052-p11.png) / `table:2026:11:1/row:3` | Tolga | 0721 Tolga؛ 0729 Bouchagroun؛ 0723 Lichana؛ 0727 Bordj Ben Azzouz |
+| 4 | [ص11](../../evidence/dairas/batch-2026/F2026052-p11.png) / `table:2026:11:1/row:4` | Ourlal | 0724 Ourlal؛ 0702 Oumache؛ 0722 Lioua؛ 0725 M’Lili؛ 0730 Mekhadma |
+| 5 | [ص11](../../evidence/dairas/batch-2026/F2026052-p11.png) / `table:2026:11:1/row:5` | Zeribet El Oued | 0715 Zeribet El Oued؛ 0716 El Feidh؛ 0733 Khangat Sidi Nadji؛ 0728 Meziraa |
+| 6 | [ص11](../../evidence/dairas/batch-2026/F2026052-p11.png) / `table:2026:11:1/row:6` | Foughala | 0726 Foughala؛ 0731 El Ghrous |
+| 7 | [ص11](../../evidence/dairas/batch-2026/F2026052-p11.png) / `table:2026:11:1/row:7` | M’Chounèche | 0712 M’Chounèche |
 
 ## ما تغير وما لم يتغير
 

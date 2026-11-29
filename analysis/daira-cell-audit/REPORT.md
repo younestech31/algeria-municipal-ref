@@ -4,18 +4,19 @@
 
 إعادة بناء من الجريدة الرسمية حتى التقسيم الإداري المؤرّخ 05/05/2026 (ج.ر 58). ليست نشراً حكومياً موحّداً. الحقول من الدرجة secondary ليست تسمية رسمية.
 
-شمل التدقيق الإسنادات غير الفارغة الـ**539** جميعها، في **38 ولاية**. لم تُرقَّ أي قيمة ولم يُعدّل الإصدار أو التحذير السابق.
+شمل التدقيق الإسنادات غير الفارغة الـ**539** جميعها، في **38 ولاية**. لم تُرقَّ أي قيمة ولم يُعدّل الإصدار؛ التحذير ملف مستقل.
+
+تغطي حزم القراءة البصرية الكاملة **255 إسناداً** من هذه الحقول؛ يبقى **284 إسناداً** خارج هذه الحزم. اكتمال جسور الهوية لا يساوي اعتماد حدود خلايا جميع الولايات.
 
 ## نتائج المقارنة، بدرجاتها لا كأخطاء مؤكدة جميعاً
 
 | التصنيف | العدد |
 |---|---:|
-| `candidate_differs_from_published` | 179 |
+| `candidate_differs_from_published` | 127 |
 | `candidate_matches_published` | 256 |
-| `unresolved_identity` | 1 |
-| `visually_documented_conflict_independent_review_pending` | 103 |
+| `visually_documented_conflict_independent_review_pending` | 156 |
 
-التعارضات المقروءة بصرياً هي 103 من حزم أدرار والأغواط وباتنة والمدية وتلمسان، وتظل مراجعتها المستقلة معلقة. بقية الاختلافات **مرشحات تحتاج تدقيقاً بصرياً**، وليست ترقيات آلية إلى تصحيحات JO.
+التعارضات المقروءة بصرياً هي 156 من حزم أدرار والأغواط وباتنة والمدية وتلمسان وتيارت والمسيلة وبسكرة، وتظل مراجعتها المستقلة معلقة. بقية الاختلافات **مرشحات تحتاج تدقيقاً بصرياً**، وليست ترقيات آلية إلى تصحيحات JO.
 
 ## الطريقة
 
@@ -32,9 +33,6 @@
 
 | الولاية | الإسنادات | تعارض بصري موثق | اختلاف آلي إضافي | توافق آلي | هوية غير محسومة |
 |---|---:|---:|---:|---:|---:|
-| 14 | 36 | 0 | 22 | 14 | 0 |
-| 28 | 24 | 0 | 16 | 8 | 0 |
-| 07 | 22 | 0 | 15 | 7 | 0 |
 | 12 | 24 | 0 | 13 | 11 | 0 |
 | 67 | 21 | 0 | 13 | 8 | 0 |
 | 68 | 23 | 0 | 12 | 11 | 0 |
@@ -57,16 +55,19 @@
 | 51 | 6 | 0 | 2 | 4 | 0 |
 | 61 | 5 | 0 | 2 | 3 | 0 |
 | 64 | 6 | 0 | 2 | 4 | 0 |
+| 53 | 3 | 0 | 1 | 2 | 0 |
 | 62 | 4 | 0 | 1 | 3 | 0 |
 | 63 | 4 | 0 | 1 | 3 | 0 |
 | 01 | 16 | 9 | 0 | 7 | 0 |
 | 03 | 12 | 6 | 0 | 6 | 0 |
 | 05 | 53 | 33 | 0 | 20 | 0 |
+| 07 | 22 | 15 | 0 | 7 | 0 |
 | 13 | 49 | 27 | 0 | 22 | 0 |
+| 14 | 36 | 22 | 0 | 14 | 0 |
 | 26 | 43 | 28 | 0 | 15 | 0 |
+| 28 | 24 | 16 | 0 | 8 | 0 |
 | 33 | 4 | 0 | 0 | 4 | 0 |
 | 50 | 2 | 0 | 0 | 2 | 0 |
-| 53 | 3 | 0 | 0 | 2 | 1 |
 | 54 | 2 | 0 | 0 | 2 | 0 |
 | 56 | 2 | 0 | 0 | 2 | 0 |
 | 58 | 3 | 0 | 0 | 3 | 0 |
@@ -87,7 +88,7 @@
 | 2021 | 50 | 1 | 2 | 2 | 0 | True |
 | 2021 | 51 | 2 | 6 | 6 | 0 | True |
 | 2021 | 52 | 6 | 10 | 10 | 0 | True |
-| 2021 | 53 | 2 | 3 | 2 | 1 | False |
+| 2021 | 53 | 2 | 3 | 3 | 0 | True |
 | 2021 | 54 | 2 | 2 | 2 | 0 | True |
 | 2021 | 55 | 5 | 13 | 13 | 0 | True |
 | 2021 | 56 | 1 | 2 | 2 | 0 | True |
@@ -117,13 +118,13 @@
 
 ## جسور الهوية من الطبعتين — ليست ترقيات حقول
 
-خمس هويات رُبطت مرشحاً عبر التطابق العربي الحرفي بين ملحق الدوائر والمؤشر ذي الرمز المطبوع، مع مقابلة الفرنسية. القراءة للوكيل والمراجعة المستقلة معلقة. تبقى 5303 معلقة بسبب اختلاف العربية أيضاً؛ لا مفرد/جمع آلي ولا fuzzy ولا قاعدة المتبقي. هذه ليست حزم اعتماد لتجميع الولاية كلها.
+رُبطت الهويات الست مرشحاً بأسانيد صريحة من الطبعتين. خمس منها بالتطابق العربي بين ملحقي 2021/2026؛ أما 5303 فبالتطابق مع مؤشر 1985 الذي يطبع «فقارات الزاوية / 1110»، وبالاسم الفرنسي الحرفي نفسه في مؤشري 1985 و2021 (1110 ← 5303). لم نحذف فرق المفرد/الجمع في المؤشر الأحدث. القراءة للوكيل والمراجعة المستقلة معلقة؛ لا fuzzy ولا قاعدة المتبقي، ولا اعتماد لتجميع الولاية كلها.
 
 | الرمز | قراءة ملحق الدوائر FR | العربية في الدوائر | العربية في المؤشر | الحالة | الأسانيد المصورة |
 |---|---|---|---|---|---|
 | 1105 | Idelès | إدلس | إدلس | `matched_parallel_arabic` | [daira_fr ص9](../../evidence/dairas/identity-research/F2021038-p09.png) · [daira_ar ص10](../../evidence/dairas/identity-research/A2021038-p10.png) · [index_ar ص17](../../evidence/dairas/identity-research/A2021079-p17.png) · [index_fr ص15](../../evidence/dairas/identity-research/F2021079-p15.png) |
 | 5210 | Tamter | تامترت | تامترت | `matched_parallel_arabic` | [daira_fr ص10](../../evidence/dairas/identity-research/F2021038-p10.png) · [daira_ar ص11](../../evidence/dairas/identity-research/A2021038-p11.png) · [index_ar ص20](../../evidence/dairas/identity-research/A2021079-p20.png) · [index_fr ص18](../../evidence/dairas/identity-research/F2021079-p18.png) |
-| 5303 | Fouggaret Ezzaouia | فقارات الزاوية | فقارة الزاوية | `pending_additional_identity_evidence` | [daira_fr ص10](../../evidence/dairas/identity-research/F2021038-p10.png) · [daira_ar ص11](../../evidence/dairas/identity-research/A2021038-p11.png) · [index_ar ص21](../../evidence/dairas/identity-research/A2021079-p21.png) · [index_fr ص18](../../evidence/dairas/identity-research/F2021079-p18.png) |
+| 5303 | Fouggaret Ezzaouia | فقارات الزاوية | فقارة الزاوية | `matched_parallel_arabic_historical_index` | [daira_fr ص10](../../evidence/dairas/identity-research/F2021038-p10.png) · [daira_ar ص11](../../evidence/dairas/identity-research/A2021038-p11.png) · [index_ar ص21](../../evidence/dairas/identity-research/A2021079-p21.png) · [index_fr ص18](../../evidence/dairas/identity-research/F2021079-p18.png) · [historical_index_ar ص19](../../evidence/dairas/identity-research/A1985044-p19.png) · [historical_index_fr ص13](../../evidence/dairas/identity-research/F1985044-p13.png) |
 | 5509 | Temacine | تماسين | تماسين | `matched_parallel_arabic` | [daira_fr ص11](../../evidence/dairas/identity-research/F2021038-p11.png) · [daira_ar ص12](../../evidence/dairas/identity-research/A2021038-p12.png) · [index_ar ص21](../../evidence/dairas/identity-research/A2021079-p21.png) · [index_fr ص19](../../evidence/dairas/identity-research/F2021079-p19.png) |
 | 5602 | Bordj El Houasse | برج الحواس | برج الحواس | `matched_parallel_arabic` | [daira_fr ص11](../../evidence/dairas/identity-research/F2021038-p11.png) · [daira_ar ص12](../../evidence/dairas/identity-research/A2021038-p12.png) · [index_ar ص22](../../evidence/dairas/identity-research/A2021079-p22.png) · [index_fr ص19](../../evidence/dairas/identity-research/F2021079-p19.png) |
 | 1727 | Béni Yaagoub | بن يعقوب | بن يعقوب | `matched_parallel_arabic` | [daira_fr ص13](../../evidence/dairas/identity-research/F2026052-p13.png) · [daira_ar ص14](../../evidence/dairas/identity-research/A2026052-p14.png) · [index_ar ص17](../../evidence/dairas/identity-research/A2026058-p17.png) · [index_fr ص18](../../evidence/dairas/identity-research/F2026058-p18.png) |
@@ -131,7 +132,6 @@
 ### أسماء لم تُحسم آلياً
 
 - 2021 / 07 / `2021:9:1:4`: **Djemourah** — `unresolved_identity`
-- 2021 / 53 / `2021:10:7:1`: **Fouggaret Ezzaouia** — `unresolved_identity`
 
 ## التشغيل
 

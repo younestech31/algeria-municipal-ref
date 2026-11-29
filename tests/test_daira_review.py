@@ -41,7 +41,7 @@ class DairaReviewTests(unittest.TestCase):
         for packet in self.packets:
             Draft202012Validator(schema).validate(packet)
             rows = review.validate_packet(packet, self.reference, self.legacy)
-            expected = {'01': 16, '31': 26, '03': 12, '05': 53, '26': 43, '13': 49}[packet['wilaya_code']]
+            expected = {'01': 16, '31': 26, '03': 12, '05': 53, '26': 43, '13': 49, '14': 36, '28': 24, '07': 22}[packet['wilaya_code']]
             self.assertEqual(len(rows), expected)
             self.assertEqual(len({r['code'] for r in rows}), expected)
             self.assertTrue(all(r['current_assignment_grade'] is None for r in rows))
@@ -53,10 +53,11 @@ class DairaReviewTests(unittest.TestCase):
         expected = {'0102', '0106', '0113', '0114', '0118', '0119', '0121', '0122', '0126',
                     '0303', '0305', '0308', '0309', '0318', '0323'}
         self.assertTrue(expected <= set(issue['confirmed_codes']))
-        self.assertEqual(len(set(issue['confirmed_codes'])), 103)
-        self.assertEqual(issue['confirmed_count'], 103)
+        self.assertEqual(len(set(issue['confirmed_codes'])), 156)
+        self.assertEqual(issue['confirmed_count'], 156)
         self.assertEqual(issue['confirmed_by_packet'], {'adrar_2021_fr': 9, 'laghouat_2026_fr': 6,
-                         'batna_2026_fr': 33, 'medea_2026_fr': 28, 'tlemcen_2026_fr': 27})
+                         'batna_2026_fr': 33, 'medea_2026_fr': 28, 'tlemcen_2026_fr': 27, 'tiaret_2026_fr': 22,
+                         'msila_2026_fr': 16, 'biskra_2026_fr': 15})
         self.assertEqual(self.reference['communes']['0122']['daira']['value'], 'Fenoghil')
         row = next(r for r in self.report['comparisons'] if r['code'] == '0122')
         self.assertEqual(row['reviewed_seat'], 'Adrar')
@@ -87,7 +88,7 @@ class DairaReviewTests(unittest.TestCase):
 
     def test_new_crosswalks_use_explicit_official_name_history_not_legacy_daira(self):
         for packet in self.packets:
-            if packet['wilaya_code'] not in ('05', '26', '13'):
+            if packet['wilaya_code'] not in ('05', '26', '13', '14', '28', '07'):
                 continue
             for group in packet['groups']:
                 self.assertIn('basis', group)
@@ -103,6 +104,28 @@ class DairaReviewTests(unittest.TestCase):
         self.assertEqual(azizia['identity_basis']['method'], 'earlier_stage_name_normalized')
         self.assertEqual(azizia['identity_basis']['basis'][0]['file'], 'data/raw/1985/F1985044.pdf')
         self.assertEqual(azizia['identity_basis']['basis'][0]['locator'], 'commune:2636')
+
+    def test_tiaret_msila_biskra_use_real_cells_and_the_2026_scope(self):
+        expected = {'14': (12, 36, 22, 12), '28': (7, 24, 16, 14), '07': (7, 22, 15, 11)}
+        for wilaya, (groups, members, conflicts, page) in expected.items():
+            packet = next(p for p in self.packets if p['wilaya_code'] == wilaya)
+            self.assertEqual(len(packet['groups']), groups)
+            rows = [r for r in self.report['comparisons'] if r['packet_id'] == packet['packet_id']]
+            self.assertEqual(len(rows), members)
+            self.assertEqual(sum(r['outcome'] == 'assignment_conflict' for r in rows), conflicts)
+            self.assertEqual({r['pdf_page'] for r in rows}, {page})
+            self.assertTrue(all(r['source_file'] == 'data/raw/2026/F2026052.pdf' for r in rows))
+        biskra = next(p for p in self.packets if p['wilaya_code'] == '07')
+        first = biskra['groups'][0]
+        self.assertEqual(first['seat_printed'], 'Biskra')
+        self.assertEqual([c['code'] for c in first['communes']], ['0701', '0732'])
+        self.assertEqual([c['name_printed'] for c in first['communes']], ['Biskra', 'El Hadjeb'])
+        self.assertEqual([c['code'] for c in biskra['groups'][-1]['communes']], ['0712'])
+        msila = next(p for p in self.packets if p['wilaya_code'] == '28')
+        self.assertEqual([c['code'] for c in msila['groups'][0]['communes']], ['2801'])
+        tiaret = next(p for p in self.packets if p['wilaya_code'] == '14')
+        self.assertEqual(tiaret['groups'][0]['basis']['locator'], 'table:2026:12:2/row:1')
+        self.assertEqual([c['code'] for c in tiaret['groups'][0]['communes']], ['1401'])
 
     def test_oran_is_historical_only_even_when_memberships_agree(self):
         summary = next(p for p in self.report['packets'] if p['wilaya_code'] == '31')
@@ -177,7 +200,7 @@ class DairaReviewTests(unittest.TestCase):
         command = [sys.executable, str(ROOT / 'tools/check_release_readiness.py')]
         production = subprocess.run(command, capture_output=True, text=True, cwd=ROOT)
         self.assertEqual(production.returncode, 2)
-        self.assertEqual(json.loads(production.stdout)['issues'][0]['confirmed_count'], 103)
+        self.assertEqual(json.loads(production.stdout)['issues'][0]['confirmed_count'], 156)
         ci = subprocess.run(command + ['--expect-blocked'], capture_output=True, text=True, cwd=ROOT)
         self.assertEqual(ci.returncode, 0)
         self.assertEqual(json.loads(ci.stdout)['production_readiness'], 'blocked')
@@ -225,7 +248,7 @@ class DairaReviewTests(unittest.TestCase):
             expected, name = line.split('  ')
             self.assertEqual(hashlib.sha256(self.files[name]).hexdigest(), expected)
         rows = list(csv.DictReader(io.StringIO(self.files['comparisons.csv'].decode())))
-        self.assertEqual(len(rows), 199)
+        self.assertEqual(len(rows), 281)
         self.assertTrue(all(r['disclaimer'] == self.reference['disclaimer'] for r in rows))
         self.assertEqual(hashlib.sha256((ROOT / 'releases/2026.1/reference.json').read_bytes()).hexdigest(),
                          self.report['reference_sha256'])

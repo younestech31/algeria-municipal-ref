@@ -5751,8 +5751,60 @@
           "name_printed": "In Salah"
         },
         {
-          "binding": null,
-          "binding_status": "unresolved_identity",
+          "binding": {
+            "basis": [
+              {
+                "file": "extraction/reviewed_daira_identities.json",
+                "locator": "code:5303"
+              },
+              {
+                "evidence_image": "evidence/dairas/identity-research/F2021038-p10.png",
+                "file": "data/raw/2021/F2021038.pdf",
+                "locator": "2021:10:7:1",
+                "pdf_page": 10,
+                "printed_page": 10
+              },
+              {
+                "evidence_image": "evidence/dairas/identity-research/A2021038-p11.png",
+                "file": "data/raw/2021/A2021038.pdf",
+                "locator": "wilaya:53/member:فقارات الزاوية",
+                "pdf_page": 11,
+                "printed_page": 11
+              },
+              {
+                "evidence_image": "evidence/dairas/identity-research/A2021079-p21.png",
+                "file": "data/raw/2021/A2021079.pdf",
+                "locator": "commune:5303",
+                "pdf_page": 21,
+                "printed_page": 21
+              },
+              {
+                "evidence_image": "evidence/dairas/identity-research/F2021079-p18.png",
+                "file": "data/raw/2021/F2021079.pdf",
+                "locator": "commune:5303",
+                "pdf_page": 18,
+                "printed_page": 18
+              },
+              {
+                "evidence_image": "evidence/dairas/identity-research/A1985044-p19.png",
+                "file": "data/raw/1985/A1985044.pdf",
+                "locator": "commune:1110",
+                "pdf_page": 19,
+                "printed_page": 1619
+              },
+              {
+                "evidence_image": "evidence/dairas/identity-research/F1985044-p13.png",
+                "file": "data/raw/1985/F1985044.pdf",
+                "locator": "commune:1110",
+                "pdf_page": 13,
+                "printed_page": 1057
+              }
+            ],
+            "final_code": "5303",
+            "method": "agent_parallel_gazette_identity_bridge_independent_review_pending",
+            "source_code": "5303"
+          },
+          "binding_status": "unique_name_candidate",
           "name_printed": "Fouggaret Ezzaouia"
         }
       ],

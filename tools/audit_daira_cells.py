@@ -77,6 +77,12 @@ def name_indexes(reference, aliases, packets):
     return indexes, expected
 
 
+def identity_sources(item):
+    """All primary and (when present) explicitly cited historical page witnesses."""
+    return {**item['sources'], **{f'historical_{k}': v for k, v in
+                                 item.get('historical_index', {}).get('sources', {}).items()}}
+
+
 def validate_identity_review(review, reference, snapshot):
     """Validate explicit, manually read bilingual bridges, never edit-distance aliases.
 
@@ -110,22 +116,54 @@ def validate_identity_review(review, reference, snapshot):
         if (table['year'] != item['year'] or table['wilaya_code'] != item['wilaya_code'] or
             sources['daira_fr']['file'] != table['source_file'] or
             sources['daira_fr']['pdf_page'] != table['pdf_page'] or
+            sources['daira_fr']['locator'] != item['group_id'] or
+            sources['daira_ar']['locator'] != f"wilaya:{item['wilaya_code']}/member:{item['daira_member_ar']}" or
             norm(row['seat_cell']) != norm(item['daira_seat_fr']) or item['daira_member_fr'] not in lines):
             raise ValueError('Identity bridge does not match its literal source cell')
-        if (item['index_name_fr'] != event['name_fr']['value'] or
+        if (any(sources[k]['locator'] != f'commune:{code}' for k in ('index_fr', 'index_ar')) or
+            item['index_name_fr'] != event['name_fr']['value'] or
             not any(b['file'] == sources['index_fr']['file'] and b['page'] == sources['index_fr']['pdf_page']
                     and b['locator'] == f'commune:{code}' for b in event['name_fr']['basis'])):
             raise ValueError('Identity bridge must cite the indexed name/code row, not legacy daira')
         for kind in ('daira', 'index'):
             if sources[f'{kind}_ar']['file'] != sources[f'{kind}_fr']['file'].replace('/F', '/A'):
                 raise ValueError('Identity bridge must pair Arabic and French editions of the same issue')
-        for basis in sources.values():
+        for basis in identity_sources(item).values():
             expected = f"evidence/dairas/identity-research/{Path(basis['file']).stem}-p{basis['pdf_page']:02}.png"
-            if basis['evidence_image'] != expected or basis['printed_page'] != basis['pdf_page']:
+            if basis['evidence_image'] != expected or basis['printed_page'] < 1:
                 raise ValueError('Identity evidence page/image mismatch')
         if item['status'] == 'matched_parallel_arabic':
             if item['daira_member_ar'] != item['index_name_ar']:
                 raise ValueError('Identity bridge requires exact Arabic equality; no singularization/fuzzy match')
+            accepted.append(item)
+        elif item['status'] == 'matched_parallel_arabic_historical_index':
+            historical = item.get('historical_index')
+            if not historical or historical['year'] >= item['year']:
+                raise ValueError('Historical bridge requires an explicitly earlier index')
+            previous = next((e for e in reference['communes'][code]['history']
+                             if e['year'] == historical['year']), None)
+            witnesses = historical['sources']
+            if (previous is None or historical['source_code'] != previous['code']['value'] or
+                historical['index_name_fr'] != previous['name_fr']['value'] or
+                historical['index_name_fr'] != item['index_name_fr'] or
+                item['daira_member_ar'] != historical['index_name_ar'] or
+                set(witnesses) != {'index_fr', 'index_ar'} or
+                witnesses['index_ar']['file'] != witnesses['index_fr']['file'].replace('/F', '/A') or
+                any(b['locator'] != f"commune:{historical['source_code']}" for b in witnesses.values()) or
+                not any(b['file'] == witnesses['index_fr']['file'] and
+                        b['page'] == witnesses['index_fr']['pdf_page'] and
+                        b['locator'] == f"commune:{historical['source_code']}" for b in previous['name_fr']['basis'])):
+                raise ValueError('Historical bridge requires literal Arabic and French names plus indexed old/new codes')
+            # The named earlier row must identify only this entity in its source-stage wilaya.
+            same_named = {c for c, r in reference['communes'].items() for e in r['history']
+                          if e['year'] == historical['year'] and
+                          e['wilaya_code']['value'] == previous['wilaya_code']['value'] and
+                          e['name_fr']['value'] == historical['index_name_fr']}
+            current_named = {c for c, r in reference['communes'].items() for e in r['history']
+                             if e['year'] == item['year'] and e['wilaya_code']['value'] == item['wilaya_code']
+                             and e['name_fr']['value'] == item['index_name_fr']}
+            if same_named != {code} or current_named != {code}:
+                raise ValueError('Historical name/code bridge is ambiguous')
             accepted.append(item)
         elif item['status'] != 'pending_additional_identity_evidence':
             raise ValueError('Unknown identity review status')
@@ -140,7 +178,7 @@ def add_identity_bridges(indexes, bridges):
         add_name(index, item['daira_member_fr'], {
             'source_code': item['code'], 'final_code': item['code'],
             'method': 'agent_parallel_gazette_identity_bridge_independent_review_pending',
-            'basis': [{'file': IDENTITIES, 'locator': f"code:{item['code']}"}, *item['sources'].values()]})
+            'basis': [{'file': IDENTITIES, 'locator': f"code:{item['code']}"}, *identity_sources(item).values()]})
 
 
 def split_members(cell, index):
@@ -214,13 +252,16 @@ def build(root=ROOT):
     for path in ('extraction/reviewed_dairas/adrar_2021_fr.json', 'extraction/reviewed_dairas/oran_1991_fr.json',
                  'extraction/reviewed_dairas/laghouat_2026_fr.json',
                  'extraction/reviewed_dairas/batna_2026_fr.json', 'extraction/reviewed_dairas/medea_2026_fr.json',
-                 'extraction/reviewed_dairas/tlemcen_2026_fr.json'):
+                 'extraction/reviewed_dairas/tlemcen_2026_fr.json',
+           'extraction/reviewed_dairas/tiaret_2026_fr.json',
+           'extraction/reviewed_dairas/msila_2026_fr.json',
+           'extraction/reviewed_dairas/biskra_2026_fr.json'):
         packets.append((path, read(path)))
     identity_review = read(IDENTITIES)
     read('schemas/daira-identity-review.schema.json')
     bridges = validate_identity_review(identity_review, reference, snapshot)
     for item in identity_review['records']:
-        for basis in item['sources'].values():
+        for basis in identity_sources(item).values():
             for artifact in (basis['file'], basis['evidence_image']):
                 inputs[artifact] = sha((root / artifact).read_bytes())
     indexes, expected = name_indexes(reference, aliases, packets)
@@ -311,6 +352,10 @@ def build(root=ROOT):
     if sum(r['status'] == 'visually_documented_conflict_independent_review_pending' for r in audit) != len(confirmed):
         raise ValueError('Known confirmed conflicts must remain represented explicitly')
     counts = dict(Counter(r['status'] for r in audit))
+    visual_codes = {c['code'] for _, packet in packets for g in packet['groups'] for c in g['communes']
+                    if reference['communes'][c['code']]['daira'] is not None and
+                    any(b['file'] == packet['source']['file'] for b in reference['communes'][c['code']]['daira']['basis'])}
+
     active_pairs = {(r['published_source'], r['wilaya_code']) for r in audit}
     active_source_rows = sum((g['source_file'], g['wilaya_code']) in active_pairs for g in groups)
     wilaya_summary = []
@@ -323,6 +368,9 @@ def build(root=ROOT):
               'production_readiness': 'blocked', 'reference_sha256': manifest['reference_sha256'],
               'inputs': inputs, 'machine_snapshot': SNAPSHOT,
               'counts': {'published_fields_in_scope': 539, 'excluded_null_fields': 1002,
+                         'visual_packet_non_null_fields': len(visual_codes),
+                         'non_null_fields_without_full_visual_packet': len(audit) - len(visual_codes),
+                         'candidate_identity_bridges': len(bridges),
                          'source_tables': len(snapshot['tables']), 'source_rows_including_superseded': len(groups),
                          'active_source_rows': active_source_rows,
                          'source_stage_wilaya_pairs': len(by_source),
@@ -355,12 +403,15 @@ def render(report):
              '> **الإنتاج ما زال محجوباً.** هذه مقارنة آلية بحدود خلايا الجداول، لا إصداراً مصححاً ولا مراجعة بصرية شاملة.', '',
              report['disclaimer'], '',
              f"شمل التدقيق الإسنادات غير الفارغة الـ**{c['published_fields_in_scope']}** جميعها، في **{c['active_wilayas']} ولاية**. "
-             'لم تُرقَّ أي قيمة ولم يُعدّل الإصدار أو التحذير السابق.', '',
+             'لم تُرقَّ أي قيمة ولم يُعدّل الإصدار؛ التحذير ملف مستقل.', '',
+             f"تغطي حزم القراءة البصرية الكاملة **{c['visual_packet_non_null_fields']} إسناداً** من هذه الحقول؛ "
+             f"يبقى **{c['non_null_fields_without_full_visual_packet']} إسناداً** خارج هذه الحزم. "
+             'اكتمال جسور الهوية لا يساوي اعتماد حدود خلايا جميع الولايات.', '',
              '## نتائج المقارنة، بدرجاتها لا كأخطاء مؤكدة جميعاً', '', '| التصنيف | العدد |', '|---|---:|']
     for key, count in sorted(c['candidate_statuses'].items()):
         lines.append(f'| `{key}` | {count} |')
     confirmed_count = c['candidate_statuses'].get('visually_documented_conflict_independent_review_pending', 0)
-    lines += ['', f'التعارضات المقروءة بصرياً هي {confirmed_count} من حزم أدرار والأغواط وباتنة والمدية وتلمسان، وتظل مراجعتها المستقلة معلقة. '
+    lines += ['', f'التعارضات المقروءة بصرياً هي {confirmed_count} من حزم أدرار والأغواط وباتنة والمدية وتلمسان وتيارت والمسيلة وبسكرة، وتظل مراجعتها المستقلة معلقة. '
               'بقية الاختلافات **مرشحات تحتاج تدقيقاً بصرياً**، وليست ترقيات آلية إلى تصحيحات JO.', '',
               '## الطريقة', '',
               '- استخراج خلايا ذات عمودين وفق الخطوط المرسومة من PDF باستخدام إصدار مثبت من PyMuPDF؛ '
@@ -387,13 +438,14 @@ def render(report):
     for r in report['source_reconciliation']:
         lines.append(f"| {r['year']} | {r['wilaya_code']} | {r['groups']} | {r['expected_communes']} | {r['unique_bound_members']} | {len(r['unresolved'])} | {r['complete_unique_name_binding']} |")
     lines += ['', '## جسور الهوية من الطبعتين — ليست ترقيات حقول', '',
-              'خمس هويات رُبطت مرشحاً عبر التطابق العربي الحرفي بين ملحق الدوائر والمؤشر ذي الرمز المطبوع، '
-              'مع مقابلة الفرنسية. القراءة للوكيل والمراجعة المستقلة معلقة. تبقى 5303 معلقة بسبب اختلاف العربية أيضاً؛ '
-              'لا مفرد/جمع آلي ولا fuzzy ولا قاعدة المتبقي. هذه ليست حزم اعتماد لتجميع الولاية كلها.', '',
+              'رُبطت الهويات الست مرشحاً بأسانيد صريحة من الطبعتين. خمس منها بالتطابق العربي بين ملحقي 2021/2026؛ '
+              'أما 5303 فبالتطابق مع مؤشر 1985 الذي يطبع «فقارات الزاوية / 1110»، وبالاسم الفرنسي الحرفي نفسه '
+              'في مؤشري 1985 و2021 (1110 ← 5303). لم نحذف فرق المفرد/الجمع في المؤشر الأحدث. '
+              'القراءة للوكيل والمراجعة المستقلة معلقة؛ لا fuzzy ولا قاعدة المتبقي، ولا اعتماد لتجميع الولاية كلها.', '',
               '| الرمز | قراءة ملحق الدوائر FR | العربية في الدوائر | العربية في المؤشر | الحالة | الأسانيد المصورة |',
               '|---|---|---|---|---|---|']
     for item in report['identity_review']['records']:
-        links = ' · '.join(f"[{kind} ص{basis['pdf_page']}](../../{basis['evidence_image']})" for kind, basis in item['sources'].items())
+        links = ' · '.join(f"[{kind} ص{basis['pdf_page']}](../../{basis['evidence_image']})" for kind, basis in identity_sources(item).items())
         lines.append(f"| {item['code']} | {item['daira_member_fr']} | {item['daira_member_ar']} | {item['index_name_ar']} | `{item['status']}` | {links} |")
     unresolved = [r for r in report['source_reconciliation'] if r['unresolved']]
     if unresolved:

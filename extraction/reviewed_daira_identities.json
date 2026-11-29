@@ -96,7 +96,7 @@
       "year": 2021,
       "wilaya_code": "53",
       "group_id": "2021:10:7:1",
-      "status": "pending_additional_identity_evidence",
+      "status": "matched_parallel_arabic_historical_index",
       "daira_member_fr": "Fouggaret Ezzaouia",
       "daira_seat_fr": "In Salah",
       "daira_member_ar": "فقارات الزاوية",
@@ -132,7 +132,29 @@
           "locator": "commune:5303"
         }
       },
-      "note": "Both editions differ: Fouggaret/Foggaret and فقارات/فقارة. Do not silently singularize or use the only missing code. Need another explicit official name/code bridge or authoritative correction."
+      "note": "The 2021 Arabic daira member فقارات الزاوية matches the 1985 Arabic municipal-index name literally, printed with code 1110 (PDF p19 / printed1619). The parallel 1985 French index prints Foggaret Ezzaouia /1110 (PDF p13 / printed1057); the 2021 French index prints the identical French name /5303. This is an explicit historical bilingual name/code bridge, not singularization of the differing 2021 Arabic index, not fuzzy matching, not a legacy-daira inference. All six citations and the 1985-to-2021 indexed code history remain auditable; independent review and continuity are still pending.",
+      "historical_index": {
+        "year": 1985,
+        "source_code": "1110",
+        "index_name_ar": "فقارات الزاوية",
+        "index_name_fr": "Foggaret Ezzaouia",
+        "sources": {
+          "index_ar": {
+            "file": "data/raw/1985/A1985044.pdf",
+            "pdf_page": 19,
+            "printed_page": 1619,
+            "evidence_image": "evidence/dairas/identity-research/A1985044-p19.png",
+            "locator": "commune:1110"
+          },
+          "index_fr": {
+            "file": "data/raw/1985/F1985044.pdf",
+            "pdf_page": 13,
+            "printed_page": 1057,
+            "evidence_image": "evidence/dairas/identity-research/F1985044-p13.png",
+            "locator": "commune:1110"
+          }
+        }
+      }
     },
     {
       "code": "5509",

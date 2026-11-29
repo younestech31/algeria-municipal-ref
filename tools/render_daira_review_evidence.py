@@ -31,6 +31,8 @@ RECIPES = [
     ('data/raw/2021/F2021079.pdf', 19, 1.7, None, 'evidence/dairas/identity-research/F2021079-p19.png'),
     ('data/raw/2026/F2026058.pdf', 18, 1.7, None, 'evidence/dairas/identity-research/F2026058-p18.png'),
     ('data/raw/2026/F2026052.pdf', 13, 1.7, None, 'evidence/dairas/identity-research/F2026052-p13.png'),
+    ('data/raw/1985/A1985044.pdf', 19, 1.7, None, 'evidence/dairas/identity-research/A1985044-p19.png'),
+    ('data/raw/1985/F1985044.pdf', 13, 1.7, None, 'evidence/dairas/identity-research/F1985044-p13.png'),
 ]
 
 
