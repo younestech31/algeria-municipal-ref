@@ -105,7 +105,7 @@ def build_exports(root: Path = ROOT) -> dict[str, bytes]:
     for number, source in enumerate(canonical, start=2):
         for key in CANONICAL_HEADER:
             _cell(source[key], f"canonical row {number} / {key}",
-                  allow_blank=(key == "is_daira_seat"))
+                  allow_blank=(key in {"is_daira_seat", "last_change_note", "alias_evidence"}))
         code, parent = source["code"], source["wilaya_code"]
         if not re.fullmatch(r"[0-9]{4}", code):
             raise InvalidExport(f"canonical row {number}: invalid commune code")
@@ -250,6 +250,9 @@ def main(argv: list[str] | None = None) -> int:
     try:
         exports = build_exports()
         write_exports(exports, args.output)
+        commune_rows = list(csv.DictReader(io.StringIO(exports["communes.csv"].decode("utf-8"))))
+        observed_pairs = len({(row["wilaya_code"], row["daira_fr"], row["daira_ar"])
+                              for row in commune_rows})
         print(json.dumps({
             "status": "STRUCTURALLY_VALIDATED_EXPORTS",
             "outputs": {name: {"bytes": len(raw)} for name, raw in exports.items()},
@@ -257,7 +260,7 @@ def main(argv: list[str] | None = None) -> int:
             "wilayas": EXPECTED_WILAYAS,
             "aliases": EXPECTED_ALIASES,
             "declaredDairas": EXPECTED_DECLARED_DAIRAS,
-            "observedDairaPairs": 549,
+            "observedDairaPairs": observed_pairs,
             "sourceReadback": "REPOSITORY_PAYLOADS_NOT_GOOGLE_SHEETS",
         }, ensure_ascii=False, indent=2))
         return 0
