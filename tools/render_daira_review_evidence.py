@@ -5,6 +5,13 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 RECIPES = [
+    ('data/raw/1992/F1992007.pdf', 1, 1.7, None, 'evidence/dairas/continuity/F1992007-p01.png'),
+    ('data/raw/1992/F1992007.pdf', 2, 1.7, None, 'evidence/dairas/continuity/F1992007-p02.png'),
+    ('data/raw/1992/F1992008.pdf', 1, 1.7, None, 'evidence/dairas/continuity/F1992008-p01.png'),
+    ('data/raw/1992/F1992008.pdf', 2, 1.7, None, 'evidence/dairas/continuity/F1992008-p02.png'),
+    ('data/raw/external/algerie-decoupage/sources/jo/1997-08-06_JO051_decret_97-292_grand_alger.pdf', 1, 1.7, None, 'evidence/dairas/continuity/F1997051-p01.png'),
+    ('data/raw/external/algerie-decoupage/sources/jo/1997-08-06_JO051_decret_97-292_grand_alger.pdf', 2, 1.7, None, 'evidence/dairas/continuity/F1997051-p02.png'),
+    ('data/raw/external/algerie-decoupage/sources/jo/1997-08-06_JO051_decret_97-292_grand_alger.pdf', 5, 1.7, None, 'evidence/dairas/continuity/F1997051-p05.png'),
     ('data/raw/2015/F2015029.pdf', 6, 1.7, None, 'evidence/dairas/continuity/F2015029-p06.png'),
     ('data/raw/2018/F2018072.pdf', 22, 1.7, None, 'evidence/dairas/continuity/F2018072-p22.png'),
     ('data/raw/2018/F2018072.pdf', 23, 1.7, None, 'evidence/dairas/continuity/F2018072-p23.png'),

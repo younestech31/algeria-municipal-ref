@@ -1,0 +1,365 @@
+{
+  "schema_version": "1.0",
+  "status": "research_navigation_only",
+  "chain_complete": false,
+  "release_eligible": false,
+  "independent_review_pending": true,
+  "as_of": "2026-11-28",
+  "period": {
+    "first_year": 1991,
+    "last_year": 2026
+  },
+  "secondary_discovery": {
+    "repository": "lexifina/algeria-law",
+    "ref": "7d4d50636585286fc042dcdaad9eedff6f335ffc",
+    "queries": [
+      {
+        "query": "repo:lexifina/algeria-law \"91-306\"",
+        "total_count": 18,
+        "returned_count": 18,
+        "incomplete_results": false
+      },
+      {
+        "query": "repo:lexifina/algeria-law \"communes animées\"",
+        "total_count": 18,
+        "returned_count": 18,
+        "incomplete_results": false
+      }
+    ],
+    "limitations": [
+      "GitHub code-search index is not a gazette catalogue, and its query matching is not proof of literal legal identity.",
+      "Repository README excludes most pre-2002 material and rectifications, and warns that later amendments and repeals are not generally consolidated. These are publisher statements, not an independent coverage audit.",
+      "Secondary excerpts are navigation only, not independent approval or official annex transcriptions.",
+      "No new primary PDF was obtained in this step; direct official-host retrieval is outside this environment’s permitted outbound hosts."
+    ],
+    "publisher_scope_url": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/README.md",
+    "results": [
+      {
+        "path": "decret-executif/2023/23-91/visas.md",
+        "url": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/decret-executif/2023/23-91/visas.md",
+        "git_blob_sha": "9f171579a556038f141a5c6413fc2c0ed8408966",
+        "content_sha256": "4e057f61d99b78213c06e0ddbb0cf7a0db07310ffb4c48c4cbc1c73fdca20627",
+        "excerpt": "Vu le décret exécutif n° 91-306 du 24 août 1991, modifié et complété, fixant la liste des communes animées par chaque chef de daïra ; Décrète :",
+        "classification": "preamble_or_extraction_context_only",
+        "evidence_grade": "secondary_navigation_only",
+        "primary_verified_by_this_search": false
+      },
+      {
+        "path": "decret-executif/2018/18-302/visas.md",
+        "url": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/decret-executif/2018/18-302/visas.md",
+        "git_blob_sha": "ce8b626f47152b54a09c5622f1970d3249ff0780",
+        "content_sha256": "ae093409c260cbcafdb5e844cebf92d160a26b053f5a5e511f790dbe9e6c7826",
+        "excerpt": "Vu le décret exécutif n° 91-306 du 24 août 1991, modifié, fixant la liste des communes animées par chaque chef de daïra ; Vu le décret exécutif n° 94-215 du 14 Safar 1415 correspondant au 23 juillet 1994 déterminant",
+        "classification": "preamble_or_extraction_context_only",
+        "evidence_grade": "secondary_navigation_only",
+        "primary_verified_by_this_search": false
+      },
+      {
+        "path": "decret-executif/2026/26-253/visas.md",
+        "url": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/decret-executif/2026/26-253/visas.md",
+        "git_blob_sha": "3c6c698862e23737dac408b9e9066eb43bb7b30b",
+        "content_sha256": "c216d40b5f92eb4ed0ef7eb87300928fe35449839a6fd68752833b334802d8a1",
+        "excerpt": "Vu le décret exécutif n° 91-306 du 24 août 1991, modifié et complété, fixant la liste des communes animées par chaque chef de daïra ; Vu le décret exécutif n° 94-215 du 14 Safar 1415 correspondant au 23 juillet 1994",
+        "classification": "preamble_or_extraction_context_only",
+        "evidence_grade": "secondary_navigation_only",
+        "primary_verified_by_this_search": false
+      },
+      {
+        "path": "decret-executif/2015/15-141/visas.md",
+        "url": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/decret-executif/2015/15-141/visas.md",
+        "git_blob_sha": "b45196e1250cbbddb33b663582804d2d125c594c",
+        "content_sha256": "a6f76809540263a14b256668cd5667abc5646d3a209bfcb2b7c5828c9c1c17cf",
+        "excerpt": "Vu le décret exécutif n° 91-306 du 24 août 1991, modifié, fixant la liste des communes animées par chaque chef de daïra ; Vu le décret exécutif n° 94-215 du 14 Safar 1415 correspondant au 23 juillet 1994 déterminant",
+        "classification": "preamble_or_extraction_context_only",
+        "evidence_grade": "secondary_navigation_only",
+        "primary_verified_by_this_search": false
+      },
+      {
+        "path": "decret-executif/2025/25-87/README.md",
+        "url": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/decret-executif/2025/25-87/README.md",
+        "git_blob_sha": "b9a6682f90b710013bc0bf3766d31984cf4f1353",
+        "content_sha256": "999a4077ca17b2c124c80c076e91efef9a07a93108b509e2df62d55c8bdbb2d5",
+        "excerpt": "nt le décret exécutif n° 91-306 du 24 août 1991 fixant la liste des communes animées par chaque chef de daïra Modifiant et complétant le décret exécutif n° 91-306 · as enacted, Journal officiel n° 15 of 2025-03-06 ·",
+        "classification": "navigation_to_already_locally_reviewed_amendment",
+        "evidence_grade": "secondary_navigation_only",
+        "primary_verified_by_this_search": false
+      },
+      {
+        "path": "decret-executif/2021/21-198/visas.md",
+        "url": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/decret-executif/2021/21-198/visas.md",
+        "git_blob_sha": "66690c17e3a9070c493fde5053341dd9f088c80a",
+        "content_sha256": "e2157d75558704f991e272ff6d86a649cc4908b3db4a6689b350572a06c3ff88",
+        "excerpt": "Vu le décret exécutif n° 91-306 du 24 août 1991, modifié et complété, fixant la liste des communes animées par chaque chef de daïra ; Vu le décret exécutif n° 94-215 du 14 Safar 1415 correspondant au 23 juillet 1994",
+        "classification": "preamble_or_extraction_context_only",
+        "evidence_grade": "secondary_navigation_only",
+        "primary_verified_by_this_search": false
+      },
+      {
+        "path": "decret-executif/2026/26-253/README.md",
+        "url": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/decret-executif/2026/26-253/README.md",
+        "git_blob_sha": "94be95713df0c64a92038fd2c832d9969e6c8333",
+        "content_sha256": "36a3c5e54990b880a01034d08567108d23e42c5a21632572adc3998a1169080f",
+        "excerpt": "nt le décret exécutif n° 91-306 du 24 août 1991 fixant la liste des communes animées par chaque chef de daïra Modifiant et complétant le décret exécutif n° 91-306 · as enacted, Journal officiel n° 52 of 2026-07-21 ·",
+        "classification": "navigation_to_already_locally_reviewed_amendment",
+        "evidence_grade": "secondary_navigation_only",
+        "primary_verified_by_this_search": false
+      },
+      {
+        "path": "decret-executif/2021/21-198/README.md",
+        "url": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/decret-executif/2021/21-198/README.md",
+        "git_blob_sha": "e127d23760ca47757c852de7355461b03458ecb8",
+        "content_sha256": "96135abf22999e2d4fa7f37eb257c462c0ae3288cea11ff9da024e375718db72",
+        "excerpt": "nt le décret exécutif n° 91-306 du 24 août 1991 fixant la liste des communes animées par chaque chef de daïra Modifiant et complétant le décret exécutif n° 91-306 · as enacted, Journal officiel n° 38 of 2021-05-20 ·",
+        "classification": "navigation_to_already_locally_reviewed_amendment",
+        "evidence_grade": "secondary_navigation_only",
+        "primary_verified_by_this_search": false
+      },
+      {
+        "path": "decret-executif/2018/18-302/README.md",
+        "url": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/decret-executif/2018/18-302/README.md",
+        "git_blob_sha": "ba23148c2cae03c473e218a87ec095fcd2e618c6",
+        "content_sha256": "c13a6919997dc34f51a5108a2bb76eec796e80153ac2c61155d7ad561ea3e707",
+        "excerpt": "nt le décret exécutif n° 91-306 du 24 août 1991 fixant la liste des communes animées par chaque chef de daïra Modifiant et complétant le décret exécutif n° 91-306 · as enacted, Journal officiel n° 72 of 2018-12-05 ·",
+        "classification": "navigation_to_already_locally_reviewed_amendment",
+        "evidence_grade": "secondary_navigation_only",
+        "primary_verified_by_this_search": false
+      },
+      {
+        "path": "decret-executif/2021/21-198/art-001.md",
+        "url": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/decret-executif/2021/21-198/art-001.md",
+        "git_blob_sha": "a14a7a1dff9731b9ce1e976eb68e041275e758b9",
+        "content_sha256": "bf988927f6023d447b637f263321251b1a5ea58aa987e56e5f3aa0a6f100e458",
+        "excerpt": "ée au décret exécutif n° 91-306 du 24 août 1991, modifié et complété, susvisé, est modifiée et complétée conformément à la liste jointe au présent décret.",
+        "classification": "navigation_to_already_locally_reviewed_amendment",
+        "evidence_grade": "secondary_navigation_only",
+        "primary_verified_by_this_search": false
+      },
+      {
+        "path": "decret-executif/2018/18-302/art-001.md",
+        "url": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/decret-executif/2018/18-302/art-001.md",
+        "git_blob_sha": "ffb7e35c4c6193c81a70f929f2be084bd4bbab58",
+        "content_sha256": "e45c8c5e585301aef4c2543fab4e978bd075f05d71428668419fc5e9041a34f4",
+        "excerpt": "ée au décret exécutif n° 91-306 du 24 août 1991, susvisé, est modifiée et complétée pour les wilayas de Constantine, d’Oran et d’Illizi conformément à l’annexe jointe au présent décret.",
+        "classification": "navigation_to_already_locally_reviewed_amendment",
+        "evidence_grade": "secondary_navigation_only",
+        "primary_verified_by_this_search": false
+      },
+      {
+        "path": "decret-executif/2026/26-253/art-001.md",
+        "url": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/decret-executif/2026/26-253/art-001.md",
+        "git_blob_sha": "2f66910eb8d28f7fb98fe01f1d890b0958ca64d8",
+        "content_sha256": "f5c35c59834101f0eb9a5648602b454d9404db2df1606b6997f85de583eb09b5",
+        "excerpt": "ée au décret exécutif n° 91-306 du 24 août 1991 susvisé, est modifiée et complétée conformément à l’annexe jointe au présent décret.",
+        "classification": "navigation_to_already_locally_reviewed_amendment",
+        "evidence_grade": "secondary_navigation_only",
+        "primary_verified_by_this_search": false
+      },
+      {
+        "path": "arrete/2010/11/03-fixant-l-implantation-et-la-competence/visas.md",
+        "url": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/arrete/2010/11/03-fixant-l-implantation-et-la-competence/visas.md",
+        "git_blob_sha": "bc1b6f233d52a29a01fdab81b615dd655e2808a0",
+        "content_sha256": "4be1397dfc17a55d1da2628939bcf9d11e29ebc04ec20e814f5fba9e4903b834",
+        "excerpt": "Vu le décret exécutif n° 91-306 du 24 août 1991, modifié, fixant la liste des communes animées par chaque chef de daïra ; Vu le décret exécutif n° 98-63 du 19 Chaoual 1418 correspondant au 16 février 1998 fixant la ",
+        "classification": "preamble_or_extraction_context_only",
+        "evidence_grade": "secondary_navigation_only",
+        "primary_verified_by_this_search": false
+      },
+      {
+        "path": "arrete/2009/05/09-modifiant-l-arrete-du-aouel-safar-1428/texte.md",
+        "url": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/arrete/2009/05/09-modifiant-l-arrete-du-aouel-safar-1428/texte.md",
+        "git_blob_sha": "7461f59e1a9c61f01b624bf5125fde2b4fed2714",
+        "content_sha256": "c09f7b70931bf03418bd6cb37a222db10a32241b8dc7891fac8d63a83fe13282",
+        "excerpt": "Vu le décret exécutif n° 91-306 du 24 août 1991, modifié, fixant la liste des communes animées par chaque chef de daïra ; Pour le ministre des finances et par délégation, Le directeur général des douanes Mohamed Abd",
+        "classification": "preamble_or_extraction_context_only",
+        "evidence_grade": "secondary_navigation_only",
+        "primary_verified_by_this_search": false
+      },
+      {
+        "path": "arrete/2004/07/28-modifiant-et-completant-l-arrete-du-6-rajab/visas.md",
+        "url": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/arrete/2004/07/28-modifiant-et-completant-l-arrete-du-6-rajab/visas.md",
+        "git_blob_sha": "0e9341cb4f46c8ad41808c517a3dc05031d3bb08",
+        "content_sha256": "498fc5ef89aea8736be70a014a318dfd561c7a8f808891028230e33b20f70cb5",
+        "excerpt": "Vu le décret exécutif n° 91-306 du 24 août 1991 fixant la liste des communes animées par chaque Chef de daïra ; Vu le décret exécutif n° 93-329 du 13 Rajab 1414 correspondant au 27 décembre 1993, modifié et complété",
+        "classification": "preamble_or_extraction_context_only",
+        "evidence_grade": "secondary_navigation_only",
+        "primary_verified_by_this_search": false
+      },
+      {
+        "path": "arrete/2003/09/03-modifiant-l-arrete-du-16-joumada-ethania-1419/visas.md",
+        "url": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/arrete/2003/09/03-modifiant-l-arrete-du-16-joumada-ethania-1419/visas.md",
+        "git_blob_sha": "587da1e7ff894f446cf83c47c3a1cff6d308e6ae",
+        "content_sha256": "35cb74ea354b30d4ec1bdfd85d01a4a00ba9b4eb91d5783e251cb4d971f4b798",
+        "excerpt": "Vu le décret exécutif n° 91-306 du 24 août 1991 fixant la liste des communes animées par chaque chef de daïra ; Vu le décret exécutif n° 93-331 du 13 Rajab 1414 correspondant au 27 décembre 1993 modifiant et complét",
+        "classification": "preamble_or_extraction_context_only",
+        "evidence_grade": "secondary_navigation_only",
+        "primary_verified_by_this_search": false
+      },
+      {
+        "path": "arrete/2004/04/17-fixant-le-nombre-de-services-des-directions-de/signatures.md",
+        "url": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/arrete/2004/04/17-fixant-le-nombre-de-services-des-directions-de/signatures.md",
+        "git_blob_sha": "d4c5ab2e3df127547c68e9377b432098ea343364",
+        "content_sha256": "8bbfa621011109b5f605ce8f1c91a5ed614c71f417506019ee61b3006844bd4e",
+        "excerpt": "Vu le décret exécutif n° 91-306 du 24 août 1991, modifié, fixant la liste des communes animées par chaque chef de daïra ; Vu le décret exécutif n° 02-187 du 13 Rabie El Aouel 1423 correspondant au 26 mai 2002 fixant",
+        "classification": "preamble_or_extraction_context_only",
+        "evidence_grade": "secondary_navigation_only",
+        "primary_verified_by_this_search": false
+      },
+      {
+        "path": "arrete/2012/04/17-fixant-les-sieges-administratifs-des-directions/texte.md",
+        "url": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/arrete/2012/04/17-fixant-les-sieges-administratifs-des-directions/texte.md",
+        "git_blob_sha": "86eccbb76dcd013f7ea01111845484824e981bba",
+        "content_sha256": "f72fa86d00944849ee040813529671c516fec6b4b4ce874dfdfc67fc19d38436",
+        "excerpt": "Vu le décret exécutif n° 91-306 du 24 août 1991, modifié, fixant la liste des communes animées par chaque chef de daïra ; Pour le ministre des finances et par délégation, Le directeur général des douanes Mohammed Ab",
+        "classification": "preamble_or_extraction_context_only",
+        "evidence_grade": "secondary_navigation_only",
+        "primary_verified_by_this_search": false
+      }
+    ],
+    "additional_review": {
+      "instrument": "23-91",
+      "classification": "secondary_only_unrelated_operative_subject",
+      "title_excerpt": "modifiant le décret n° 88-232 du 5 novembre 1988 portant déclaration des zones d’expansion touristique",
+      "article_1_excerpt": "Le présent décret a pour objet de modifier le décret n° 88-232 du 5 novembre 1988, modifié, portant déclaration des zones d'expansion touristique.",
+      "readme_url": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/decret-executif/2023/23-91/README.md",
+      "article_1_url": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/decret-executif/2023/23-91/art-001.md",
+      "primary_review_pending": true,
+      "title_source": {
+        "git_blob_sha": "7a967e93efd37c3a6bc894b80f7672e4bbcf6656",
+        "content_sha256": "7342b7c1a2175bf390f55b00c736d3c63b0380f810227266aae4eabec143925f",
+        "url": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/decret-executif/2023/23-91/README.md"
+      },
+      "article_1_source": {
+        "git_blob_sha": "519d1d5c198549b73a879214b56a8da9293554b6",
+        "content_sha256": "9540674ed5ea48b4e2150bb8b190892b9a9b6fa65ee1761a7c471cd7a67eb102",
+        "url": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/decret-executif/2023/23-91/art-001.md"
+      }
+    },
+    "publisher_scope_source": {
+      "git_blob_sha": "2abe507550602efcd99458ead5b6ed8343b04904",
+      "content_sha256": "eef6af8d7d0abcc940fd4fcdd08f8b83d8b693d25089013b5fe2d0eda840e316",
+      "url": "https://github.com/lexifina/algeria-law/blob/7d4d50636585286fc042dcdaad9eedff6f335ffc/README.md"
+    },
+    "result_summary": {
+      "secondary_files_reviewed": 18,
+      "already_known_amendment_instruments": [
+        "18-302",
+        "21-198",
+        "25-87",
+        "26-253"
+      ],
+      "new_primary_verified_amendments": 0,
+      "legal_chain_certified": false
+    }
+  },
+  "local_visual_screening": [
+    {
+      "source_file": "data/raw/1992/F1992007.pdf",
+      "source_sha256": "6a858829f6b8a0fafe13ba12feab0334a8128502e0f1873f5afe7ef93b92f7d3",
+      "reviewer": "agent",
+      "scope": "Contents only, JO7/1992, 29 January 1992",
+      "classification": "contents_screen_only",
+      "note": "No title explicitly amending 91-306 identified in these contents. The 9 October 1991 order on communes to promote is a separate lead, not classified here as a daira amendment. Not an article-level or whole-year negative finding.",
+      "pages": [
+        {
+          "pdf_page": 1,
+          "printed_page": null,
+          "evidence_image": "evidence/dairas/continuity/F1992007-p01.png"
+        },
+        {
+          "pdf_page": 2,
+          "printed_page": 160,
+          "evidence_image": "evidence/dairas/continuity/F1992007-p02.png"
+        }
+      ]
+    },
+    {
+      "source_file": "data/raw/1992/F1992008.pdf",
+      "source_sha256": "1f69c506b73c49f60e41432f7f6c30c5f8eb36bd408c75fcdb2133877971955d",
+      "reviewer": "agent",
+      "scope": "Contents only, JO8/1992, 2 February 1992",
+      "classification": "contents_screen_only",
+      "note": "No title explicitly amending 91-306 identified in these contents. Not an article-level or whole-year negative finding.",
+      "pages": [
+        {
+          "pdf_page": 1,
+          "printed_page": null,
+          "evidence_image": "evidence/dairas/continuity/F1992008-p01.png"
+        },
+        {
+          "pdf_page": 2,
+          "printed_page": 192,
+          "evidence_image": "evidence/dairas/continuity/F1992008-p02.png"
+        }
+      ]
+    },
+    {
+      "source_file": "data/raw/external/algerie-decoupage/sources/jo/1997-08-06_JO051_decret_97-292_grand_alger.pdf",
+      "source_sha256": "5377e92f210a8b47ca68db70fa4ac1eeadc12bddb830e0f2dd0a728846b3d276",
+      "reviewer": "agent",
+      "scope": "Cover, contents lead and full 97-292 decree / annex on PDF page 5",
+      "classification": "related_administrative_district_instrument",
+      "note": "Presidential decree 97-292 of 2 August 1997, JO51 of 6 August 1997. Articles 1–2 organize the Grand Algiers Governorate into administrative districts headed by delegated walis; annex has 12 numbered districts. Do not equate these with current dairas. Contents on p2 points to p4, but the instrument is actually on PDF/printed p5. This is not a correction of the gazette.",
+      "pages": [
+        {
+          "pdf_page": 1,
+          "printed_page": null,
+          "evidence_image": "evidence/dairas/continuity/F1997051-p01.png"
+        },
+        {
+          "pdf_page": 2,
+          "printed_page": 2,
+          "evidence_image": "evidence/dairas/continuity/F1997051-p02.png"
+        },
+        {
+          "pdf_page": 5,
+          "printed_page": 5,
+          "evidence_image": "evidence/dairas/continuity/F1997051-p05.png"
+        }
+      ]
+    }
+  ],
+  "open_tasks": [
+    {
+      "id": "annual-catalogues",
+      "priority": 1,
+      "status": "open",
+      "scope": "1991–2026",
+      "action": "Obtain complete annual issue catalogues including supplements and rectifications; reconcile issue identifiers and publication dates. No annual coverage certified."
+    },
+    {
+      "id": "early-scans",
+      "priority": 1,
+      "status": "open",
+      "scope": "1991–2001",
+      "action": "Locate possible amendments/rectifications in scanned gazettes using catalogues and bounded OCR followed by visual checks; secondary text mirror cannot cover this gap."
+    },
+    {
+      "id": "oran-chain",
+      "priority": 1,
+      "status": "open",
+      "scope": "1991→2018→2021→2026",
+      "action": "Verify intervening and later instruments before current use of the Oran 2018 memberships; unchanged markers alone are not chain certification."
+    },
+    {
+      "id": "secondary-primary",
+      "priority": 2,
+      "status": "open",
+      "scope": "Secondary leads incl. 23-91/2023 and 2004/2009/2010/2012 citations",
+      "action": "Retrieve primary issues for any legally relevant lead; preamble/extraction context does not prove an annex amendment."
+    },
+    {
+      "id": "algiers-regime",
+      "priority": 2,
+      "status": "open",
+      "scope": "97-292/1997 and subsequent instruments",
+      "action": "Trace Grand Algiers administrative-district regime and later changes separately; do not map its 12 rows automatically to current dairas."
+    },
+    {
+      "id": "independent-review",
+      "priority": 1,
+      "status": "open",
+      "scope": "All proposed current bindings",
+      "action": "Independent reviewer checks articles, annex cells, identity/codes, temporal scope and explicit unresolved gaps."
+    }
+  ]
+}
