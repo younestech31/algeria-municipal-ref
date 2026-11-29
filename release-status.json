@@ -7,6 +7,10 @@
   "issues": [
     {
       "cause": "Legacy seat_match started blocks at the previous search cursor instead of the actual current-seat index.",
+      "confirmed_by_packet": {
+        "adrar_2021_fr": 9,
+        "laghouat_2026_fr": 6
+      },
       "confirmed_codes": [
         "0102",
         "0106",
@@ -16,15 +20,24 @@
         "0119",
         "0121",
         "0122",
-        "0126"
+        "0126",
+        "0303",
+        "0305",
+        "0308",
+        "0309",
+        "0318",
+        "0323"
       ],
-      "confirmed_count": 9,
+      "confirmed_count": 15,
       "fix_scope": "Parser regression corrected for candidate generation; no frozen extraction or release artifact regenerated.",
       "id": "DAIRA-2026.1-001",
       "mitigation": "Do not serve 2026.1 daira fields as production-validated; do not tag or publish this release as ready. Preserve frozen files and issue a reviewed successor.",
       "potential_scope": "All 539 non-null daira assignments from the same extraction pipeline require cell-level re-audit; not all are asserted wrong.",
       "severity": "critical",
-      "source": "extraction/reviewed_dairas/adrar_2021_fr.json",
+      "sources": [
+        "extraction/reviewed_dairas/adrar_2021_fr.json",
+        "extraction/reviewed_dairas/laghouat_2026_fr.json"
+      ],
       "state": "open",
       "title": "Seat-anchor grouping shifts commune assignments despite correct counts"
     }

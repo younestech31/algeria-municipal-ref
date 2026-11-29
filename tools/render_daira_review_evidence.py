@@ -9,6 +9,7 @@ RECIPES = [
     ('data/raw/1991/F1991041.pdf', 21, 1.5, None, 'evidence/dairas/oran-1991/F1991041-p21.png'),
     ('data/raw/1991/F1991041.pdf', 21, 4.0, (18, 450, 285, 510), 'evidence/dairas/oran-1991/boutlelis-detail.png'),
     ('data/raw/2021/F2021038.pdf', 8, 1.7, None, 'evidence/dairas/adrar-2021/F2021038-p08.png'),
+    ('data/raw/2026/F2026052.pdf', 10, 1.7, None, 'evidence/dairas/laghouat-2026/F2026052-p10.png'),
 ]
 
 

@@ -1,0 +1,6801 @@
+{
+  "inputs": {
+    "data/raw/2021/F2021038.pdf": "87bb51e23bc027b16155c8682c425c8b26ceaf411f34c2d8ba6c4716b3068e6c",
+    "data/raw/2026/F2026052.pdf": "438d83be0a5b82d646a1ba1035f2ec13cbcb6b92e300e08f4887c4f4ee78d268",
+    "tools/extract_daira_cells.py": "4f2014ed66dd2c52159ac9b86422bcd932570f1d3a9737871f37784422570325"
+  },
+  "limitations": [
+    "Machine-detected cell boundaries require visual review.",
+    "Reading-order continuations are inferred and explicitly flagged.",
+    "No official commune codes are printed in these tables; no current JO grades are assigned."
+  ],
+  "producer": "PyMuPDF.find_tables/lines",
+  "producer_version": "1.28.2",
+  "release_eligible": false,
+  "schema_version": "1.0",
+  "status": "unreviewed_candidate",
+  "tables": [
+    {
+      "bbox": [
+        308.862,
+        93.555,
+        546.449,
+        383.429
+      ],
+      "column": "right",
+      "header": [
+        "Sièges",
+        "Communes à animer par\nchaque chef de daïra concerné"
+      ],
+      "heading": "01 – WILAYA D’ADRAR",
+      "heading_mode": "explicit_column_heading",
+      "id": "2021:8:1",
+      "issue": 38,
+      "pdf_page": 8,
+      "rows": [
+        {
+          "bbox": [
+            308.862,
+            125.555,
+            546.449,
+            170.555
+          ],
+          "cell_bboxes": [
+            [
+              308.862,
+              125.555,
+              402.862,
+              170.555
+            ],
+            [
+              402.862,
+              125.555,
+              546.449,
+              170.555
+            ]
+          ],
+          "communes_cell": "Adrar\nBouda\nOuled Ahmed Timmi",
+          "review_flags": [],
+          "row": 1,
+          "seat_cell": "Adrar"
+        },
+        {
+          "bbox": [
+            308.862,
+            170.555,
+            546.449,
+            215.555
+          ],
+          "cell_bboxes": [
+            [
+              308.862,
+              170.555,
+              402.862,
+              215.555
+            ],
+            [
+              402.862,
+              170.555,
+              546.449,
+              215.555
+            ]
+          ],
+          "communes_cell": "Fenoghil\nTamast\nTamantit",
+          "review_flags": [],
+          "row": 2,
+          "seat_cell": "Fenoghil"
+        },
+        {
+          "bbox": [
+            308.862,
+            215.555,
+            546.449,
+            251.555
+          ],
+          "cell_bboxes": [
+            [
+              308.862,
+              215.555,
+              402.862,
+              251.555
+            ],
+            [
+              402.862,
+              215.555,
+              546.449,
+              251.555
+            ]
+          ],
+          "communes_cell": "Reggane\nSali",
+          "review_flags": [],
+          "row": 3,
+          "seat_cell": "Reggane"
+        },
+        {
+          "bbox": [
+            308.862,
+            251.555,
+            546.449,
+            307.555
+          ],
+          "cell_bboxes": [
+            [
+              308.862,
+              251.555,
+              402.862,
+              307.555
+            ],
+            [
+              402.862,
+              251.555,
+              546.449,
+              307.555
+            ]
+          ],
+          "communes_cell": "Aoulef\nTimekten\nTit\nAkabli",
+          "review_flags": [],
+          "row": 4,
+          "seat_cell": "Aoulef"
+        },
+        {
+          "bbox": [
+            308.862,
+            307.555,
+            546.449,
+            343.555
+          ],
+          "cell_bboxes": [
+            [
+              308.862,
+              307.555,
+              402.862,
+              343.555
+            ],
+            [
+              402.862,
+              307.555,
+              546.449,
+              343.555
+            ]
+          ],
+          "communes_cell": "Tsabit\nSebaâ",
+          "review_flags": [],
+          "row": 5,
+          "seat_cell": "Tsabit"
+        },
+        {
+          "bbox": [
+            308.862,
+            343.555,
+            546.449,
+            383.429
+          ],
+          "cell_bboxes": [
+            [
+              308.862,
+              343.555,
+              402.862,
+              383.429
+            ],
+            [
+              402.862,
+              343.555,
+              546.449,
+              383.429
+            ]
+          ],
+          "communes_cell": "Zaouiet Kounta\nIn Zghmir",
+          "review_flags": [],
+          "row": 6,
+          "seat_cell": "Zaouiet Kounta"
+        }
+      ],
+      "source_file": "data/raw/2021/F2021038.pdf",
+      "wilaya_code": "01",
+      "year": 2021
+    },
+    {
+      "bbox": [
+        308.862,
+        445.555,
+        546.449,
+        779.555
+      ],
+      "column": "right",
+      "header": [
+        "Sièges",
+        "Communes à animer par\nchaque chef de daïra concerné"
+      ],
+      "heading": "07 – WILAYA DE BISKRA",
+      "heading_mode": "explicit_column_heading",
+      "id": "2021:8:2",
+      "issue": 38,
+      "pdf_page": 8,
+      "rows": [
+        {
+          "bbox": [
+            308.862,
+            477.555,
+            546.449,
+            509.555
+          ],
+          "cell_bboxes": [
+            [
+              308.862,
+              477.555,
+              402.862,
+              509.555
+            ],
+            [
+              402.862,
+              477.555,
+              546.449,
+              509.555
+            ]
+          ],
+          "communes_cell": "Biskra\nEl Hadjeb",
+          "review_flags": [],
+          "row": 1,
+          "seat_cell": "Biskra"
+        },
+        {
+          "bbox": [
+            308.862,
+            509.555,
+            546.449,
+            532.555
+          ],
+          "cell_bboxes": [
+            [
+              308.862,
+              509.555,
+              402.862,
+              532.555
+            ],
+            [
+              402.862,
+              509.555,
+              546.449,
+              532.555
+            ]
+          ],
+          "communes_cell": "El Outaya",
+          "review_flags": [],
+          "row": 2,
+          "seat_cell": "El Outaya"
+        },
+        {
+          "bbox": [
+            308.862,
+            532.555,
+            546.449,
+            591.555
+          ],
+          "cell_bboxes": [
+            [
+              308.862,
+              532.555,
+              402.862,
+              591.555
+            ],
+            [
+              402.862,
+              532.555,
+              546.449,
+              591.555
+            ]
+          ],
+          "communes_cell": "Sidi Okba\nEl Haouch\nChetma\nAïn Naga",
+          "review_flags": [],
+          "row": 3,
+          "seat_cell": "Sidi Okba"
+        },
+        {
+          "bbox": [
+            308.862,
+            591.555,
+            546.449,
+            649.555
+          ],
+          "cell_bboxes": [
+            [
+              308.862,
+              591.555,
+              402.862,
+              649.555
+            ],
+            [
+              402.862,
+              591.555,
+              546.449,
+              649.555
+            ]
+          ],
+          "communes_cell": "Tolga\nBouchagroun\nLichana\nBordj Ben Azzouz",
+          "review_flags": [],
+          "row": 4,
+          "seat_cell": "Tolga"
+        },
+        {
+          "bbox": [
+            308.862,
+            649.555,
+            546.449,
+            716.555
+          ],
+          "cell_bboxes": [
+            [
+              308.862,
+              649.555,
+              402.862,
+              716.555
+            ],
+            [
+              402.862,
+              649.555,
+              546.449,
+              716.555
+            ]
+          ],
+          "communes_cell": "Ourlal\nOumach\nLioua\nM’Lili\nMekhadma",
+          "review_flags": [],
+          "row": 5,
+          "seat_cell": "Ourlal"
+        },
+        {
+          "bbox": [
+            308.862,
+            716.555,
+            546.449,
+            779.555
+          ],
+          "cell_bboxes": [
+            [
+              308.862,
+              716.555,
+              402.862,
+              779.555
+            ],
+            [
+              402.862,
+              716.555,
+              546.449,
+              779.555
+            ]
+          ],
+          "communes_cell": "Zeribet El Oued\nEl Feïdh\nKhenguet Sidi Nadji\nMeziraâ",
+          "review_flags": [],
+          "row": 6,
+          "seat_cell": "Zeribet El Oued"
+        }
+      ],
+      "source_file": "data/raw/2021/F2021038.pdf",
+      "wilaya_code": "07",
+      "year": 2021
+    },
+    {
+      "bbox": [
+        48.551,
+        93.555,
+        286.137,
+        262.555
+      ],
+      "column": "left",
+      "header": [
+        "Sièges",
+        "Communes à animer par\nchaque chef de daïra concerné"
+      ],
+      "heading": "07 – WILAYA DE BISKRA (suite)",
+      "heading_mode": "explicit_column_heading",
+      "id": "2021:9:1",
+      "issue": 38,
+      "pdf_page": 9,
+      "rows": [
+        {
+          "bbox": [
+            48.551,
+            125.555,
+            286.137,
+            158.555
+          ],
+          "cell_bboxes": [
+            [
+              48.551,
+              125.555,
+              142.551,
+              158.555
+            ],
+            [
+              142.551,
+              125.555,
+              286.137,
+              158.555
+            ]
+          ],
+          "communes_cell": "El Kantara\nAïn Zaatout",
+          "review_flags": [],
+          "row": 1,
+          "seat_cell": "El Kantara"
+        },
+        {
+          "bbox": [
+            48.551,
+            158.555,
+            286.137,
+            196.555
+          ],
+          "cell_bboxes": [
+            [
+              48.551,
+              158.555,
+              142.551,
+              196.555
+            ],
+            [
+              142.551,
+              158.555,
+              286.137,
+              196.555
+            ]
+          ],
+          "communes_cell": "Foughala\nEl Ghrous",
+          "review_flags": [],
+          "row": 2,
+          "seat_cell": "Foughala"
+        },
+        {
+          "bbox": [
+            48.551,
+            196.555,
+            286.137,
+            224.555
+          ],
+          "cell_bboxes": [
+            [
+              48.551,
+              196.555,
+              142.551,
+              224.555
+            ],
+            [
+              142.551,
+              196.555,
+              286.137,
+              224.555
+            ]
+          ],
+          "communes_cell": "M’Chounèche",
+          "review_flags": [],
+          "row": 3,
+          "seat_cell": "M’Chounèche"
+        },
+        {
+          "bbox": [
+            48.551,
+            224.555,
+            286.137,
+            262.555
+          ],
+          "cell_bboxes": [
+            [
+              48.551,
+              224.555,
+              142.551,
+              262.555
+            ],
+            [
+              142.551,
+              224.555,
+              286.137,
+              262.555
+            ]
+          ],
+          "communes_cell": "Djemourah\nBranis",
+          "review_flags": [],
+          "row": 4,
+          "seat_cell": "Djemourah"
+        }
+      ],
+      "source_file": "data/raw/2021/F2021038.pdf",
+      "wilaya_code": "07",
+      "year": 2021
+    },
+    {
+      "bbox": [
+        48.551,
+        290.555,
+        286.137,
+        540.055
+      ],
+      "column": "left",
+      "header": [
+        "Sièges",
+        "Communes à animer par\nchaque chef de daïra concerné"
+      ],
+      "heading": "08 – WILAYA DE BECHAR",
+      "heading_mode": "explicit_column_heading",
+      "id": "2021:9:2",
+      "issue": 38,
+      "pdf_page": 9,
+      "rows": [
+        {
+          "bbox": [
+            48.551,
+            322.555,
+            286.137,
+            346.555
+          ],
+          "cell_bboxes": [
+            [
+              48.551,
+              322.555,
+              142.551,
+              346.555
+            ],
+            [
+              142.551,
+              322.555,
+              286.137,
+              346.555
+            ]
+          ],
+          "communes_cell": "Béchar",
+          "review_flags": [],
+          "row": 1,
+          "seat_cell": "Béchar"
+        },
+        {
+          "bbox": [
+            48.551,
+            346.555,
+            286.137,
+            371.055
+          ],
+          "cell_bboxes": [
+            [
+              48.551,
+              346.555,
+              142.551,
+              371.055
+            ],
+            [
+              142.551,
+              346.555,
+              286.137,
+              371.055
+            ]
+          ],
+          "communes_cell": "Béni Ounif",
+          "review_flags": [],
+          "row": 2,
+          "seat_cell": "Béni Ounif"
+        },
+        {
+          "bbox": [
+            48.551,
+            371.055,
+            286.137,
+            410.555
+          ],
+          "cell_bboxes": [
+            [
+              48.551,
+              371.055,
+              142.551,
+              410.555
+            ],
+            [
+              142.551,
+              371.055,
+              286.137,
+              410.555
+            ]
+          ],
+          "communes_cell": "Kenadsa\nMeridja",
+          "review_flags": [],
+          "row": 3,
+          "seat_cell": "Kenadsa"
+        },
+        {
+          "bbox": [
+            48.551,
+            410.555,
+            286.137,
+            458.805
+          ],
+          "cell_bboxes": [
+            [
+              48.551,
+              410.555,
+              142.551,
+              458.805
+            ],
+            [
+              142.551,
+              410.555,
+              286.137,
+              458.805
+            ]
+          ],
+          "communes_cell": "Abadla\nMechraâ Houari Boumediène\nErg Ferradj",
+          "review_flags": [],
+          "row": 4,
+          "seat_cell": "Abadla"
+        },
+        {
+          "bbox": [
+            48.551,
+            458.805,
+            286.137,
+            507.555
+          ],
+          "cell_bboxes": [
+            [
+              48.551,
+              458.805,
+              142.551,
+              507.555
+            ],
+            [
+              142.551,
+              458.805,
+              286.137,
+              507.555
+            ]
+          ],
+          "communes_cell": "Lahmar\nBoukaïs\nMogheul",
+          "review_flags": [],
+          "row": 5,
+          "seat_cell": "Lahmar"
+        },
+        {
+          "bbox": [
+            48.551,
+            507.555,
+            286.137,
+            540.055
+          ],
+          "cell_bboxes": [
+            [
+              48.551,
+              507.555,
+              142.551,
+              540.055
+            ],
+            [
+              142.551,
+              507.555,
+              286.137,
+              540.055
+            ]
+          ],
+          "communes_cell": "Taghit",
+          "review_flags": [],
+          "row": 6,
+          "seat_cell": "Taghit"
+        }
+      ],
+      "source_file": "data/raw/2021/F2021038.pdf",
+      "wilaya_code": "08",
+      "year": 2021
+    },
+    {
+      "bbox": [
+        48.551,
+        598.555,
+        286.137,
+        742.055
+      ],
+      "column": "left",
+      "header": [
+        "Sièges",
+        "Communes à animer par\nchaque chef de daïra concerné"
+      ],
+      "heading": "11 – WILAYA DE TAMENGHASSET",
+      "heading_mode": "explicit_column_heading",
+      "id": "2021:9:3",
+      "issue": 38,
+      "pdf_page": 9,
+      "rows": [
+        {
+          "bbox": [
+            48.551,
+            636.555,
+            286.137,
+            675.555
+          ],
+          "cell_bboxes": [
+            [
+              48.551,
+              636.555,
+              142.551,
+              675.555
+            ],
+            [
+              142.551,
+              636.555,
+              286.137,
+              675.555
+            ]
+          ],
+          "communes_cell": "Tamenghasset\nIn Amguel",
+          "review_flags": [],
+          "row": 1,
+          "seat_cell": "Tamenghasset"
+        },
+        {
+          "bbox": [
+            48.551,
+            675.555,
+            286.137,
+            713.555
+          ],
+          "cell_bboxes": [
+            [
+              48.551,
+              675.555,
+              142.551,
+              713.555
+            ],
+            [
+              142.551,
+              675.555,
+              286.137,
+              713.555
+            ]
+          ],
+          "communes_cell": "Tazrouk\nIdelès",
+          "review_flags": [],
+          "row": 2,
+          "seat_cell": "Tazrouk"
+        },
+        {
+          "bbox": [
+            48.551,
+            713.555,
+            286.137,
+            742.055
+          ],
+          "cell_bboxes": [
+            [
+              48.551,
+              713.555,
+              142.551,
+              742.055
+            ],
+            [
+              142.551,
+              713.555,
+              286.137,
+              742.055
+            ]
+          ],
+          "communes_cell": "Abalessa",
+          "review_flags": [],
+          "row": 3,
+          "seat_cell": "Silet Abalessa"
+        }
+      ],
+      "source_file": "data/raw/2021/F2021038.pdf",
+      "wilaya_code": "11",
+      "year": 2021
+    },
+    {
+      "bbox": [
+        310.755,
+        93.555,
+        548.342,
+        268.055
+      ],
+      "column": "right",
+      "header": [
+        "Sièges",
+        "Communes à animer par\nchaque chef de daïra concerné"
+      ],
+      "heading": "30 – WILAYA DE OUARGLA",
+      "heading_mode": "explicit_column_heading",
+      "id": "2021:9:4",
+      "issue": 38,
+      "pdf_page": 9,
+      "rows": [
+        {
+          "bbox": [
+            310.755,
+            125.555,
+            548.342,
+            158.555
+          ],
+          "cell_bboxes": [
+            [
+              310.755,
+              125.555,
+              404.755,
+              158.555
+            ],
+            [
+              404.755,
+              125.555,
+              548.342,
+              158.555
+            ]
+          ],
+          "communes_cell": "Ouargla\nRouissat",
+          "review_flags": [],
+          "row": 1,
+          "seat_cell": "Ouargla"
+        },
+        {
+          "bbox": [
+            310.755,
+            158.555,
+            548.342,
+            180.555
+          ],
+          "cell_bboxes": [
+            [
+              310.755,
+              158.555,
+              404.755,
+              180.555
+            ],
+            [
+              404.755,
+              158.555,
+              548.342,
+              180.555
+            ]
+          ],
+          "communes_cell": "Hassi Messaoud",
+          "review_flags": [],
+          "row": 2,
+          "seat_cell": "Hassi Messaoud"
+        },
+        {
+          "bbox": [
+            310.755,
+            180.555,
+            548.342,
+            224.555
+          ],
+          "cell_bboxes": [
+            [
+              310.755,
+              180.555,
+              404.755,
+              224.555
+            ],
+            [
+              404.755,
+              180.555,
+              548.342,
+              224.555
+            ]
+          ],
+          "communes_cell": "Sidi Khouiled\nAïn Beida\nHassi Ben Abdellah",
+          "review_flags": [],
+          "row": 3,
+          "seat_cell": "Sidi Khouiled"
+        },
+        {
+          "bbox": [
+            310.755,
+            224.555,
+            548.342,
+            245.555
+          ],
+          "cell_bboxes": [
+            [
+              310.755,
+              224.555,
+              404.755,
+              245.555
+            ],
+            [
+              404.755,
+              224.555,
+              548.342,
+              245.555
+            ]
+          ],
+          "communes_cell": "N’Goussa",
+          "review_flags": [],
+          "row": 4,
+          "seat_cell": "N’Goussa"
+        },
+        {
+          "bbox": [
+            310.755,
+            245.555,
+            548.342,
+            268.055
+          ],
+          "cell_bboxes": [
+            [
+              310.755,
+              245.555,
+              404.755,
+              268.055
+            ],
+            [
+              404.755,
+              245.555,
+              548.342,
+              268.055
+            ]
+          ],
+          "communes_cell": "El Borma",
+          "review_flags": [],
+          "row": 5,
+          "seat_cell": "El Borma"
+        }
+      ],
+      "source_file": "data/raw/2021/F2021038.pdf",
+      "wilaya_code": "30",
+      "year": 2021
+    },
+    {
+      "bbox": [
+        310.755,
+        338.555,
+        548.342,
+        458.805
+      ],
+      "column": "right",
+      "header": [
+        "Sièges",
+        "Communes à animer par\nchaque chef de daïra concerné"
+      ],
+      "heading": "33 – WILAYA D’ILLIZI",
+      "heading_mode": "explicit_column_heading",
+      "id": "2021:9:5",
+      "issue": 38,
+      "pdf_page": 9,
+      "rows": [
+        {
+          "bbox": [
+            310.755,
+            371.055,
+            548.342,
+            391.555
+          ],
+          "cell_bboxes": [
+            [
+              310.755,
+              371.055,
+              404.755,
+              391.555
+            ],
+            [
+              404.755,
+              371.055,
+              548.342,
+              391.555
+            ]
+          ],
+          "communes_cell": "Illizi",
+          "review_flags": [],
+          "row": 1,
+          "seat_cell": "Illizi"
+        },
+        {
+          "bbox": [
+            310.755,
+            391.555,
+            548.342,
+            414.555
+          ],
+          "cell_bboxes": [
+            [
+              310.755,
+              391.555,
+              404.755,
+              414.555
+            ],
+            [
+              404.755,
+              391.555,
+              548.342,
+              414.555
+            ]
+          ],
+          "communes_cell": "Bordj Omar Driss",
+          "review_flags": [],
+          "row": 2,
+          "seat_cell": "Bordj Omar Driss"
+        },
+        {
+          "bbox": [
+            310.755,
+            414.555,
+            548.342,
+            434.555
+          ],
+          "cell_bboxes": [
+            [
+              310.755,
+              414.555,
+              404.755,
+              434.555
+            ],
+            [
+              404.755,
+              414.555,
+              548.342,
+              434.555
+            ]
+          ],
+          "communes_cell": "In Amenas",
+          "review_flags": [],
+          "row": 3,
+          "seat_cell": "In Amenas"
+        },
+        {
+          "bbox": [
+            310.755,
+            434.555,
+            548.342,
+            458.805
+          ],
+          "cell_bboxes": [
+            [
+              310.755,
+              434.555,
+              404.755,
+              458.805
+            ],
+            [
+              404.755,
+              434.555,
+              548.342,
+              458.805
+            ]
+          ],
+          "communes_cell": "Deb Deb",
+          "review_flags": [],
+          "row": 4,
+          "seat_cell": "Deb Deb"
+        }
+      ],
+      "source_file": "data/raw/2021/F2021038.pdf",
+      "wilaya_code": "33",
+      "year": 2021
+    },
+    {
+      "bbox": [
+        310.755,
+        529.555,
+        548.342,
+        779.055
+      ],
+      "column": "right",
+      "header": [
+        "Sièges",
+        "Communes à animer par\nchaque chef de daïra concerné"
+      ],
+      "heading": "39 – WILAYA D’EL OUED",
+      "heading_mode": "explicit_column_heading",
+      "id": "2021:9:6",
+      "issue": 38,
+      "pdf_page": 9,
+      "rows": [
+        {
+          "bbox": [
+            310.755,
+            561.555,
+            548.342,
+            593.555
+          ],
+          "cell_bboxes": [
+            [
+              310.755,
+              561.555,
+              404.755,
+              593.555
+            ],
+            [
+              404.755,
+              561.555,
+              548.342,
+              593.555
+            ]
+          ],
+          "communes_cell": "El Oued\nKouinine",
+          "review_flags": [],
+          "row": 1,
+          "seat_cell": "El Oued"
+        },
+        {
+          "bbox": [
+            310.755,
+            593.555,
+            548.342,
+            643.555
+          ],
+          "cell_bboxes": [
+            [
+              310.755,
+              593.555,
+              404.755,
+              643.555
+            ],
+            [
+              404.755,
+              593.555,
+              548.342,
+              643.555
+            ]
+          ],
+          "communes_cell": "Taleb Larbi\nDouar El Ma\nBeni Guecha",
+          "review_flags": [],
+          "row": 2,
+          "seat_cell": "Taleb Larbi"
+        },
+        {
+          "bbox": [
+            310.755,
+            643.555,
+            548.342,
+            679.555
+          ],
+          "cell_bboxes": [
+            [
+              310.755,
+              643.555,
+              404.755,
+              679.555
+            ],
+            [
+              404.755,
+              643.555,
+              548.342,
+              679.555
+            ]
+          ],
+          "communes_cell": "Debila\nHassani Abdelkrim",
+          "review_flags": [],
+          "row": 3,
+          "seat_cell": "Debila"
+        },
+        {
+          "bbox": [
+            310.755,
+            679.555,
+            548.342,
+            726.555
+          ],
+          "cell_bboxes": [
+            [
+              310.755,
+              679.555,
+              404.755,
+              726.555
+            ],
+            [
+              404.755,
+              679.555,
+              548.342,
+              726.555
+            ]
+          ],
+          "communes_cell": "Guemar\nTaghzout\nOurmas",
+          "review_flags": [],
+          "row": 4,
+          "seat_cell": "Guemar"
+        },
+        {
+          "bbox": [
+            310.755,
+            726.555,
+            548.342,
+            779.055
+          ],
+          "cell_bboxes": [
+            [
+              310.755,
+              726.555,
+              404.755,
+              779.055
+            ],
+            [
+              404.755,
+              726.555,
+              548.342,
+              779.055
+            ]
+          ],
+          "communes_cell": "Robbah\nEl Ogla\nNakhla",
+          "review_flags": [],
+          "row": 5,
+          "seat_cell": "Robbah"
+        }
+      ],
+      "source_file": "data/raw/2021/F2021038.pdf",
+      "wilaya_code": "39",
+      "year": 2021
+    },
+    {
+      "bbox": [
+        48.134,
+        91.355,
+        285.72,
+        278.456
+      ],
+      "column": "left",
+      "header": [
+        "Sièges",
+        "Communes à animer par\nchaque chef de daïra concerné"
+      ],
+      "heading": "39 – WILAYA D’EL OUED (suite)",
+      "heading_mode": "explicit_column_heading",
+      "id": "2021:10:1",
+      "issue": 38,
+      "pdf_page": 10,
+      "rows": [
+        {
+          "bbox": [
+            48.134,
+            123.355,
+            285.72,
+            156.355
+          ],
+          "cell_bboxes": [
+            [
+              48.134,
+              123.355,
+              142.133,
+              156.355
+            ],
+            [
+              142.133,
+              123.355,
+              285.72,
+              156.355
+            ]
+          ],
+          "communes_cell": "Hassi Khelifa\nTrifaoui",
+          "review_flags": [],
+          "row": 1,
+          "seat_cell": "Hassi Khelifa"
+        },
+        {
+          "bbox": [
+            48.134,
+            156.355,
+            285.72,
+            187.855
+          ],
+          "cell_bboxes": [
+            [
+              48.134,
+              156.355,
+              142.133,
+              187.855
+            ],
+            [
+              142.133,
+              156.355,
+              285.72,
+              187.855
+            ]
+          ],
+          "communes_cell": "Magrane\nSidi Aoun",
+          "review_flags": [],
+          "row": 2,
+          "seat_cell": "Magrane"
+        },
+        {
+          "bbox": [
+            48.134,
+            187.855,
+            285.72,
+            212.355
+          ],
+          "cell_bboxes": [
+            [
+              48.134,
+              187.855,
+              142.133,
+              212.355
+            ],
+            [
+              142.133,
+              187.855,
+              285.72,
+              212.355
+            ]
+          ],
+          "communes_cell": "Bayadha",
+          "review_flags": [],
+          "row": 3,
+          "seat_cell": "Bayadha"
+        },
+        {
+          "bbox": [
+            48.134,
+            212.355,
+            285.72,
+            244.355
+          ],
+          "cell_bboxes": [
+            [
+              48.134,
+              212.355,
+              142.133,
+              244.355
+            ],
+            [
+              142.133,
+              212.355,
+              285.72,
+              244.355
+            ]
+          ],
+          "communes_cell": "Réguiba\nHamraia",
+          "review_flags": [],
+          "row": 4,
+          "seat_cell": "Réguiba"
+        },
+        {
+          "bbox": [
+            48.134,
+            244.355,
+            285.72,
+            278.456
+          ],
+          "cell_bboxes": [
+            [
+              48.134,
+              244.355,
+              142.133,
+              278.456
+            ],
+            [
+              142.133,
+              244.355,
+              285.72,
+              278.456
+            ]
+          ],
+          "communes_cell": "Mih Ouansa\nOued El Alenda",
+          "review_flags": [],
+          "row": 5,
+          "seat_cell": "Mih Ouansa"
+        }
+      ],
+      "source_file": "data/raw/2021/F2021038.pdf",
+      "wilaya_code": "39",
+      "year": 2021
+    },
+    {
+      "bbox": [
+        48.134,
+        329.555,
+        285.72,
+        560.256
+      ],
+      "column": "left",
+      "header": [
+        "Sièges",
+        "Communes à animer par\nchaque chef de daïra concerné"
+      ],
+      "heading": "47 – WILAYA DE GHARDAIA",
+      "heading_mode": "explicit_column_heading",
+      "id": "2021:10:2",
+      "issue": 38,
+      "pdf_page": 10,
+      "rows": [
+        {
+          "bbox": [
+            48.134,
+            361.555,
+            285.72,
+            383.555
+          ],
+          "cell_bboxes": [
+            [
+              48.134,
+              361.555,
+              142.133,
+              383.555
+            ],
+            [
+              142.133,
+              361.555,
+              285.72,
+              383.555
+            ]
+          ],
+          "communes_cell": "Ghardaïa",
+          "review_flags": [],
+          "row": 1,
+          "seat_cell": "Ghardaïa"
+        },
+        {
+          "bbox": [
+            48.134,
+            383.555,
+            285.72,
+            414.555
+          ],
+          "cell_bboxes": [
+            [
+              48.134,
+              383.555,
+              142.133,
+              414.555
+            ],
+            [
+              142.133,
+              383.555,
+              285.72,
+              414.555
+            ]
+          ],
+          "communes_cell": "Metlili\nSebseb",
+          "review_flags": [],
+          "row": 2,
+          "seat_cell": "Metlili"
+        },
+        {
+          "bbox": [
+            48.134,
+            414.555,
+            285.72,
+            437.455
+          ],
+          "cell_bboxes": [
+            [
+              48.134,
+              414.555,
+              142.133,
+              437.455
+            ],
+            [
+              142.133,
+              414.555,
+              285.72,
+              437.455
+            ]
+          ],
+          "communes_cell": "Berriane",
+          "review_flags": [],
+          "row": 3,
+          "seat_cell": "Berriane"
+        },
+        {
+          "bbox": [
+            48.134,
+            437.455,
+            285.72,
+            459.455
+          ],
+          "cell_bboxes": [
+            [
+              48.134,
+              437.455,
+              142.133,
+              459.455
+            ],
+            [
+              142.133,
+              437.455,
+              285.72,
+              459.455
+            ]
+          ],
+          "communes_cell": "El Guerrera",
+          "review_flags": [],
+          "row": 4,
+          "seat_cell": "El Guerrera"
+        },
+        {
+          "bbox": [
+            48.134,
+            459.455,
+            285.72,
+            482.555
+          ],
+          "cell_bboxes": [
+            [
+              48.134,
+              459.455,
+              142.133,
+              482.555
+            ],
+            [
+              142.133,
+              459.455,
+              285.72,
+              482.555
+            ]
+          ],
+          "communes_cell": "Zelfana",
+          "review_flags": [],
+          "row": 5,
+          "seat_cell": "Zelfana"
+        },
+        {
+          "bbox": [
+            48.134,
+            482.555,
+            285.72,
+            514.555
+          ],
+          "cell_bboxes": [
+            [
+              48.134,
+              482.555,
+              142.133,
+              514.555
+            ],
+            [
+              142.133,
+              482.555,
+              285.72,
+              514.555
+            ]
+          ],
+          "communes_cell": "Bounoura\nEl Atteuf",
+          "review_flags": [],
+          "row": 6,
+          "seat_cell": "Bounoura"
+        },
+        {
+          "bbox": [
+            48.134,
+            514.555,
+            285.72,
+            536.555
+          ],
+          "cell_bboxes": [
+            [
+              48.134,
+              514.555,
+              142.133,
+              536.555
+            ],
+            [
+              142.133,
+              514.555,
+              285.72,
+              536.555
+            ]
+          ],
+          "communes_cell": "Dhayet Bendhahoua",
+          "review_flags": [],
+          "row": 7,
+          "seat_cell": "Dhayet Bendhahoua"
+        },
+        {
+          "bbox": [
+            48.134,
+            536.555,
+            285.72,
+            560.256
+          ],
+          "cell_bboxes": [
+            [
+              48.134,
+              536.555,
+              142.133,
+              560.256
+            ],
+            [
+              142.133,
+              536.555,
+              285.72,
+              560.256
+            ]
+          ],
+          "communes_cell": "Mansoura",
+          "review_flags": [],
+          "row": 8,
+          "seat_cell": "Mansoura"
+        }
+      ],
+      "source_file": "data/raw/2021/F2021038.pdf",
+      "wilaya_code": "47",
+      "year": 2021
+    },
+    {
+      "bbox": [
+        48.134,
+        596.555,
+        285.72,
+        782.805
+      ],
+      "column": "left",
+      "header": [
+        "Sièges",
+        "Communes à animer par\nchaque chef de daïra concerné"
+      ],
+      "heading": "49 – WILAYA DE TIMIMOUN",
+      "heading_mode": "explicit_column_heading",
+      "id": "2021:10:3",
+      "issue": 38,
+      "pdf_page": 10,
+      "rows": [
+        {
+          "bbox": [
+            48.134,
+            628.555,
+            285.72,
+            661.555
+          ],
+          "cell_bboxes": [
+            [
+              48.134,
+              628.555,
+              142.133,
+              661.555
+            ],
+            [
+              142.133,
+              628.555,
+              285.72,
+              661.555
+            ]
+          ],
+          "communes_cell": "Timimoun\nOuled Saïd",
+          "review_flags": [],
+          "row": 1,
+          "seat_cell": "Timimoun"
+        },
+        {
+          "bbox": [
+            48.134,
+            661.555,
+            285.72,
+            704.555
+          ],
+          "cell_bboxes": [
+            [
+              48.134,
+              661.555,
+              142.133,
+              704.555
+            ],
+            [
+              142.133,
+              661.555,
+              285.72,
+              704.555
+            ]
+          ],
+          "communes_cell": "Aougrout\nDeldoul\nMetarfa",
+          "review_flags": [],
+          "row": 2,
+          "seat_cell": "Aougrout"
+        },
+        {
+          "bbox": [
+            48.134,
+            704.555,
+            285.72,
+            738.555
+          ],
+          "cell_bboxes": [
+            [
+              48.134,
+              704.555,
+              142.133,
+              738.555
+            ],
+            [
+              142.133,
+              704.555,
+              285.72,
+              738.555
+            ]
+          ],
+          "communes_cell": "Tinerkouk\nKsar Kaddour",
+          "review_flags": [],
+          "row": 3,
+          "seat_cell": "Tinerkouk"
+        },
+        {
+          "bbox": [
+            48.134,
+            738.555,
+            285.72,
+            782.805
+          ],
+          "cell_bboxes": [
+            [
+              48.134,
+              738.555,
+              142.133,
+              782.805
+            ],
+            [
+              142.133,
+              738.555,
+              285.72,
+              782.805
+            ]
+          ],
+          "communes_cell": "Charouine\nTalmine\nOuled Aïssa",
+          "review_flags": [],
+          "row": 4,
+          "seat_cell": "Charouine"
+        }
+      ],
+      "source_file": "data/raw/2021/F2021038.pdf",
+      "wilaya_code": "49",
+      "year": 2021
+    },
+    {
+      "bbox": [
+        310.338,
+        91.355,
+        547.925,
+        156.355
+      ],
+      "column": "right",
+      "header": [
+        "Sièges",
+        "Communes à animer par\nchaque chef de daïra concerné"
+      ],
+      "heading": "50 – WILAYA DE BORDJ BADJI MOKHTAR",
+      "heading_mode": "explicit_column_heading",
+      "id": "2021:10:4",
+      "issue": 38,
+      "pdf_page": 10,
+      "rows": [
+        {
+          "bbox": [
+            310.338,
+            123.355,
+            547.925,
+            156.355
+          ],
+          "cell_bboxes": [
+            [
+              310.338,
+              123.355,
+              404.339,
+              156.355
+            ],
+            [
+              404.339,
+              123.355,
+              547.925,
+              156.355
+            ]
+          ],
+          "communes_cell": "Bordj Badji Mokhtar\nTimiaouine",
+          "review_flags": [],
+          "row": 1,
+          "seat_cell": "Bordj Badji Mokhtar"
+        }
+      ],
+      "source_file": "data/raw/2021/F2021038.pdf",
+      "wilaya_code": "50",
+      "year": 2021
+    },
+    {
+      "bbox": [
+        310.338,
+        187.855,
+        547.925,
+        310.355
+      ],
+      "column": "right",
+      "header": [
+        "Sièges",
+        "Communes à animer par\nchaque chef de daïra concerné"
+      ],
+      "heading": "51 – WILAYA DE OULED DJELLAL",
+      "heading_mode": "explicit_column_heading",
+      "id": "2021:10:5",
+      "issue": 38,
+      "pdf_page": 10,
+      "rows": [
+        {
+          "bbox": [
+            310.338,
+            219.355,
+            547.925,
+            263.355
+          ],
+          "cell_bboxes": [
+            [
+              310.338,
+              219.355,
+              404.339,
+              263.355
+            ],
+            [
+              404.339,
+              219.355,
+              547.925,
+              263.355
+            ]
+          ],
+          "communes_cell": "Ouled Djellal\nDoucen\nChaïba",
+          "review_flags": [],
+          "row": 1,
+          "seat_cell": "Ouled Djellal"
+        },
+        {
+          "bbox": [
+            310.338,
+            263.355,
+            547.925,
+            310.355
+          ],
+          "cell_bboxes": [
+            [
+              310.338,
+              263.355,
+              404.339,
+              310.355
+            ],
+            [
+              404.339,
+              263.355,
+              547.925,
+              310.355
+            ]
+          ],
+          "communes_cell": "Sidi Khaled\nBesbes\nRas El Miaad",
+          "review_flags": [],
+          "row": 2,
+          "seat_cell": "Sidi Khaled"
+        }
+      ],
+      "source_file": "data/raw/2021/F2021038.pdf",
+      "wilaya_code": "51",
+      "year": 2021
+    },
+    {
+      "bbox": [
+        310.338,
+        340.355,
+        547.925,
+        554.156
+      ],
+      "column": "right",
+      "header": [
+        "Sièges",
+        "Communes à animer par\nchaque chef de daïra concerné"
+      ],
+      "heading": "52 – WILAYA DE BENI ABBES",
+      "heading_mode": "explicit_column_heading",
+      "id": "2021:10:6",
+      "issue": 38,
+      "pdf_page": 10,
+      "rows": [
+        {
+          "bbox": [
+            310.338,
+            372.355,
+            547.925,
+            403.355
+          ],
+          "cell_bboxes": [
+            [
+              310.338,
+              372.355,
+              404.339,
+              403.355
+            ],
+            [
+              404.339,
+              372.355,
+              547.925,
+              403.355
+            ]
+          ],
+          "communes_cell": "Beni Abbès\nTamter",
+          "review_flags": [],
+          "row": 1,
+          "seat_cell": "Beni Abbès"
+        },
+        {
+          "bbox": [
+            310.338,
+            403.355,
+            547.925,
+            437.455
+          ],
+          "cell_bboxes": [
+            [
+              310.338,
+              403.355,
+              404.339,
+              437.455
+            ],
+            [
+              404.339,
+              403.355,
+              547.925,
+              437.455
+            ]
+          ],
+          "communes_cell": "Kerzaz\nTimoudi",
+          "review_flags": [],
+          "row": 2,
+          "seat_cell": "Kerzaz"
+        },
+        {
+          "bbox": [
+            310.338,
+            437.455,
+            547.925,
+            459.455
+          ],
+          "cell_bboxes": [
+            [
+              310.338,
+              437.455,
+              404.339,
+              459.455
+            ],
+            [
+              404.339,
+              437.455,
+              547.925,
+              459.455
+            ]
+          ],
+          "communes_cell": "Igli",
+          "review_flags": [],
+          "row": 3,
+          "seat_cell": "Igli"
+        },
+        {
+          "bbox": [
+            310.338,
+            459.455,
+            547.925,
+            491.355
+          ],
+          "cell_bboxes": [
+            [
+              310.338,
+              459.455,
+              404.339,
+              491.355
+            ],
+            [
+              404.339,
+              459.455,
+              547.925,
+              491.355
+            ]
+          ],
+          "communes_cell": "El Ouata\nBéni Ikhlef",
+          "review_flags": [],
+          "row": 4,
+          "seat_cell": "El Ouata"
+        },
+        {
+          "bbox": [
+            310.338,
+            491.355,
+            547.925,
+            525.355
+          ],
+          "cell_bboxes": [
+            [
+              310.338,
+              491.355,
+              404.339,
+              525.355
+            ],
+            [
+              404.339,
+              491.355,
+              547.925,
+              525.355
+            ]
+          ],
+          "communes_cell": "Ouled Khodeir\nKsabi",
+          "review_flags": [],
+          "row": 5,
+          "seat_cell": "Ouled Khodeir"
+        },
+        {
+          "bbox": [
+            310.338,
+            525.355,
+            547.925,
+            554.156
+          ],
+          "cell_bboxes": [
+            [
+              310.338,
+              525.355,
+              404.339,
+              554.156
+            ],
+            [
+              404.339,
+              525.355,
+              547.925,
+              554.156
+            ]
+          ],
+          "communes_cell": "Tabelbala",
+          "review_flags": [],
+          "row": 6,
+          "seat_cell": "Tabelbala"
+        }
+      ],
+      "source_file": "data/raw/2021/F2021038.pdf",
+      "wilaya_code": "52",
+      "year": 2021
+    },
+    {
+      "bbox": [
+        310.338,
+        580.355,
+        547.925,
+        670.554
+      ],
+      "column": "right",
+      "header": [
+        "Sièges",
+        "Communes à animer par\nchaque chef de daïra concerné"
+      ],
+      "heading": "53 – WILAYA DE IN SALAH",
+      "heading_mode": "explicit_column_heading",
+      "id": "2021:10:7",
+      "issue": 38,
+      "pdf_page": 10,
+      "rows": [
+        {
+          "bbox": [
+            310.338,
+            612.355,
+            547.925,
+            643.355
+          ],
+          "cell_bboxes": [
+            [
+              310.338,
+              612.355,
+              404.339,
+              643.355
+            ],
+            [
+              404.339,
+              612.355,
+              547.925,
+              643.355
+            ]
+          ],
+          "communes_cell": "In Salah\nFouggaret Ezzaouia",
+          "review_flags": [],
+          "row": 1,
+          "seat_cell": "In Salah"
+        },
+        {
+          "bbox": [
+            310.338,
+            643.355,
+            547.925,
+            670.554
+          ],
+          "cell_bboxes": [
+            [
+              310.338,
+              643.355,
+              404.339,
+              670.554
+            ],
+            [
+              404.339,
+              643.355,
+              547.925,
+              670.554
+            ]
+          ],
+          "communes_cell": "In Ghar",
+          "review_flags": [],
+          "row": 2,
+          "seat_cell": "In Ghar"
+        }
+      ],
+      "source_file": "data/raw/2021/F2021038.pdf",
+      "wilaya_code": "53",
+      "year": 2021
+    },
+    {
+      "bbox": [
+        310.338,
+        701.355,
+        547.925,
+        782.805
+      ],
+      "column": "right",
+      "header": [
+        "Sièges",
+        "Communes à animer par\nchaque chef de daïra concerné"
+      ],
+      "heading": "54 – WILAYA DE IN GUEZZAM",
+      "heading_mode": "explicit_column_heading",
+      "id": "2021:10:8",
+      "issue": 38,
+      "pdf_page": 10,
+      "rows": [
+        {
+          "bbox": [
+            310.338,
+            733.355,
+            547.925,
+            756.355
+          ],
+          "cell_bboxes": [
+            [
+              310.338,
+              733.355,
+              404.339,
+              756.355
+            ],
+            [
+              404.339,
+              733.355,
+              547.925,
+              756.355
+            ]
+          ],
+          "communes_cell": "In Guezzam",
+          "review_flags": [],
+          "row": 1,
+          "seat_cell": "In Guezzam"
+        },
+        {
+          "bbox": [
+            310.338,
+            756.355,
+            547.925,
+            782.805
+          ],
+          "cell_bboxes": [
+            [
+              310.338,
+              756.355,
+              404.339,
+              782.805
+            ],
+            [
+              404.339,
+              756.355,
+              547.925,
+              782.805
+            ]
+          ],
+          "communes_cell": "Tin Zaouatine",
+          "review_flags": [],
+          "row": 2,
+          "seat_cell": "Tin Zaouatine"
+        }
+      ],
+      "source_file": "data/raw/2021/F2021038.pdf",
+      "wilaya_code": "54",
+      "year": 2021
+    },
+    {
+      "bbox": [
+        49.551,
+        99.355,
+        287.137,
+        332.656
+      ],
+      "column": "left",
+      "header": [
+        "Sièges",
+        "Communes à animer par\nchaque chef de daïra concerné"
+      ],
+      "heading": "55 – WILAYA DE TOUGGOURT",
+      "heading_mode": "explicit_column_heading",
+      "id": "2021:11:1",
+      "issue": 38,
+      "pdf_page": 11,
+      "rows": [
+        {
+          "bbox": [
+            49.551,
+            131.355,
+            287.137,
+            185.355
+          ],
+          "cell_bboxes": [
+            [
+              49.551,
+              131.355,
+              143.551,
+              185.355
+            ],
+            [
+              143.551,
+              131.355,
+              287.137,
+              185.355
+            ]
+          ],
+          "communes_cell": "Touggourt\nNezla\nTebesbest\nZaouia El Abidia",
+          "review_flags": [],
+          "row": 1,
+          "seat_cell": "Touggourt"
+        },
+        {
+          "bbox": [
+            49.551,
+            185.355,
+            287.137,
+            229.355
+          ],
+          "cell_bboxes": [
+            [
+              49.551,
+              185.355,
+              143.551,
+              229.355
+            ],
+            [
+              143.551,
+              185.355,
+              287.137,
+              229.355
+            ]
+          ],
+          "communes_cell": "Taibet\nM’Naguar\nBenaceur",
+          "review_flags": [],
+          "row": 2,
+          "seat_cell": "Taibet"
+        },
+        {
+          "bbox": [
+            49.551,
+            229.355,
+            287.137,
+            262.355
+          ],
+          "cell_bboxes": [
+            [
+              49.551,
+              229.355,
+              143.551,
+              262.355
+            ],
+            [
+              143.551,
+              229.355,
+              287.137,
+              262.355
+            ]
+          ],
+          "communes_cell": "Megarine\nSidi Slimane",
+          "review_flags": [],
+          "row": 3,
+          "seat_cell": "Megarine"
+        },
+        {
+          "bbox": [
+            49.551,
+            262.355,
+            287.137,
+            295.355
+          ],
+          "cell_bboxes": [
+            [
+              49.551,
+              262.355,
+              143.551,
+              295.355
+            ],
+            [
+              143.551,
+              262.355,
+              287.137,
+              295.355
+            ]
+          ],
+          "communes_cell": "Temacine\nBlidat Ameur",
+          "review_flags": [],
+          "row": 4,
+          "seat_cell": "Temacine"
+        },
+        {
+          "bbox": [
+            49.551,
+            295.355,
+            287.137,
+            332.656
+          ],
+          "cell_bboxes": [
+            [
+              49.551,
+              295.355,
+              143.551,
+              332.656
+            ],
+            [
+              143.551,
+              295.355,
+              287.137,
+              332.656
+            ]
+          ],
+          "communes_cell": "El Hadjira\nEl Allia",
+          "review_flags": [],
+          "row": 5,
+          "seat_cell": "El Hadjira"
+        }
+      ],
+      "source_file": "data/raw/2021/F2021038.pdf",
+      "wilaya_code": "55",
+      "year": 2021
+    },
+    {
+      "bbox": [
+        49.551,
+        389.355,
+        287.137,
+        460.855
+      ],
+      "column": "left",
+      "header": [
+        "Sièges",
+        "Communes à animer par\nchaque chef de daïra concerné"
+      ],
+      "heading": "56 – WILAYA DE DJANET",
+      "heading_mode": "explicit_column_heading",
+      "id": "2021:11:2",
+      "issue": 38,
+      "pdf_page": 11,
+      "rows": [
+        {
+          "bbox": [
+            49.551,
+            421.355,
+            287.137,
+            460.855
+          ],
+          "cell_bboxes": [
+            [
+              49.551,
+              421.355,
+              143.551,
+              460.855
+            ],
+            [
+              143.551,
+              421.355,
+              287.137,
+              460.855
+            ]
+          ],
+          "communes_cell": "Djanet\nBordj El Houasse",
+          "review_flags": [],
+          "row": 1,
+          "seat_cell": "Djanet"
+        }
+      ],
+      "source_file": "data/raw/2021/F2021038.pdf",
+      "wilaya_code": "56",
+      "year": 2021
+    },
+    {
+      "bbox": [
+        49.551,
+        506.355,
+        287.137,
+        649.355
+      ],
+      "column": "left",
+      "header": [
+        "Sièges",
+        "Communes à animer par\nchaque chef de daïra concerné"
+      ],
+      "heading": "57 – WILAYA D’EL MEGAIER",
+      "heading_mode": "explicit_column_heading",
+      "id": "2021:11:3",
+      "issue": 38,
+      "pdf_page": 11,
+      "rows": [
+        {
+          "bbox": [
+            49.551,
+            538.355,
+            287.137,
+            592.355
+          ],
+          "cell_bboxes": [
+            [
+              49.551,
+              538.355,
+              143.551,
+              592.355
+            ],
+            [
+              143.551,
+              538.355,
+              287.137,
+              592.355
+            ]
+          ],
+          "communes_cell": "El Meghaier\nSidi Khelil\nOum Touyour\nStill",
+          "review_flags": [],
+          "row": 1,
+          "seat_cell": "El Meghaier"
+        },
+        {
+          "bbox": [
+            49.551,
+            592.355,
+            287.137,
+            649.355
+          ],
+          "cell_bboxes": [
+            [
+              49.551,
+              592.355,
+              143.551,
+              649.355
+            ],
+            [
+              143.551,
+              592.355,
+              287.137,
+              649.355
+            ]
+          ],
+          "communes_cell": "Djamaâ\nSidi Amrane\nTendla\nM’Rara",
+          "review_flags": [],
+          "row": 2,
+          "seat_cell": "Djamaâ"
+        }
+      ],
+      "source_file": "data/raw/2021/F2021038.pdf",
+      "wilaya_code": "57",
+      "year": 2021
+    },
+    {
+      "bbox": [
+        49.551,
+        697.355,
+        287.137,
+        779.855
+      ],
+      "column": "left",
+      "header": [
+        "Sièges",
+        "Communes à animer par\nchaque chef de daïra concerné"
+      ],
+      "heading": "58 – WILAYA D’EL MENIAA",
+      "heading_mode": "explicit_column_heading",
+      "id": "2021:11:4",
+      "issue": 38,
+      "pdf_page": 11,
+      "rows": [
+        {
+          "bbox": [
+            49.551,
+            729.355,
+            287.137,
+            779.855
+          ],
+          "cell_bboxes": [
+            [
+              49.551,
+              729.355,
+              143.551,
+              779.855
+            ],
+            [
+              143.551,
+              729.355,
+              287.137,
+              779.855
+            ]
+          ],
+          "communes_cell": "El Meniaâ\nHassi Gara\nHassi Fehal",
+          "review_flags": [],
+          "row": 1,
+          "seat_cell": "El Meniaâ"
+        }
+      ],
+      "source_file": "data/raw/2021/F2021038.pdf",
+      "wilaya_code": "58",
+      "year": 2021
+    },
+    {
+      "bbox": [
+        50.456,
+        148.198,
+        287.456,
+        421.806
+      ],
+      "column": "left",
+      "header": [
+        "Sièges",
+        "Communes à animer par chaque\nchef de daïra concerné"
+      ],
+      "heading": "03 – WILAYA DE LAGHOUAT",
+      "heading_mode": "explicit_column_heading",
+      "id": "2026:10:1",
+      "issue": 52,
+      "pdf_page": 10,
+      "rows": [
+        {
+          "bbox": [
+            50.456,
+            184.547,
+            287.456,
+            206.905
+          ],
+          "cell_bboxes": [
+            [
+              50.456,
+              184.547,
+              136.035,
+              206.905
+            ],
+            [
+              136.035,
+              184.547,
+              287.456,
+              206.905
+            ]
+          ],
+          "communes_cell": "- Laghouat",
+          "review_flags": [],
+          "row": 1,
+          "seat_cell": "Laghouat"
+        },
+        {
+          "bbox": [
+            50.456,
+            206.905,
+            287.456,
+            246.844
+          ],
+          "cell_bboxes": [
+            [
+              50.456,
+              206.905,
+              136.035,
+              246.844
+            ],
+            [
+              136.035,
+              206.905,
+              287.456,
+              246.844
+            ]
+          ],
+          "communes_cell": "- Ksar El Hirane\n- Benacer Benchohra",
+          "review_flags": [],
+          "row": 2,
+          "seat_cell": "Ksar El Hirane"
+        },
+        {
+          "bbox": [
+            50.456,
+            246.844,
+            287.456,
+            342.087
+          ],
+          "cell_bboxes": [
+            [
+              50.456,
+              246.844,
+              136.035,
+              342.087
+            ],
+            [
+              136.035,
+              246.844,
+              287.456,
+              342.087
+            ]
+          ],
+          "communes_cell": "- Aïn Madhi\n- Kheneg\n- El Haouita\n- Tadjemout\n- Tadjrouna",
+          "review_flags": [],
+          "row": 3,
+          "seat_cell": "Aïn Madhi"
+        },
+        {
+          "bbox": [
+            50.456,
+            342.087,
+            287.456,
+            383.557
+          ],
+          "cell_bboxes": [
+            [
+              50.456,
+              342.087,
+              136.035,
+              383.557
+            ],
+            [
+              136.035,
+              342.087,
+              287.456,
+              383.557
+            ]
+          ],
+          "communes_cell": "- Hassi R'Mel\n- Hassi Delaa",
+          "review_flags": [],
+          "row": 4,
+          "seat_cell": "Hassi R’Mel"
+        },
+        {
+          "bbox": [
+            50.456,
+            383.557,
+            287.456,
+            421.806
+          ],
+          "cell_bboxes": [
+            [
+              50.456,
+              383.557,
+              136.035,
+              421.806
+            ],
+            [
+              136.035,
+              383.557,
+              287.456,
+              421.806
+            ]
+          ],
+          "communes_cell": "- Sidi Makhlouf\n- El Assafia",
+          "review_flags": [],
+          "row": 5,
+          "seat_cell": "Sidi Makhlouf"
+        }
+      ],
+      "source_file": "data/raw/2026/F2026052.pdf",
+      "wilaya_code": "03",
+      "year": 2026
+    },
+    {
+      "bbox": [
+        50.456,
+        490.807,
+        287.456,
+        780.398
+      ],
+      "column": "left",
+      "header": [
+        "Sièges",
+        "Communes à animer par chaque\nchef de daïra concerné"
+      ],
+      "heading": "05 – WILAYA DE BATNA",
+      "heading_mode": "explicit_column_heading",
+      "id": "2026:10:2",
+      "issue": 52,
+      "pdf_page": 10,
+      "rows": [
+        {
+          "bbox": [
+            50.456,
+            527.155,
+            287.456,
+            586.238
+          ],
+          "cell_bboxes": [
+            [
+              50.456,
+              527.155,
+              136.035,
+              586.238
+            ],
+            [
+              136.035,
+              527.155,
+              287.456,
+              586.238
+            ]
+          ],
+          "communes_cell": "- Batna\n- Oued Chaaba\n- Fesdis",
+          "review_flags": [],
+          "row": 1,
+          "seat_cell": "Batna"
+        },
+        {
+          "bbox": [
+            50.456,
+            586.238,
+            287.456,
+            701.562
+          ],
+          "cell_bboxes": [
+            [
+              50.456,
+              586.238,
+              136.035,
+              701.562
+            ],
+            [
+              136.035,
+              586.238,
+              287.456,
+              701.562
+            ]
+          ],
+          "communes_cell": "- Ras El Aïoun\n- Gosbat\n- Guigba\n- Ouled Sellem\n- Rahbat\n- Talkhamt",
+          "review_flags": [],
+          "row": 2,
+          "seat_cell": "Ras El Aïoun"
+        },
+        {
+          "bbox": [
+            50.456,
+            701.562,
+            287.456,
+            780.398
+          ],
+          "cell_bboxes": [
+            [
+              50.456,
+              701.562,
+              136.035,
+              780.398
+            ],
+            [
+              136.035,
+              701.562,
+              287.456,
+              780.398
+            ]
+          ],
+          "communes_cell": "- Aïn Touta\n- Ouled Aouf\n- Maafa\n- Béni Fédhala El Hakania",
+          "review_flags": [],
+          "row": 3,
+          "seat_cell": "Ain Touta"
+        }
+      ],
+      "source_file": "data/raw/2026/F2026052.pdf",
+      "wilaya_code": "05",
+      "year": 2026
+    },
+    {
+      "bbox": [
+        309.561,
+        92.077,
+        546.396,
+        780.398
+      ],
+      "column": "right",
+      "header": [
+        "Sièges",
+        "Communes à animer par chaque\nchef de daïra concerné"
+      ],
+      "heading": null,
+      "heading_mode": "reading_order_continuation_needs_review",
+      "id": "2026:10:3",
+      "issue": 52,
+      "pdf_page": 10,
+      "rows": [
+        {
+          "bbox": [
+            309.561,
+            132.638,
+            546.396,
+            196.177
+          ],
+          "cell_bboxes": [
+            [
+              309.561,
+              132.638,
+              395.08,
+              196.177
+            ],
+            [
+              395.08,
+              132.638,
+              546.396,
+              196.177
+            ]
+          ],
+          "communes_cell": "- Merouana\n- Hidoussa\n- Ksar Belezma\n- Oued El Ma",
+          "review_flags": [],
+          "row": 1,
+          "seat_cell": "Merouana"
+        },
+        {
+          "bbox": [
+            309.561,
+            196.177,
+            546.396,
+            243.227
+          ],
+          "cell_bboxes": [
+            [
+              309.561,
+              196.177,
+              395.08,
+              243.227
+            ],
+            [
+              395.08,
+              196.177,
+              546.396,
+              243.227
+            ]
+          ],
+          "communes_cell": "- N’Gaous\n- Boumagueur\n- Sefiane",
+          "review_flags": [],
+          "row": 2,
+          "seat_cell": "N’Gaous"
+        },
+        {
+          "bbox": [
+            309.561,
+            243.227,
+            546.396,
+            291.277
+          ],
+          "cell_bboxes": [
+            [
+              309.561,
+              243.227,
+              395.08,
+              291.277
+            ],
+            [
+              395.08,
+              243.227,
+              546.396,
+              291.277
+            ]
+          ],
+          "communes_cell": "- Seriana\n- Lazrou\n- Zana El Beïda",
+          "review_flags": [],
+          "row": 3,
+          "seat_cell": "Seriana"
+        },
+        {
+          "bbox": [
+            309.561,
+            291.277,
+            546.396,
+            352.909
+          ],
+          "cell_bboxes": [
+            [
+              309.561,
+              291.277,
+              395.08,
+              352.909
+            ],
+            [
+              395.08,
+              291.277,
+              546.396,
+              352.909
+            ]
+          ],
+          "communes_cell": "- Elmadher\n- Boumia\n- Aïn Yagout\n- Djerma",
+          "review_flags": [],
+          "row": 4,
+          "seat_cell": "Elmadher"
+        },
+        {
+          "bbox": [
+            309.561,
+            352.909,
+            546.396,
+            387.379
+          ],
+          "cell_bboxes": [
+            [
+              309.561,
+              352.909,
+              395.08,
+              387.379
+            ],
+            [
+              395.08,
+              352.909,
+              546.396,
+              387.379
+            ]
+          ],
+          "communes_cell": "- Tazoult\n- Ouyoun El Assafir",
+          "review_flags": [],
+          "row": 5,
+          "seat_cell": "Tazoult"
+        },
+        {
+          "bbox": [
+            309.561,
+            387.379,
+            546.396,
+            435.741
+          ],
+          "cell_bboxes": [
+            [
+              309.561,
+              387.379,
+              395.08,
+              435.741
+            ],
+            [
+              395.08,
+              387.379,
+              546.396,
+              435.741
+            ]
+          ],
+          "communes_cell": "- Teniet El Abed\n- Chir\n- Oued Taga",
+          "review_flags": [],
+          "row": 6,
+          "seat_cell": "Teniet El Abed"
+        },
+        {
+          "bbox": [
+            309.561,
+            435.741,
+            546.396,
+            469.388
+          ],
+          "cell_bboxes": [
+            [
+              309.561,
+              435.741,
+              395.08,
+              469.388
+            ],
+            [
+              395.08,
+              435.741,
+              546.396,
+              469.388
+            ]
+          ],
+          "communes_cell": "- Arris\n- Tighanimine",
+          "review_flags": [],
+          "row": 7,
+          "seat_cell": "Arris"
+        },
+        {
+          "bbox": [
+            309.561,
+            469.388,
+            546.396,
+            504.035
+          ],
+          "cell_bboxes": [
+            [
+              309.561,
+              469.388,
+              395.08,
+              504.035
+            ],
+            [
+              395.08,
+              469.388,
+              546.396,
+              504.035
+            ]
+          ],
+          "communes_cell": "- Timgad\n- Ouled Fadel",
+          "review_flags": [],
+          "row": 8,
+          "seat_cell": "Timgad"
+        },
+        {
+          "bbox": [
+            309.561,
+            504.035,
+            546.396,
+            536.683
+          ],
+          "cell_bboxes": [
+            [
+              309.561,
+              504.035,
+              395.08,
+              536.683
+            ],
+            [
+              395.08,
+              504.035,
+              546.396,
+              536.683
+            ]
+          ],
+          "communes_cell": "- Chemora\n- Boulhilat",
+          "review_flags": [],
+          "row": 9,
+          "seat_cell": "Chemora"
+        },
+        {
+          "bbox": [
+            309.561,
+            536.683,
+            546.396,
+            571.33
+          ],
+          "cell_bboxes": [
+            [
+              309.561,
+              536.683,
+              395.08,
+              571.33
+            ],
+            [
+              395.08,
+              536.683,
+              546.396,
+              571.33
+            ]
+          ],
+          "communes_cell": "- Aïn Djasser\n- El Hassi",
+          "review_flags": [],
+          "row": 10,
+          "seat_cell": "Aïn Djasser"
+        },
+        {
+          "bbox": [
+            309.561,
+            571.33,
+            546.396,
+            619.692
+          ],
+          "cell_bboxes": [
+            [
+              309.561,
+              571.33,
+              395.08,
+              619.692
+            ],
+            [
+              395.08,
+              571.33,
+              546.396,
+              619.692
+            ]
+          ],
+          "communes_cell": "- T’Kout\n- Ghassira\n- Kimmel",
+          "review_flags": [],
+          "row": 11,
+          "seat_cell": "T’Kout"
+        },
+        {
+          "bbox": [
+            309.561,
+            619.692,
+            546.396,
+            651.512
+          ],
+          "cell_bboxes": [
+            [
+              309.561,
+              619.692,
+              395.08,
+              651.512
+            ],
+            [
+              395.08,
+              619.692,
+              546.396,
+              651.512
+            ]
+          ],
+          "communes_cell": "- Bouzina\n- Larbaa",
+          "review_flags": [],
+          "row": 12,
+          "seat_cell": "Bouzina"
+        },
+        {
+          "bbox": [
+            309.561,
+            651.512,
+            546.396,
+            686.985
+          ],
+          "cell_bboxes": [
+            [
+              309.561,
+              651.512,
+              395.08,
+              686.985
+            ],
+            [
+              395.08,
+              651.512,
+              546.396,
+              686.985
+            ]
+          ],
+          "communes_cell": "- Menaa\n- Tigherghar",
+          "review_flags": [],
+          "row": 13,
+          "seat_cell": "Menaa"
+        },
+        {
+          "bbox": [
+            309.561,
+            686.985,
+            546.396,
+            733.695
+          ],
+          "cell_bboxes": [
+            [
+              309.561,
+              686.985,
+              395.08,
+              733.695
+            ],
+            [
+              395.08,
+              686.985,
+              546.396,
+              733.695
+            ]
+          ],
+          "communes_cell": "- Ichmoul\n- Foum Toub\n- Inoughissene",
+          "review_flags": [],
+          "row": 14,
+          "seat_cell": "Ichmoul"
+        },
+        {
+          "bbox": [
+            309.561,
+            733.695,
+            546.396,
+            780.398
+          ],
+          "cell_bboxes": [
+            [
+              309.561,
+              733.695,
+              395.08,
+              780.398
+            ],
+            [
+              395.08,
+              733.695,
+              546.396,
+              780.398
+            ]
+          ],
+          "communes_cell": "- Ouled Si Slimane\n- Lemsane\n- Taxlent",
+          "review_flags": [],
+          "row": 15,
+          "seat_cell": "Ouled Si Slimane"
+        }
+      ],
+      "source_file": "data/raw/2026/F2026052.pdf",
+      "wilaya_code": "05",
+      "year": 2026
+    },
+    {
+      "bbox": [
+        48.578,
+        118.006,
+        285.578,
+        543.504
+      ],
+      "column": "left",
+      "header": [
+        "Sièges",
+        "Communes à animer par chaque\nchef de daïra concerné"
+      ],
+      "heading": "07 – WILAYA DE BISKRA",
+      "heading_mode": "explicit_column_heading",
+      "id": "2026:11:1",
+      "issue": 52,
+      "pdf_page": 11,
+      "rows": [
+        {
+          "bbox": [
+            48.578,
+            155.546,
+            285.578,
+            192.904
+          ],
+          "cell_bboxes": [
+            [
+              48.578,
+              155.546,
+              134.157,
+              192.904
+            ],
+            [
+              134.157,
+              155.546,
+              285.578,
+              192.904
+            ]
+          ],
+          "communes_cell": "- Biskra\n- El Hadjeb",
+          "review_flags": [],
+          "row": 1,
+          "seat_cell": "Biskra"
+        },
+        {
+          "bbox": [
+            48.578,
+            192.904,
+            285.578,
+            262.843
+          ],
+          "cell_bboxes": [
+            [
+              48.578,
+              192.904,
+              134.157,
+              262.843
+            ],
+            [
+              134.157,
+              192.904,
+              285.578,
+              262.843
+            ]
+          ],
+          "communes_cell": "- Sidi Okba\n- El Haouch\n- Chetma\n- Aïn Naga",
+          "review_flags": [],
+          "row": 2,
+          "seat_cell": "Sidi Okba"
+        },
+        {
+          "bbox": [
+            48.578,
+            262.843,
+            285.578,
+            331.592
+          ],
+          "cell_bboxes": [
+            [
+              48.578,
+              262.843,
+              134.157,
+              331.592
+            ],
+            [
+              134.157,
+              262.843,
+              285.578,
+              331.592
+            ]
+          ],
+          "communes_cell": "- Tolga\n- Bouchagroun\n- Lichana\n- Bordj Ben Azzouz",
+          "review_flags": [],
+          "row": 3,
+          "seat_cell": "Tolga"
+        },
+        {
+          "bbox": [
+            48.578,
+            331.592,
+            285.578,
+            417.834
+          ],
+          "cell_bboxes": [
+            [
+              48.578,
+              331.592,
+              134.157,
+              417.834
+            ],
+            [
+              134.157,
+              331.592,
+              285.578,
+              417.834
+            ]
+          ],
+          "communes_cell": "- Ourlal\n- Oumache\n- Lioua\n- M’Lili\n- Mekhadma",
+          "review_flags": [],
+          "row": 4,
+          "seat_cell": "Ourlal"
+        },
+        {
+          "bbox": [
+            48.578,
+            417.834,
+            285.578,
+            486.909
+          ],
+          "cell_bboxes": [
+            [
+              48.578,
+              417.834,
+              134.157,
+              486.909
+            ],
+            [
+              134.157,
+              417.834,
+              285.578,
+              486.909
+            ]
+          ],
+          "communes_cell": "- Zeribet El Oued\n- El Feidh\n- Khangat Sidi Nadji\n- Meziraa",
+          "review_flags": [],
+          "row": 5,
+          "seat_cell": "Zeribet El Oued"
+        },
+        {
+          "bbox": [
+            48.578,
+            486.909,
+            285.578,
+            523.977
+          ],
+          "cell_bboxes": [
+            [
+              48.578,
+              486.909,
+              134.157,
+              523.977
+            ],
+            [
+              134.157,
+              486.909,
+              285.578,
+              523.977
+            ]
+          ],
+          "communes_cell": "- Foughala\n- El Ghrous",
+          "review_flags": [],
+          "row": 6,
+          "seat_cell": "Foughala"
+        },
+        {
+          "bbox": [
+            48.578,
+            523.977,
+            285.578,
+            543.504
+          ],
+          "cell_bboxes": [
+            [
+              48.578,
+              523.977,
+              134.157,
+              543.504
+            ],
+            [
+              134.157,
+              523.977,
+              285.578,
+              543.504
+            ]
+          ],
+          "communes_cell": "- M’Chounèche",
+          "review_flags": [],
+          "row": 7,
+          "seat_cell": "M’Chounèche"
+        }
+      ],
+      "source_file": "data/raw/2026/F2026052.pdf",
+      "wilaya_code": "07",
+      "year": 2026
+    },
+    {
+      "bbox": [
+        48.578,
+        632.806,
+        285.578,
+        780.548
+      ],
+      "column": "left",
+      "header": [
+        "Sièges",
+        "Communes à animer par chaque\nchef de daïra concerné"
+      ],
+      "heading": "12 – WILAYA DE TEBESSA",
+      "heading_mode": "explicit_column_heading",
+      "id": "2026:11:2",
+      "issue": 52,
+      "pdf_page": 11,
+      "rows": [
+        {
+          "bbox": [
+            48.578,
+            669.155,
+            285.578,
+            689.921
+          ],
+          "cell_bboxes": [
+            [
+              48.578,
+              669.155,
+              134.157,
+              689.921
+            ],
+            [
+              134.157,
+              669.155,
+              285.578,
+              689.921
+            ]
+          ],
+          "communes_cell": "- Tébessa",
+          "review_flags": [],
+          "row": 1,
+          "seat_cell": "Tébessa"
+        },
+        {
+          "bbox": [
+            48.578,
+            689.921,
+            285.578,
+            742.654
+          ],
+          "cell_bboxes": [
+            [
+              48.578,
+              689.921,
+              134.157,
+              742.654
+            ],
+            [
+              134.157,
+              689.921,
+              285.578,
+              742.654
+            ]
+          ],
+          "communes_cell": "- El Kouif\n- Bekkaria\n- Boulhaf Dyr",
+          "review_flags": [],
+          "row": 2,
+          "seat_cell": "El Kouif"
+        },
+        {
+          "bbox": [
+            48.578,
+            742.654,
+            285.578,
+            780.548
+          ],
+          "cell_bboxes": [
+            [
+              48.578,
+              742.654,
+              134.157,
+              780.548
+            ],
+            [
+              134.157,
+              742.654,
+              285.578,
+              780.548
+            ]
+          ],
+          "communes_cell": "- El Aouinet\n- Boukhadra",
+          "review_flags": [],
+          "row": 3,
+          "seat_cell": "El Aouinet"
+        }
+      ],
+      "source_file": "data/raw/2026/F2026052.pdf",
+      "wilaya_code": "12",
+      "year": 2026
+    },
+    {
+      "bbox": [
+        309.338,
+        74.094,
+        546.338,
+        472.047
+      ],
+      "column": "right",
+      "header": [
+        "Sièges",
+        "Communes à animer par chaque\nchef de daïra concerné"
+      ],
+      "heading": null,
+      "heading_mode": "reading_order_continuation_needs_review",
+      "id": "2026:11:3",
+      "issue": 52,
+      "pdf_page": 11,
+      "rows": [
+        {
+          "bbox": [
+            309.338,
+            118.006,
+            546.338,
+            162.393
+          ],
+          "cell_bboxes": [
+            [
+              309.338,
+              118.006,
+              394.917,
+              162.393
+            ],
+            [
+              394.917,
+              118.006,
+              546.338,
+              162.393
+            ]
+          ],
+          "communes_cell": "- Chéria\n- Thlidjene",
+          "review_flags": [],
+          "row": 1,
+          "seat_cell": "Chéria"
+        },
+        {
+          "bbox": [
+            309.338,
+            162.393,
+            546.338,
+            236.817
+          ],
+          "cell_bboxes": [
+            [
+              309.338,
+              162.393,
+              394.917,
+              236.817
+            ],
+            [
+              394.917,
+              162.393,
+              546.338,
+              236.817
+            ]
+          ],
+          "communes_cell": "- El Ogla\n- Bedjene\n- El Mezeraa\n- Stah Guentis",
+          "review_flags": [],
+          "row": 2,
+          "seat_cell": "El Ogla"
+        },
+        {
+          "bbox": [
+            309.338,
+            236.817,
+            546.338,
+            292.436
+          ],
+          "cell_bboxes": [
+            [
+              309.338,
+              236.817,
+              394.917,
+              292.436
+            ],
+            [
+              394.917,
+              236.817,
+              546.338,
+              292.436
+            ]
+          ],
+          "communes_cell": "- Ouenza\n- El Meridj\n- Ain Zerga",
+          "review_flags": [],
+          "row": 3,
+          "seat_cell": "Ouenza"
+        },
+        {
+          "bbox": [
+            309.338,
+            292.436,
+            546.338,
+            331.592
+          ],
+          "cell_bboxes": [
+            [
+              309.338,
+              292.436,
+              394.917,
+              331.592
+            ],
+            [
+              394.917,
+              292.436,
+              546.338,
+              331.592
+            ]
+          ],
+          "communes_cell": "- El Ma Labiod\n- Lahouidjbet",
+          "review_flags": [],
+          "row": 4,
+          "seat_cell": "El Ma Labiod"
+        },
+        {
+          "bbox": [
+            309.338,
+            331.592,
+            546.338,
+            387.277
+          ],
+          "cell_bboxes": [
+            [
+              309.338,
+              331.592,
+              394.917,
+              387.277
+            ],
+            [
+              394.917,
+              331.592,
+              546.338,
+              387.277
+            ]
+          ],
+          "communes_cell": "- Bir Mokkadem\n- Hammamet\n- Gourrigueur",
+          "review_flags": [],
+          "row": 5,
+          "seat_cell": "Bir Mokkadem"
+        },
+        {
+          "bbox": [
+            309.338,
+            387.277,
+            546.338,
+            426.377
+          ],
+          "cell_bboxes": [
+            [
+              309.338,
+              387.277,
+              394.917,
+              426.377
+            ],
+            [
+              394.917,
+              387.277,
+              546.338,
+              426.377
+            ]
+          ],
+          "communes_cell": "- Oum Ali\n- Safsaf El Ouesra",
+          "review_flags": [],
+          "row": 6,
+          "seat_cell": "Oum Ali"
+        },
+        {
+          "bbox": [
+            309.338,
+            426.377,
+            546.338,
+            472.047
+          ],
+          "cell_bboxes": [
+            [
+              309.338,
+              426.377,
+              394.917,
+              472.047
+            ],
+            [
+              394.917,
+              426.377,
+              546.338,
+              472.047
+            ]
+          ],
+          "communes_cell": "- Morsott\n- Bir Dheheb",
+          "review_flags": [],
+          "row": 7,
+          "seat_cell": "Morsott"
+        }
+      ],
+      "source_file": "data/raw/2026/F2026052.pdf",
+      "wilaya_code": "12",
+      "year": 2026
+    },
+    {
+      "bbox": [
+        309.338,
+        523.977,
+        546.338,
+        780.548
+      ],
+      "column": "right",
+      "header": [
+        "Sièges",
+        "Communes à animer par chaque\nchef de daïra concerné"
+      ],
+      "heading": "13 – WILAYA DE TLEMCEN",
+      "heading_mode": "explicit_column_heading",
+      "id": "2026:11:4",
+      "issue": 52,
+      "pdf_page": 11,
+      "rows": [
+        {
+          "bbox": [
+            309.338,
+            561.672,
+            546.338,
+            584.865
+          ],
+          "cell_bboxes": [
+            [
+              309.338,
+              561.672,
+              394.917,
+              584.865
+            ],
+            [
+              394.917,
+              561.672,
+              546.338,
+              584.865
+            ]
+          ],
+          "communes_cell": "- Tlemcen",
+          "review_flags": [],
+          "row": 1,
+          "seat_cell": "Tlemcen"
+        },
+        {
+          "bbox": [
+            309.338,
+            584.865,
+            546.338,
+            623.72
+          ],
+          "cell_bboxes": [
+            [
+              309.338,
+              584.865,
+              394.917,
+              623.72
+            ],
+            [
+              394.917,
+              584.865,
+              546.338,
+              623.72
+            ]
+          ],
+          "communes_cell": "- Maghnia\n- Hammam Boughrara",
+          "review_flags": [],
+          "row": 2,
+          "seat_cell": "Maghnia"
+        },
+        {
+          "bbox": [
+            309.338,
+            623.72,
+            546.338,
+            702.109
+          ],
+          "cell_bboxes": [
+            [
+              309.338,
+              623.72,
+              394.917,
+              702.109
+            ],
+            [
+              394.917,
+              623.72,
+              546.338,
+              702.109
+            ]
+          ],
+          "communes_cell": "- Ghazaouet\n- Dar Yaghmouracène\n- Souahlia\n- Tianet",
+          "review_flags": [],
+          "row": 3,
+          "seat_cell": "Ghazaouet"
+        },
+        {
+          "bbox": [
+            309.338,
+            702.109,
+            546.338,
+            742.654
+          ],
+          "cell_bboxes": [
+            [
+              309.338,
+              702.109,
+              394.917,
+              742.654
+            ],
+            [
+              394.917,
+              702.109,
+              546.338,
+              742.654
+            ]
+          ],
+          "communes_cell": "- Sabra\n- Bouhlou",
+          "review_flags": [],
+          "row": 4,
+          "seat_cell": "Sabra"
+        },
+        {
+          "bbox": [
+            309.338,
+            742.654,
+            546.338,
+            780.548
+          ],
+          "cell_bboxes": [
+            [
+              309.338,
+              742.654,
+              394.917,
+              780.548
+            ],
+            [
+              394.917,
+              742.654,
+              546.338,
+              780.548
+            ]
+          ],
+          "communes_cell": "- Nédroma\n- Djebala",
+          "review_flags": [],
+          "row": 5,
+          "seat_cell": "Nédroma"
+        }
+      ],
+      "source_file": "data/raw/2026/F2026052.pdf",
+      "wilaya_code": "13",
+      "year": 2026
+    },
+    {
+      "bbox": [
+        48.551,
+        96.697,
+        285.605,
+        781.506
+      ],
+      "column": "left",
+      "header": [
+        "Sièges",
+        "Communes à animer par chaque\nchef de daïra concerné"
+      ],
+      "heading": "13 – WILAYA DE TLEMCEN (suite)",
+      "heading_mode": "explicit_column_heading",
+      "id": "2026:12:1",
+      "issue": 52,
+      "pdf_page": 12,
+      "rows": [
+        {
+          "bbox": [
+            48.551,
+            133.65,
+            285.605,
+            214.214
+          ],
+          "cell_bboxes": [
+            [
+              48.551,
+              133.65,
+              134.15,
+              214.214
+            ],
+            [
+              134.15,
+              133.65,
+              285.605,
+              214.214
+            ]
+          ],
+          "communes_cell": "- Remchi\n- Aïn Youcef\n- Beni Ouarsous\n- Sebaa Chioukh\n- El Fehoul",
+          "review_flags": [],
+          "row": 1,
+          "seat_cell": "Remchi"
+        },
+        {
+          "bbox": [
+            48.551,
+            214.214,
+            285.605,
+            234.627
+          ],
+          "cell_bboxes": [
+            [
+              48.551,
+              214.214,
+              134.15,
+              234.627
+            ],
+            [
+              134.15,
+              214.214,
+              285.605,
+              234.627
+            ]
+          ],
+          "communes_cell": "- Sebdou",
+          "review_flags": [],
+          "row": 2,
+          "seat_cell": "Sebdou"
+        },
+        {
+          "bbox": [
+            48.551,
+            234.627,
+            285.605,
+            285.817
+          ],
+          "cell_bboxes": [
+            [
+              48.551,
+              234.627,
+              134.15,
+              285.817
+            ],
+            [
+              134.15,
+              234.627,
+              285.605,
+              285.817
+            ]
+          ],
+          "communes_cell": "- Bab El Assa\n- Souani\n- Souk Thlata",
+          "review_flags": [],
+          "row": 3,
+          "seat_cell": "Bab El Assa"
+        },
+        {
+          "bbox": [
+            48.551,
+            285.817,
+            285.605,
+            350.785
+          ],
+          "cell_bboxes": [
+            [
+              48.551,
+              285.817,
+              134.15,
+              350.785
+            ],
+            [
+              134.15,
+              285.817,
+              285.605,
+              350.785
+            ]
+          ],
+          "communes_cell": "- Mansourah\n- Tirni Béni Hediel\n- Aïn Ghoraba\n- Béni Mester",
+          "review_flags": [],
+          "row": 4,
+          "seat_cell": "Mansourah"
+        },
+        {
+          "bbox": [
+            48.551,
+            350.785,
+            285.605,
+            401.439
+          ],
+          "cell_bboxes": [
+            [
+              48.551,
+              350.785,
+              134.15,
+              401.439
+            ],
+            [
+              134.15,
+              350.785,
+              285.605,
+              401.439
+            ]
+          ],
+          "communes_cell": "- Ouled Mimoun\n- Béni Semiel\n- Oued Lakhdar",
+          "review_flags": [],
+          "row": 5,
+          "seat_cell": "Ouled Mimoun"
+        },
+        {
+          "bbox": [
+            48.551,
+            401.439,
+            285.605,
+            452.093
+          ],
+          "cell_bboxes": [
+            [
+              48.551,
+              401.439,
+              134.15,
+              452.093
+            ],
+            [
+              134.15,
+              401.439,
+              285.605,
+              452.093
+            ]
+          ],
+          "communes_cell": "- Chetouane\n- Aïn Fezza\n- Amieur",
+          "review_flags": [],
+          "row": 6,
+          "seat_cell": "Chetouane"
+        },
+        {
+          "bbox": [
+            48.551,
+            452.093,
+            285.605,
+            487.357
+          ],
+          "cell_bboxes": [
+            [
+              48.551,
+              452.093,
+              134.15,
+              487.357
+            ],
+            [
+              134.15,
+              452.093,
+              285.605,
+              487.357
+            ]
+          ],
+          "communes_cell": "- Honaïne\n- Béni Khellad",
+          "review_flags": [],
+          "row": 7,
+          "seat_cell": "Honaïne"
+        },
+        {
+          "bbox": [
+            48.551,
+            487.357,
+            285.605,
+            538.297
+          ],
+          "cell_bboxes": [
+            [
+              48.551,
+              487.357,
+              134.15,
+              538.297
+            ],
+            [
+              134.15,
+              487.357,
+              285.605,
+              538.297
+            ]
+          ],
+          "communes_cell": "- Béni Snous\n- Azaïls\n- Béni Bahdel",
+          "review_flags": [],
+          "row": 8,
+          "seat_cell": "Béni Snous"
+        },
+        {
+          "bbox": [
+            48.551,
+            538.297,
+            285.605,
+            573.946
+          ],
+          "cell_bboxes": [
+            [
+              48.551,
+              538.297,
+              134.15,
+              573.946
+            ],
+            [
+              134.15,
+              538.297,
+              285.605,
+              573.946
+            ]
+          ],
+          "communes_cell": "- Béni Boussaïd\n- Sidi Medjahed",
+          "review_flags": [],
+          "row": 9,
+          "seat_cell": "Béni Boussaïd"
+        },
+        {
+          "bbox": [
+            48.551,
+            573.946,
+            285.605,
+            609.595
+          ],
+          "cell_bboxes": [
+            [
+              48.551,
+              573.946,
+              134.15,
+              609.595
+            ],
+            [
+              134.15,
+              573.946,
+              285.605,
+              609.595
+            ]
+          ],
+          "communes_cell": "- Marsa Ben M’Hidi\n- Msirda Fouaga",
+          "review_flags": [],
+          "row": 10,
+          "seat_cell": "Marsa Ben M’Hidi"
+        },
+        {
+          "bbox": [
+            48.551,
+            609.595,
+            285.605,
+            660.535
+          ],
+          "cell_bboxes": [
+            [
+              48.551,
+              609.595,
+              134.15,
+              660.535
+            ],
+            [
+              134.15,
+              609.595,
+              285.605,
+              660.535
+            ]
+          ],
+          "communes_cell": "- Fellaoucène\n- Ain Kebira\n- Ain Fetah",
+          "review_flags": [],
+          "row": 11,
+          "seat_cell": "Fellaoucène"
+        },
+        {
+          "bbox": [
+            48.551,
+            660.535,
+            285.605,
+            695.799
+          ],
+          "cell_bboxes": [
+            [
+              48.551,
+              660.535,
+              134.15,
+              695.799
+            ],
+            [
+              134.15,
+              660.535,
+              285.605,
+              695.799
+            ]
+          ],
+          "communes_cell": "- Ain Tallout\n- Ain Nehala",
+          "review_flags": [],
+          "row": 12,
+          "seat_cell": "Ain Tallout"
+        },
+        {
+          "bbox": [
+            48.551,
+            695.799,
+            285.605,
+            731.063
+          ],
+          "cell_bboxes": [
+            [
+              48.551,
+              695.799,
+              134.15,
+              731.063
+            ],
+            [
+              134.15,
+              695.799,
+              285.605,
+              731.063
+            ]
+          ],
+          "communes_cell": "- Bensekrane\n- Sidi Abdelli",
+          "review_flags": [],
+          "row": 13,
+          "seat_cell": "Bensekrane"
+        },
+        {
+          "bbox": [
+            48.551,
+            731.063,
+            285.605,
+            781.506
+          ],
+          "cell_bboxes": [
+            [
+              48.551,
+              731.063,
+              134.15,
+              781.506
+            ],
+            [
+              134.15,
+              731.063,
+              285.605,
+              781.506
+            ]
+          ],
+          "communes_cell": "- Hennaya\n- Zenata\n- Ouled Riyah",
+          "review_flags": [],
+          "row": 14,
+          "seat_cell": "Hennaya"
+        }
+      ],
+      "source_file": "data/raw/2026/F2026052.pdf",
+      "wilaya_code": "13",
+      "year": 2026
+    },
+    {
+      "bbox": [
+        311.606,
+        96.697,
+        545.881,
+        781.506
+      ],
+      "column": "right",
+      "header": [
+        "Sièges",
+        "Communes à animer par chaque\nchef de daïra concerné"
+      ],
+      "heading": "14 – WILAYA DE TIARET",
+      "heading_mode": "explicit_column_heading",
+      "id": "2026:12:2",
+      "issue": 52,
+      "pdf_page": 12,
+      "rows": [
+        {
+          "bbox": [
+            311.606,
+            133.65,
+            545.881,
+            155.219
+          ],
+          "cell_bboxes": [
+            [
+              311.606,
+              133.65,
+              396.199,
+              155.219
+            ],
+            [
+              396.199,
+              133.65,
+              545.881,
+              155.219
+            ]
+          ],
+          "communes_cell": "- Tiaret",
+          "review_flags": [],
+          "row": 1,
+          "seat_cell": "Tiaret"
+        },
+        {
+          "bbox": [
+            311.606,
+            155.219,
+            545.881,
+            192.974
+          ],
+          "cell_bboxes": [
+            [
+              311.606,
+              155.219,
+              396.199,
+              192.974
+            ],
+            [
+              396.199,
+              155.219,
+              545.881,
+              192.974
+            ]
+          ],
+          "communes_cell": "- Dahmouni\n- Aïn Bouchekif",
+          "review_flags": [],
+          "row": 2,
+          "seat_cell": "Dahmouni"
+        },
+        {
+          "bbox": [
+            311.606,
+            192.974,
+            545.881,
+            263.111
+          ],
+          "cell_bboxes": [
+            [
+              311.606,
+              192.974,
+              396.199,
+              263.111
+            ],
+            [
+              396.199,
+              192.974,
+              545.881,
+              263.111
+            ]
+          ],
+          "communes_cell": "- Sougueur\n- Tousnina\n- Sidi Abdelghani\n- Faïdja",
+          "review_flags": [],
+          "row": 3,
+          "seat_cell": "Sougueur"
+        },
+        {
+          "bbox": [
+            311.606,
+            263.111,
+            545.881,
+            317.374
+          ],
+          "cell_bboxes": [
+            [
+              311.606,
+              263.111,
+              396.199,
+              317.374
+            ],
+            [
+              396.199,
+              263.111,
+              545.881,
+              317.374
+            ]
+          ],
+          "communes_cell": "- Frenda\n- Aïn El Hadid\n- Takhemaret",
+          "review_flags": [],
+          "row": 4,
+          "seat_cell": "Frenda"
+        },
+        {
+          "bbox": [
+            311.606,
+            317.374,
+            545.881,
+            388.573
+          ],
+          "cell_bboxes": [
+            [
+              311.606,
+              317.374,
+              396.199,
+              388.573
+            ],
+            [
+              396.199,
+              317.374,
+              545.881,
+              388.573
+            ]
+          ],
+          "communes_cell": "- Mahdia\n- Sebaïne\n- Aïn Dzarit\n- Nadorah",
+          "review_flags": [],
+          "row": 5,
+          "seat_cell": "Mahdia"
+        },
+        {
+          "bbox": [
+            311.606,
+            388.573,
+            545.881,
+            425.303
+          ],
+          "cell_bboxes": [
+            [
+              311.606,
+              388.573,
+              396.199,
+              425.303
+            ],
+            [
+              396.199,
+              388.573,
+              545.881,
+              425.303
+            ]
+          ],
+          "communes_cell": "- Rahouia\n- Guertoufa",
+          "review_flags": [],
+          "row": 6,
+          "seat_cell": "Rahouia"
+        },
+        {
+          "bbox": [
+            311.606,
+            425.303,
+            545.881,
+            513.035
+          ],
+          "cell_bboxes": [
+            [
+              311.606,
+              425.303,
+              396.199,
+              513.035
+            ],
+            [
+              396.199,
+              425.303,
+              545.881,
+              513.035
+            ]
+          ],
+          "communes_cell": "- Aïn Kermes\n- Médrissa\n- Sidi Abderrahmane\n- Djebilet Rosfa\n- Madna",
+          "review_flags": [],
+          "row": 7,
+          "seat_cell": "Aïn Kermes"
+        },
+        {
+          "bbox": [
+            311.606,
+            513.035,
+            545.881,
+            565.958
+          ],
+          "cell_bboxes": [
+            [
+              311.606,
+              513.035,
+              396.199,
+              565.958
+            ],
+            [
+              396.199,
+              513.035,
+              545.881,
+              565.958
+            ]
+          ],
+          "communes_cell": "- Mechraa Sfa\n- Djileli Ben Amar\n- Tagdemt",
+          "review_flags": [],
+          "row": 8,
+          "seat_cell": "Mechraa Sfa"
+        },
+        {
+          "bbox": [
+            311.606,
+            565.958,
+            545.881,
+            618.882
+          ],
+          "cell_bboxes": [
+            [
+              311.606,
+              565.958,
+              396.199,
+              618.882
+            ],
+            [
+              396.199,
+              565.958,
+              545.881,
+              618.882
+            ]
+          ],
+          "communes_cell": "- Oued Lili\n- Sidi Ali Mellal\n- Tidda",
+          "review_flags": [],
+          "row": 9,
+          "seat_cell": "Oued Lili"
+        },
+        {
+          "bbox": [
+            311.606,
+            618.882,
+            545.881,
+            674.805
+          ],
+          "cell_bboxes": [
+            [
+              311.606,
+              618.882,
+              396.199,
+              674.805
+            ],
+            [
+              396.199,
+              618.882,
+              545.881,
+              674.805
+            ]
+          ],
+          "communes_cell": "- Medroussa\n- Sidi Bakhti\n- Mellakou",
+          "review_flags": [],
+          "row": 10,
+          "seat_cell": "Medroussa"
+        },
+        {
+          "bbox": [
+            311.606,
+            674.805,
+            545.881,
+            726.728
+          ],
+          "cell_bboxes": [
+            [
+              311.606,
+              674.805,
+              396.199,
+              726.728
+            ],
+            [
+              396.199,
+              674.805,
+              545.881,
+              726.728
+            ]
+          ],
+          "communes_cell": "- Meghila\n- Sebt\n- Sidi Hosni",
+          "review_flags": [],
+          "row": 11,
+          "seat_cell": "Meghila"
+        },
+        {
+          "bbox": [
+            311.606,
+            726.728,
+            545.881,
+            781.506
+          ],
+          "cell_bboxes": [
+            [
+              311.606,
+              726.728,
+              396.199,
+              781.506
+            ],
+            [
+              396.199,
+              726.728,
+              545.881,
+              781.506
+            ]
+          ],
+          "communes_cell": "- Aïn Deheb\n- Chehaïma\n- Naïma",
+          "review_flags": [],
+          "row": 12,
+          "seat_cell": "Aïn Deheb"
+        }
+      ],
+      "source_file": "data/raw/2026/F2026052.pdf",
+      "wilaya_code": "14",
+      "year": 2026
+    },
+    {
+      "bbox": [
+        48.551,
+        128.544,
+        285.604,
+        482.171
+      ],
+      "column": "left",
+      "header": [
+        "Sièges",
+        "Communes à animer par chaque\nchef de daïra concerné"
+      ],
+      "heading": "17 – WILAYA DE DJELFA",
+      "heading_mode": "explicit_column_heading",
+      "id": "2026:13:1",
+      "issue": 52,
+      "pdf_page": 13,
+      "rows": [
+        {
+          "bbox": [
+            48.551,
+            165.314,
+            285.604,
+            185.549
+          ],
+          "cell_bboxes": [
+            [
+              48.551,
+              165.314,
+              134.149,
+              185.549
+            ],
+            [
+              134.149,
+              165.314,
+              285.604,
+              185.549
+            ]
+          ],
+          "communes_cell": "- Djelfa",
+          "review_flags": [],
+          "row": 1,
+          "seat_cell": "Djelfa"
+        },
+        {
+          "bbox": [
+            48.551,
+            185.549,
+            285.604,
+            255.279
+          ],
+          "cell_bboxes": [
+            [
+              48.551,
+              185.549,
+              134.149,
+              255.279
+            ],
+            [
+              134.149,
+              185.549,
+              285.604,
+              255.279
+            ]
+          ],
+          "communes_cell": "- Hassi Bahbah\n- Aïn Maabed\n- Hassi El Euch\n- Zaafrane",
+          "review_flags": [],
+          "row": 2,
+          "seat_cell": "Hassi Bahbah"
+        },
+        {
+          "bbox": [
+            48.551,
+            255.279,
+            285.604,
+            308.206
+          ],
+          "cell_bboxes": [
+            [
+              48.551,
+              255.279,
+              134.149,
+              308.206
+            ],
+            [
+              134.149,
+              255.279,
+              285.604,
+              308.206
+            ]
+          ],
+          "communes_cell": "- El Idrissia\n- Douis\n- Aïn Chouhada",
+          "review_flags": [],
+          "row": 3,
+          "seat_cell": "El Idrissia"
+        },
+        {
+          "bbox": [
+            48.551,
+            308.206,
+            285.604,
+            377.873
+          ],
+          "cell_bboxes": [
+            [
+              48.551,
+              308.206,
+              134.149,
+              377.873
+            ],
+            [
+              134.149,
+              308.206,
+              285.604,
+              377.873
+            ]
+          ],
+          "communes_cell": "- Aïn El Ibel\n- Moudjbara\n- Tadmit\n- Zaccar",
+          "review_flags": [],
+          "row": 4,
+          "seat_cell": "Aïn El Ibel"
+        },
+        {
+          "bbox": [
+            48.551,
+            377.873,
+            285.604,
+            430.27
+          ],
+          "cell_bboxes": [
+            [
+              48.551,
+              377.873,
+              134.149,
+              430.27
+            ],
+            [
+              134.149,
+              377.873,
+              285.604,
+              430.27
+            ]
+          ],
+          "communes_cell": "- Dar Chioukh\n- Sidi Baïzid\n- M’Liliha",
+          "review_flags": [],
+          "row": 5,
+          "seat_cell": "Dar Chioukh"
+        },
+        {
+          "bbox": [
+            48.551,
+            430.27,
+            285.604,
+            482.171
+          ],
+          "cell_bboxes": [
+            [
+              48.551,
+              430.27,
+              134.149,
+              482.171
+            ],
+            [
+              134.149,
+              430.27,
+              285.604,
+              482.171
+            ]
+          ],
+          "communes_cell": "- Charef\n- El Gueddid\n- Béni Yaagoub",
+          "review_flags": [],
+          "row": 6,
+          "seat_cell": "Charef"
+        }
+      ],
+      "source_file": "data/raw/2026/F2026052.pdf",
+      "wilaya_code": "17",
+      "year": 2026
+    },
+    {
+      "bbox": [
+        48.551,
+        562.872,
+        285.604,
+        780.63
+      ],
+      "column": "left",
+      "header": [
+        "Sièges",
+        "Communes à animer par chaque\nchef de daïra concerné"
+      ],
+      "heading": "26 – WILAYA DE MEDEA",
+      "heading_mode": "explicit_column_heading",
+      "id": "2026:13:2",
+      "issue": 52,
+      "pdf_page": 13,
+      "rows": [
+        {
+          "bbox": [
+            48.551,
+            601.288,
+            285.604,
+            655.262
+          ],
+          "cell_bboxes": [
+            [
+              48.551,
+              601.288,
+              134.149,
+              655.262
+            ],
+            [
+              134.149,
+              601.288,
+              285.604,
+              655.262
+            ]
+          ],
+          "communes_cell": "- Médéa\n- Draa Essamar\n- Tamezguida",
+          "review_flags": [],
+          "row": 1,
+          "seat_cell": "Médéa"
+        },
+        {
+          "bbox": [
+            48.551,
+            655.262,
+            285.604,
+            727.73
+          ],
+          "cell_bboxes": [
+            [
+              48.551,
+              655.262,
+              134.149,
+              727.73
+            ],
+            [
+              134.149,
+              655.262,
+              285.604,
+              727.73
+            ]
+          ],
+          "communes_cell": "- Ouzera\n- El Hamdania\n- Tizi Mahdi\n- Benchicao",
+          "review_flags": [],
+          "row": 2,
+          "seat_cell": "Ouzera"
+        },
+        {
+          "bbox": [
+            48.551,
+            727.73,
+            285.604,
+            780.63
+          ],
+          "cell_bboxes": [
+            [
+              48.551,
+              727.73,
+              134.149,
+              780.63
+            ],
+            [
+              134.149,
+              727.73,
+              285.604,
+              780.63
+            ]
+          ],
+          "communes_cell": "- Berrouaghia\n- Ouled Deïde\n- Rebaïa",
+          "review_flags": [],
+          "row": 3,
+          "seat_cell": "Berrouaghia"
+        }
+      ],
+      "source_file": "data/raw/2026/F2026052.pdf",
+      "wilaya_code": "26",
+      "year": 2026
+    },
+    {
+      "bbox": [
+        309.338,
+        74.094,
+        543.613,
+        780.63
+      ],
+      "column": "right",
+      "header": [
+        "Sièges",
+        "Communes à animer par chaque\nchef de daïra concerné"
+      ],
+      "heading": null,
+      "heading_mode": "reading_order_continuation_needs_review",
+      "id": "2026:13:3",
+      "issue": 52,
+      "pdf_page": 13,
+      "rows": [
+        {
+          "bbox": [
+            309.338,
+            128.544,
+            543.613,
+            194.183
+          ],
+          "cell_bboxes": [
+            [
+              309.338,
+              128.544,
+              393.931,
+              194.183
+            ],
+            [
+              393.931,
+              128.544,
+              543.613,
+              194.183
+            ]
+          ],
+          "communes_cell": "- El Omaria\n- Ouled Brahim\n- Baata",
+          "review_flags": [],
+          "row": 1,
+          "seat_cell": "El Omaria"
+        },
+        {
+          "bbox": [
+            309.338,
+            194.183,
+            543.613,
+            272.133
+          ],
+          "cell_bboxes": [
+            [
+              309.338,
+              194.183,
+              393.931,
+              272.133
+            ],
+            [
+              393.931,
+              194.183,
+              543.613,
+              272.133
+            ]
+          ],
+          "communes_cell": "- Tablat\n- Deux Bassins\n- Mezghenna\n- Aïssaouia",
+          "review_flags": [],
+          "row": 2,
+          "seat_cell": "Tablat"
+        },
+        {
+          "bbox": [
+            309.338,
+            272.133,
+            543.613,
+            330.116
+          ],
+          "cell_bboxes": [
+            [
+              309.338,
+              272.133,
+              393.931,
+              330.116
+            ],
+            [
+              393.931,
+              272.133,
+              543.613,
+              330.116
+            ]
+          ],
+          "communes_cell": "- Béni Slimane\n- Sidi Errabie\n- Bouskène",
+          "review_flags": [],
+          "row": 3,
+          "seat_cell": "Béni Slimane"
+        },
+        {
+          "bbox": [
+            309.338,
+            330.116,
+            543.613,
+            389.353
+          ],
+          "cell_bboxes": [
+            [
+              309.338,
+              330.116,
+              393.931,
+              389.353
+            ],
+            [
+              393.931,
+              330.116,
+              543.613,
+              389.353
+            ]
+          ],
+          "communes_cell": "- Si Mahdjoub\n- Ouled Bouachra\n- Bouaïchoune",
+          "review_flags": [],
+          "row": 4,
+          "seat_cell": "Si Mahdjoub"
+        },
+        {
+          "bbox": [
+            309.338,
+            389.353,
+            543.613,
+            466.352
+          ],
+          "cell_bboxes": [
+            [
+              309.338,
+              389.353,
+              393.931,
+              466.352
+            ],
+            [
+              393.931,
+              389.353,
+              543.613,
+              466.352
+            ]
+          ],
+          "communes_cell": "- Seghouane\n- Zoubiria\n- Eddouair\n- Medjebar",
+          "review_flags": [],
+          "row": 5,
+          "seat_cell": "Seghouane"
+        },
+        {
+          "bbox": [
+            309.338,
+            466.352,
+            543.613,
+            525.085
+          ],
+          "cell_bboxes": [
+            [
+              309.338,
+              466.352,
+              393.931,
+              525.085
+            ],
+            [
+              393.931,
+              466.352,
+              543.613,
+              525.085
+            ]
+          ],
+          "communes_cell": "- El Azizia\n- Meghraoua\n- Mihoub",
+          "review_flags": [],
+          "row": 6,
+          "seat_cell": "El Azizia"
+        },
+        {
+          "bbox": [
+            309.338,
+            525.085,
+            543.613,
+            601.288
+          ],
+          "cell_bboxes": [
+            [
+              309.338,
+              525.085,
+              393.931,
+              601.288
+            ],
+            [
+              393.931,
+              525.085,
+              543.613,
+              601.288
+            ]
+          ],
+          "communes_cell": "- Souagui\n- Sidi Ziane\n- Sidi Zahar\n- Djouab",
+          "review_flags": [],
+          "row": 7,
+          "seat_cell": "Souagui"
+        },
+        {
+          "bbox": [
+            309.338,
+            601.288,
+            543.613,
+            660.57
+          ],
+          "cell_bboxes": [
+            [
+              309.338,
+              601.288,
+              393.931,
+              660.57
+            ],
+            [
+              393.931,
+              601.288,
+              543.613,
+              660.57
+            ]
+          ],
+          "communes_cell": "- Ouamri\n- Oued Harbil\n- Hannacha",
+          "review_flags": [],
+          "row": 8,
+          "seat_cell": "Ouamri"
+        },
+        {
+          "bbox": [
+            309.338,
+            660.57,
+            543.613,
+            720.055
+          ],
+          "cell_bboxes": [
+            [
+              309.338,
+              660.57,
+              393.931,
+              720.055
+            ],
+            [
+              393.931,
+              660.57,
+              543.613,
+              720.055
+            ]
+          ],
+          "communes_cell": "- EL Guelb El Kebir\n- Sedraïa\n- Bir Ben Abed",
+          "review_flags": [],
+          "row": 9,
+          "seat_cell": "El Guelb El Kebir"
+        },
+        {
+          "bbox": [
+            309.338,
+            720.055,
+            543.613,
+            780.63
+          ],
+          "cell_bboxes": [
+            [
+              309.338,
+              720.055,
+              393.931,
+              780.63
+            ],
+            [
+              393.931,
+              720.055,
+              543.613,
+              780.63
+            ]
+          ],
+          "communes_cell": "- Sidi Naamane\n- Bouchrahil\n- Khamsa Djoumaa",
+          "review_flags": [],
+          "row": 10,
+          "seat_cell": "Sidi Naamane"
+        }
+      ],
+      "source_file": "data/raw/2026/F2026052.pdf",
+      "wilaya_code": "26",
+      "year": 2026
+    },
+    {
+      "bbox": [
+        48.605,
+        118.197,
+        282.88,
+        779.995
+      ],
+      "column": "left",
+      "header": [
+        "Sièges",
+        "Communes à animer par chaque\nchef de daïra concerné"
+      ],
+      "heading": "28 – WILAYA DE M’SILA",
+      "heading_mode": "explicit_column_heading",
+      "id": "2026:14:1",
+      "issue": 52,
+      "pdf_page": 14,
+      "rows": [
+        {
+          "bbox": [
+            48.605,
+            155.314,
+            282.88,
+            182.2
+          ],
+          "cell_bboxes": [
+            [
+              48.605,
+              155.314,
+              133.198,
+              182.2
+            ],
+            [
+              133.198,
+              155.314,
+              282.88,
+              182.2
+            ]
+          ],
+          "communes_cell": "- M’Sila",
+          "review_flags": [],
+          "row": 1,
+          "seat_cell": "M’Sila"
+        },
+        {
+          "bbox": [
+            48.605,
+            182.2,
+            282.88,
+            283.014
+          ],
+          "cell_bboxes": [
+            [
+              48.605,
+              182.2,
+              133.198,
+              283.014
+            ],
+            [
+              133.198,
+              182.2,
+              282.88,
+              283.014
+            ]
+          ],
+          "communes_cell": "- Hammam Dhalaa\n- Ouanougha\n- Tarmount\n- Ouled Mansour",
+          "review_flags": [],
+          "row": 2,
+          "seat_cell": "Hammam Dhalaa"
+        },
+        {
+          "bbox": [
+            48.605,
+            283.014,
+            282.88,
+            408.714
+          ],
+          "cell_bboxes": [
+            [
+              48.605,
+              283.014,
+              133.198,
+              408.714
+            ],
+            [
+              133.198,
+              283.014,
+              282.88,
+              408.714
+            ]
+          ],
+          "communes_cell": "- Ouled Derradj\n- Maadid\n- Souamaa\n- M’Tarfa\n- Ouled Addi Guebala",
+          "review_flags": [],
+          "row": 3,
+          "seat_cell": "Ouled Derradj"
+        },
+        {
+          "bbox": [
+            48.605,
+            408.714,
+            282.88,
+            484.952
+          ],
+          "cell_bboxes": [
+            [
+              48.605,
+              408.714,
+              133.198,
+              484.952
+            ],
+            [
+              133.198,
+              408.714,
+              282.88,
+              484.952
+            ]
+          ],
+          "communes_cell": "- Sidi Aïssa\n- Béni Ilmane\n- Bouti Sayah",
+          "review_flags": [],
+          "row": 4,
+          "seat_cell": "Sidi Aïssa"
+        },
+        {
+          "bbox": [
+            48.605,
+            484.952,
+            282.88,
+            611.19
+          ],
+          "cell_bboxes": [
+            [
+              48.605,
+              484.952,
+              133.198,
+              611.19
+            ],
+            [
+              133.198,
+              484.952,
+              282.88,
+              611.19
+            ]
+          ],
+          "communes_cell": "- Magra\n- Belaïba\n- Berhoum\n- Aïn Khadra\n- Dehahna",
+          "review_flags": [],
+          "row": 5,
+          "seat_cell": "Magra"
+        },
+        {
+          "bbox": [
+            48.605,
+            611.19,
+            282.88,
+            714.358
+          ],
+          "cell_bboxes": [
+            [
+              48.605,
+              611.19,
+              133.198,
+              714.358
+            ],
+            [
+              133.198,
+              611.19,
+              282.88,
+              714.358
+            ]
+          ],
+          "communes_cell": "- Chellal\n- Ouled Madhi\n- Khetouti Sed El Djir\n- Maarif",
+          "review_flags": [],
+          "row": 6,
+          "seat_cell": "Chellal"
+        },
+        {
+          "bbox": [
+            48.605,
+            714.358,
+            282.88,
+            779.995
+          ],
+          "cell_bboxes": [
+            [
+              48.605,
+              714.358,
+              133.198,
+              779.995
+            ],
+            [
+              133.198,
+              714.358,
+              282.88,
+              779.995
+            ]
+          ],
+          "communes_cell": "- Aïn El Hadjel\n- Sidi Hadjerès",
+          "review_flags": [],
+          "row": 7,
+          "seat_cell": "Aïn El Hadjel"
+        }
+      ],
+      "source_file": "data/raw/2026/F2026052.pdf",
+      "wilaya_code": "28",
+      "year": 2026
+    },
+    {
+      "bbox": [
+        309.64,
+        126.792,
+        543.915,
+        431.998
+      ],
+      "column": "right",
+      "header": [
+        "Sièges",
+        "Communes à animer par chaque\nchef de daïra concerné"
+      ],
+      "heading": "32 – WILAYA D’EL BAYADH",
+      "heading_mode": "explicit_column_heading",
+      "id": "2026:14:2",
+      "issue": 52,
+      "pdf_page": 14,
+      "rows": [
+        {
+          "bbox": [
+            309.64,
+            164.984,
+            543.915,
+            182.2
+          ],
+          "cell_bboxes": [
+            [
+              309.64,
+              164.984,
+              394.233,
+              182.2
+            ],
+            [
+              394.233,
+              164.984,
+              543.915,
+              182.2
+            ]
+          ],
+          "communes_cell": "- El Bayadh",
+          "review_flags": [],
+          "row": 1,
+          "seat_cell": "El Bayadh"
+        },
+        {
+          "bbox": [
+            309.64,
+            182.2,
+            543.915,
+            237.633
+          ],
+          "cell_bboxes": [
+            [
+              309.64,
+              182.2,
+              394.233,
+              237.633
+            ],
+            [
+              394.233,
+              182.2,
+              543.915,
+              237.633
+            ]
+          ],
+          "communes_cell": "- Bougtoub\n- El Kheïther\n- Tousmouline",
+          "review_flags": [],
+          "row": 2,
+          "seat_cell": "Bougtoub"
+        },
+        {
+          "bbox": [
+            309.64,
+            237.633,
+            543.915,
+            327.525
+          ],
+          "cell_bboxes": [
+            [
+              309.64,
+              237.633,
+              394.233,
+              327.525
+            ],
+            [
+              394.233,
+              237.633,
+              543.915,
+              327.525
+            ]
+          ],
+          "communes_cell": "- Boualem\n- Sidi Tifour\n- Sidi Amar\n- Stitten\n- Sidi Slimane",
+          "review_flags": [],
+          "row": 3,
+          "seat_cell": "Boualem"
+        },
+        {
+          "bbox": [
+            309.64,
+            327.525,
+            543.915,
+            382.525
+          ],
+          "cell_bboxes": [
+            [
+              309.64,
+              327.525,
+              394.233,
+              382.525
+            ],
+            [
+              394.233,
+              327.525,
+              543.915,
+              382.525
+            ]
+          ],
+          "communes_cell": "- Rogassa\n- Cheguig\n- Kef El Ahmar",
+          "review_flags": [],
+          "row": 4,
+          "seat_cell": "Rogassa"
+        },
+        {
+          "bbox": [
+            309.64,
+            382.525,
+            543.915,
+            431.998
+          ],
+          "cell_bboxes": [
+            [
+              309.64,
+              382.525,
+              394.233,
+              431.998
+            ],
+            [
+              394.233,
+              382.525,
+              543.915,
+              431.998
+            ]
+          ],
+          "communes_cell": "- Brézina\n- Ghassoul\n- Krakda",
+          "review_flags": [],
+          "row": 5,
+          "seat_cell": "Brézina"
+        }
+      ],
+      "source_file": "data/raw/2026/F2026052.pdf",
+      "wilaya_code": "32",
+      "year": 2026
+    },
+    {
+      "bbox": [
+        309.64,
+        497.183,
+        543.915,
+        779.995
+      ],
+      "column": "right",
+      "header": [
+        "Sièges",
+        "Communes à animer par chaque\nchef de daïra concerné"
+      ],
+      "heading": "59 – WILAYA D’AFLOU",
+      "heading_mode": "explicit_column_heading",
+      "id": "2026:14:3",
+      "issue": 52,
+      "pdf_page": 14,
+      "rows": [
+        {
+          "bbox": [
+            309.64,
+            534.047,
+            543.915,
+            589.369
+          ],
+          "cell_bboxes": [
+            [
+              309.64,
+              534.047,
+              394.233,
+              589.369
+            ],
+            [
+              394.233,
+              534.047,
+              543.915,
+              589.369
+            ]
+          ],
+          "communes_cell": "- Aflou\n- Sebgag\n- Sidi Bouzid",
+          "review_flags": [],
+          "row": 1,
+          "seat_cell": "Aflou"
+        },
+        {
+          "bbox": [
+            309.64,
+            589.369,
+            543.915,
+            650.762
+          ],
+          "cell_bboxes": [
+            [
+              309.64,
+              589.369,
+              394.233,
+              650.762
+            ],
+            [
+              394.233,
+              589.369,
+              543.915,
+              650.762
+            ]
+          ],
+          "communes_cell": "- Brida\n- Hadj Mechri\n- Taouiala",
+          "review_flags": [],
+          "row": 2,
+          "seat_cell": "Brida"
+        },
+        {
+          "bbox": [
+            309.64,
+            650.762,
+            543.915,
+            707.875
+          ],
+          "cell_bboxes": [
+            [
+              309.64,
+              650.762,
+              394.233,
+              707.875
+            ],
+            [
+              394.233,
+              650.762,
+              543.915,
+              707.875
+            ]
+          ],
+          "communes_cell": "- Gueltat Sidi Saad\n- Aïn Sidi Ali\n- El Beïdha",
+          "review_flags": [],
+          "row": 3,
+          "seat_cell": "Gueltat Sidi Saad"
+        },
+        {
+          "bbox": [
+            309.64,
+            707.875,
+            543.915,
+            749.894
+          ],
+          "cell_bboxes": [
+            [
+              309.64,
+              707.875,
+              394.233,
+              749.894
+            ],
+            [
+              394.233,
+              707.875,
+              543.915,
+              749.894
+            ]
+          ],
+          "communes_cell": "- Oued Morra\n- Oued M’Zi",
+          "review_flags": [],
+          "row": 4,
+          "seat_cell": "Oued Morra"
+        },
+        {
+          "bbox": [
+            309.64,
+            749.894,
+            543.915,
+            779.995
+          ],
+          "cell_bboxes": [
+            [
+              309.64,
+              749.894,
+              394.233,
+              779.995
+            ],
+            [
+              394.233,
+              749.894,
+              543.915,
+              779.995
+            ]
+          ],
+          "communes_cell": "- El Ghicha",
+          "review_flags": [],
+          "row": 5,
+          "seat_cell": "El Ghicha"
+        }
+      ],
+      "source_file": "data/raw/2026/F2026052.pdf",
+      "wilaya_code": "59",
+      "year": 2026
+    },
+    {
+      "bbox": [
+        48.551,
+        100.39,
+        282.826,
+        305.479
+      ],
+      "column": "left",
+      "header": [
+        "Sièges",
+        "Communes à animer par chaque\nchef de daïra concerné"
+      ],
+      "heading": "60 – WILAYA DE BARIKA",
+      "heading_mode": "explicit_column_heading",
+      "id": "2026:15:1",
+      "issue": 52,
+      "pdf_page": 15,
+      "rows": [
+        {
+          "bbox": [
+            48.551,
+            137.506,
+            282.826,
+            197.263
+          ],
+          "cell_bboxes": [
+            [
+              48.551,
+              137.506,
+              133.144,
+              197.263
+            ],
+            [
+              133.144,
+              137.506,
+              282.826,
+              197.263
+            ]
+          ],
+          "communes_cell": "- Barika\n- Bitam\n- M’Doukal",
+          "review_flags": [],
+          "row": 1,
+          "seat_cell": "Barika"
+        },
+        {
+          "bbox": [
+            48.551,
+            197.263,
+            282.826,
+            258.893
+          ],
+          "cell_bboxes": [
+            [
+              48.551,
+              197.263,
+              133.144,
+              258.893
+            ],
+            [
+              133.144,
+              197.263,
+              282.826,
+              258.893
+            ]
+          ],
+          "communes_cell": "- Djezzar\n- Abdelkader Azil\n- Ouled Ammar",
+          "review_flags": [],
+          "row": 2,
+          "seat_cell": "Djezzar"
+        },
+        {
+          "bbox": [
+            48.551,
+            258.893,
+            282.826,
+            305.479
+          ],
+          "cell_bboxes": [
+            [
+              48.551,
+              258.893,
+              133.144,
+              305.479
+            ],
+            [
+              133.144,
+              258.893,
+              282.826,
+              305.479
+            ]
+          ],
+          "communes_cell": "- Seggana\n- Tilatou",
+          "review_flags": [],
+          "row": 3,
+          "seat_cell": "Seggana"
+        }
+      ],
+      "source_file": "data/raw/2026/F2026052.pdf",
+      "wilaya_code": "60",
+      "year": 2026
+    },
+    {
+      "bbox": [
+        48.551,
+        338.635,
+        282.826,
+        470.497
+      ],
+      "column": "left",
+      "header": [
+        "Sièges",
+        "Communes à animer par chaque\nchef de daïra concerné"
+      ],
+      "heading": "61 – WILAYA D’EL KANTARA",
+      "heading_mode": "explicit_column_heading",
+      "id": "2026:15:2",
+      "issue": 52,
+      "pdf_page": 15,
+      "rows": [
+        {
+          "bbox": [
+            48.551,
+            375.751,
+            282.826,
+            413.137
+          ],
+          "cell_bboxes": [
+            [
+              48.551,
+              375.751,
+              133.144,
+              413.137
+            ],
+            [
+              133.144,
+              375.751,
+              282.826,
+              413.137
+            ]
+          ],
+          "communes_cell": "- El Kantara\n- Ain Zaâtout",
+          "review_flags": [],
+          "row": 1,
+          "seat_cell": "El Kantara"
+        },
+        {
+          "bbox": [
+            48.551,
+            413.137,
+            282.826,
+            449.971
+          ],
+          "cell_bboxes": [
+            [
+              48.551,
+              413.137,
+              133.144,
+              449.971
+            ],
+            [
+              133.144,
+              413.137,
+              282.826,
+              449.971
+            ]
+          ],
+          "communes_cell": "- Djemourah\n- Branis",
+          "review_flags": [],
+          "row": 2,
+          "seat_cell": "Djemourah"
+        },
+        {
+          "bbox": [
+            48.551,
+            449.971,
+            282.826,
+            470.497
+          ],
+          "cell_bboxes": [
+            [
+              48.551,
+              449.971,
+              133.144,
+              470.497
+            ],
+            [
+              133.144,
+              449.971,
+              282.826,
+              470.497
+            ]
+          ],
+          "communes_cell": "- El Outaya",
+          "review_flags": [],
+          "row": 3,
+          "seat_cell": "El Outaya"
+        }
+      ],
+      "source_file": "data/raw/2026/F2026052.pdf",
+      "wilaya_code": "61",
+      "year": 2026
+    },
+    {
+      "bbox": [
+        48.551,
+        514.183,
+        282.826,
+        624.101
+      ],
+      "column": "left",
+      "header": [
+        "Sièges",
+        "Communes à animer par chaque\nchef de daïra concerné"
+      ],
+      "heading": "62- WILAYA DE BIR EL ATER",
+      "heading_mode": "explicit_column_heading",
+      "id": "2026:15:3",
+      "issue": 52,
+      "pdf_page": 15,
+      "rows": [
+        {
+          "bbox": [
+            48.551,
+            551.299,
+            282.826,
+            588.685
+          ],
+          "cell_bboxes": [
+            [
+              48.551,
+              551.299,
+              133.144,
+              588.685
+            ],
+            [
+              133.144,
+              551.299,
+              282.826,
+              588.685
+            ]
+          ],
+          "communes_cell": "- Bir El Ater\n- El Ogla El Melha",
+          "review_flags": [],
+          "row": 1,
+          "seat_cell": "Bir El Ater"
+        },
+        {
+          "bbox": [
+            48.551,
+            588.685,
+            282.826,
+            624.101
+          ],
+          "cell_bboxes": [
+            [
+              48.551,
+              588.685,
+              133.144,
+              624.101
+            ],
+            [
+              133.144,
+              588.685,
+              282.826,
+              624.101
+            ]
+          ],
+          "communes_cell": "- Negrine\n- Ferkane",
+          "review_flags": [],
+          "row": 2,
+          "seat_cell": "Negrine"
+        }
+      ],
+      "source_file": "data/raw/2026/F2026052.pdf",
+      "wilaya_code": "62",
+      "year": 2026
+    },
+    {
+      "bbox": [
+        48.551,
+        670.558,
+        282.826,
+        780.4
+      ],
+      "column": "left",
+      "header": [
+        "Sièges",
+        "Communes à animer par chaque\nchef de daïra concerné"
+      ],
+      "heading": "63- WILAYA D’EL ARICHA",
+      "heading_mode": "explicit_column_heading",
+      "id": "2026:15:4",
+      "issue": 52,
+      "pdf_page": 15,
+      "rows": [
+        {
+          "bbox": [
+            48.551,
+            707.674,
+            282.826,
+            745.06
+          ],
+          "cell_bboxes": [
+            [
+              48.551,
+              707.674,
+              133.144,
+              745.06
+            ],
+            [
+              133.144,
+              707.674,
+              282.826,
+              745.06
+            ]
+          ],
+          "communes_cell": "- El Aricha\n- El Gor",
+          "review_flags": [],
+          "row": 1,
+          "seat_cell": "El Aricha"
+        },
+        {
+          "bbox": [
+            48.551,
+            745.06,
+            282.826,
+            780.4
+          ],
+          "cell_bboxes": [
+            [
+              48.551,
+              745.06,
+              133.144,
+              780.4
+            ],
+            [
+              133.144,
+              745.06,
+              282.826,
+              780.4
+            ]
+          ],
+          "communes_cell": "- Sidi Djillali\n- El Bouihi",
+          "review_flags": [],
+          "row": 2,
+          "seat_cell": "Sidi Djillali"
+        }
+      ],
+      "source_file": "data/raw/2026/F2026052.pdf",
+      "wilaya_code": "63",
+      "year": 2026
+    },
+    {
+      "bbox": [
+        309.338,
+        106.792,
+        543.613,
+        263.964
+      ],
+      "column": "right",
+      "header": [
+        "Sièges",
+        "Communes à animer par chaque\nchef de daïra concerné"
+      ],
+      "heading": "64- WILAYA DE KSAR CHELLALA",
+      "heading_mode": "explicit_column_heading",
+      "id": "2026:15:5",
+      "issue": 52,
+      "pdf_page": 15,
+      "rows": [
+        {
+          "bbox": [
+            309.338,
+            142.984,
+            543.613,
+            197.263
+          ],
+          "cell_bboxes": [
+            [
+              309.338,
+              142.984,
+              393.932,
+              197.263
+            ],
+            [
+              393.932,
+              142.984,
+              543.613,
+              197.263
+            ]
+          ],
+          "communes_cell": "- Ksar Chellala\n- Zmalet El Emir Abdelkader\n- Serguine",
+          "review_flags": [],
+          "row": 1,
+          "seat_cell": "Ksar Chellala"
+        },
+        {
+          "bbox": [
+            309.338,
+            197.263,
+            543.613,
+            263.964
+          ],
+          "cell_bboxes": [
+            [
+              309.338,
+              197.263,
+              393.932,
+              263.964
+            ],
+            [
+              393.932,
+              197.263,
+              543.613,
+              263.964
+            ]
+          ],
+          "communes_cell": "- Hamadia\n- Bougara\n- Rechaiga",
+          "review_flags": [],
+          "row": 2,
+          "seat_cell": "Hamadia"
+        }
+      ],
+      "source_file": "data/raw/2026/F2026052.pdf",
+      "wilaya_code": "64",
+      "year": 2026
+    },
+    {
+      "bbox": [
+        309.338,
+        321.037,
+        543.613,
+        536.529
+      ],
+      "column": "right",
+      "header": [
+        "Sièges",
+        "Communes à animer par chaque\nchef de daïra concerné"
+      ],
+      "heading": "65 – WILAYA DE AIN OUESSARA",
+      "heading_mode": "explicit_column_heading",
+      "id": "2026:15:6",
+      "issue": 52,
+      "pdf_page": 15,
+      "rows": [
+        {
+          "bbox": [
+            309.338,
+            357.229,
+            543.613,
+            394.878
+          ],
+          "cell_bboxes": [
+            [
+              309.338,
+              357.229,
+              393.932,
+              394.878
+            ],
+            [
+              393.932,
+              357.229,
+              543.613,
+              394.878
+            ]
+          ],
+          "communes_cell": "- Aïn Ouessara\n- Guernini",
+          "review_flags": [],
+          "row": 1,
+          "seat_cell": "Aïn Ouessara"
+        },
+        {
+          "bbox": [
+            309.338,
+            394.878,
+            543.613,
+            431.527
+          ],
+          "cell_bboxes": [
+            [
+              309.338,
+              394.878,
+              393.932,
+              431.527
+            ],
+            [
+              393.932,
+              394.878,
+              543.613,
+              431.527
+            ]
+          ],
+          "communes_cell": "- Birine\n- Benhar",
+          "review_flags": [],
+          "row": 2,
+          "seat_cell": "Birine"
+        },
+        {
+          "bbox": [
+            309.338,
+            431.527,
+            543.613,
+            484.277
+          ],
+          "cell_bboxes": [
+            [
+              309.338,
+              431.527,
+              393.932,
+              484.277
+            ],
+            [
+              393.932,
+              431.527,
+              543.613,
+              484.277
+            ]
+          ],
+          "communes_cell": "- Had Sahary\n- Aïn Fekka\n- Bouira Lahdab",
+          "review_flags": [],
+          "row": 3,
+          "seat_cell": "Had Sahary"
+        },
+        {
+          "bbox": [
+            309.338,
+            484.277,
+            543.613,
+            536.529
+          ],
+          "cell_bboxes": [
+            [
+              309.338,
+              484.277,
+              393.932,
+              536.529
+            ],
+            [
+              393.932,
+              484.277,
+              543.613,
+              536.529
+            ]
+          ],
+          "communes_cell": "- Sidi Ladjel\n- El Khemis\n- Hassi Fedoul",
+          "review_flags": [],
+          "row": 4,
+          "seat_cell": "Sidi Ladjel"
+        }
+      ],
+      "source_file": "data/raw/2026/F2026052.pdf",
+      "wilaya_code": "65",
+      "year": 2026
+    },
+    {
+      "bbox": [
+        309.338,
+        607.359,
+        543.613,
+        780.4
+      ],
+      "column": "right",
+      "header": [
+        "Sièges",
+        "Communes à animer par chaque\nchef de daïra concerné"
+      ],
+      "heading": "66 – WILAYA DE MESSAAD",
+      "heading_mode": "explicit_column_heading",
+      "id": "2026:15:7",
+      "issue": 52,
+      "pdf_page": 15,
+      "rows": [
+        {
+          "bbox": [
+            309.338,
+            643.552,
+            543.613,
+            729.85
+          ],
+          "cell_bboxes": [
+            [
+              309.338,
+              643.552,
+              393.932,
+              729.85
+            ],
+            [
+              393.932,
+              643.552,
+              543.613,
+              729.85
+            ]
+          ],
+          "communes_cell": "- Messaad\n- Sed Rahal\n- Guettara\n- Selmana\n- Deldoul",
+          "review_flags": [],
+          "row": 1,
+          "seat_cell": "Messaad"
+        },
+        {
+          "bbox": [
+            309.338,
+            729.85,
+            543.613,
+            780.4
+          ],
+          "cell_bboxes": [
+            [
+              309.338,
+              729.85,
+              393.932,
+              780.4
+            ],
+            [
+              393.932,
+              729.85,
+              543.613,
+              780.4
+            ]
+          ],
+          "communes_cell": "- Faïdh El Botma\n- Oum Laadham\n- Amourah",
+          "review_flags": [],
+          "row": 2,
+          "seat_cell": "Faïdh El Botma"
+        }
+      ],
+      "source_file": "data/raw/2026/F2026052.pdf",
+      "wilaya_code": "66",
+      "year": 2026
+    },
+    {
+      "bbox": [
+        48.551,
+        100.39,
+        282.826,
+        501.812
+      ],
+      "column": "left",
+      "header": [
+        "Sièges",
+        "Communes à animer par chaque\nchef de daïra concerné"
+      ],
+      "heading": "67- WILAYA DE KSAR EL BOUKHARI",
+      "heading_mode": "explicit_column_heading",
+      "id": "2026:16:1",
+      "issue": 52,
+      "pdf_page": 16,
+      "rows": [
+        {
+          "bbox": [
+            48.551,
+            137.506,
+            282.826,
+            190.893
+          ],
+          "cell_bboxes": [
+            [
+              48.551,
+              137.506,
+              133.145,
+              190.893
+            ],
+            [
+              133.145,
+              137.506,
+              282.826,
+              190.893
+            ]
+          ],
+          "communes_cell": "- Ksar El Boukhari\n- Saneg\n- M’Fatha",
+          "review_flags": [],
+          "row": 1,
+          "seat_cell": "Ksar El Boukhari"
+        },
+        {
+          "bbox": [
+            48.551,
+            190.893,
+            282.826,
+            243.279
+          ],
+          "cell_bboxes": [
+            [
+              48.551,
+              190.893,
+              133.145,
+              243.279
+            ],
+            [
+              133.145,
+              190.893,
+              282.826,
+              243.279
+            ]
+          ],
+          "communes_cell": "- Aziz\n- Oum El Djallil\n- Derrag",
+          "review_flags": [],
+          "row": 2,
+          "seat_cell": "Aziz"
+        },
+        {
+          "bbox": [
+            48.551,
+            243.279,
+            282.826,
+            328.378
+          ],
+          "cell_bboxes": [
+            [
+              48.551,
+              243.279,
+              133.145,
+              328.378
+            ],
+            [
+              133.145,
+              243.279,
+              282.826,
+              328.378
+            ]
+          ],
+          "communes_cell": "- Aïn Boucif\n- Sidi Damed\n- El Ouinet\n- Ouled Maaref\n- Kef Lakhdar",
+          "review_flags": [],
+          "row": 3,
+          "seat_cell": "Aïn Boucif"
+        },
+        {
+          "bbox": [
+            48.551,
+            328.378,
+            282.826,
+            397.85
+          ],
+          "cell_bboxes": [
+            [
+              48.551,
+              328.378,
+              133.145,
+              397.85
+            ],
+            [
+              133.145,
+              328.378,
+              282.826,
+              397.85
+            ]
+          ],
+          "communes_cell": "- Chelalet El Adhaoura\n- Ain Ouksir\n- Tafraout\n- Cheniguel",
+          "review_flags": [
+            "multiline_seat_cell"
+          ],
+          "row": 4,
+          "seat_cell": "Chelalet\nEl Adhaoura"
+        },
+        {
+          "bbox": [
+            48.551,
+            397.85,
+            282.826,
+            450.176
+          ],
+          "cell_bboxes": [
+            [
+              48.551,
+              397.85,
+              133.145,
+              450.176
+            ],
+            [
+              133.145,
+              397.85,
+              282.826,
+              450.176
+            ]
+          ],
+          "communes_cell": "- Chahbounia\n- Boughezoul\n- Bouaiche",
+          "review_flags": [],
+          "row": 5,
+          "seat_cell": "Chahbounia"
+        },
+        {
+          "bbox": [
+            48.551,
+            450.176,
+            282.826,
+            501.812
+          ],
+          "cell_bboxes": [
+            [
+              48.551,
+              450.176,
+              133.145,
+              501.812
+            ],
+            [
+              133.145,
+              450.176,
+              282.826,
+              501.812
+            ]
+          ],
+          "communes_cell": "- Ouled Antar\n- Boghar\n- Ouled Hellal",
+          "review_flags": [],
+          "row": 6,
+          "seat_cell": "Ouled Antar"
+        }
+      ],
+      "source_file": "data/raw/2026/F2026052.pdf",
+      "wilaya_code": "67",
+      "year": 2026
+    },
+    {
+      "bbox": [
+        48.551,
+        563.691,
+        282.826,
+        781.024
+      ],
+      "column": "left",
+      "header": [
+        "Sièges",
+        "Communes à animer par chaque\nchef de daïra concerné"
+      ],
+      "heading": "68 – WILAYA DE BOU SAADA",
+      "heading_mode": "explicit_column_heading",
+      "id": "2026:16:2",
+      "issue": 52,
+      "pdf_page": 16,
+      "rows": [
+        {
+          "bbox": [
+            48.551,
+            600.807,
+            282.826,
+            654.685
+          ],
+          "cell_bboxes": [
+            [
+              48.551,
+              600.807,
+              133.145,
+              654.685
+            ],
+            [
+              133.145,
+              600.807,
+              282.826,
+              654.685
+            ]
+          ],
+          "communes_cell": "- Bou Saada\n- El Hamel\n- Oultem",
+          "review_flags": [],
+          "row": 1,
+          "seat_cell": "Bou Saada"
+        },
+        {
+          "bbox": [
+            48.551,
+            654.685,
+            282.826,
+            692.17
+          ],
+          "cell_bboxes": [
+            [
+              48.551,
+              654.685,
+              133.145,
+              692.17
+            ],
+            [
+              133.145,
+              654.685,
+              282.826,
+              692.17
+            ]
+          ],
+          "communes_cell": "- Djebel Messaad\n- Slim",
+          "review_flags": [],
+          "row": 2,
+          "seat_cell": "Djebel Messaad"
+        },
+        {
+          "bbox": [
+            48.551,
+            692.17,
+            282.826,
+            744.257
+          ],
+          "cell_bboxes": [
+            [
+              48.551,
+              692.17,
+              133.145,
+              744.257
+            ],
+            [
+              133.145,
+              692.17,
+              282.826,
+              744.257
+            ]
+          ],
+          "communes_cell": "- Khoubana\n- M’Cif\n- El Houamed",
+          "review_flags": [],
+          "row": 3,
+          "seat_cell": "Khoubana"
+        },
+        {
+          "bbox": [
+            48.551,
+            744.257,
+            282.826,
+            781.024
+          ],
+          "cell_bboxes": [
+            [
+              48.551,
+              744.257,
+              133.145,
+              781.024
+            ],
+            [
+              133.145,
+              744.257,
+              282.826,
+              781.024
+            ]
+          ],
+          "communes_cell": "- Medjedel\n- Menaa",
+          "review_flags": [],
+          "row": 4,
+          "seat_cell": "Medjedel"
+        }
+      ],
+      "source_file": "data/raw/2026/F2026052.pdf",
+      "wilaya_code": "68",
+      "year": 2026
+    },
+    {
+      "bbox": [
+        309.64,
+        74.097,
+        543.915,
+        501.812
+      ],
+      "column": "right",
+      "header": [
+        "Sièges",
+        "Communes à animer par chaque\nchef de daïra concerné"
+      ],
+      "heading": null,
+      "heading_mode": "reading_order_continuation_needs_review",
+      "id": "2026:16:3",
+      "issue": 52,
+      "pdf_page": 16,
+      "rows": [
+        {
+          "bbox": [
+            309.64,
+            122.984,
+            543.915,
+            180.809
+          ],
+          "cell_bboxes": [
+            [
+              309.64,
+              122.984,
+              394.234,
+              180.809
+            ],
+            [
+              394.234,
+              122.984,
+              543.915,
+              180.809
+            ]
+          ],
+          "communes_cell": "- Ouled Sidi Brahim\n- Benzouh",
+          "review_flags": [],
+          "row": 1,
+          "seat_cell": "Ouled Sidi Brahim"
+        },
+        {
+          "bbox": [
+            309.64,
+            180.809,
+            543.915,
+            238.633
+          ],
+          "cell_bboxes": [
+            [
+              309.64,
+              180.809,
+              394.234,
+              238.633
+            ],
+            [
+              394.234,
+              180.809,
+              543.915,
+              238.633
+            ]
+          ],
+          "communes_cell": "- Sidi Ameur\n- Tamsa",
+          "review_flags": [],
+          "row": 2,
+          "seat_cell": "Sidi Ameur"
+        },
+        {
+          "bbox": [
+            309.64,
+            238.633,
+            543.915,
+            379.464
+          ],
+          "cell_bboxes": [
+            [
+              309.64,
+              238.633,
+              394.234,
+              379.464
+            ],
+            [
+              394.234,
+              238.633,
+              543.915,
+              379.464
+            ]
+          ],
+          "communes_cell": "- Aïn El Meleh\n- Bir Foda\n- Aïn Farès\n- Sidi M’Hamed\n- Aïn Errich",
+          "review_flags": [],
+          "row": 3,
+          "seat_cell": "Aïn El Meleh"
+        },
+        {
+          "bbox": [
+            309.64,
+            379.464,
+            543.915,
+            501.812
+          ],
+          "cell_bboxes": [
+            [
+              309.64,
+              379.464,
+              394.234,
+              501.812
+            ],
+            [
+              394.234,
+              379.464,
+              543.915,
+              501.812
+            ]
+          ],
+          "communes_cell": "- Ben Srour\n- Ouled Slimane\n- Zarzour\n- Mouhamed Boudiaf",
+          "review_flags": [],
+          "row": 4,
+          "seat_cell": "Ben Srour"
+        }
+      ],
+      "source_file": "data/raw/2026/F2026052.pdf",
+      "wilaya_code": "68",
+      "year": 2026
+    },
+    {
+      "bbox": [
+        309.64,
+        563.691,
+        543.915,
+        781.024
+      ],
+      "column": "right",
+      "header": [
+        "Sièges",
+        "Communes à animer par chaque\nchef de daïra concerné"
+      ],
+      "heading": "69 – WILAYA D’EL ABIODH SIDI CHEIKH",
+      "heading_mode": "explicit_column_heading",
+      "id": "2026:16:4",
+      "issue": 52,
+      "pdf_page": 16,
+      "rows": [
+        {
+          "bbox": [
+            309.64,
+            600.807,
+            543.915,
+            687.538
+          ],
+          "cell_bboxes": [
+            [
+              309.64,
+              600.807,
+              394.234,
+              687.538
+            ],
+            [
+              394.234,
+              600.807,
+              543.915,
+              687.538
+            ]
+          ],
+          "communes_cell": "- El Abiodh Sidi Cheikh\n- Aïn El Orak\n- Arbaouat\n- El Bnoud",
+          "review_flags": [
+            "multiline_seat_cell"
+          ],
+          "row": 1,
+          "seat_cell": "El Abiodh\nSidi Cheikh"
+        },
+        {
+          "bbox": [
+            309.64,
+            687.538,
+            543.915,
+            739.575
+          ],
+          "cell_bboxes": [
+            [
+              309.64,
+              687.538,
+              394.234,
+              739.575
+            ],
+            [
+              394.234,
+              687.538,
+              543.915,
+              739.575
+            ]
+          ],
+          "communes_cell": "- Chellala\n- El Meharra",
+          "review_flags": [],
+          "row": 2,
+          "seat_cell": "Chellala"
+        },
+        {
+          "bbox": [
+            309.64,
+            739.575,
+            543.915,
+            781.024
+          ],
+          "cell_bboxes": [
+            [
+              309.64,
+              739.575,
+              394.234,
+              781.024
+            ],
+            [
+              394.234,
+              739.575,
+              543.915,
+              781.024
+            ]
+          ],
+          "communes_cell": "- Boussemghoun",
+          "review_flags": [],
+          "row": 3,
+          "seat_cell": "Boussemghoun"
+        }
+      ],
+      "source_file": "data/raw/2026/F2026052.pdf",
+      "wilaya_code": "69",
+      "year": 2026
+    }
+  ]
+}

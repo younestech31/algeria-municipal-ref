@@ -12,7 +12,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DEST = Path('validation/daira-review')
 PACKETS = ('extraction/reviewed_dairas/adrar_2021_fr.json',
-           'extraction/reviewed_dairas/oran_1991_fr.json')
+           'extraction/reviewed_dairas/oran_1991_fr.json',
+           'extraction/reviewed_dairas/laghouat_2026_fr.json')
 
 
 def encode(data):
@@ -110,13 +111,16 @@ def build(root=ROOT):
         inputs[path] = sha((root / path).read_bytes())
     conflicts = [r for r in comparisons if r['outcome'] == 'assignment_conflict' and r['published_seat'] is not None]
     # Do not infer a 2026 legal amendment solely from a historical packet.
-    conflicts = [r for r in conflicts if r['packet_id'] == 'adrar_2021_fr']
+    conflicts = [r for r in conflicts if r['packet_id'] in ('adrar_2021_fr', 'laghouat_2026_fr')]
     issue = {'id': 'DAIRA-2026.1-001', 'severity': 'critical', 'state': 'open',
              'title': 'Seat-anchor grouping shifts commune assignments despite correct counts',
              'confirmed_codes': sorted(r['code'] for r in conflicts),
              'confirmed_count': len(conflicts),
              'potential_scope': 'All 539 non-null daira assignments from the same extraction pipeline require cell-level re-audit; not all are asserted wrong.',
-             'source': 'extraction/reviewed_dairas/adrar_2021_fr.json',
+             'sources': ['extraction/reviewed_dairas/adrar_2021_fr.json',
+                         'extraction/reviewed_dairas/laghouat_2026_fr.json'],
+             'confirmed_by_packet': {p['packet_id']: sum(r['packet_id'] == p['packet_id'] for r in conflicts)
+                                     for p in packets if any(r['packet_id'] == p['packet_id'] for r in conflicts)},
              'cause': 'Legacy seat_match started blocks at the previous search cursor instead of the actual current-seat index.',
              'mitigation': 'Do not serve 2026.1 daira fields as production-validated; do not tag or publish this release as ready. Preserve frozen files and issue a reviewed successor.',
              'fix_scope': 'Parser regression corrected for candidate generation; no frozen extraction or release artifact regenerated.'}
@@ -157,15 +161,16 @@ def render(report, packets):
     lines = ['# مراجعة الدوائر: تحذير إصدار وتجربة توثيق', '',
              '> **حالة الإنتاج: محجوب لحقول الدوائر في 2026.1.** سلامة البصمة والأعداد ليست إثباتاً لصحة الإسناد.', '',
              report['disclaimer'], '',
-             '## اكتشاف مؤكد في أدرار — ج.ر 38/2021، صفحة PDF 8', '',
+             '## تعارضات موثقة بصرياً في أدرار والأغواط', '',
+             'أدرار: ج.ر 38/2021، صفحة PDF 8 (9 إسنادات). الأغواط: ج.ر 52/2026، صفحة PDF 10 (6 إسنادات).', '',
              'الخلل في `seat_match`: يبدأ المقطع عند مؤشر البحث السابق (`ptr`) بدلاً من موضع المقر الحالي (`idx`). '
              'فتنزاح البلديات التالية للمقر إلى المجموعة المجاورة، مع بقاء المجموع والتفرد صحيحين. '
              'الاختبارات السابقة أثبتت البنية وإعادة الإنتاج، لا صحة جميع حدود خلايا الجدول.', '',
-             f"ثُبتت **{report['issues'][0]['confirmed_count']} إسنادات مخالفة** للصفحة المقروءة. "
+             f"ثُبتت **{report['issues'][0]['confirmed_count']} إسنادات مخالفة** في الصفحتين المقروءتين. "
              'الإصلاح التالي مرشح موثق للمراجعة، وليس استبدالاً صامتاً ولا شهادة بسريان جميع الإسنادات حتى 2026.', '',
-             '| البلدية | الرمز | في الإصدار | في خلية ملحق 2021 |', '|---|---|---|---|']
+             '| البلدية | الرمز | في الإصدار | في خلية الملحق المشار إليه |', '|---|---|---|---|']
     for row in report['comparisons']:
-        if row['packet_id'] == 'adrar_2021_fr' and row['outcome'] == 'assignment_conflict':
+        if row['published_seat'] is not None and row['outcome'] == 'assignment_conflict':
             lines.append(f"| {row['printed_commune']} | {row['code']} | {row['published_seat']} | {row['reviewed_seat']} |")
     lines += ['', '## تجربة وهران — ج.ر 41/1991، صفحة PDF 21 / مطبوعة 1311', '',
               'قُرئت **9 دوائر و26 بلدية** من الجدول المصوّر، وتطابقت مجموعات البلديات التسع مع '
@@ -187,7 +192,7 @@ def render(report, packets):
               'بدلاً من إلحاقها بجارها. لا يكفي نجاح المطابقة لقبول الجدول دون مراجعة خلاياه.',
               '- المحلل القديم يتطلب الآن `--output-dir` منفصلاً، ويرفض الكتابة فوق مصادر الإصدار؛ '
               'مخرجاته موسومة `unreviewed_candidate` ولا تمحو الحالات غير المحسومة بتبرير إملائي.',
-              '- رموز البلديات ليست مطبوعة في هذين الجدولين؛ الربط بالرمز صريح وقابل للتدقيق، '
+              '- رموز البلديات ليست مطبوعة في هذه الجداول؛ الربط بالرمز صريح وقابل للتدقيق، '
               'لكنه إعادة بناء تحتاج مراجعة مستقلة، لا سند JO رقمي مخترع.',
               '- القراءة البصرية أجراها الوكيل؛ لم تُنجز مراجعة بشرية مستقلة بعد. '
               'حزمة التوثيق تاريخية، ولا تضيف أسماء عربية ولا تعالج 858 اسماً ثانوياً.',

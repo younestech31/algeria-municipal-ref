@@ -41,18 +41,20 @@ class DairaReviewTests(unittest.TestCase):
         for packet in self.packets:
             Draft202012Validator(schema).validate(packet)
             rows = review.validate_packet(packet, self.reference, self.legacy)
-            expected = 16 if packet['wilaya_code'] == '01' else 26
+            expected = {'01': 16, '31': 26, '03': 12}[packet['wilaya_code']]
             self.assertEqual(len(rows), expected)
             self.assertEqual(len({r['code'] for r in rows}), expected)
             self.assertTrue(all(r['current_assignment_grade'] is None for r in rows))
             self.assertTrue(packet['independent_review_pending'])
             self.assertEqual(packet['continuity_status'], 'pending_later_amendment_search')
 
-    def test_nine_confirmed_conflicts_are_explicit_not_silently_fixed(self):
+    def test_fifteen_confirmed_conflicts_are_explicit_not_silently_fixed(self):
         issue = self.advisory['issues'][0]
-        expected = {'0102', '0106', '0113', '0114', '0118', '0119', '0121', '0122', '0126'}
+        expected = {'0102', '0106', '0113', '0114', '0118', '0119', '0121', '0122', '0126',
+                    '0303', '0305', '0308', '0309', '0318', '0323'}
         self.assertEqual(set(issue['confirmed_codes']), expected)
-        self.assertEqual(issue['confirmed_count'], 9)
+        self.assertEqual(issue['confirmed_count'], 15)
+        self.assertEqual(issue['confirmed_by_packet'], {'adrar_2021_fr': 9, 'laghouat_2026_fr': 6})
         self.assertEqual(self.reference['communes']['0122']['daira']['value'], 'Fenoghil')
         row = next(r for r in self.report['comparisons'] if r['code'] == '0122')
         self.assertEqual(row['reviewed_seat'], 'Adrar')
@@ -135,7 +137,7 @@ class DairaReviewTests(unittest.TestCase):
         command = [sys.executable, str(ROOT / 'tools/check_release_readiness.py')]
         production = subprocess.run(command, capture_output=True, text=True, cwd=ROOT)
         self.assertEqual(production.returncode, 2)
-        self.assertEqual(json.loads(production.stdout)['issues'][0]['confirmed_count'], 9)
+        self.assertEqual(json.loads(production.stdout)['issues'][0]['confirmed_count'], 15)
         ci = subprocess.run(command + ['--expect-blocked'], capture_output=True, text=True, cwd=ROOT)
         self.assertEqual(ci.returncode, 0)
         self.assertEqual(json.loads(ci.stdout)['production_readiness'], 'blocked')
@@ -183,7 +185,7 @@ class DairaReviewTests(unittest.TestCase):
             expected, name = line.split('  ')
             self.assertEqual(hashlib.sha256(self.files[name]).hexdigest(), expected)
         rows = list(csv.DictReader(io.StringIO(self.files['comparisons.csv'].decode())))
-        self.assertEqual(len(rows), 42)
+        self.assertEqual(len(rows), 54)
         self.assertTrue(all(r['disclaimer'] == self.reference['disclaimer'] for r in rows))
         self.assertEqual(hashlib.sha256((ROOT / 'releases/2026.1/reference.json').read_bytes()).hexdigest(),
                          self.report['reference_sha256'])

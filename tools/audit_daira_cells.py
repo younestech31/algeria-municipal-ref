@@ -1,0 +1,333 @@
+#!/usr/bin/env python3
+"""Audit all 539 non-null daira fields against UNREVIEWED geometric cell candidates.
+
+Standard-library checks consume the pinned snapshot; only its producer needs
+PyMuPDF. Candidate disagreements are not automatically confirmed corrections.
+"""
+import argparse
+import csv
+import hashlib
+import io
+import json
+import re
+import unicodedata
+from collections import Counter, defaultdict
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+SNAPSHOT = 'extraction/candidates/daira_cells_v1.json'
+DEST = Path('analysis/daira-cell-audit')
+
+
+def sha(data):
+    return hashlib.sha256(data).hexdigest()
+
+
+def encoded(obj):
+    return (json.dumps(obj, ensure_ascii=False, sort_keys=True, indent=2) + '\n').encode()
+
+
+def norm(text):
+    return ''.join(c.lower() for c in unicodedata.normalize('NFKD', text)
+                   if c.isalpha() and not unicodedata.combining(c))
+
+
+def add_name(index, name, binding):
+    key = norm(name)
+    if key:
+        records = index.setdefault(key, {})
+        records.setdefault(binding['final_code'], binding)
+
+
+def name_indexes(reference, aliases, packets):
+    indexes, expected = {}, defaultdict(set)
+    for year in (2021, 2026):
+        for final_code, record in reference['communes'].items():
+            event = next(e for e in record['history'] if e['year'] == year)
+            wilaya, source_code = event['wilaya_code']['value'], event['code']['value']
+            index = indexes.setdefault((year, wilaya), {})
+            expected[year, wilaya].add(final_code)
+            base = {'source_code': source_code, 'final_code': final_code}
+            add_name(index, event['name_fr']['value'], {**base, 'method': 'source_stage_name_normalized',
+                     'basis': event['name_fr']['basis']})
+            for earlier in reversed(record['history']):
+                if earlier['year'] < year:
+                    add_name(index, earlier['name_fr']['value'], {**base, 'method': 'earlier_stage_name_normalized',
+                             'basis': earlier['name_fr']['basis']})
+            alias = aliases.get(final_code)
+            if alias:
+                add_name(index, alias['alias_fr'], {**base, 'method': 'documented_secondary_alias_bridge',
+                         'basis': [{'file': 'validation/alias_152.json', 'locator': f'code:{final_code}',
+                                    'evidence': alias['evidence']} ]})
+    for path, packet in packets:
+        year, wilaya = packet['source']['year'], packet['wilaya_code']
+        if year not in (2021, 2026):
+            continue
+        for group in packet['groups']:
+            for commune in group['communes']:
+                final_code = commune['code']
+                if final_code not in expected[year, wilaya]:
+                    raise ValueError('Reviewed crosswalk is outside its source-stage wilaya')
+                event = next(e for e in reference['communes'][final_code]['history'] if e['year'] == year)
+                add_name(indexes[year, wilaya], commune['name_printed'],
+                         {'source_code': event['code']['value'], 'final_code': final_code,
+                          'method': 'agent_visual_crosswalk_independent_review_pending',
+                          'basis': [{'file': path, 'pdf_page': packet['source']['pdf_page'], 'table_row': group['table_row']}]})
+    return indexes, expected
+
+
+def split_members(cell, index):
+    """Preserve bullet boundaries; join unbulleted wraps only on unique explicit names.
+
+    No fuzzy matching, no use of a previous daira assignment as identity evidence,
+    and no resolving ambiguity by discarding already-used commune codes.
+    """
+    lines = [line.strip() for line in cell.splitlines() if line.strip()]
+    bullet = re.compile(r'^[-–•]\s*')
+    chunks = []
+    if any(bullet.match(line) for line in lines):
+        for line in lines:
+            if bullet.match(line):
+                chunks.append(bullet.sub('', line).strip())
+            elif chunks:
+                chunks[-1] += ' ' + line
+            else:
+                return [{'name_printed': '\n'.join(lines), 'binding': None, 'binding_status': 'unresolved_bullet_prefix'}]
+    else:
+        i = 0
+        while i < len(lines):
+            options = [(end, ' '.join(lines[i:end])) for end in range(i + 1, min(len(lines), i + 4) + 1)
+                       if norm(' '.join(lines[i:end])) in index]
+            if len(options) > 1:
+                return [{'name_printed': '\n'.join(lines), 'binding': None, 'binding_status': 'ambiguous_line_segmentation'}]
+            if options:
+                end, name = options[0]
+                chunks.append(name)
+                i = end
+            else:
+                chunks.append(lines[i])
+                i += 1
+    result = []
+    for name in chunks:
+        hits = index.get(norm(name), {})
+        if len(hits) == 1:
+            result.append({'name_printed': name, 'binding': next(iter(hits.values())), 'binding_status': 'unique_name_candidate'})
+        else:
+            result.append({'name_printed': name, 'binding': None,
+                           'binding_status': 'ambiguous_identity' if hits else 'unresolved_identity'})
+    return result
+
+
+def build(root=ROOT):
+    root = Path(root)
+    inputs = {}
+
+    def read(path):
+        data = (root / path).read_bytes()
+        inputs[path] = sha(data)
+        return json.loads(data)
+
+    reference = read('releases/2026.1/reference.json')
+    manifest = read('releases/2026.1/manifest.json')
+    if inputs['releases/2026.1/reference.json'] != manifest['reference_sha256']:
+        raise ValueError('Reference checksum mismatch')
+    status = read('release-status.json')
+    if status['reference_sha256'] != manifest['reference_sha256'] or status['production_readiness'] != 'blocked':
+        raise ValueError('Expected checksum-bound production block; this audit cannot clear it')
+    snapshot = read(SNAPSHOT)
+    if snapshot['status'] != 'unreviewed_candidate' or snapshot['release_eligible'] is not False:
+        raise ValueError('Cell snapshot must remain an unreviewed candidate')
+    for path, expected_hash in snapshot['inputs'].items():
+        actual = sha((root / path).read_bytes())
+        if actual != expected_hash:
+            raise ValueError(f'Stale cell snapshot input: {path}')
+        inputs[path] = actual
+    aliases = {a['code']: a for a in read('validation/alias_152.json')['resolved']}
+    packets = []
+    for path in ('extraction/reviewed_dairas/adrar_2021_fr.json', 'extraction/reviewed_dairas/oran_1991_fr.json',
+                 'extraction/reviewed_dairas/laghouat_2026_fr.json'):
+        packets.append((path, read(path)))
+    indexes, expected = name_indexes(reference, aliases, packets)
+    groups, by_source, issues = [], defaultdict(list), []
+    for table in snapshot['tables']:
+        key = table['year'], table['wilaya_code']
+        if key not in indexes:
+            raise ValueError('Unknown table wilaya/year')
+        for row in table['rows']:
+            group = {'id': f"{table['id']}:{row['row']}", 'year': table['year'],
+                     'wilaya_code': table['wilaya_code'], 'source_file': table['source_file'],
+                     'pdf_page': table['pdf_page'], 'table_id': table['id'], 'row': row['row'],
+                     'bbox': row['bbox'], 'cell_bboxes': row['cell_bboxes'],
+                     'seat_printed': ' '.join(row['seat_cell'].split()), 'seat_cell': row['seat_cell'],
+                     'communes_cell': row['communes_cell'], 'heading_mode': table['heading_mode'],
+                     'review_flags': row['review_flags'], 'release_eligible': False,
+                     'members': split_members(row['communes_cell'], indexes[key])}
+            groups.append(group)
+            by_source[key].append(group)
+    reconciliations, candidates_by_final = [], defaultdict(list)
+    for (year, wilaya), source_groups in sorted(by_source.items()):
+        bound = [m['binding']['final_code'] for g in source_groups for m in g['members'] if m['binding']]
+        counts = Counter(bound)
+        duplicates = sorted(c for c, n in counts.items() if n > 1)
+        missing = sorted(expected[year, wilaya] - set(bound))
+        unresolved = [{'group_id': g['id'], 'name_printed': m['name_printed'], 'status': m['binding_status']}
+                      for g in source_groups for m in g['members'] if not m['binding']]
+        reconciliation = {'year': year, 'wilaya_code': wilaya, 'groups': len(source_groups),
+                          'expected_communes': len(expected[year, wilaya]), 'bound_members': len(bound),
+                          'unique_bound_members': len(set(bound)), 'duplicate_codes': duplicates,
+                          'missing_final_codes': missing, 'unresolved': unresolved,
+                          'complete_unique_name_binding': not (duplicates or missing or unresolved)}
+        reconciliations.append(reconciliation)
+        for group in source_groups:
+            for member in group['members']:
+                if member['binding']:
+                    candidates_by_final[member['binding']['final_code']].append((group, member, reconciliation))
+    confirmed = {code for issue in status['issues'] if issue['state'] == 'open' for code in issue['confirmed_codes']}
+    confirmed_seats = {c['code']: g['seat_printed'] for _, p in packets
+                       for g in p['groups'] for c in g['communes'] if c['code'] in confirmed}
+    audit = []
+    for code, record in reference['communes'].items():
+        if record['daira'] is None:
+            continue
+        source = record['daira']['basis'][0]['file']
+        hits = [t for t in candidates_by_final[code] if t[0]['source_file'] == source]
+        row = {'version': reference['version'], 'disclaimer': reference['disclaimer'], 'code': code,
+               'wilaya_code': record['wilaya_code']['value'], 'published_seat': record['daira']['value'],
+               'published_source': source, 'status': 'unresolved_identity', 'candidate_seat': None,
+               'candidate_basis': None, 'binding_method': None, 'binding_basis': None,
+               'source_wilaya_reconciled': False, 'review_flags': [], 'release_eligible': False,
+               'current_grade_promoted': False}
+        if len(hits) == 1:
+            group, member, reconciled = hits[0]
+            matches = norm(row['published_seat']) == norm(group['seat_printed'])
+            outcome = 'candidate_matches_published' if matches else 'candidate_differs_from_published'
+            if code in confirmed:
+                if matches or norm(group['seat_printed']) != norm(confirmed_seats[code]):
+                    raise ValueError('Machine cells disagree with independently stored visual packet; stop audit')
+                outcome = 'visually_documented_conflict_independent_review_pending'
+            row.update(status=outcome, candidate_seat=group['seat_printed'],
+                       candidate_basis={'file': source, 'pdf_page': group['pdf_page'], 'table_id': group['table_id'],
+                                        'row': group['row'], 'bbox': group['bbox'], 'cell_bboxes': group['cell_bboxes']},
+                       binding_method=member['binding']['method'], binding_basis=member['binding']['basis'],
+                       source_wilaya_reconciled=reconciled['complete_unique_name_binding'],
+                       review_flags=group['review_flags'] + ([] if group['heading_mode'] == 'explicit_column_heading' else ['inferred_continuation']))
+        elif len(hits) > 1:
+            row['status'] = 'ambiguous_duplicate_binding'
+        audit.append(row)
+    if len(audit) != 539 or len({r['code'] for r in audit}) != 539:
+        raise ValueError('Audit must account for all and only the 539 non-null daira fields')
+    if sum(r['status'] == 'visually_documented_conflict_independent_review_pending' for r in audit) != len(confirmed):
+        raise ValueError('Known confirmed conflicts must remain represented explicitly')
+    counts = dict(Counter(r['status'] for r in audit))
+    active_pairs = {(r['published_source'], r['wilaya_code']) for r in audit}
+    active_source_rows = sum((g['source_file'], g['wilaya_code']) in active_pairs for g in groups)
+    wilaya_summary = []
+    for wilaya in sorted({r['wilaya_code'] for r in audit}):
+        rows = [r for r in audit if r['wilaya_code'] == wilaya]
+        wilaya_summary.append({'wilaya_code': wilaya, 'assignments': len(rows),
+                               'statuses': dict(Counter(r['status'] for r in rows))})
+    inputs['tools/audit_daira_cells.py'] = sha((root / 'tools/audit_daira_cells.py').read_bytes())
+    report = {'schema_version': '1.0', 'version': reference['version'], 'disclaimer': reference['disclaimer'],
+              'production_readiness': 'blocked', 'reference_sha256': manifest['reference_sha256'],
+              'inputs': inputs, 'machine_snapshot': SNAPSHOT,
+              'counts': {'published_fields_in_scope': 539, 'excluded_null_fields': 1002,
+                         'source_tables': len(snapshot['tables']), 'source_rows_including_superseded': len(groups),
+                         'active_source_rows': active_source_rows,
+                         'source_stage_wilaya_pairs': len(by_source),
+                         'active_wilayas': len({r['wilaya_code'] for r in audit}),
+                         'candidate_statuses': counts, 'current_grade_promotions': 0},
+              'source_reconciliation': reconciliations, 'wilaya_summary': wilaya_summary, 'assignments': audit,
+              'limitations': ['Candidate differences beyond the existing visual packet are not confirmed errors.',
+                              'Unique name bindings, including documented secondary bridges, are reconstruction candidates, not official printed codes.',
+                              'Cell grouping, multiline seats, and inferred continuations require visual review.',
+                              'No amendment-continuity search or independent reviewer approval is asserted.']}
+    stream = io.StringIO(newline='')
+    columns = list(audit[0])
+    writer = csv.DictWriter(stream, columns, lineterminator='\n')
+    writer.writeheader()
+    for row in audit:
+        writer.writerow({k: json.dumps(v, ensure_ascii=False, sort_keys=True, separators=(',', ':')) if isinstance(v, (dict, list)) else v for k, v in row.items()})
+    files = {'report.json': encoded(report), 'assignments.csv': stream.getvalue().encode(),
+             'groups.json': encoded({'status': 'unreviewed_candidate', 'release_eligible': False,
+                                     'disclaimer': reference['disclaimer'], 'groups': groups}),
+             'REPORT.md': render(report).encode()}
+    files['SHA256SUMS'] = ''.join(f'{sha(data)}  {name}\n' for name, data in sorted(files.items())).encode()
+    return report, files
+
+
+def render(report):
+    c = report['counts']
+    lines = ['# تدقيق هندسي مرشح لطبقة الدوائر', '',
+             '> **الإنتاج ما زال محجوباً.** هذه مقارنة آلية بحدود خلايا الجداول، لا إصداراً مصححاً ولا مراجعة بصرية شاملة.', '',
+             report['disclaimer'], '',
+             f"شمل التدقيق الإسنادات غير الفارغة الـ**{c['published_fields_in_scope']}** جميعها، في **{c['active_wilayas']} ولاية**. "
+             'لم تُرقَّ أي قيمة ولم يُعدّل الإصدار أو التحذير السابق.', '',
+             '## نتائج المقارنة، بدرجاتها لا كأخطاء مؤكدة جميعاً', '', '| التصنيف | العدد |', '|---|---:|']
+    for key, count in sorted(c['candidate_statuses'].items()):
+        lines.append(f'| `{key}` | {count} |')
+    confirmed_count = c['candidate_statuses'].get('visually_documented_conflict_independent_review_pending', 0)
+    lines += ['', f'التعارضات المقروءة بصرياً هي {confirmed_count} من حزمتي أدرار والأغواط، وتظل مراجعتها المستقلة معلقة. '
+              'بقية الاختلافات **مرشحات تحتاج تدقيقاً بصرياً**، وليست ترقيات آلية إلى تصحيحات JO.', '',
+              '## الطريقة', '',
+              '- استخراج خلايا ذات عمودين وفق الخطوط المرسومة من PDF باستخدام إصدار مثبت من PyMuPDF؛ '
+              'لا تجميع البلديات وفق أول اسم يشبه المقر.',
+              '- حفظ النص الخام والصفحة والمستطيل لكل صف ولكل خلية. حدود الخلايا آلية وغير معتمدة بعد.',
+              '- العنوان الأقرب رأسياً في العمود هو مرشح الولاية. استكمال الجدول بلا عنوان في أعلى العمود '
+              'موسوم `reading_order_continuation_needs_review`، لا حقيقة مؤكدة.',
+              '- الربط بالرمز داخل ولاية وطبقة زمنية محددتين، دون fuzzy أو قاعدة «الوحيد المتبقي». '
+              'ألياس المصدر الثانوي أو الربط البصري يُذكر صراحةً في `binding_method/binding_basis`، ولا يصبح رمزاً رسمياً مطبوعاً.',
+              '- صفوف 2021 الخاصة ببسكرة محفوظة في الاستخراج لكنها لا تغلب ملحق 2026 عند مقارنة الإصدار. '
+              'المقارنة تختار ملف السند الذي نسب إليه الإصدار كل قيمة.',
+              '- إسنادات null البالغ عددها 1002 خارج هذه المقارنة؛ ومراجعة وهران 1991 ما زالت تاريخية منفصلة.', '',
+              '## ترتيب مراجعة مرشح حسب الولاية', '',
+              'الترتيب بعدد الاختلافات الآلية، لا بدرجة اليقين القانوني. التوافق الآلي لا يلغي الحاجة إلى المراجعة.', '',
+              '| الولاية | الإسنادات | تعارض بصري موثق | اختلاف آلي إضافي | توافق آلي | هوية غير محسومة |',
+              '|---|---:|---:|---:|---:|---:|']
+    queue = sorted(report['wilaya_summary'], key=lambda r: (-r['statuses'].get('candidate_differs_from_published', 0), r['wilaya_code']))
+    for row in queue:
+        s = row['statuses']
+        lines.append(f"| {row['wilaya_code']} | {row['assignments']} | {s.get('visually_documented_conflict_independent_review_pending', 0)} | {s.get('candidate_differs_from_published', 0)} | {s.get('candidate_matches_published', 0)} | {s.get('unresolved_identity', 0) + s.get('ambiguous_duplicate_binding', 0)} |")
+    lines += ['', '## مصالحة الأسماء ولايةً بطبقة', '',
+              '| السنة | الولاية | صفوف الدوائر | البلديات المتوقعة | الروابط الفريدة | غير المحسوم | اكتمال الربط الآلي |',
+              '|---|---|---:|---:|---:|---:|---|']
+    for r in report['source_reconciliation']:
+        lines.append(f"| {r['year']} | {r['wilaya_code']} | {r['groups']} | {r['expected_communes']} | {r['unique_bound_members']} | {len(r['unresolved'])} | {r['complete_unique_name_binding']} |")
+    unresolved = [r for r in report['source_reconciliation'] if r['unresolved']]
+    if unresolved:
+        lines += ['', '### أسماء لم تُحسم آلياً', '']
+        for row in unresolved:
+            for item in row['unresolved']:
+                name = item['name_printed'].replace('\n', ' / ')
+                lines.append(f"- {row['year']} / {row['wilaya_code']} / `{item['group_id']}`: **{name}** — `{item['status']}`")
+    lines += ['', '## التشغيل', '', '```sh', '# اختياري: إعادة استخراج هندسة الجداول من PDF ومقارنتها',
+              '.venv/bin/python tools/extract_daira_cells.py --check',
+              '# بلا تبعيات الرسم: التحقق من مدخلات ونتائج المقارنة المحفوظة',
+              'python tools/audit_daira_cells.py --check',
+              'python tools/check_release_readiness.py --expect-blocked', '```', '',
+              'المخرجات: `assignments.csv` (صف لكل إسناد)، `groups.json` (خلايا وربط مرشح)، '
+              '`report.json` (التغطية والبصمات)، و`SHA256SUMS`.', '',
+              '## شرط المتابعة', '',
+              'مراجعة مرئية للخلايا المعنية، ثم حسم الأسماء دون تحويل مطابقة ثانوية إلى دليل رسمي، '
+              'ومراجعة حالات المقار متعددة الأسطر والاستكمال بين الأعمدة. لا يُرفع التحذير ولا يُنشر إصدار مصحح بمجرد نجاح هذه المقارنة.', '']
+    return '\n'.join(lines)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--check', action='store_true')
+    args = parser.parse_args()
+    report, files = build()
+    destination = ROOT / DEST
+    if args.check:
+        actual = {p.name: p.read_bytes() for p in destination.iterdir() if p.is_file()} if destination.exists() else {}
+        if actual != files:
+            raise SystemExit('Cell-audit artifacts are stale or missing')
+    else:
+        destination.mkdir(parents=True, exist_ok=True)
+        for name, data in files.items():
+            (destination / name).write_bytes(data)
+    print('All 539 assignments accounted for; candidate statuses=' + json.dumps(report['counts']['candidate_statuses'], sort_keys=True) + '; production=BLOCKED')
+
+
+if __name__ == '__main__':
+    main()
