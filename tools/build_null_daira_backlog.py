@@ -105,6 +105,12 @@ def build(root=ROOT):
         'report': 'analysis/daira-continuity/tizi-setif-baselines/REPORT.md',
         'scope': 'Code-free historical cells only; not a current assignment crosswalk.',
         'code_bindings_attempted': 0, 'nulls_filled': 0}
+    identity_path = 'extraction/tizi-setif-1985-1991-identity-witnesses.json'
+    report['historical_identity_navigation'] = {
+        'file': identity_path, 'sha256': sha((root / identity_path).read_bytes()),
+        'report': 'analysis/daira-continuity/tizi-setif-identities/REPORT.md',
+        'scope': 'Unaccepted agent proposals only; four historical members remain code-unbound.',
+        'accepted_identities': 0, 'nulls_filled': 0}
     report['source_acquisition_leads'] = [{'file': 'data/raw/1991/F1991041.pdf',
         'sha256': sha((root / 'data/raw/1991/F1991041.pdf').read_bytes()),
         'scope': 'Historical annex lead only; use origin-wilaya hints, then trace intervening amendments. No current row/codes accepted.',
@@ -133,6 +139,7 @@ def build(root=ROOT):
         lines.append(f"| {w['wilaya_code']} | {w['null_members']} | {w['excluded_secondary_groups']} | {w['historical_oran_witnesses_not_current']} |")
     lines += ['', '## تقدم اكتساب تاريخي — بلا ربط رموز', '',
               '[تيزي وزو وسطيف1991](../daira-continuity/tizi-setif-baselines/REPORT.md): 41 خلية كاملة /127 عضواً تاريخياً من ثلاث صفحات أصلية، مع ثلاث علامات نطاق لاحقة لا نوسعها. هذه ليست127 إسناداً حالياً موثقاً؛ لا ربط رموز ولا ملء null، والأعداد1002/340/31 لا تتناقص.', '',
+              '[شواهد مؤشر1985](../daira-continuity/tizi-setif-identities/REPORT.md): 127 صفاً مقروءاً و123 اقتراح هوية غير مقبول، مع4 أعضاء1991 دون ربط رموز. لا نقابل الأسماء بالاستبعاد أو بمقار البلديات في عمود SIEGES؛ يلزم سند أولي للهويات المعلقة ومراجعة مستقلة واستمرارية قبل أي ملء null.', '',
               '## خطوات كل مجموعة', '',
               '1. تحديد خلية أصلية بمقرها وجميع أعضائها ومحدد الصفحة/الصف، لا مطابقة اسم المقر وحده.',
               '2. ربط الأعضاء بالمؤشر المناسب وتاريخ الرمز؛ لا إسقاط رمز حالي على ملحق قديم.',

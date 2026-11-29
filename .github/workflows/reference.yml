@@ -17,6 +17,8 @@ jobs:
       - run: cd validation/independent-review-worklist && sha256sum -c SHA256SUMS
       - run: python tools/plan_daira_corrections.py --check
       - run: cd analysis/daira-correction-plan && sha256sum -c SHA256SUMS
+      - run: python tools/compare_tizi_setif_identities.py --check
+      - run: cd analysis/daira-continuity/tizi-setif-identities && sha256sum -c SHA256SUMS
       - run: python tools/summarize_null_daira_baselines.py --check
       - run: cd analysis/daira-continuity/tizi-setif-baselines && sha256sum -c SHA256SUMS
       - run: python tools/build_null_daira_backlog.py --check

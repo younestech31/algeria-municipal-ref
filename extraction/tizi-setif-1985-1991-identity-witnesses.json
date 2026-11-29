@@ -1,0 +1,2608 @@
+{
+  "schema_version": "1.0",
+  "status": "agent_historical_identity_proposals_only",
+  "release_eligible": false,
+  "chain_complete": false,
+  "independent_review_pending": true,
+  "current_assignment_grade": null,
+  "index_year": 1985,
+  "annex_year": 1991,
+  "index_gazette_date": "1985-10-23",
+  "index_instrument_date": "1985-06-22",
+  "index_instrument": "arrêté interministériel du 22 juin 1985",
+  "sources": {
+    "index-1985-p15": {
+      "file": "data/raw/1985/F1985044.pdf",
+      "pdf_page": 15,
+      "printed_page": 1059,
+      "evidence_image": "evidence/dairas/continuity/F1985044-p15.png",
+      "sha256": "bc9f42cbf3d7bb1fc576383ea8d7194d6ae7a06945003b5ede31581e9a48daf2",
+      "evidence_sha256": "05a4243470647066710f2dab2d416f89a5b13faa57d8a276bd56b168119bb843"
+    },
+    "index-1985-p16": {
+      "file": "data/raw/1985/F1985044.pdf",
+      "pdf_page": 16,
+      "printed_page": 1060,
+      "evidence_image": "evidence/dairas/continuity/F1985044-p16.png",
+      "sha256": "bc9f42cbf3d7bb1fc576383ea8d7194d6ae7a06945003b5ede31581e9a48daf2",
+      "evidence_sha256": "17aa1c6baebae6bc6ab238ee87043a57fa514ecc43f9907d81d1394b6e7eff52"
+    },
+    "index-1985-p17": {
+      "file": "data/raw/1985/F1985044.pdf",
+      "pdf_page": 17,
+      "printed_page": 1061,
+      "evidence_image": "evidence/dairas/continuity/F1985044-p17.png",
+      "sha256": "bc9f42cbf3d7bb1fc576383ea8d7194d6ae7a06945003b5ede31581e9a48daf2",
+      "evidence_sha256": "085d8b6a5ccd0be7eef3492bde6b02170262549136b51b4f15858d4d5d1f402b"
+    },
+    "index-1985-p18": {
+      "file": "data/raw/1985/F1985044.pdf",
+      "pdf_page": 18,
+      "printed_page": 1062,
+      "evidence_image": "evidence/dairas/continuity/F1985044-p18.png",
+      "sha256": "bc9f42cbf3d7bb1fc576383ea8d7194d6ae7a06945003b5ede31581e9a48daf2",
+      "evidence_sha256": "77746c3abea020901c9ed48443f71a74729b7963df393abdfec4da3b1056e820"
+    },
+    "index-1985-p8": {
+      "file": "data/raw/1985/F1985044.pdf",
+      "pdf_page": 8,
+      "printed_page": 1052,
+      "evidence_image": "evidence/dairas/continuity/F1985044-p08.png",
+      "sha256": "bc9f42cbf3d7bb1fc576383ea8d7194d6ae7a06945003b5ede31581e9a48daf2",
+      "evidence_sha256": "8a501c1ac7fec701214a962b34f742d54a769e352b81ad19b2e48dad4e5e98ee"
+    }
+  },
+  "index_rows": [
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1501",
+      "commune_name_printed": "Tizi Ouzou",
+      "source_id": "index-1985-p15",
+      "column": "right",
+      "table_location": "full-column-table",
+      "row_in_wilaya": 1,
+      "row_on_page": 1
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1502",
+      "commune_name_printed": "Aïn El Hammam",
+      "source_id": "index-1985-p15",
+      "column": "right",
+      "table_location": "full-column-table",
+      "row_in_wilaya": 2,
+      "row_on_page": 2
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1503",
+      "commune_name_printed": "Akbil",
+      "source_id": "index-1985-p15",
+      "column": "right",
+      "table_location": "full-column-table",
+      "row_in_wilaya": 3,
+      "row_on_page": 3
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1504",
+      "commune_name_printed": "Fréha",
+      "source_id": "index-1985-p15",
+      "column": "right",
+      "table_location": "full-column-table",
+      "row_in_wilaya": 4,
+      "row_on_page": 4
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1505",
+      "commune_name_printed": "Souamaa",
+      "source_id": "index-1985-p15",
+      "column": "right",
+      "table_location": "full-column-table",
+      "row_in_wilaya": 5,
+      "row_on_page": 5
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1506",
+      "commune_name_printed": "Mechtrass",
+      "source_id": "index-1985-p15",
+      "column": "right",
+      "table_location": "full-column-table",
+      "row_in_wilaya": 6,
+      "row_on_page": 6
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1507",
+      "commune_name_printed": "Irdjen",
+      "source_id": "index-1985-p15",
+      "column": "right",
+      "table_location": "full-column-table",
+      "row_in_wilaya": 7,
+      "row_on_page": 7
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1508",
+      "commune_name_printed": "Timizart",
+      "source_id": "index-1985-p15",
+      "column": "right",
+      "table_location": "full-column-table",
+      "row_in_wilaya": 8,
+      "row_on_page": 8
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1509",
+      "commune_name_printed": "Makouda",
+      "source_id": "index-1985-p15",
+      "column": "right",
+      "table_location": "full-column-table",
+      "row_in_wilaya": 9,
+      "row_on_page": 9
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1510",
+      "commune_name_printed": "Draa El Mizan",
+      "source_id": "index-1985-p15",
+      "column": "right",
+      "table_location": "full-column-table",
+      "row_in_wilaya": 10,
+      "row_on_page": 10
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1511",
+      "commune_name_printed": "Tizi Ghenif",
+      "source_id": "index-1985-p15",
+      "column": "right",
+      "table_location": "full-column-table",
+      "row_in_wilaya": 11,
+      "row_on_page": 11
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1512",
+      "commune_name_printed": "Bounouh",
+      "source_id": "index-1985-p15",
+      "column": "right",
+      "table_location": "full-column-table",
+      "row_in_wilaya": 12,
+      "row_on_page": 12
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1513",
+      "commune_name_printed": "Aït Chaffaa",
+      "source_id": "index-1985-p15",
+      "column": "right",
+      "table_location": "full-column-table",
+      "row_in_wilaya": 13,
+      "row_on_page": 13
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1514",
+      "commune_name_printed": "Frikat",
+      "source_id": "index-1985-p15",
+      "column": "right",
+      "table_location": "full-column-table",
+      "row_in_wilaya": 14,
+      "row_on_page": 14
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1515",
+      "commune_name_printed": "Beni Aïssi",
+      "source_id": "index-1985-p15",
+      "column": "right",
+      "table_location": "full-column-table",
+      "row_in_wilaya": 15,
+      "row_on_page": 15
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1516",
+      "commune_name_printed": "Beni Zmenzer",
+      "source_id": "index-1985-p15",
+      "column": "right",
+      "table_location": "full-column-table",
+      "row_in_wilaya": 16,
+      "row_on_page": 16
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1517",
+      "commune_name_printed": "Iferhounène",
+      "source_id": "index-1985-p15",
+      "column": "right",
+      "table_location": "full-column-table",
+      "row_in_wilaya": 17,
+      "row_on_page": 17
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1518",
+      "commune_name_printed": "Azazga",
+      "source_id": "index-1985-p15",
+      "column": "right",
+      "table_location": "full-column-table",
+      "row_in_wilaya": 18,
+      "row_on_page": 18
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1519",
+      "commune_name_printed": "Iloula Oumalou",
+      "source_id": "index-1985-p15",
+      "column": "right",
+      "table_location": "full-column-table",
+      "row_in_wilaya": 19,
+      "row_on_page": 19
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1520",
+      "commune_name_printed": "Yakourène",
+      "source_id": "index-1985-p15",
+      "column": "right",
+      "table_location": "full-column-table",
+      "row_in_wilaya": 20,
+      "row_on_page": 20
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1521",
+      "commune_name_printed": "Larba Nath Irathen",
+      "source_id": "index-1985-p15",
+      "column": "right",
+      "table_location": "full-column-table",
+      "row_in_wilaya": 21,
+      "row_on_page": 21
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1522",
+      "commune_name_printed": "Tizi Rached",
+      "source_id": "index-1985-p15",
+      "column": "right",
+      "table_location": "full-column-table",
+      "row_in_wilaya": 22,
+      "row_on_page": 22
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1523",
+      "commune_name_printed": "Zekri",
+      "source_id": "index-1985-p15",
+      "column": "right",
+      "table_location": "full-column-table",
+      "row_in_wilaya": 23,
+      "row_on_page": 23
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1524",
+      "commune_name_printed": "Ouaguenoun",
+      "source_id": "index-1985-p15",
+      "column": "right",
+      "table_location": "full-column-table",
+      "row_in_wilaya": 24,
+      "row_on_page": 24
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1525",
+      "commune_name_printed": "Aïn Zaouia",
+      "source_id": "index-1985-p15",
+      "column": "right",
+      "table_location": "full-column-table",
+      "row_in_wilaya": 25,
+      "row_on_page": 25
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1526",
+      "commune_name_printed": "M’Kira",
+      "source_id": "index-1985-p15",
+      "column": "right",
+      "table_location": "full-column-table",
+      "row_in_wilaya": 26,
+      "row_on_page": 26
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1527",
+      "commune_name_printed": "Aït Yahia",
+      "source_id": "index-1985-p15",
+      "column": "right",
+      "table_location": "full-column-table",
+      "row_in_wilaya": 27,
+      "row_on_page": 27
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1528",
+      "commune_name_printed": "Aït Mahmoud",
+      "source_id": "index-1985-p15",
+      "column": "right",
+      "table_location": "full-column-table",
+      "row_in_wilaya": 28,
+      "row_on_page": 28
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1529",
+      "commune_name_printed": "Maatka",
+      "source_id": "index-1985-p15",
+      "column": "right",
+      "table_location": "full-column-table",
+      "row_in_wilaya": 29,
+      "row_on_page": 29
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1530",
+      "commune_name_printed": "Aït Boumehdi",
+      "source_id": "index-1985-p15",
+      "column": "right",
+      "table_location": "full-column-table",
+      "row_in_wilaya": 30,
+      "row_on_page": 30
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1531",
+      "commune_name_printed": "Abi Youcef",
+      "source_id": "index-1985-p15",
+      "column": "right",
+      "table_location": "full-column-table",
+      "row_in_wilaya": 31,
+      "row_on_page": 31
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1532",
+      "commune_name_printed": "Beni Douala",
+      "source_id": "index-1985-p15",
+      "column": "right",
+      "table_location": "full-column-table",
+      "row_in_wilaya": 32,
+      "row_on_page": 32
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1533",
+      "commune_name_printed": "Illilten",
+      "source_id": "index-1985-p15",
+      "column": "right",
+      "table_location": "full-column-table",
+      "row_in_wilaya": 33,
+      "row_on_page": 33
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1534",
+      "commune_name_printed": "Bouzguen",
+      "source_id": "index-1985-p15",
+      "column": "right",
+      "table_location": "full-column-table",
+      "row_in_wilaya": 34,
+      "row_on_page": 34
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1535",
+      "commune_name_printed": "Aït Aggouacha",
+      "source_id": "index-1985-p15",
+      "column": "right",
+      "table_location": "full-column-table",
+      "row_in_wilaya": 35,
+      "row_on_page": 35
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1536",
+      "commune_name_printed": "Ouadhia",
+      "source_id": "index-1985-p15",
+      "column": "right",
+      "table_location": "full-column-table",
+      "row_in_wilaya": 36,
+      "row_on_page": 36
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1537",
+      "commune_name_printed": "Azzefoun",
+      "source_id": "index-1985-p15",
+      "column": "right",
+      "table_location": "full-column-table",
+      "row_in_wilaya": 37,
+      "row_on_page": 37
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1538",
+      "commune_name_printed": "Tigzirt",
+      "source_id": "index-1985-p15",
+      "column": "right",
+      "table_location": "full-column-table",
+      "row_in_wilaya": 38,
+      "row_on_page": 38
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1539",
+      "commune_name_printed": "Djebel Aïssa Mimoun",
+      "source_id": "index-1985-p15",
+      "column": "right",
+      "table_location": "full-column-table",
+      "row_in_wilaya": 39,
+      "row_on_page": 39
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1540",
+      "commune_name_printed": "Boghni",
+      "source_id": "index-1985-p15",
+      "column": "right",
+      "table_location": "full-column-table",
+      "row_in_wilaya": 40,
+      "row_on_page": 40
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1541",
+      "commune_name_printed": "Ifigha",
+      "source_id": "index-1985-p15",
+      "column": "right",
+      "table_location": "full-column-table",
+      "row_in_wilaya": 41,
+      "row_on_page": 41
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1542",
+      "commune_name_printed": "Aït Oumalou",
+      "source_id": "index-1985-p15",
+      "column": "right",
+      "table_location": "full-column-table",
+      "row_in_wilaya": 42,
+      "row_on_page": 42
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1543",
+      "commune_name_printed": "Tirmitine",
+      "source_id": "index-1985-p15",
+      "column": "right",
+      "table_location": "full-column-table",
+      "row_in_wilaya": 43,
+      "row_on_page": 43
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1544",
+      "commune_name_printed": "Akerrou",
+      "source_id": "index-1985-p15",
+      "column": "right",
+      "table_location": "full-column-table",
+      "row_in_wilaya": 44,
+      "row_on_page": 44
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1545",
+      "commune_name_printed": "Yatafène",
+      "source_id": "index-1985-p16",
+      "column": "left",
+      "table_location": "upper-table",
+      "row_in_wilaya": 45,
+      "row_on_page": 1
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1546",
+      "commune_name_printed": "Beni Ziki",
+      "source_id": "index-1985-p16",
+      "column": "left",
+      "table_location": "upper-table",
+      "row_in_wilaya": 46,
+      "row_on_page": 2
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1547",
+      "commune_name_printed": "Dra Ben Khedda",
+      "source_id": "index-1985-p16",
+      "column": "left",
+      "table_location": "upper-table",
+      "row_in_wilaya": 47,
+      "row_on_page": 3
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1548",
+      "commune_name_printed": "Ouacif",
+      "source_id": "index-1985-p16",
+      "column": "left",
+      "table_location": "upper-table",
+      "row_in_wilaya": 48,
+      "row_on_page": 4
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1549",
+      "commune_name_printed": "Idjeur",
+      "source_id": "index-1985-p16",
+      "column": "left",
+      "table_location": "upper-table",
+      "row_in_wilaya": 49,
+      "row_on_page": 5
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1550",
+      "commune_name_printed": "Mekla",
+      "source_id": "index-1985-p16",
+      "column": "left",
+      "table_location": "upper-table",
+      "row_in_wilaya": 50,
+      "row_on_page": 6
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1551",
+      "commune_name_printed": "Tizi N’Thlata",
+      "source_id": "index-1985-p16",
+      "column": "left",
+      "table_location": "upper-table",
+      "row_in_wilaya": 51,
+      "row_on_page": 7
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1552",
+      "commune_name_printed": "Beni Yenni",
+      "source_id": "index-1985-p16",
+      "column": "left",
+      "table_location": "upper-table",
+      "row_in_wilaya": 52,
+      "row_on_page": 8
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1553",
+      "commune_name_printed": "Aghrib",
+      "source_id": "index-1985-p16",
+      "column": "left",
+      "table_location": "upper-table",
+      "row_in_wilaya": 53,
+      "row_on_page": 9
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1554",
+      "commune_name_printed": "Iflissen",
+      "source_id": "index-1985-p16",
+      "column": "left",
+      "table_location": "upper-table",
+      "row_in_wilaya": 54,
+      "row_on_page": 10
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1555",
+      "commune_name_printed": "Boudjima",
+      "source_id": "index-1985-p16",
+      "column": "left",
+      "table_location": "upper-table",
+      "row_in_wilaya": 55,
+      "row_on_page": 11
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1556",
+      "commune_name_printed": "Oued Ksari",
+      "source_id": "index-1985-p16",
+      "column": "left",
+      "table_location": "upper-table",
+      "row_in_wilaya": 56,
+      "row_on_page": 12
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1557",
+      "commune_name_printed": "Souk El Thenine",
+      "source_id": "index-1985-p16",
+      "column": "left",
+      "table_location": "upper-table",
+      "row_in_wilaya": 57,
+      "row_on_page": 13
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1558",
+      "commune_name_printed": "Aït Khelili",
+      "source_id": "index-1985-p16",
+      "column": "left",
+      "table_location": "upper-table",
+      "row_in_wilaya": 58,
+      "row_on_page": 14
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1559",
+      "commune_name_printed": "Sidi Naamane",
+      "source_id": "index-1985-p16",
+      "column": "left",
+      "table_location": "upper-table",
+      "row_in_wilaya": 59,
+      "row_on_page": 15
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1560",
+      "commune_name_printed": "Iboudraren",
+      "source_id": "index-1985-p16",
+      "column": "left",
+      "table_location": "upper-table",
+      "row_in_wilaya": 60,
+      "row_on_page": 16
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1561",
+      "commune_name_printed": "Aghni Goughran",
+      "source_id": "index-1985-p16",
+      "column": "left",
+      "table_location": "upper-table",
+      "row_in_wilaya": 61,
+      "row_on_page": 17
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1562",
+      "commune_name_printed": "Mizrana",
+      "source_id": "index-1985-p16",
+      "column": "left",
+      "table_location": "upper-table",
+      "row_in_wilaya": 62,
+      "row_on_page": 18
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1563",
+      "commune_name_printed": "Imsouhal",
+      "source_id": "index-1985-p16",
+      "column": "left",
+      "table_location": "upper-table",
+      "row_in_wilaya": 63,
+      "row_on_page": 19
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1564",
+      "commune_name_printed": "Tadmaït",
+      "source_id": "index-1985-p16",
+      "column": "left",
+      "table_location": "upper-table",
+      "row_in_wilaya": 64,
+      "row_on_page": 20
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1565",
+      "commune_name_printed": "Aït Bouadou",
+      "source_id": "index-1985-p16",
+      "column": "left",
+      "table_location": "upper-table",
+      "row_in_wilaya": 65,
+      "row_on_page": 21
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1566",
+      "commune_name_printed": "Assi Youcef",
+      "source_id": "index-1985-p16",
+      "column": "left",
+      "table_location": "upper-table",
+      "row_in_wilaya": 66,
+      "row_on_page": 22
+    },
+    {
+      "wilaya_code_printed": "15",
+      "code_printed": "1567",
+      "commune_name_printed": "Aït Toudert",
+      "source_id": "index-1985-p16",
+      "column": "left",
+      "table_location": "upper-table",
+      "row_in_wilaya": 67,
+      "row_on_page": 23
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1901",
+      "commune_name_printed": "Sétif",
+      "source_id": "index-1985-p17",
+      "column": "right",
+      "table_location": "lower-table",
+      "row_in_wilaya": 1,
+      "row_on_page": 1
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1902",
+      "commune_name_printed": "Aïn El Kebira",
+      "source_id": "index-1985-p17",
+      "column": "right",
+      "table_location": "lower-table",
+      "row_in_wilaya": 2,
+      "row_on_page": 2
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1903",
+      "commune_name_printed": "Béni Aziz",
+      "source_id": "index-1985-p17",
+      "column": "right",
+      "table_location": "lower-table",
+      "row_in_wilaya": 3,
+      "row_on_page": 3
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1904",
+      "commune_name_printed": "Ouled Si Ahmed",
+      "source_id": "index-1985-p17",
+      "column": "right",
+      "table_location": "lower-table",
+      "row_in_wilaya": 4,
+      "row_on_page": 4
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1905",
+      "commune_name_printed": "Boutaleb",
+      "source_id": "index-1985-p17",
+      "column": "right",
+      "table_location": "lower-table",
+      "row_in_wilaya": 5,
+      "row_on_page": 5
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1906",
+      "commune_name_printed": "Aïn Roua",
+      "source_id": "index-1985-p17",
+      "column": "right",
+      "table_location": "lower-table",
+      "row_in_wilaya": 6,
+      "row_on_page": 6
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1907",
+      "commune_name_printed": "Draa Kebila",
+      "source_id": "index-1985-p17",
+      "column": "right",
+      "table_location": "lower-table",
+      "row_in_wilaya": 7,
+      "row_on_page": 7
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1908",
+      "commune_name_printed": "Bir El Arch",
+      "source_id": "index-1985-p17",
+      "column": "right",
+      "table_location": "lower-table",
+      "row_in_wilaya": 8,
+      "row_on_page": 8
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1909",
+      "commune_name_printed": "Béni Chébana",
+      "source_id": "index-1985-p17",
+      "column": "right",
+      "table_location": "lower-table",
+      "row_in_wilaya": 9,
+      "row_on_page": 9
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1910",
+      "commune_name_printed": "Ouled Tebben",
+      "source_id": "index-1985-p17",
+      "column": "right",
+      "table_location": "lower-table",
+      "row_in_wilaya": 10,
+      "row_on_page": 10
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1911",
+      "commune_name_printed": "Hamma",
+      "source_id": "index-1985-p17",
+      "column": "right",
+      "table_location": "lower-table",
+      "row_in_wilaya": 11,
+      "row_on_page": 11
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1912",
+      "commune_name_printed": "Maaouia",
+      "source_id": "index-1985-p17",
+      "column": "right",
+      "table_location": "lower-table",
+      "row_in_wilaya": 12,
+      "row_on_page": 12
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1913",
+      "commune_name_printed": "Aïn Légraj",
+      "source_id": "index-1985-p17",
+      "column": "right",
+      "table_location": "lower-table",
+      "row_in_wilaya": 13,
+      "row_on_page": 13
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1914",
+      "commune_name_printed": "Aïn Abéssa",
+      "source_id": "index-1985-p17",
+      "column": "right",
+      "table_location": "lower-table",
+      "row_in_wilaya": 14,
+      "row_on_page": 14
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1915",
+      "commune_name_printed": "Dehamcha",
+      "source_id": "index-1985-p17",
+      "column": "right",
+      "table_location": "lower-table",
+      "row_in_wilaya": 15,
+      "row_on_page": 15
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1916",
+      "commune_name_printed": "Babor",
+      "source_id": "index-1985-p17",
+      "column": "right",
+      "table_location": "lower-table",
+      "row_in_wilaya": 16,
+      "row_on_page": 16
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1917",
+      "commune_name_printed": "Guidjel",
+      "source_id": "index-1985-p17",
+      "column": "right",
+      "table_location": "lower-table",
+      "row_in_wilaya": 17,
+      "row_on_page": 17
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1918",
+      "commune_name_printed": "Aïn Lahdjar",
+      "source_id": "index-1985-p17",
+      "column": "right",
+      "table_location": "lower-table",
+      "row_in_wilaya": 18,
+      "row_on_page": 18
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1919",
+      "commune_name_printed": "Bousselam",
+      "source_id": "index-1985-p17",
+      "column": "right",
+      "table_location": "lower-table",
+      "row_in_wilaya": 19,
+      "row_on_page": 19
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1920",
+      "commune_name_printed": "El Eulma",
+      "source_id": "index-1985-p17",
+      "column": "right",
+      "table_location": "lower-table",
+      "row_in_wilaya": 20,
+      "row_on_page": 20
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1921",
+      "commune_name_printed": "Djemila",
+      "source_id": "index-1985-p17",
+      "column": "right",
+      "table_location": "lower-table",
+      "row_in_wilaya": 21,
+      "row_on_page": 21
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1922",
+      "commune_name_printed": "Béni Ouartilane",
+      "source_id": "index-1985-p17",
+      "column": "right",
+      "table_location": "lower-table",
+      "row_in_wilaya": 22,
+      "row_on_page": 22
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1923",
+      "commune_name_printed": "Rosfa",
+      "source_id": "index-1985-p17",
+      "column": "right",
+      "table_location": "lower-table",
+      "row_in_wilaya": 23,
+      "row_on_page": 23
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1924",
+      "commune_name_printed": "Ouled Addouane",
+      "source_id": "index-1985-p17",
+      "column": "right",
+      "table_location": "lower-table",
+      "row_in_wilaya": 24,
+      "row_on_page": 24
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1925",
+      "commune_name_printed": "Bélaa",
+      "source_id": "index-1985-p17",
+      "column": "right",
+      "table_location": "lower-table",
+      "row_in_wilaya": 25,
+      "row_on_page": 25
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1926",
+      "commune_name_printed": "Aïn Arnat",
+      "source_id": "index-1985-p17",
+      "column": "right",
+      "table_location": "lower-table",
+      "row_in_wilaya": 26,
+      "row_on_page": 26
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1927",
+      "commune_name_printed": "Amoucha",
+      "source_id": "index-1985-p18",
+      "column": "left",
+      "table_location": "upper-table",
+      "row_in_wilaya": 27,
+      "row_on_page": 1
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1928",
+      "commune_name_printed": "Aïn Oulmane",
+      "source_id": "index-1985-p18",
+      "column": "left",
+      "table_location": "upper-table",
+      "row_in_wilaya": 28,
+      "row_on_page": 2
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1929",
+      "commune_name_printed": "Beidha Bordj",
+      "source_id": "index-1985-p18",
+      "column": "left",
+      "table_location": "upper-table",
+      "row_in_wilaya": 29,
+      "row_on_page": 3
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1930",
+      "commune_name_printed": "Bouandas",
+      "source_id": "index-1985-p18",
+      "column": "left",
+      "table_location": "upper-table",
+      "row_in_wilaya": 30,
+      "row_on_page": 4
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1931",
+      "commune_name_printed": "Bazer Sakhra",
+      "source_id": "index-1985-p18",
+      "column": "left",
+      "table_location": "upper-table",
+      "row_in_wilaya": 31,
+      "row_on_page": 5
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1932",
+      "commune_name_printed": "Oum Ladioul",
+      "source_id": "index-1985-p18",
+      "column": "left",
+      "table_location": "upper-table",
+      "row_in_wilaya": 32,
+      "row_on_page": 6
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1933",
+      "commune_name_printed": "Mezloug",
+      "source_id": "index-1985-p18",
+      "column": "left",
+      "table_location": "upper-table",
+      "row_in_wilaya": 33,
+      "row_on_page": 7
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1934",
+      "commune_name_printed": "Bir Haddada",
+      "source_id": "index-1985-p18",
+      "column": "left",
+      "table_location": "upper-table",
+      "row_in_wilaya": 34,
+      "row_on_page": 8
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1935",
+      "commune_name_printed": "Serdj El Ghoul",
+      "source_id": "index-1985-p18",
+      "column": "left",
+      "table_location": "upper-table",
+      "row_in_wilaya": 35,
+      "row_on_page": 9
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1936",
+      "commune_name_printed": "Harbil",
+      "source_id": "index-1985-p18",
+      "column": "left",
+      "table_location": "upper-table",
+      "row_in_wilaya": 36,
+      "row_on_page": 10
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1937",
+      "commune_name_printed": "El Ouricia",
+      "source_id": "index-1985-p18",
+      "column": "left",
+      "table_location": "upper-table",
+      "row_in_wilaya": 37,
+      "row_on_page": 11
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1938",
+      "commune_name_printed": "Tizi N’Béchar",
+      "source_id": "index-1985-p18",
+      "column": "left",
+      "table_location": "upper-table",
+      "row_in_wilaya": 38,
+      "row_on_page": 12
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1939",
+      "commune_name_printed": "Salah Bey",
+      "source_id": "index-1985-p18",
+      "column": "left",
+      "table_location": "upper-table",
+      "row_in_wilaya": 39,
+      "row_on_page": 13
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1940",
+      "commune_name_printed": "Aïn Azal",
+      "source_id": "index-1985-p18",
+      "column": "left",
+      "table_location": "upper-table",
+      "row_in_wilaya": 40,
+      "row_on_page": 14
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1941",
+      "commune_name_printed": "Guenzet",
+      "source_id": "index-1985-p18",
+      "column": "left",
+      "table_location": "upper-table",
+      "row_in_wilaya": 41,
+      "row_on_page": 15
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1942",
+      "commune_name_printed": "Talaïfacène",
+      "source_id": "index-1985-p18",
+      "column": "left",
+      "table_location": "upper-table",
+      "row_in_wilaya": 42,
+      "row_on_page": 16
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1943",
+      "commune_name_printed": "Bougaa",
+      "source_id": "index-1985-p18",
+      "column": "left",
+      "table_location": "upper-table",
+      "row_in_wilaya": 43,
+      "row_on_page": 17
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1944",
+      "commune_name_printed": "Béni Fouda",
+      "source_id": "index-1985-p18",
+      "column": "left",
+      "table_location": "upper-table",
+      "row_in_wilaya": 44,
+      "row_on_page": 18
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1945",
+      "commune_name_printed": "Tachouda",
+      "source_id": "index-1985-p18",
+      "column": "left",
+      "table_location": "upper-table",
+      "row_in_wilaya": 45,
+      "row_on_page": 19
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1946",
+      "commune_name_printed": "Béni Mouhli",
+      "source_id": "index-1985-p18",
+      "column": "left",
+      "table_location": "upper-table",
+      "row_in_wilaya": 46,
+      "row_on_page": 20
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1947",
+      "commune_name_printed": "Ouled Sabor",
+      "source_id": "index-1985-p18",
+      "column": "left",
+      "table_location": "upper-table",
+      "row_in_wilaya": 47,
+      "row_on_page": 21
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1948",
+      "commune_name_printed": "Guelal Boutaleb",
+      "source_id": "index-1985-p18",
+      "column": "left",
+      "table_location": "upper-table",
+      "row_in_wilaya": 48,
+      "row_on_page": 22
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1949",
+      "commune_name_printed": "Aïn Sebt",
+      "source_id": "index-1985-p18",
+      "column": "left",
+      "table_location": "upper-table",
+      "row_in_wilaya": 49,
+      "row_on_page": 23
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1950",
+      "commune_name_printed": "Hammam Guergour",
+      "source_id": "index-1985-p18",
+      "column": "left",
+      "table_location": "upper-table",
+      "row_in_wilaya": 50,
+      "row_on_page": 24
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1951",
+      "commune_name_printed": "Aït Naoual Mezada",
+      "source_id": "index-1985-p18",
+      "column": "left",
+      "table_location": "upper-table",
+      "row_in_wilaya": 51,
+      "row_on_page": 25
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1952",
+      "commune_name_printed": "Ksar El Abtal",
+      "source_id": "index-1985-p18",
+      "column": "left",
+      "table_location": "upper-table",
+      "row_in_wilaya": 52,
+      "row_on_page": 26
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1953",
+      "commune_name_printed": "Béni Hocine",
+      "source_id": "index-1985-p18",
+      "column": "left",
+      "table_location": "upper-table",
+      "row_in_wilaya": 53,
+      "row_on_page": 27
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1954",
+      "commune_name_printed": "Aït Tizi",
+      "source_id": "index-1985-p18",
+      "column": "left",
+      "table_location": "upper-table",
+      "row_in_wilaya": 54,
+      "row_on_page": 28
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1955",
+      "commune_name_printed": "Maouaklane",
+      "source_id": "index-1985-p18",
+      "column": "left",
+      "table_location": "upper-table",
+      "row_in_wilaya": 55,
+      "row_on_page": 29
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1956",
+      "commune_name_printed": "Guelta Zerka",
+      "source_id": "index-1985-p18",
+      "column": "left",
+      "table_location": "upper-table",
+      "row_in_wilaya": 56,
+      "row_on_page": 30
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1957",
+      "commune_name_printed": "Oued Él Barad",
+      "source_id": "index-1985-p18",
+      "column": "left",
+      "table_location": "upper-table",
+      "row_in_wilaya": 57,
+      "row_on_page": 31
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1958",
+      "commune_name_printed": "Taya",
+      "source_id": "index-1985-p18",
+      "column": "left",
+      "table_location": "upper-table",
+      "row_in_wilaya": 58,
+      "row_on_page": 32
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1959",
+      "commune_name_printed": "El Ouldja",
+      "source_id": "index-1985-p18",
+      "column": "left",
+      "table_location": "upper-table",
+      "row_in_wilaya": 59,
+      "row_on_page": 33
+    },
+    {
+      "wilaya_code_printed": "19",
+      "code_printed": "1960",
+      "commune_name_printed": "Tella",
+      "source_id": "index-1985-p18",
+      "column": "left",
+      "table_location": "upper-table",
+      "row_in_wilaya": 60,
+      "row_on_page": 34
+    }
+  ],
+  "identity_proposals": [
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 1,
+      "annex_member_ordinal": 1,
+      "annex_member_printed": "Ouacif",
+      "index_code_printed": "1548",
+      "index_commune_name_printed": "Ouacif",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 1,
+      "annex_member_ordinal": 2,
+      "annex_member_printed": "Aït Boumahdi",
+      "index_code_printed": "1530",
+      "index_commune_name_printed": "Aït Boumehdi",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 1,
+      "annex_member_ordinal": 3,
+      "annex_member_printed": "Aït Toudert",
+      "index_code_printed": "1567",
+      "index_commune_name_printed": "Aït Toudert",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 2,
+      "annex_member_ordinal": 1,
+      "annex_member_printed": "Aïn El Hammam",
+      "index_code_printed": "1502",
+      "index_commune_name_printed": "Aïn El Hammam",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 2,
+      "annex_member_ordinal": 2,
+      "annex_member_printed": "Aït Yahia",
+      "index_code_printed": "1527",
+      "index_commune_name_printed": "Aït Yahia",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 2,
+      "annex_member_ordinal": 3,
+      "annex_member_printed": "Akbil",
+      "index_code_printed": "1503",
+      "index_commune_name_printed": "Akbil",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 2,
+      "annex_member_ordinal": 4,
+      "annex_member_printed": "Abi Youcef",
+      "index_code_printed": "1531",
+      "index_commune_name_printed": "Abi Youcef",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 3,
+      "annex_member_ordinal": 1,
+      "annex_member_printed": "Azzazga",
+      "index_code_printed": "1518",
+      "index_commune_name_printed": "Azazga",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 3,
+      "annex_member_ordinal": 2,
+      "annex_member_printed": "Fréha",
+      "index_code_printed": "1504",
+      "index_commune_name_printed": "Fréha",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 3,
+      "annex_member_ordinal": 3,
+      "annex_member_printed": "Zekri",
+      "index_code_printed": "1523",
+      "index_commune_name_printed": "Zekri",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 3,
+      "annex_member_ordinal": 4,
+      "annex_member_printed": "Yakourène",
+      "index_code_printed": "1520",
+      "index_commune_name_printed": "Yakourène",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 3,
+      "annex_member_ordinal": 5,
+      "annex_member_printed": "Ifigha",
+      "index_code_printed": "1541",
+      "index_commune_name_printed": "Ifigha",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 4,
+      "annex_member_ordinal": 1,
+      "annex_member_printed": "Boghni",
+      "index_code_printed": "1540",
+      "index_commune_name_printed": "Boghni",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 4,
+      "annex_member_ordinal": 2,
+      "annex_member_printed": "Mechtras",
+      "index_code_printed": "1506",
+      "index_commune_name_printed": "Mechtrass",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 4,
+      "annex_member_ordinal": 3,
+      "annex_member_printed": "Bounouh",
+      "index_code_printed": "1512",
+      "index_commune_name_printed": "Bounouh",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 4,
+      "annex_member_ordinal": 4,
+      "annex_member_printed": "Assi Youcef",
+      "index_code_printed": "1566",
+      "index_commune_name_printed": "Assi Youcef",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 5,
+      "annex_member_ordinal": 1,
+      "annex_member_printed": "Draa El Mizan",
+      "index_code_printed": "1510",
+      "index_commune_name_printed": "Draa El Mizan",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 5,
+      "annex_member_ordinal": 2,
+      "annex_member_printed": "Frikat",
+      "index_code_printed": "1514",
+      "index_commune_name_printed": "Frikat",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 5,
+      "annex_member_ordinal": 3,
+      "annex_member_printed": "Aïn Zaouia",
+      "index_code_printed": "1525",
+      "index_commune_name_printed": "Aïn Zaouia",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 6,
+      "annex_member_ordinal": 1,
+      "annex_member_printed": "Ouaguenoun",
+      "index_code_printed": "1524",
+      "index_commune_name_printed": "Ouaguenoun",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 6,
+      "annex_member_ordinal": 2,
+      "annex_member_printed": "Timizart",
+      "index_code_printed": "1508",
+      "index_commune_name_printed": "Timizart",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 6,
+      "annex_member_ordinal": 3,
+      "annex_member_printed": "Djebel Aïssa Mimoun",
+      "index_code_printed": "1539",
+      "index_commune_name_printed": "Djebel Aïssa Mimoun",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 7,
+      "annex_member_ordinal": 1,
+      "annex_member_printed": "Larbaa Nath Iraten",
+      "index_code_printed": "1521",
+      "index_commune_name_printed": "Larba Nath Irathen",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 7,
+      "annex_member_ordinal": 2,
+      "annex_member_printed": "Aït Agouacha",
+      "index_code_printed": "1535",
+      "index_commune_name_printed": "Aït Aggouacha",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 7,
+      "annex_member_ordinal": 3,
+      "annex_member_printed": "Irdjen",
+      "index_code_printed": "1507",
+      "index_commune_name_printed": "Irdjen",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 7,
+      "annex_member_ordinal": 4,
+      "annex_member_printed": "Aït Oumalou",
+      "index_code_printed": "1542",
+      "index_commune_name_printed": "Aït Oumalou",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 8,
+      "annex_member_ordinal": 1,
+      "annex_member_printed": "Azzefoun",
+      "index_code_printed": "1537",
+      "index_commune_name_printed": "Azzefoun",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 8,
+      "annex_member_ordinal": 2,
+      "annex_member_printed": "Akerrou",
+      "index_code_printed": "1544",
+      "index_commune_name_printed": "Akerrou",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 8,
+      "annex_member_ordinal": 3,
+      "annex_member_printed": "Aït Chaffa",
+      "index_code_printed": "1513",
+      "index_commune_name_printed": "Aït Chaffaa",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 8,
+      "annex_member_ordinal": 4,
+      "annex_member_printed": "Aghrib",
+      "index_code_printed": "1553",
+      "index_commune_name_printed": "Aghrib",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 9,
+      "annex_member_ordinal": 1,
+      "annex_member_printed": "Draa Ben Khedda",
+      "index_code_printed": "1547",
+      "index_commune_name_printed": "Dra Ben Khedda",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 9,
+      "annex_member_ordinal": 2,
+      "annex_member_printed": "Tadmaït",
+      "index_code_printed": "1564",
+      "index_commune_name_printed": "Tadmaït",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 9,
+      "annex_member_ordinal": 3,
+      "annex_member_printed": "Sidi Naamane",
+      "index_code_printed": "1559",
+      "index_commune_name_printed": "Sidi Naamane",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 9,
+      "annex_member_ordinal": 4,
+      "annex_member_printed": "Tirmitine",
+      "index_code_printed": "1543",
+      "index_commune_name_printed": "Tirmitine",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 10,
+      "annex_member_ordinal": 1,
+      "annex_member_printed": "Tigzirt",
+      "index_code_printed": "1538",
+      "index_commune_name_printed": "Tigzirt",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 10,
+      "annex_member_ordinal": 2,
+      "annex_member_printed": "Iflissen",
+      "index_code_printed": "1554",
+      "index_commune_name_printed": "Iflissen",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 10,
+      "annex_member_ordinal": 3,
+      "annex_member_printed": "Mizrana",
+      "index_code_printed": "1562",
+      "index_commune_name_printed": "Mizrana",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 11,
+      "annex_member_ordinal": 1,
+      "annex_member_printed": "Bouzeguène",
+      "index_code_printed": "1534",
+      "index_commune_name_printed": "Bouzguen",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 11,
+      "annex_member_ordinal": 2,
+      "annex_member_printed": "Idjeur",
+      "index_code_printed": "1549",
+      "index_commune_name_printed": "Idjeur",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 11,
+      "annex_member_ordinal": 3,
+      "annex_member_printed": "Illoula Oumalou",
+      "index_code_printed": "1519",
+      "index_commune_name_printed": "Iloula Oumalou",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 11,
+      "annex_member_ordinal": 4,
+      "annex_member_printed": "Béni Zeki",
+      "index_code_printed": "1546",
+      "index_commune_name_printed": "Beni Ziki",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 12,
+      "annex_member_ordinal": 1,
+      "annex_member_printed": "Béni Douala",
+      "index_code_printed": "1532",
+      "index_commune_name_printed": "Beni Douala",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 12,
+      "annex_member_ordinal": 2,
+      "annex_member_printed": "Aït Mahmoud",
+      "index_code_printed": "1528",
+      "index_commune_name_printed": "Aït Mahmoud",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 12,
+      "annex_member_ordinal": 3,
+      "annex_member_printed": "Béni Aïssi",
+      "index_code_printed": "1515",
+      "index_commune_name_printed": "Beni Aïssi",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 12,
+      "annex_member_ordinal": 4,
+      "annex_member_printed": "Béni Zmenzer",
+      "index_code_printed": "1516",
+      "index_commune_name_printed": "Beni Zmenzer",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 13,
+      "annex_member_ordinal": 1,
+      "annex_member_printed": "Ouadhia",
+      "index_code_printed": "1536",
+      "index_commune_name_printed": "Ouadhia",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 13,
+      "annex_member_ordinal": 2,
+      "annex_member_printed": "Aghni Goughrane",
+      "index_code_printed": "1561",
+      "index_commune_name_printed": "Aghni Goughran",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 13,
+      "annex_member_ordinal": 3,
+      "annex_member_printed": "Tizi N’talata",
+      "index_code_printed": "1551",
+      "index_commune_name_printed": "Tizi N’Thlata",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 13,
+      "annex_member_ordinal": 4,
+      "annex_member_printed": "Aït Bouaddou",
+      "index_code_printed": "1565",
+      "index_commune_name_printed": "Aït Bouadou",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 14,
+      "annex_member_ordinal": 1,
+      "annex_member_printed": "Maatka",
+      "index_code_printed": "1529",
+      "index_commune_name_printed": "Maatka",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 14,
+      "annex_member_ordinal": 2,
+      "annex_member_printed": "Souk El Tenine",
+      "index_code_printed": "1557",
+      "index_commune_name_printed": "Souk El Thenine",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 15,
+      "annex_member_ordinal": 1,
+      "annex_member_printed": "Mekla",
+      "index_code_printed": "1550",
+      "index_commune_name_printed": "Mekla",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 15,
+      "annex_member_ordinal": 2,
+      "annex_member_printed": "Aït Khelili",
+      "index_code_printed": "1558",
+      "index_commune_name_printed": "Aït Khelili",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 15,
+      "annex_member_ordinal": 3,
+      "annex_member_printed": "Souamaa",
+      "index_code_printed": "1505",
+      "index_commune_name_printed": "Souamaa",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 16,
+      "annex_member_ordinal": 1,
+      "annex_member_printed": "Béni Yenni",
+      "index_code_printed": "1552",
+      "index_commune_name_printed": "Beni Yenni",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 16,
+      "annex_member_ordinal": 2,
+      "annex_member_printed": "Yatafène",
+      "index_code_printed": "1545",
+      "index_commune_name_printed": "Yatafène",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 16,
+      "annex_member_ordinal": 3,
+      "annex_member_printed": "Iboudrarène",
+      "index_code_printed": "1560",
+      "index_commune_name_printed": "Iboudraren",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 17,
+      "annex_member_ordinal": 1,
+      "annex_member_printed": "Iferhounène",
+      "index_code_printed": "1517",
+      "index_commune_name_printed": "Iferhounène",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 17,
+      "annex_member_ordinal": 2,
+      "annex_member_printed": "Imsouhal",
+      "index_code_printed": "1563",
+      "index_commune_name_printed": "Imsouhal",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 17,
+      "annex_member_ordinal": 3,
+      "annex_member_printed": "Illilten",
+      "index_code_printed": "1533",
+      "index_commune_name_printed": "Illilten",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 18,
+      "annex_member_ordinal": 1,
+      "annex_member_printed": "Tizi Rached",
+      "index_code_printed": "1522",
+      "index_commune_name_printed": "Tizi Rached",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 19,
+      "annex_member_ordinal": 1,
+      "annex_member_printed": "Tizi Ghenif",
+      "index_code_printed": "1511",
+      "index_commune_name_printed": "Tizi Ghenif",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 19,
+      "annex_member_ordinal": 2,
+      "annex_member_printed": "M’Kira",
+      "index_code_printed": "1526",
+      "index_commune_name_printed": "M’Kira",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 20,
+      "annex_member_ordinal": 1,
+      "annex_member_printed": "Makouda",
+      "index_code_printed": "1509",
+      "index_commune_name_printed": "Makouda",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 20,
+      "annex_member_ordinal": 2,
+      "annex_member_printed": "Boudjima",
+      "index_code_printed": "1555",
+      "index_commune_name_printed": "Boudjima",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 21,
+      "annex_member_ordinal": 1,
+      "annex_member_printed": "Tizi Ouzou",
+      "index_code_printed": "1501",
+      "index_commune_name_printed": "Tizi Ouzou",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 1,
+      "annex_member_ordinal": 1,
+      "annex_member_printed": "Aïn Arnat",
+      "index_code_printed": "1926",
+      "index_commune_name_printed": "Aïn Arnat",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 1,
+      "annex_member_ordinal": 2,
+      "annex_member_printed": "Aïn Abessa",
+      "index_code_printed": "1914",
+      "index_commune_name_printed": "Aïn Abéssa",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 1,
+      "annex_member_ordinal": 3,
+      "annex_member_printed": "El Ouricia",
+      "index_code_printed": "1937",
+      "index_commune_name_printed": "El Ouricia",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 1,
+      "annex_member_ordinal": 4,
+      "annex_member_printed": "Mezloug",
+      "index_code_printed": "1933",
+      "index_commune_name_printed": "Mezloug",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 2,
+      "annex_member_ordinal": 1,
+      "annex_member_printed": "Beni Aziz",
+      "index_code_printed": "1903",
+      "index_commune_name_printed": "Béni Aziz",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 2,
+      "annex_member_ordinal": 2,
+      "annex_member_printed": "Aïn Sebt",
+      "index_code_printed": "1949",
+      "index_commune_name_printed": "Aïn Sebt",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 2,
+      "annex_member_ordinal": 3,
+      "annex_member_printed": "Maaouia",
+      "index_code_printed": "1912",
+      "index_commune_name_printed": "Maaouia",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 3,
+      "annex_member_ordinal": 1,
+      "annex_member_printed": "Beni Ourtilane",
+      "index_code_printed": "1922",
+      "index_commune_name_printed": "Béni Ouartilane",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 3,
+      "annex_member_ordinal": 2,
+      "annex_member_printed": "Aïn Legradj",
+      "index_code_printed": "1913",
+      "index_commune_name_printed": "Aïn Légraj",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 3,
+      "annex_member_ordinal": 3,
+      "annex_member_printed": "Beni Chebana",
+      "index_code_printed": "1909",
+      "index_commune_name_printed": "Béni Chébana",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 3,
+      "annex_member_ordinal": 4,
+      "annex_member_printed": "Beni Mouhli",
+      "index_code_printed": "1946",
+      "index_commune_name_printed": "Béni Mouhli",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 4,
+      "annex_member_ordinal": 1,
+      "annex_member_printed": "Bouandas",
+      "index_code_printed": "1930",
+      "index_commune_name_printed": "Bouandas",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 4,
+      "annex_member_ordinal": 2,
+      "annex_member_printed": "Bousselam",
+      "index_code_printed": "1919",
+      "index_commune_name_printed": "Bousselam",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 4,
+      "annex_member_ordinal": 3,
+      "annex_member_printed": "Aït Tizi",
+      "index_code_printed": "1954",
+      "index_commune_name_printed": "Aït Tizi",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 4,
+      "annex_member_ordinal": 4,
+      "annex_member_printed": "Aït Naoual M’Zada",
+      "index_code_printed": "1951",
+      "index_commune_name_printed": "Aït Naoual Mezada",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 5,
+      "annex_member_ordinal": 1,
+      "annex_member_printed": "Aïn Oulmène",
+      "index_code_printed": "1928",
+      "index_commune_name_printed": "Aïn Oulmane",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 5,
+      "annex_member_ordinal": 2,
+      "annex_member_printed": "Ouled Si Ahmed",
+      "index_code_printed": "1904",
+      "index_commune_name_printed": "Ouled Si Ahmed",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 5,
+      "annex_member_ordinal": 3,
+      "annex_member_printed": "Ksar El Abtal",
+      "index_code_printed": "1952",
+      "index_commune_name_printed": "Ksar El Abtal",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 6,
+      "annex_member_ordinal": 1,
+      "annex_member_printed": "Aïn Azel",
+      "index_code_printed": "1940",
+      "index_commune_name_printed": "Aïn Azal",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 6,
+      "annex_member_ordinal": 2,
+      "annex_member_printed": "Beida Bordj",
+      "index_code_printed": "1929",
+      "index_commune_name_printed": "Beidha Bordj",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 6,
+      "annex_member_ordinal": 3,
+      "annex_member_printed": "Aïn Lahdjar",
+      "index_code_printed": "1918",
+      "index_commune_name_printed": "Aïn Lahdjar",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 6,
+      "annex_member_ordinal": 4,
+      "annex_member_printed": "Bir Haddada",
+      "index_code_printed": "1934",
+      "index_commune_name_printed": "Bir Haddada",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 7,
+      "annex_member_ordinal": 1,
+      "annex_member_printed": "El Eulma",
+      "index_code_printed": "1920",
+      "index_commune_name_printed": "El Eulma",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 7,
+      "annex_member_ordinal": 2,
+      "annex_member_printed": "Bazer Sakra",
+      "index_code_printed": "1931",
+      "index_commune_name_printed": "Bazer Sakhra",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 7,
+      "annex_member_ordinal": 3,
+      "annex_member_printed": "Guelta Zerga",
+      "index_code_printed": "1956",
+      "index_commune_name_printed": "Guelta Zerka",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 8,
+      "annex_member_ordinal": 1,
+      "annex_member_printed": "Bougaa",
+      "index_code_printed": "1943",
+      "index_commune_name_printed": "Bougaa",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 8,
+      "annex_member_ordinal": 3,
+      "annex_member_printed": "Aïn Roua",
+      "index_code_printed": "1906",
+      "index_commune_name_printed": "Aïn Roua",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 9,
+      "annex_member_ordinal": 1,
+      "annex_member_printed": "Aïn El Kebira",
+      "index_code_printed": "1902",
+      "index_commune_name_printed": "Aïn El Kebira",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 9,
+      "annex_member_ordinal": 2,
+      "annex_member_printed": "Dehamcha",
+      "index_code_printed": "1915",
+      "index_commune_name_printed": "Dehamcha",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 9,
+      "annex_member_ordinal": 3,
+      "annex_member_printed": "Ouled Addouane",
+      "index_code_printed": "1924",
+      "index_commune_name_printed": "Ouled Addouane",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 10,
+      "annex_member_ordinal": 1,
+      "annex_member_printed": "Salah Bey",
+      "index_code_printed": "1939",
+      "index_commune_name_printed": "Salah Bey",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 10,
+      "annex_member_ordinal": 2,
+      "annex_member_printed": "Hamma",
+      "index_code_printed": "1911",
+      "index_commune_name_printed": "Hamma",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 10,
+      "annex_member_ordinal": 3,
+      "annex_member_printed": "Ouled Tebben",
+      "index_code_printed": "1910",
+      "index_commune_name_printed": "Ouled Tebben",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 10,
+      "annex_member_ordinal": 4,
+      "annex_member_printed": "Rasfa",
+      "index_code_printed": "1923",
+      "index_commune_name_printed": "Rosfa",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 10,
+      "annex_member_ordinal": 5,
+      "annex_member_printed": "Boutaleb",
+      "index_code_printed": "1905",
+      "index_commune_name_printed": "Boutaleb",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 11,
+      "annex_member_ordinal": 1,
+      "annex_member_printed": "Hammam Guergour",
+      "index_code_printed": "1950",
+      "index_commune_name_printed": "Hammam Guergour",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 11,
+      "annex_member_ordinal": 2,
+      "annex_member_printed": "Draa Kebila",
+      "index_code_printed": "1907",
+      "index_commune_name_printed": "Draa Kebila",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 12,
+      "annex_member_ordinal": 1,
+      "annex_member_printed": "Amoucha",
+      "index_code_printed": "1927",
+      "index_commune_name_printed": "Amoucha",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 12,
+      "annex_member_ordinal": 2,
+      "annex_member_printed": "Tizi N’Bchar",
+      "index_code_printed": "1938",
+      "index_commune_name_printed": "Tizi N’Béchar",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 12,
+      "annex_member_ordinal": 3,
+      "annex_member_printed": "Oued Bared",
+      "index_code_printed": "1957",
+      "index_commune_name_printed": "Oued Él Barad",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 13,
+      "annex_member_ordinal": 1,
+      "annex_member_printed": "Guijel",
+      "index_code_printed": "1917",
+      "index_commune_name_printed": "Guidjel",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 13,
+      "annex_member_ordinal": 2,
+      "annex_member_printed": "Ouled Sabor",
+      "index_code_printed": "1947",
+      "index_commune_name_printed": "Ouled Sabor",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 14,
+      "annex_member_ordinal": 1,
+      "annex_member_printed": "Babor",
+      "index_code_printed": "1916",
+      "index_commune_name_printed": "Babor",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 14,
+      "annex_member_ordinal": 2,
+      "annex_member_printed": "Serdj El Ghoul",
+      "index_code_printed": "1935",
+      "index_commune_name_printed": "Serdj El Ghoul",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 15,
+      "annex_member_ordinal": 2,
+      "annex_member_printed": "Taya",
+      "index_code_printed": "1958",
+      "index_commune_name_printed": "Taya",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 15,
+      "annex_member_ordinal": 3,
+      "annex_member_printed": "Telaa",
+      "index_code_printed": "1960",
+      "index_commune_name_printed": "Tella",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 16,
+      "annex_member_ordinal": 1,
+      "annex_member_printed": "Djemila",
+      "index_code_printed": "1921",
+      "index_commune_name_printed": "Djemila",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 16,
+      "annex_member_ordinal": 2,
+      "annex_member_printed": "Beni Foudda",
+      "index_code_printed": "1944",
+      "index_commune_name_printed": "Béni Fouda",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 17,
+      "annex_member_ordinal": 1,
+      "annex_member_printed": "Maoklane",
+      "index_code_printed": "1955",
+      "index_commune_name_printed": "Maouaklane",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 17,
+      "annex_member_ordinal": 2,
+      "annex_member_printed": "Tala Ifacene",
+      "index_code_printed": "1942",
+      "index_commune_name_printed": "Talaïfacène",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 18,
+      "annex_member_ordinal": 1,
+      "annex_member_printed": "Guenzet",
+      "index_code_printed": "1941",
+      "index_commune_name_printed": "Guenzet",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 18,
+      "annex_member_ordinal": 2,
+      "annex_member_printed": "Harbil",
+      "index_code_printed": "1936",
+      "index_commune_name_printed": "Harbil",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 19,
+      "annex_member_ordinal": 1,
+      "annex_member_printed": "Bir El Arch",
+      "index_code_printed": "1908",
+      "index_commune_name_printed": "Bir El Arch",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 19,
+      "annex_member_ordinal": 2,
+      "annex_member_printed": "Belaa",
+      "index_code_printed": "1925",
+      "index_commune_name_printed": "Bélaa",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 19,
+      "annex_member_ordinal": 3,
+      "annex_member_printed": "El Ouldja",
+      "index_code_printed": "1959",
+      "index_commune_name_printed": "El Ouldja",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 19,
+      "annex_member_ordinal": 4,
+      "annex_member_printed": "Tachouda",
+      "index_code_printed": "1945",
+      "index_commune_name_printed": "Tachouda",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 20,
+      "annex_member_ordinal": 1,
+      "annex_member_printed": "Sétif",
+      "index_code_printed": "1901",
+      "index_commune_name_printed": "Sétif",
+      "method": "explicit_agent_literal_identity_proposal",
+      "independent_review_pending": true
+    }
+  ],
+  "unresolved_annex_members": [
+    {
+      "wilaya_code_printed": "15",
+      "annex_row_in_wilaya": 5,
+      "annex_member_ordinal": 4,
+      "annex_member_printed": "Aït Yahia Moussa",
+      "status": "identity_unresolved_no_code_binding",
+      "reason": "Material name difference: obtain an explicit primary rename/identity instrument; do not pair by elimination or secondary current labels."
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 5,
+      "annex_member_ordinal": 4,
+      "annex_member_printed": "Guellal",
+      "status": "identity_unresolved_no_code_binding",
+      "reason": "Material name difference: obtain an explicit primary rename/identity instrument; do not pair by elimination or secondary current labels."
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 8,
+      "annex_member_ordinal": 2,
+      "annex_member_printed": "Beni Oussine",
+      "status": "identity_unresolved_no_code_binding",
+      "reason": "Material name difference: obtain an explicit primary rename/identity instrument; do not pair by elimination or secondary current labels."
+    },
+    {
+      "wilaya_code_printed": "19",
+      "annex_row_in_wilaya": 15,
+      "annex_member_ordinal": 1,
+      "annex_member_printed": "Hammam Sokhna",
+      "status": "identity_unresolved_no_code_binding",
+      "reason": "Material name difference: obtain an explicit primary rename/identity instrument; do not pair by elimination or secondary current labels."
+    }
+  ],
+  "unpaired_index_codes_not_assigned": [
+    "1556",
+    "1932",
+    "1948",
+    "1953"
+  ],
+  "limitations": [
+    "Agent visual transcription and proposed identities only; neither independent review nor proof of current daira assignment.",
+    "The index COMMUNES column names communes. Its SIEGES column denotes municipal seats, not daira seats; no daira assignment is inferred from it.",
+    "Every code here is printed in the 1985 index, never in the 1991 annex. Do not project it as a code printed in that annex or an automatically accepted 2026 binding.",
+    "Spelling variants remain explicit proposals, not automatic normalization or new aliases.",
+    "Four materially different 1991 names remain code-unbound. Four unpaired 1985 index rows form an unassigned pool; no pairing by elimination or secondary hints.",
+    "Differences from frozen parsed names are literal review findings, not applied corrections or accepted new official names.",
+    "No frozen release, review packet or active acceptance scope is changed. All 1002 daira nulls remain null; legal continuity and independent acceptance remain pending."
+  ]
+}
