@@ -13,6 +13,8 @@ jobs:
       - run: python tools/analyze_gazette_differences.py --check
       - run: python tools/validate_daira_reviews.py --check
       - run: python tools/audit_daira_cells.py --check
+      - run: python tools/build_daira_review_worklist.py --check
+      - run: cd validation/independent-review-worklist && sha256sum -c SHA256SUMS
       - run: python tools/compare_oran_annexes.py --check
       - run: cd analysis/daira-continuity/oran-comparison && sha256sum -c SHA256SUMS
       - run: python tools/build_daira_research_gaps.py --check
