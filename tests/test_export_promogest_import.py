@@ -95,6 +95,7 @@ class PromoGestImportExportTests(unittest.TestCase):
             shutil.copytree(ROOT / "output", root / "output")
             shutil.copytree(ROOT / "releases", root / "releases")
             shutil.copy2(ROOT / "release-status.json", root / "release-status.json")
+            (root / "analysis").mkdir()
             shutil.copytree(ROOT / "analysis/daira-cell-audit", root / "analysis/daira-cell-audit")
             chunk = root / "output/push_chunk_1.json"
             payload = json.loads(chunk.read_text(encoding="utf-8"))
