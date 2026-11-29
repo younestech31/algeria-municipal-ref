@@ -4010,7 +4010,7 @@
     "schemas/daira-review.schema.json": "8b904ea9d140ee85c03008222e5d1082cd777503d9b8b3efcc15b1b5a07c4d70",
     "tools/check_release_readiness.py": "3052b64869fa518f2a77aac67539f8ba9ee20cde35561830de0c7137e7c27817",
     "tools/parse_dairas_decrees.py": "707a5ec97a698498ea8ec0f522f91d5023eb21506fc1d6c24e2cbe3b9e32def4",
-    "tools/render_daira_review_evidence.py": "bf168e39ac7c1d4ffd51441ddb9708c88adfd3b6042899a4b7082df05c7ebe90",
+    "tools/render_daira_review_evidence.py": "484b86e779ec3496345ac9dad76cbe63489ad654f1ea09711c195d1854e260f0",
     "tools/validate_daira_reviews.py": "329f009aea8a68e3eb441c9b6e5a1c40d34c0dadc70f9e896b2b48bea0576daa"
   },
   "issues": [

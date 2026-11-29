@@ -14,6 +14,23 @@ RECIPES = [
     ('data/raw/2026/F2026052.pdf', 12, 1.7, None, 'evidence/dairas/batch-2026/F2026052-p12.png'),
     ('data/raw/2026/F2026052.pdf', 13, 1.7, None, 'evidence/dairas/batch-2026/F2026052-p13.png'),
     ('data/raw/2026/F2026052.pdf', 14, 1.7, None, 'evidence/dairas/batch-2026/F2026052-p14.png'),
+    ('data/raw/2021/A2021038.pdf', 10, 1.7, None, 'evidence/dairas/identity-research/A2021038-p10.png'),
+    ('data/raw/2021/A2021038.pdf', 11, 1.7, None, 'evidence/dairas/identity-research/A2021038-p11.png'),
+    ('data/raw/2021/A2021038.pdf', 12, 1.7, None, 'evidence/dairas/identity-research/A2021038-p12.png'),
+    ('data/raw/2021/A2021079.pdf', 17, 1.7, None, 'evidence/dairas/identity-research/A2021079-p17.png'),
+    ('data/raw/2021/A2021079.pdf', 20, 1.7, None, 'evidence/dairas/identity-research/A2021079-p20.png'),
+    ('data/raw/2021/A2021079.pdf', 21, 1.7, None, 'evidence/dairas/identity-research/A2021079-p21.png'),
+    ('data/raw/2021/A2021079.pdf', 22, 1.7, None, 'evidence/dairas/identity-research/A2021079-p22.png'),
+    ('data/raw/2026/A2026052.pdf', 14, 1.7, None, 'evidence/dairas/identity-research/A2026052-p14.png'),
+    ('data/raw/2026/A2026058.pdf', 17, 1.7, None, 'evidence/dairas/identity-research/A2026058-p17.png'),
+    ('data/raw/2021/F2021038.pdf', 9, 1.7, None, 'evidence/dairas/identity-research/F2021038-p09.png'),
+    ('data/raw/2021/F2021038.pdf', 10, 1.7, None, 'evidence/dairas/identity-research/F2021038-p10.png'),
+    ('data/raw/2021/F2021038.pdf', 11, 1.7, None, 'evidence/dairas/identity-research/F2021038-p11.png'),
+    ('data/raw/2021/F2021079.pdf', 15, 1.7, None, 'evidence/dairas/identity-research/F2021079-p15.png'),
+    ('data/raw/2021/F2021079.pdf', 18, 1.7, None, 'evidence/dairas/identity-research/F2021079-p18.png'),
+    ('data/raw/2021/F2021079.pdf', 19, 1.7, None, 'evidence/dairas/identity-research/F2021079-p19.png'),
+    ('data/raw/2026/F2026058.pdf', 18, 1.7, None, 'evidence/dairas/identity-research/F2026058-p18.png'),
+    ('data/raw/2026/F2026052.pdf', 13, 1.7, None, 'evidence/dairas/identity-research/F2026052-p13.png'),
 ]
 
 

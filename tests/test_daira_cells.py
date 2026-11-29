@@ -1,9 +1,12 @@
+import copy
 import csv
 import hashlib
 import importlib.util
 import io
 import json
 import unittest
+
+from jsonschema import Draft202012Validator
 from collections import Counter
 from pathlib import Path
 
@@ -35,8 +38,8 @@ class DairaCellTests(unittest.TestCase):
         expected = {c for c, r in self.reference['communes'].items() if r['daira'] is not None}
         self.assertEqual({r['code'] for r in rows}, expected)
         self.assertEqual(Counter(r['status'] for r in rows), {
-            'candidate_matches_published': 252, 'candidate_differs_from_published': 178,
-            'unresolved_identity': 6, 'visually_documented_conflict_independent_review_pending': 103})
+            'candidate_matches_published': 256, 'candidate_differs_from_published': 179,
+            'unresolved_identity': 1, 'visually_documented_conflict_independent_review_pending': 103})
         self.assertEqual(self.report['counts']['active_wilayas'], 38)
         self.assertEqual(len(self.report['wilaya_summary']), 38)
         self.assertEqual(sum(w['assignments'] for w in self.report['wilaya_summary']), 539)
@@ -103,7 +106,7 @@ class DairaCellTests(unittest.TestCase):
 
     def test_unresolved_identities_are_not_fuzzy_matched_or_filled_by_elimination(self):
         unresolved = {r['code'] for r in self.report['assignments'] if r['status'] == 'unresolved_identity'}
-        self.assertEqual(unresolved, {'1105', '5210', '5303', '5509', '5602', '1727'})
+        self.assertEqual(unresolved, {'5303'})
         for r in self.report['assignments']:
             if r['status'] == 'unresolved_identity':
                 self.assertIsNone(r['candidate_seat'])
@@ -114,6 +117,43 @@ class DairaCellTests(unittest.TestCase):
         result = audit.split_members('Name', ambiguous)
         self.assertEqual(result[0]['binding_status'], 'ambiguous_identity')
         self.assertIsNone(result[0]['binding'])
+
+    def test_parallel_identity_bridges_require_exact_arabic_and_explicit_printed_code(self):
+        review = json.loads((ROOT / audit.IDENTITIES).read_text())
+        schema = json.loads((ROOT / 'schemas/daira-identity-review.schema.json').read_text())
+        Draft202012Validator.check_schema(schema)
+        Draft202012Validator(schema).validate(review)
+        bridges = audit.validate_identity_review(review, self.reference, self.snapshot)
+        expected = {'1105', '5210', '5509', '5602', '1727'}
+        self.assertEqual({r['code'] for r in bridges}, expected)
+        self.assertEqual({r['code'] for r in review['records']}, expected | {'5303'})
+        for row in self.report['assignments']:
+            if row['code'] in expected:
+                self.assertEqual(row['binding_method'], 'agent_parallel_gazette_identity_bridge_independent_review_pending')
+                self.assertEqual(row['binding_basis'][0]['file'], audit.IDENTITIES)
+                self.assertFalse(row['release_eligible'])
+                self.assertFalse(row['current_grade_promoted'])
+        # A manual assertion is not allowed to erase the singular/plural difference.
+        invalid = copy.deepcopy(review)
+        next(r for r in invalid['records'] if r['code'] == '5303')['status'] = 'matched_parallel_arabic'
+        with self.assertRaisesRegex(ValueError, 'exact Arabic equality'):
+            audit.validate_identity_review(invalid, self.reference, self.snapshot)
+        for mutate in (
+            lambda p: p['records'][0].update(code='1106'),
+            lambda p: p['records'][0].update(daira_member_fr='Ideles'),
+            lambda p: p['records'][0]['sources']['index_fr'].update(pdf_page=16),
+            lambda p: p.update(release_eligible=True),
+            lambda p: p.update(independent_review_pending=False),
+        ):
+            invalid = copy.deepcopy(review)
+            mutate(invalid)
+            with self.assertRaises(ValueError):
+                audit.validate_identity_review(invalid, self.reference, self.snapshot)
+        tamter = next(r for r in self.report['assignments'] if r['code'] == '5210')
+        self.assertEqual(tamter['candidate_seat'], 'Beni Abbès')
+        self.assertEqual(tamter['published_seat'], 'Kerzaz')
+        # Identity evidence alone must NOT become a fully reviewed wilaya packet/conflict.
+        self.assertEqual(tamter['status'], 'candidate_differs_from_published')
 
     def test_bullet_boundaries_wrapped_lines_and_ambiguous_segmentation(self):
         def one(code):
