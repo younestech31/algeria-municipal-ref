@@ -13,7 +13,10 @@ ROOT = Path(__file__).resolve().parents[1]
 DEST = Path('validation/daira-review')
 PACKETS = ('extraction/reviewed_dairas/adrar_2021_fr.json',
            'extraction/reviewed_dairas/oran_1991_fr.json',
-           'extraction/reviewed_dairas/laghouat_2026_fr.json')
+           'extraction/reviewed_dairas/laghouat_2026_fr.json',
+           'extraction/reviewed_dairas/batna_2026_fr.json',
+           'extraction/reviewed_dairas/medea_2026_fr.json',
+           'extraction/reviewed_dairas/tlemcen_2026_fr.json')
 
 
 def encode(data):
@@ -52,12 +55,29 @@ def validate_packet(packet, reference, legacy):
                 raise ValueError('Duplicate legacy membership')
             by_code[code] = group
     comparisons = []
+    source = packet['source']
+    images = {source['evidence_image'], *source.get('additional_evidence_images', [])}
     for group in packet['groups']:
+        basis = group.get('basis', source)
+        if basis['evidence_image'] not in images:
+            raise ValueError('Group evidence image is not declared in packet source')
         members = {c['code'] for c in group['communes']}
         for commune in group['communes']:
             code = commune['code']
             if code[:2] != w:
                 raise ValueError('Code prefix does not match wilaya')
+            identity = commune.get('identity_basis')
+            if identity is not None:
+                history = reference['communes'][code]['history']
+                stage = next(e for e in history if e['year'] == source['year'])
+                method = identity['method']
+                eligible = [e for e in history if (e['year'] < source['year'] if
+                            method == 'earlier_stage_name_normalized' else e['year'] == source['year'])]
+                if (identity['final_code'] != code or identity['source_code'] != stage['code']['value'] or
+                    method not in ('source_stage_name_normalized', 'earlier_stage_name_normalized') or
+                    not any(norm(e['name_fr']['value']) == norm(commune['name_printed']) and
+                            e['name_fr']['basis'] == identity['basis'] for e in eligible)):
+                    raise ValueError('Identity basis must match an explicit indexed historical name/code')
             published = reference['communes'][code]['daira']
             prior = by_code[code]
             if published and published['value'] != prior['daira_fr']:
@@ -76,9 +96,10 @@ def validate_packet(packet, reference, legacy):
                 'published_seat': published['value'] if published else None,
                 'legacy_seat': prior['daira_fr'], 'outcome': outcome,
                 'same_membership_set': same_members,
-                'source_file': packet['source']['file'], 'pdf_page': packet['source']['pdf_page'],
-                'printed_page': packet['source']['printed_page'], 'table_row': group['table_row'],
-                'evidence_image': packet['source']['evidence_image'],
+                'source_file': packet['source']['file'], 'pdf_page': basis['pdf_page'],
+                'printed_page': basis['printed_page'], 'table_row': group['table_row'],
+                'source_locator': basis['locator'],
+                'evidence_image': basis['evidence_image'],
                 'temporal_status': packet['continuity_status'], 'current_assignment_grade': None})
     return comparisons
 
@@ -104,21 +125,28 @@ def build(root=ROOT):
         source = packet['source']
         for artifact in [source['file'], source['evidence_image'], *source.get('additional_evidence_images', [])]:
             inputs[artifact] = sha((root / artifact).read_bytes())
+        for group in packet['groups']:
+            for commune in group['communes']:
+                for identity_source in commune.get('identity_basis', {}).get('basis', []):
+                    artifact = identity_source['file']
+                    inputs[artifact] = sha((root / artifact).read_bytes())
         comparisons.extend(validate_packet(packet, reference, legacy))
         packets.append(packet)
     for path in ('tools/validate_daira_reviews.py', 'tools/parse_dairas_decrees.py',
                  'tools/check_release_readiness.py', 'tools/render_daira_review_evidence.py'):
         inputs[path] = sha((root / path).read_bytes())
     conflicts = [r for r in comparisons if r['outcome'] == 'assignment_conflict' and r['published_seat'] is not None]
-    # Do not infer a 2026 legal amendment solely from a historical packet.
-    conflicts = [r for r in conflicts if r['packet_id'] in ('adrar_2021_fr', 'laghouat_2026_fr')]
+    # Count only contradictions to the annex actually cited by the frozen field;
+    # an earlier annex alone does not prove a present-day amendment/contradiction.
+    conflicts = [r for r in conflicts if any(b['file'] == r['source_file']
+                 for b in reference['communes'][r['code']]['daira']['basis'])]
     issue = {'id': 'DAIRA-2026.1-001', 'severity': 'critical', 'state': 'open',
              'title': 'Seat-anchor grouping shifts commune assignments despite correct counts',
              'confirmed_codes': sorted(r['code'] for r in conflicts),
              'confirmed_count': len(conflicts),
              'potential_scope': 'All 539 non-null daira assignments from the same extraction pipeline require cell-level re-audit; not all are asserted wrong.',
-             'sources': ['extraction/reviewed_dairas/adrar_2021_fr.json',
-                         'extraction/reviewed_dairas/laghouat_2026_fr.json'],
+             'sources': [path for path, packet in zip(PACKETS, packets)
+                         if any(r['packet_id'] == packet['packet_id'] for r in conflicts)],
              'confirmed_by_packet': {p['packet_id']: sum(r['packet_id'] == p['packet_id'] for r in conflicts)
                                      for p in packets if any(r['packet_id'] == p['packet_id'] for r in conflicts)},
              'cause': 'Legacy seat_match started blocks at the previous search cursor instead of the actual current-seat index.',
@@ -147,7 +175,7 @@ def build(root=ROOT):
     out = io.StringIO(newline='')
     columns = ['packet_id', 'code', 'printed_commune', 'legacy_seat', 'published_seat', 'reviewed_seat',
                'outcome', 'same_membership_set', 'source_file', 'pdf_page', 'printed_page', 'table_row',
-               'evidence_image', 'temporal_status', 'current_assignment_grade', 'version', 'disclaimer']
+               'source_locator', 'evidence_image', 'temporal_status', 'current_assignment_grade', 'version', 'disclaimer']
     writer = csv.DictWriter(out, columns, lineterminator='\n')
     writer.writeheader()
     writer.writerows(comparisons)
@@ -161,12 +189,13 @@ def render(report, packets):
     lines = ['# مراجعة الدوائر: تحذير إصدار وتجربة توثيق', '',
              '> **حالة الإنتاج: محجوب لحقول الدوائر في 2026.1.** سلامة البصمة والأعداد ليست إثباتاً لصحة الإسناد.', '',
              report['disclaimer'], '',
-             '## تعارضات موثقة بصرياً في أدرار والأغواط', '',
-             'أدرار: ج.ر 38/2021، صفحة PDF 8 (9 إسنادات). الأغواط: ج.ر 52/2026، صفحة PDF 10 (6 إسنادات).', '',
+             '## تعارضات موثقة بصرياً — مراجعة مستقلة معلقة', '',
+             'أدرار: ج.ر 38/2021، ص8. الأغواط وباتنة: ج.ر 52/2026، ص10؛ المدية: ص13؛ تلمسان: ص11–12. '
+             'هذه مقارنة بالملحق الذي أحال إليه الحقل المنشور، لا إثباتاً لاستمرار الحكم دون تعديلات لاحقة.', '',
              'الخلل في `seat_match`: يبدأ المقطع عند مؤشر البحث السابق (`ptr`) بدلاً من موضع المقر الحالي (`idx`). '
              'فتنزاح البلديات التالية للمقر إلى المجموعة المجاورة، مع بقاء المجموع والتفرد صحيحين. '
              'الاختبارات السابقة أثبتت البنية وإعادة الإنتاج، لا صحة جميع حدود خلايا الجدول.', '',
-             f"ثُبتت **{report['issues'][0]['confirmed_count']} إسنادات مخالفة** في الصفحتين المقروءتين. "
+             f"ثُبتت **{report['issues'][0]['confirmed_count']} إسنادات مخالفة** في الصفحات المقروءة. "
              'الإصلاح التالي مرشح موثق للمراجعة، وليس استبدالاً صامتاً ولا شهادة بسريان جميع الإسنادات حتى 2026.', '',
              '| البلدية | الرمز | في الإصدار | في خلية الملحق المشار إليه |', '|---|---|---|---|']
     for row in report['comparisons']:
@@ -182,10 +211,12 @@ def render(report, packets):
         source = packet['source']
         lines += [f"### {packet['packet_id']}", '',
                   f"[صفحة الدليل](../../{source['evidence_image']}) · [PDF](../../{source['file']}#page={source['pdf_page']})", '',
-                  '| صف الجدول | المقر كما قرئ | البلديات: رمز التتبع / الاسم المطبوع |', '|---|---|---|']
+                  '| صف الحزمة | صفحة PDF / صف المصدر | المقر كما قرئ | البلديات: رمز التتبع / الاسم المطبوع |', '|---|---|---|---|']
         for group in packet['groups']:
             members = '؛ '.join(f"{c['code']} {c['name_printed']}" for c in group['communes'])
-            lines.append(f"| {group['table_row']} | {group['seat_printed']} | {members} |")
+            basis = group.get('basis', source)
+            locator = basis.get('locator', f"row:{group['table_row']}")
+            lines.append(f"| {group['table_row']} | [ص{basis['pdf_page']}](../../{basis['evidence_image']}) / `{locator}` | {group['seat_printed']} | {members} |")
     lines += ['', '## ما تغير وما لم يتغير', '',
               '- `release-status.json` تحذير مستقل مرتبط ببصمة المرجع؛ لا إعادة كتابة لأي ملف تحت `releases/2026.1/`.',
               '- صحح مؤشر بداية المجموعة في المحلل، وصار يرفض المقر المفقود أو الملتبس أو البلديات الافتتاحية غير المسندة، '
@@ -205,7 +236,7 @@ def render(report, packets):
               'python tools/build_release.py --check  # يثبت عدم تعديل الإصدار', '```', '',
               'نجاح CI يعني نجاح فحوص الاتساق والحجب، لا أن الإصدار أصبح جاهزاً للإنتاج.', '',
               '## التالي', '',
-              '1. مراجعة مستقلة للصفحتين والربط بالرموز.',
+              '1. مراجعة مستقلة لجميع حزم القراءة والربط بالرموز.',
               '2. استكمال سلسلة تعديلات 91-306 لوهران وتوثيق الاستمرار دون الاستدلال بالصمت وحده.',
               '3. استخراج بقية ملحقي 2021/2026 وفق حدود الخلايا وتدقيق الاستثناءات، لا ترقيع أعداد المجموع.',
               '4. إنشاء إصدار مصحح جديد بفرق معلن؛ يبقى 2026.1 محفوظاً مع تحذيره. '

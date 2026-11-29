@@ -41,20 +41,22 @@ class DairaReviewTests(unittest.TestCase):
         for packet in self.packets:
             Draft202012Validator(schema).validate(packet)
             rows = review.validate_packet(packet, self.reference, self.legacy)
-            expected = {'01': 16, '31': 26, '03': 12}[packet['wilaya_code']]
+            expected = {'01': 16, '31': 26, '03': 12, '05': 53, '26': 43, '13': 49}[packet['wilaya_code']]
             self.assertEqual(len(rows), expected)
             self.assertEqual(len({r['code'] for r in rows}), expected)
             self.assertTrue(all(r['current_assignment_grade'] is None for r in rows))
             self.assertTrue(packet['independent_review_pending'])
             self.assertEqual(packet['continuity_status'], 'pending_later_amendment_search')
 
-    def test_fifteen_confirmed_conflicts_are_explicit_not_silently_fixed(self):
+    def test_confirmed_conflicts_are_explicit_not_silently_fixed(self):
         issue = self.advisory['issues'][0]
         expected = {'0102', '0106', '0113', '0114', '0118', '0119', '0121', '0122', '0126',
                     '0303', '0305', '0308', '0309', '0318', '0323'}
-        self.assertEqual(set(issue['confirmed_codes']), expected)
-        self.assertEqual(issue['confirmed_count'], 15)
-        self.assertEqual(issue['confirmed_by_packet'], {'adrar_2021_fr': 9, 'laghouat_2026_fr': 6})
+        self.assertTrue(expected <= set(issue['confirmed_codes']))
+        self.assertEqual(len(set(issue['confirmed_codes'])), 103)
+        self.assertEqual(issue['confirmed_count'], 103)
+        self.assertEqual(issue['confirmed_by_packet'], {'adrar_2021_fr': 9, 'laghouat_2026_fr': 6,
+                         'batna_2026_fr': 33, 'medea_2026_fr': 28, 'tlemcen_2026_fr': 27})
         self.assertEqual(self.reference['communes']['0122']['daira']['value'], 'Fenoghil')
         row = next(r for r in self.report['comparisons'] if r['code'] == '0122')
         self.assertEqual(row['reviewed_seat'], 'Adrar')
@@ -63,6 +65,44 @@ class DairaReviewTests(unittest.TestCase):
         self.assertEqual(self.advisory['affected_fields'], ['daira'])
         self.assertEqual(self.advisory['production_readiness'], 'blocked')
         self.assertEqual(self.report['current_grade_promotions'], 0)
+
+    def test_tlemcen_continuation_uses_group_page_not_packet_first_page(self):
+        rows = [r for r in self.report['comparisons'] if r['packet_id'] == 'tlemcen_2026_fr']
+        self.assertEqual(len(rows), 49)
+        self.assertEqual({r['pdf_page'] for r in rows}, {11, 12})
+        remchi = next(r for r in rows if r['code'] == '1304')
+        self.assertEqual(remchi['reviewed_seat'], 'Remchi')
+        self.assertEqual(remchi['pdf_page'], 12)
+        self.assertEqual(remchi['printed_page'], 12)
+        self.assertEqual(remchi['source_locator'], 'table:2026:12:1/row:1')
+        self.assertTrue(remchi['evidence_image'].endswith('p12.png'))
+        # Singleton Sebdou must not acquire its neighbour's trailing members.
+        packet = next(p for p in self.packets if p['wilaya_code'] == '13')
+        group = next(g for g in packet['groups'] if g['seat_printed'] == 'Sebdou')
+        self.assertEqual([c['code'] for c in group['communes']], ['1335'])
+        invalid = copy.deepcopy(packet)
+        invalid['groups'][5]['basis']['evidence_image'] = 'evidence/dairas/unknown.png'
+        with self.assertRaisesRegex(ValueError, 'evidence image'):
+            review.validate_packet(invalid, self.reference, self.legacy)
+
+    def test_new_crosswalks_use_explicit_official_name_history_not_legacy_daira(self):
+        for packet in self.packets:
+            if packet['wilaya_code'] not in ('05', '26', '13'):
+                continue
+            for group in packet['groups']:
+                self.assertIn('basis', group)
+                for commune in group['communes']:
+                    self.assertEqual(commune['identity_basis']['final_code'], commune['code'])
+            invalid = copy.deepcopy(packet)
+            invalid['groups'][0]['communes'][0]['identity_basis']['basis'][0]['locator'] = 'fabricated'
+            with self.assertRaisesRegex(ValueError, 'Identity basis'):
+                review.validate_packet(invalid, self.reference, self.legacy)
+        packet = next(p for p in self.packets if p['wilaya_code'] == '26')
+        azizia = next(c for g in packet['groups'] for c in g['communes'] if c['code'] == '2636')
+        self.assertEqual(azizia['name_printed'], 'El Azizia')
+        self.assertEqual(azizia['identity_basis']['method'], 'earlier_stage_name_normalized')
+        self.assertEqual(azizia['identity_basis']['basis'][0]['file'], 'data/raw/1985/F1985044.pdf')
+        self.assertEqual(azizia['identity_basis']['basis'][0]['locator'], 'commune:2636')
 
     def test_oran_is_historical_only_even_when_memberships_agree(self):
         summary = next(p for p in self.report['packets'] if p['wilaya_code'] == '31')
@@ -137,7 +177,7 @@ class DairaReviewTests(unittest.TestCase):
         command = [sys.executable, str(ROOT / 'tools/check_release_readiness.py')]
         production = subprocess.run(command, capture_output=True, text=True, cwd=ROOT)
         self.assertEqual(production.returncode, 2)
-        self.assertEqual(json.loads(production.stdout)['issues'][0]['confirmed_count'], 15)
+        self.assertEqual(json.loads(production.stdout)['issues'][0]['confirmed_count'], 103)
         ci = subprocess.run(command + ['--expect-blocked'], capture_output=True, text=True, cwd=ROOT)
         self.assertEqual(ci.returncode, 0)
         self.assertEqual(json.loads(ci.stdout)['production_readiness'], 'blocked')
@@ -185,7 +225,7 @@ class DairaReviewTests(unittest.TestCase):
             expected, name = line.split('  ')
             self.assertEqual(hashlib.sha256(self.files[name]).hexdigest(), expected)
         rows = list(csv.DictReader(io.StringIO(self.files['comparisons.csv'].decode())))
-        self.assertEqual(len(rows), 54)
+        self.assertEqual(len(rows), 199)
         self.assertTrue(all(r['disclaimer'] == self.reference['disclaimer'] for r in rows))
         self.assertEqual(hashlib.sha256((ROOT / 'releases/2026.1/reference.json').read_bytes()).hexdigest(),
                          self.report['reference_sha256'])

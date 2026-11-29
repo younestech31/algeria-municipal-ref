@@ -4,13 +4,13 @@
 
 إعادة بناء من الجريدة الرسمية حتى التقسيم الإداري المؤرّخ 05/05/2026 (ج.ر 58). ليست نشراً حكومياً موحّداً. الحقول من الدرجة secondary ليست تسمية رسمية.
 
-## تعارضات موثقة بصرياً في أدرار والأغواط
+## تعارضات موثقة بصرياً — مراجعة مستقلة معلقة
 
-أدرار: ج.ر 38/2021، صفحة PDF 8 (9 إسنادات). الأغواط: ج.ر 52/2026، صفحة PDF 10 (6 إسنادات).
+أدرار: ج.ر 38/2021، ص8. الأغواط وباتنة: ج.ر 52/2026، ص10؛ المدية: ص13؛ تلمسان: ص11–12. هذه مقارنة بالملحق الذي أحال إليه الحقل المنشور، لا إثباتاً لاستمرار الحكم دون تعديلات لاحقة.
 
 الخلل في `seat_match`: يبدأ المقطع عند مؤشر البحث السابق (`ptr`) بدلاً من موضع المقر الحالي (`idx`). فتنزاح البلديات التالية للمقر إلى المجموعة المجاورة، مع بقاء المجموع والتفرد صحيحين. الاختبارات السابقة أثبتت البنية وإعادة الإنتاج، لا صحة جميع حدود خلايا الجدول.
 
-ثُبتت **15 إسنادات مخالفة** في الصفحتين المقروءتين. الإصلاح التالي مرشح موثق للمراجعة، وليس استبدالاً صامتاً ولا شهادة بسريان جميع الإسنادات حتى 2026.
+ثُبتت **103 إسنادات مخالفة** في الصفحات المقروءة. الإصلاح التالي مرشح موثق للمراجعة، وليس استبدالاً صامتاً ولا شهادة بسريان جميع الإسنادات حتى 2026.
 
 | البلدية | الرمز | في الإصدار | في خلية الملحق المشار إليه |
 |---|---|---|---|
@@ -29,6 +29,94 @@
 | Tadjemout | 0308 | Hassi R’Mel | Aïn Madhi |
 | Tadjrouna | 0318 | Hassi R’Mel | Aïn Madhi |
 | Hassi Delaa | 0305 | Sidi Makhlouf | Hassi R’Mel |
+| Oued Chaaba | 0537 | Ras El Aïoun | Batna |
+| Fesdis | 0523 | Ras El Aïoun | Batna |
+| Gosbat | 0539 | Ain Touta | Ras El Aïoun |
+| Guigba | 0510 | Ain Touta | Ras El Aïoun |
+| Ouled Sellem | 0520 | Ain Touta | Ras El Aïoun |
+| Rahbat | 0525 | Ain Touta | Ras El Aïoun |
+| Talkhamt | 0534 | Ain Touta | Ras El Aïoun |
+| Ouled Aouf | 0540 | Merouana | Ain Touta |
+| Maafa | 0503 | Merouana | Ain Touta |
+| Béni Fédhala El Hakania | 0532 | Merouana | Ain Touta |
+| Hidoussa | 0546 | N’Gaous | Merouana |
+| Ksar Belezma | 0528 | N’Gaous | Merouana |
+| Oued El Ma | 0533 | N’Gaous | Merouana |
+| Boumagueur | 0541 | Seriana | N’Gaous |
+| Sefiane | 0524 | Seriana | N’Gaous |
+| Lazrou | 0558 | Elmadher | Seriana |
+| Zana El Beïda | 0554 | Elmadher | Seriana |
+| Boumia | 0559 | Tazoult | Elmadher |
+| Aïn Yagout | 0522 | Tazoult | Elmadher |
+| Djerma | 0513 | Tazoult | Elmadher |
+| Ouyoun El Assafir | 0512 | Teniet El Abed | Tazoult |
+| Chir | 0552 | Arris | Teniet El Abed |
+| Oued Taga | 0548 | Arris | Teniet El Abed |
+| Tighanimine | 0526 | Timgad | Arris |
+| Ouled Fadel | 0549 | Chemora | Timgad |
+| Boulhilat | 0560 | Aïn Djasser | Chemora |
+| El Hassi | 0557 | T’Kout | Aïn Djasser |
+| Ghassira | 0502 | Bouzina | T’Kout |
+| Kimmel | 0517 | Bouzina | T’Kout |
+| Larbaa | 0561 | Menaa | Bouzina |
+| Tigherghar | 0521 | Ichmoul | Menaa |
+| Foum Toub | 0531 | Ouled Si Slimane | Ichmoul |
+| Inoughissene | 0511 | Ouled Si Slimane | Ichmoul |
+| Draa Essamar | 2654 | Ouzera | Médéa |
+| Tamezguida | 2615 | Ouzera | Médéa |
+| El Hamdania | 2616 | Berrouaghia | Ouzera |
+| Tizi Mahdi | 2613 | Berrouaghia | Ouzera |
+| Benchicao | 2630 | Berrouaghia | Ouzera |
+| Ouled Deïde | 2606 | El Omaria | Berrouaghia |
+| Rebaïa | 2620 | El Omaria | Berrouaghia |
+| Ouled Brahim | 2612 | Tablat | El Omaria |
+| Baata | 2624 | Tablat | El Omaria |
+| Deux Bassins | 2653 | Béni Slimane | Tablat |
+| Mezghenna | 2611 | Béni Slimane | Tablat |
+| Aïssaouia | 2605 | Béni Slimane | Tablat |
+| Sidi Errabie | 2655 | Si Mahdjoub | Béni Slimane |
+| Bouskène | 2619 | Si Mahdjoub | Béni Slimane |
+| Ouled Bouachra | 2627 | Seghouane | Si Mahdjoub |
+| Bouaïchoune | 2659 | Seghouane | Si Mahdjoub |
+| Zoubiria | 2634 | El Azizia | Seghouane |
+| Eddouair | 2645 | El Azizia | Seghouane |
+| Medjebar | 2662 | El Azizia | Seghouane |
+| Meghraoua | 2639 | Souagui | El Azizia |
+| Mihoub | 2650 | Souagui | El Azizia |
+| Sidi Ziane | 2614 | Ouamri | Souagui |
+| Sidi Zahar | 2628 | Ouamri | Souagui |
+| Djouab | 2637 | Ouamri | Souagui |
+| Oued Harbil | 2629 | El Guelb El Kebir | Ouamri |
+| Hannacha | 2660 | El Guelb El Kebir | Ouamri |
+| Sedraïa | 2661 | Sidi Naamane | El Guelb El Kebir |
+| Bir Ben Abed | 2656 | Sidi Naamane | El Guelb El Kebir |
+| Hammam Boughrara | 1328 | Ghazaouet | Maghnia |
+| Dar Yaghmouracène | 1319 | Sabra | Ghazaouet |
+| Souahlia | 1329 | Sabra | Ghazaouet |
+| Tianet | 1345 | Sabra | Ghazaouet |
+| Bouhlou | 1347 | Nédroma | Sabra |
+| Aïn Youcef | 1315 | Sebdou | Remchi |
+| Beni Ouarsous | 1336 | Sebdou | Remchi |
+| Sebaa Chioukh | 1322 | Sebdou | Remchi |
+| El Fehoul | 1305 | Sebdou | Remchi |
+| Souani | 1308 | Mansourah | Bab El Assa |
+| Souk Thlata | 1333 | Mansourah | Bab El Assa |
+| Tirni Béni Hediel | 1323 | Ouled Mimoun | Mansourah |
+| Aïn Ghoraba | 1349 | Ouled Mimoun | Mansourah |
+| Béni Mester | 1302 | Ouled Mimoun | Mansourah |
+| Béni Semiel | 1352 | Chetouane | Ouled Mimoun |
+| Oued Lakhdar | 1311 | Chetouane | Ouled Mimoun |
+| Aïn Fezza | 1312 | Honaïne | Chetouane |
+| Amieur | 1314 | Honaïne | Chetouane |
+| Béni Khellad | 1348 | Béni Snous | Honaïne |
+| Azaïls | 1321 | Béni Boussaïd | Béni Snous |
+| Béni Bahdel | 1342 | Béni Boussaïd | Béni Snous |
+| Sidi Medjahed | 1337 | Marsa Ben M’Hidi | Béni Boussaïd |
+| Msirda Fouaga | 1330 | Fellaoucène | Marsa Ben M’Hidi |
+| Ain Kebira | 1353 | Ain Tallout | Fellaoucène |
+| Ain Fetah | 1331 | Ain Tallout | Fellaoucène |
+| Ain Nehala | 1325 | Bensekrane | Ain Tallout |
+| Sidi Abdelli | 1334 | Hennaya | Bensekrane |
 
 ## تجربة وهران — ج.ر 41/1991، صفحة PDF 21 / مطبوعة 1311
 
@@ -40,40 +128,108 @@
 
 [صفحة الدليل](../../evidence/dairas/adrar-2021/F2021038-p08.png) · [PDF](../../data/raw/2021/F2021038.pdf#page=8)
 
-| صف الجدول | المقر كما قرئ | البلديات: رمز التتبع / الاسم المطبوع |
-|---|---|---|
-| 1 | Adrar | 0101 Adrar؛ 0122 Bouda؛ 0121 Ouled Ahmed Timmi |
-| 2 | Fenoghil | 0115 Fenoghil؛ 0102 Tamast؛ 0114 Tamantit |
-| 3 | Reggane | 0104 Reggane؛ 0118 Sali |
-| 4 | Aoulef | 0112 Aoulef؛ 0113 Timekten؛ 0106 Tit؛ 0119 Akabli |
-| 5 | Tsabit | 0108 Tsabit؛ 0126 Sebaâ |
-| 6 | Zaouiet Kounta | 0111 Zaouiet Kounta؛ 0105 In Zghmir |
+| صف الحزمة | صفحة PDF / صف المصدر | المقر كما قرئ | البلديات: رمز التتبع / الاسم المطبوع |
+|---|---|---|---|
+| 1 | [ص8](../../evidence/dairas/adrar-2021/F2021038-p08.png) / `wilaya:01/right-column/upper-table` | Adrar | 0101 Adrar؛ 0122 Bouda؛ 0121 Ouled Ahmed Timmi |
+| 2 | [ص8](../../evidence/dairas/adrar-2021/F2021038-p08.png) / `wilaya:01/right-column/upper-table` | Fenoghil | 0115 Fenoghil؛ 0102 Tamast؛ 0114 Tamantit |
+| 3 | [ص8](../../evidence/dairas/adrar-2021/F2021038-p08.png) / `wilaya:01/right-column/upper-table` | Reggane | 0104 Reggane؛ 0118 Sali |
+| 4 | [ص8](../../evidence/dairas/adrar-2021/F2021038-p08.png) / `wilaya:01/right-column/upper-table` | Aoulef | 0112 Aoulef؛ 0113 Timekten؛ 0106 Tit؛ 0119 Akabli |
+| 5 | [ص8](../../evidence/dairas/adrar-2021/F2021038-p08.png) / `wilaya:01/right-column/upper-table` | Tsabit | 0108 Tsabit؛ 0126 Sebaâ |
+| 6 | [ص8](../../evidence/dairas/adrar-2021/F2021038-p08.png) / `wilaya:01/right-column/upper-table` | Zaouiet Kounta | 0111 Zaouiet Kounta؛ 0105 In Zghmir |
 ### oran_1991_fr
 
 [صفحة الدليل](../../evidence/dairas/oran-1991/F1991041-p21.png) · [PDF](../../data/raw/1991/F1991041.pdf#page=21)
 
-| صف الجدول | المقر كما قرئ | البلديات: رمز التتبع / الاسم المطبوع |
-|---|---|---|
-| 1 | ES SENIA | 3105 Es Senia؛ 3117 El Kerma؛ 3113 Sidi Chahmi |
-| 2 | AIN TURK | 3109 Aïn Turk؛ 3115 Mers El Kebir؛ 3116 Bousfer؛ 3110 El Ançar |
-| 3 | ARZEW | 3106 Arzew؛ 3122 Sidi Benyebka |
-| 4 | BOUTLETIS | 3124 Boutlelis؛ 3125 Aïn El Karma؛ 3123 Misserghin |
-| 5 | BETHIOUA | 3107 Bethioua؛ 3108 Mersa El Hadjadj؛ 3126 Aïn Biya |
-| 6 | GDYEL | 3102 Gdyel؛ 3121 Hassi Mefsoukh؛ 3120 Ben Freha |
-| 7 | OUED TLELAT | 3111 Oued Tlelat؛ 3112 Tafraoui؛ 3118 El Braya؛ 3114 Boufatis |
-| 8 | BIR EL DJIR | 3103 Bir El Djir؛ 3104 Hassi Bounif؛ 3119 Hassi Benokba |
-| 9 | ORAN | 3101 Oran |
+| صف الحزمة | صفحة PDF / صف المصدر | المقر كما قرئ | البلديات: رمز التتبع / الاسم المطبوع |
+|---|---|---|---|
+| 1 | [ص21](../../evidence/dairas/oran-1991/F1991041-p21.png) / `wilaya:31/left-column` | ES SENIA | 3105 Es Senia؛ 3117 El Kerma؛ 3113 Sidi Chahmi |
+| 2 | [ص21](../../evidence/dairas/oran-1991/F1991041-p21.png) / `wilaya:31/left-column` | AIN TURK | 3109 Aïn Turk؛ 3115 Mers El Kebir؛ 3116 Bousfer؛ 3110 El Ançar |
+| 3 | [ص21](../../evidence/dairas/oran-1991/F1991041-p21.png) / `wilaya:31/left-column` | ARZEW | 3106 Arzew؛ 3122 Sidi Benyebka |
+| 4 | [ص21](../../evidence/dairas/oran-1991/F1991041-p21.png) / `wilaya:31/left-column` | BOUTLETIS | 3124 Boutlelis؛ 3125 Aïn El Karma؛ 3123 Misserghin |
+| 5 | [ص21](../../evidence/dairas/oran-1991/F1991041-p21.png) / `wilaya:31/left-column` | BETHIOUA | 3107 Bethioua؛ 3108 Mersa El Hadjadj؛ 3126 Aïn Biya |
+| 6 | [ص21](../../evidence/dairas/oran-1991/F1991041-p21.png) / `wilaya:31/left-column` | GDYEL | 3102 Gdyel؛ 3121 Hassi Mefsoukh؛ 3120 Ben Freha |
+| 7 | [ص21](../../evidence/dairas/oran-1991/F1991041-p21.png) / `wilaya:31/left-column` | OUED TLELAT | 3111 Oued Tlelat؛ 3112 Tafraoui؛ 3118 El Braya؛ 3114 Boufatis |
+| 8 | [ص21](../../evidence/dairas/oran-1991/F1991041-p21.png) / `wilaya:31/left-column` | BIR EL DJIR | 3103 Bir El Djir؛ 3104 Hassi Bounif؛ 3119 Hassi Benokba |
+| 9 | [ص21](../../evidence/dairas/oran-1991/F1991041-p21.png) / `wilaya:31/left-column` | ORAN | 3101 Oran |
 ### laghouat_2026_fr
 
 [صفحة الدليل](../../evidence/dairas/laghouat-2026/F2026052-p10.png) · [PDF](../../data/raw/2026/F2026052.pdf#page=10)
 
-| صف الجدول | المقر كما قرئ | البلديات: رمز التتبع / الاسم المطبوع |
-|---|---|---|
-| 1 | Laghouat | 0301 Laghouat |
-| 2 | Ksar El Hirane | 0302 Ksar El Hirane؛ 0303 Benacer Benchohra |
-| 3 | Aïn Madhi | 0307 Aïn Madhi؛ 0309 Kheneg؛ 0323 El Haouita؛ 0308 Tadjemout؛ 0318 Tadjrouna |
-| 4 | Hassi R’Mel | 0306 Hassi R'Mel؛ 0305 Hassi Delaa |
-| 5 | Sidi Makhlouf | 0304 Sidi Makhlouf؛ 0320 El Assafia |
+| صف الحزمة | صفحة PDF / صف المصدر | المقر كما قرئ | البلديات: رمز التتبع / الاسم المطبوع |
+|---|---|---|---|
+| 1 | [ص10](../../evidence/dairas/laghouat-2026/F2026052-p10.png) / `wilaya:03/left-column/upper-table` | Laghouat | 0301 Laghouat |
+| 2 | [ص10](../../evidence/dairas/laghouat-2026/F2026052-p10.png) / `wilaya:03/left-column/upper-table` | Ksar El Hirane | 0302 Ksar El Hirane؛ 0303 Benacer Benchohra |
+| 3 | [ص10](../../evidence/dairas/laghouat-2026/F2026052-p10.png) / `wilaya:03/left-column/upper-table` | Aïn Madhi | 0307 Aïn Madhi؛ 0309 Kheneg؛ 0323 El Haouita؛ 0308 Tadjemout؛ 0318 Tadjrouna |
+| 4 | [ص10](../../evidence/dairas/laghouat-2026/F2026052-p10.png) / `wilaya:03/left-column/upper-table` | Hassi R’Mel | 0306 Hassi R'Mel؛ 0305 Hassi Delaa |
+| 5 | [ص10](../../evidence/dairas/laghouat-2026/F2026052-p10.png) / `wilaya:03/left-column/upper-table` | Sidi Makhlouf | 0304 Sidi Makhlouf؛ 0320 El Assafia |
+### batna_2026_fr
+
+[صفحة الدليل](../../evidence/dairas/laghouat-2026/F2026052-p10.png) · [PDF](../../data/raw/2026/F2026052.pdf#page=10)
+
+| صف الحزمة | صفحة PDF / صف المصدر | المقر كما قرئ | البلديات: رمز التتبع / الاسم المطبوع |
+|---|---|---|---|
+| 1 | [ص10](../../evidence/dairas/laghouat-2026/F2026052-p10.png) / `table:2026:10:2/row:1` | Batna | 0501 Batna؛ 0537 Oued Chaaba؛ 0523 Fesdis |
+| 2 | [ص10](../../evidence/dairas/laghouat-2026/F2026052-p10.png) / `table:2026:10:2/row:2` | Ras El Aïoun | 0551 Ras El Aïoun؛ 0539 Gosbat؛ 0510 Guigba؛ 0520 Ouled Sellem؛ 0525 Rahbat؛ 0534 Talkhamt |
+| 3 | [ص10](../../evidence/dairas/laghouat-2026/F2026052-p10.png) / `table:2026:10:2/row:3` | Ain Touta | 0545 Aïn Touta؛ 0540 Ouled Aouf؛ 0503 Maafa؛ 0532 Béni Fédhala El Hakania |
+| 4 | [ص10](../../evidence/dairas/laghouat-2026/F2026052-p10.png) / `table:2026:10:3/row:1` | Merouana | 0504 Merouana؛ 0546 Hidoussa؛ 0528 Ksar Belezma؛ 0533 Oued El Ma |
+| 5 | [ص10](../../evidence/dairas/laghouat-2026/F2026052-p10.png) / `table:2026:10:3/row:2` | N’Gaous | 0509 N’Gaous؛ 0541 Boumagueur؛ 0524 Sefiane |
+| 6 | [ص10](../../evidence/dairas/laghouat-2026/F2026052-p10.png) / `table:2026:10:3/row:3` | Seriana | 0505 Seriana؛ 0558 Lazrou؛ 0554 Zana El Beïda |
+| 7 | [ص10](../../evidence/dairas/laghouat-2026/F2026052-p10.png) / `table:2026:10:3/row:4` | Elmadher | 0507 Elmadher؛ 0559 Boumia؛ 0522 Aïn Yagout؛ 0513 Djerma |
+| 8 | [ص10](../../evidence/dairas/laghouat-2026/F2026052-p10.png) / `table:2026:10:3/row:5` | Tazoult | 0508 Tazoult؛ 0512 Ouyoun El Assafir |
+| 9 | [ص10](../../evidence/dairas/laghouat-2026/F2026052-p10.png) / `table:2026:10:3/row:6` | Teniet El Abed | 0547 Teniet El Abed؛ 0552 Chir؛ 0548 Oued Taga |
+| 10 | [ص10](../../evidence/dairas/laghouat-2026/F2026052-p10.png) / `table:2026:10:3/row:7` | Arris | 0516 Arris؛ 0526 Tighanimine |
+| 11 | [ص10](../../evidence/dairas/laghouat-2026/F2026052-p10.png) / `table:2026:10:3/row:8` | Timgad | 0550 Timgad؛ 0549 Ouled Fadel |
+| 12 | [ص10](../../evidence/dairas/laghouat-2026/F2026052-p10.png) / `table:2026:10:3/row:9` | Chemora | 0536 Chemora؛ 0560 Boulhilat |
+| 13 | [ص10](../../evidence/dairas/laghouat-2026/F2026052-p10.png) / `table:2026:10:3/row:10` | Aïn Djasser | 0519 Aïn Djasser؛ 0557 El Hassi |
+| 14 | [ص10](../../evidence/dairas/laghouat-2026/F2026052-p10.png) / `table:2026:10:3/row:11` | T’Kout | 0544 T’Kout؛ 0502 Ghassira؛ 0517 Kimmel |
+| 15 | [ص10](../../evidence/dairas/laghouat-2026/F2026052-p10.png) / `table:2026:10:3/row:12` | Bouzina | 0535 Bouzina؛ 0561 Larbaa |
+| 16 | [ص10](../../evidence/dairas/laghouat-2026/F2026052-p10.png) / `table:2026:10:3/row:13` | Menaa | 0506 Menaa؛ 0521 Tigherghar |
+| 17 | [ص10](../../evidence/dairas/laghouat-2026/F2026052-p10.png) / `table:2026:10:3/row:14` | Ichmoul | 0530 Ichmoul؛ 0531 Foum Toub؛ 0511 Inoughissene |
+| 18 | [ص10](../../evidence/dairas/laghouat-2026/F2026052-p10.png) / `table:2026:10:3/row:15` | Ouled Si Slimane | 0553 Ouled Si Slimane؛ 0527 Lemsane؛ 0538 Taxlent |
+### medea_2026_fr
+
+[صفحة الدليل](../../evidence/dairas/batch-2026/F2026052-p13.png) · [PDF](../../data/raw/2026/F2026052.pdf#page=13)
+
+| صف الحزمة | صفحة PDF / صف المصدر | المقر كما قرئ | البلديات: رمز التتبع / الاسم المطبوع |
+|---|---|---|---|
+| 1 | [ص13](../../evidence/dairas/batch-2026/F2026052-p13.png) / `table:2026:13:2/row:1` | Médéa | 2601 Médéa؛ 2654 Draa Essamar؛ 2615 Tamezguida |
+| 2 | [ص13](../../evidence/dairas/batch-2026/F2026052-p13.png) / `table:2026:13:2/row:2` | Ouzera | 2602 Ouzera؛ 2616 El Hamdania؛ 2613 Tizi Mahdi؛ 2630 Benchicao |
+| 3 | [ص13](../../evidence/dairas/batch-2026/F2026052-p13.png) / `table:2026:13:2/row:3` | Berrouaghia | 2647 Berrouaghia؛ 2606 Ouled Deïde؛ 2620 Rebaïa |
+| 4 | [ص13](../../evidence/dairas/batch-2026/F2026052-p13.png) / `table:2026:13:3/row:1` | El Omaria | 2607 El Omaria؛ 2612 Ouled Brahim؛ 2624 Baata |
+| 5 | [ص13](../../evidence/dairas/batch-2026/F2026052-p13.png) / `table:2026:13:3/row:2` | Tablat | 2652 Tablat؛ 2653 Deux Bassins؛ 2611 Mezghenna؛ 2605 Aïssaouia |
+| 6 | [ص13](../../evidence/dairas/batch-2026/F2026052-p13.png) / `table:2026:13:3/row:3` | Béni Slimane | 2646 Béni Slimane؛ 2655 Sidi Errabie؛ 2619 Bouskène |
+| 7 | [ص13](../../evidence/dairas/batch-2026/F2026052-p13.png) / `table:2026:13:3/row:4` | Si Mahdjoub | 2644 Si Mahdjoub؛ 2627 Ouled Bouachra؛ 2659 Bouaïchoune |
+| 8 | [ص13](../../evidence/dairas/batch-2026/F2026052-p13.png) / `table:2026:13:3/row:5` | Seghouane | 2648 Seghouane؛ 2634 Zoubiria؛ 2645 Eddouair؛ 2662 Medjebar |
+| 9 | [ص13](../../evidence/dairas/batch-2026/F2026052-p13.png) / `table:2026:13:3/row:6` | El Azizia | 2636 El Azizia؛ 2639 Meghraoua؛ 2650 Mihoub |
+| 10 | [ص13](../../evidence/dairas/batch-2026/F2026052-p13.png) / `table:2026:13:3/row:7` | Souagui | 2633 Souagui؛ 2614 Sidi Ziane؛ 2628 Sidi Zahar؛ 2637 Djouab |
+| 11 | [ص13](../../evidence/dairas/batch-2026/F2026052-p13.png) / `table:2026:13:3/row:8` | Ouamri | 2643 Ouamri؛ 2629 Oued Harbil؛ 2660 Hannacha |
+| 12 | [ص13](../../evidence/dairas/batch-2026/F2026052-p13.png) / `table:2026:13:3/row:9` | El Guelb El Kebir | 2609 EL Guelb El Kebir؛ 2661 Sedraïa؛ 2656 Bir Ben Abed |
+| 13 | [ص13](../../evidence/dairas/batch-2026/F2026052-p13.png) / `table:2026:13:3/row:10` | Sidi Naamane | 2626 Sidi Naamane؛ 2621 Bouchrahil؛ 2663 Khamsa Djoumaa |
+### tlemcen_2026_fr
+
+[صفحة الدليل](../../evidence/dairas/batch-2026/F2026052-p11.png) · [PDF](../../data/raw/2026/F2026052.pdf#page=11)
+
+| صف الحزمة | صفحة PDF / صف المصدر | المقر كما قرئ | البلديات: رمز التتبع / الاسم المطبوع |
+|---|---|---|---|
+| 1 | [ص11](../../evidence/dairas/batch-2026/F2026052-p11.png) / `table:2026:11:4/row:1` | Tlemcen | 1301 Tlemcen |
+| 2 | [ص11](../../evidence/dairas/batch-2026/F2026052-p11.png) / `table:2026:11:4/row:2` | Maghnia | 1327 Maghnia؛ 1328 Hammam Boughrara |
+| 3 | [ص11](../../evidence/dairas/batch-2026/F2026052-p11.png) / `table:2026:11:4/row:3` | Ghazaouet | 1307 Ghazaouet؛ 1319 Dar Yaghmouracène؛ 1329 Souahlia؛ 1345 Tianet |
+| 4 | [ص11](../../evidence/dairas/batch-2026/F2026052-p11.png) / `table:2026:11:4/row:4` | Sabra | 1306 Sabra؛ 1347 Bouhlou |
+| 5 | [ص11](../../evidence/dairas/batch-2026/F2026052-p11.png) / `table:2026:11:4/row:5` | Nédroma | 1340 Nédroma؛ 1309 Djebala |
+| 6 | [ص12](../../evidence/dairas/batch-2026/F2026052-p12.png) / `table:2026:12:1/row:1` | Remchi | 1304 Remchi؛ 1315 Aïn Youcef؛ 1336 Beni Ouarsous؛ 1322 Sebaa Chioukh؛ 1305 El Fehoul |
+| 7 | [ص12](../../evidence/dairas/batch-2026/F2026052-p12.png) / `table:2026:12:1/row:2` | Sebdou | 1335 Sebdou |
+| 8 | [ص12](../../evidence/dairas/batch-2026/F2026052-p12.png) / `table:2026:12:1/row:3` | Bab El Assa | 1318 Bab El Assa؛ 1308 Souani؛ 1333 Souk Thlata |
+| 9 | [ص12](../../evidence/dairas/batch-2026/F2026052-p12.png) / `table:2026:12:1/row:4` | Mansourah | 1351 Mansourah؛ 1323 Tirni Béni Hediel؛ 1349 Aïn Ghoraba؛ 1302 Béni Mester |
+| 10 | [ص12](../../evidence/dairas/batch-2026/F2026052-p12.png) / `table:2026:12:1/row:5` | Ouled Mimoun | 1313 Ouled Mimoun؛ 1352 Béni Semiel؛ 1311 Oued Lakhdar |
+| 11 | [ص12](../../evidence/dairas/batch-2026/F2026052-p12.png) / `table:2026:12:1/row:6` | Chetouane | 1350 Chetouane؛ 1312 Aïn Fezza؛ 1314 Amieur |
+| 12 | [ص12](../../evidence/dairas/batch-2026/F2026052-p12.png) / `table:2026:12:1/row:7` | Honaïne | 1344 Honaïne؛ 1348 Béni Khellad |
+| 13 | [ص12](../../evidence/dairas/batch-2026/F2026052-p12.png) / `table:2026:12:1/row:8` | Béni Snous | 1317 Béni Snous؛ 1321 Azaïls؛ 1342 Béni Bahdel |
+| 14 | [ص12](../../evidence/dairas/batch-2026/F2026052-p12.png) / `table:2026:12:1/row:9` | Béni Boussaïd | 1338 Béni Boussaïd؛ 1337 Sidi Medjahed |
+| 15 | [ص12](../../evidence/dairas/batch-2026/F2026052-p12.png) / `table:2026:12:1/row:10` | Marsa Ben M’Hidi | 1339 Marsa Ben M’Hidi؛ 1330 Msirda Fouaga |
+| 16 | [ص12](../../evidence/dairas/batch-2026/F2026052-p12.png) / `table:2026:12:1/row:11` | Fellaoucène | 1320 Fellaoucène؛ 1353 Ain Kebira؛ 1331 Ain Fetah |
+| 17 | [ص12](../../evidence/dairas/batch-2026/F2026052-p12.png) / `table:2026:12:1/row:12` | Ain Tallout | 1303 Ain Tallout؛ 1325 Ain Nehala |
+| 18 | [ص12](../../evidence/dairas/batch-2026/F2026052-p12.png) / `table:2026:12:1/row:13` | Bensekrane | 1324 Bensekrane؛ 1334 Sidi Abdelli |
+| 19 | [ص12](../../evidence/dairas/batch-2026/F2026052-p12.png) / `table:2026:12:1/row:14` | Hennaya | 1326 Hennaya؛ 1316 Zenata؛ 1346 Ouled Riyah |
 
 ## ما تغير وما لم يتغير
 
@@ -97,7 +253,7 @@ python tools/build_release.py --check  # يثبت عدم تعديل الإصدا
 
 ## التالي
 
-1. مراجعة مستقلة للصفحتين والربط بالرموز.
+1. مراجعة مستقلة لجميع حزم القراءة والربط بالرموز.
 2. استكمال سلسلة تعديلات 91-306 لوهران وتوثيق الاستمرار دون الاستدلال بالصمت وحده.
 3. استخراج بقية ملحقي 2021/2026 وفق حدود الخلايا وتدقيق الاستثناءات، لا ترقيع أعداد المجموع.
 4. إنشاء إصدار مصحح جديد بفرق معلن؛ يبقى 2026.1 محفوظاً مع تحذيره. لا API ولا وسم نشر للإصدار المعيب.

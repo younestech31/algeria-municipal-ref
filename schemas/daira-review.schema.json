@@ -175,7 +175,72 @@
                 },
                 "binding_method": {
                   "const": "explicit_visual_crosswalk_not_a_printed_code"
+                },
+                "identity_basis": {
+                  "type": "object",
+                  "required": [
+                    "source_code",
+                    "final_code",
+                    "method",
+                    "basis"
+                  ],
+                  "additionalProperties": false,
+                  "properties": {
+                    "source_code": {
+                      "type": "string",
+                      "pattern": "^[0-9]{4}$"
+                    },
+                    "final_code": {
+                      "type": "string",
+                      "pattern": "^[0-9]{4}$"
+                    },
+                    "method": {
+                      "enum": [
+                        "source_stage_name_normalized",
+                        "earlier_stage_name_normalized"
+                      ]
+                    },
+                    "basis": {
+                      "type": "array",
+                      "minItems": 1,
+                      "items": {
+                        "type": "object",
+                        "required": [
+                          "file",
+                          "locator"
+                        ]
+                      }
+                    }
+                  }
                 }
+              }
+            }
+          },
+          "basis": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "pdf_page",
+              "printed_page",
+              "evidence_image",
+              "locator"
+            ],
+            "properties": {
+              "pdf_page": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "printed_page": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "evidence_image": {
+                "type": "string",
+                "pattern": "^evidence/dairas/.+\\.png$"
+              },
+              "locator": {
+                "type": "string",
+                "minLength": 1
               }
             }
           }

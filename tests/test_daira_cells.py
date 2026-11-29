@@ -35,8 +35,8 @@ class DairaCellTests(unittest.TestCase):
         expected = {c for c, r in self.reference['communes'].items() if r['daira'] is not None}
         self.assertEqual({r['code'] for r in rows}, expected)
         self.assertEqual(Counter(r['status'] for r in rows), {
-            'candidate_matches_published': 252, 'candidate_differs_from_published': 266,
-            'unresolved_identity': 6, 'visually_documented_conflict_independent_review_pending': 15})
+            'candidate_matches_published': 252, 'candidate_differs_from_published': 178,
+            'unresolved_identity': 6, 'visually_documented_conflict_independent_review_pending': 103})
         self.assertEqual(self.report['counts']['active_wilayas'], 38)
         self.assertEqual(len(self.report['wilaya_summary']), 38)
         self.assertEqual(sum(w['assignments'] for w in self.report['wilaya_summary']), 539)
@@ -86,19 +86,20 @@ class DairaCellTests(unittest.TestCase):
         self.assertEqual(old['expected_communes'], 27)
         self.assertEqual(self.report['counts']['source_rows_including_superseded'], 220)
 
-    def test_machine_groups_agree_with_both_agent_visual_packets_without_calling_it_independent_review(self):
+    def test_machine_groups_agree_with_agent_visual_packets_without_calling_it_independent_review(self):
         checked = 0
-        for filename in ('adrar_2021_fr.json', 'laghouat_2026_fr.json'):
+        for filename in ('adrar_2021_fr.json', 'laghouat_2026_fr.json',
+                         'batna_2026_fr.json', 'medea_2026_fr.json', 'tlemcen_2026_fr.json'):
             packet = json.loads((ROOT / 'extraction/reviewed_dairas' / filename).read_text())
             for group in packet['groups']:
                 for commune in group['communes']:
                     row = next(r for r in self.report['assignments'] if r['code'] == commune['code'])
                     self.assertEqual(audit.norm(row['candidate_seat']), audit.norm(group['seat_printed']))
-                    self.assertEqual(row['candidate_basis']['pdf_page'], packet['source']['pdf_page'])
+                    self.assertEqual(row['candidate_basis']['pdf_page'], group.get('basis', packet['source'])['pdf_page'])
                     self.assertFalse(row['release_eligible'])
                     checked += 1
-        self.assertEqual(checked, 28)
-        self.assertEqual(sum(r['status'].startswith('visually_documented') for r in self.report['assignments']), 15)
+        self.assertEqual(checked, 173)
+        self.assertEqual(sum(r['status'].startswith('visually_documented') for r in self.report['assignments']), 103)
 
     def test_unresolved_identities_are_not_fuzzy_matched_or_filled_by_elimination(self):
         unresolved = {r['code'] for r in self.report['assignments'] if r['status'] == 'unresolved_identity'}

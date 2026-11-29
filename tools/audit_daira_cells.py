@@ -72,7 +72,7 @@ def name_indexes(reference, aliases, packets):
                 add_name(indexes[year, wilaya], commune['name_printed'],
                          {'source_code': event['code']['value'], 'final_code': final_code,
                           'method': 'agent_visual_crosswalk_independent_review_pending',
-                          'basis': [{'file': path, 'pdf_page': packet['source']['pdf_page'], 'table_row': group['table_row']}]})
+                          'basis': [{'file': path, 'pdf_page': group.get('basis', packet['source'])['pdf_page'], 'table_row': group['table_row']}]})
     return indexes, expected
 
 
@@ -145,7 +145,9 @@ def build(root=ROOT):
     aliases = {a['code']: a for a in read('validation/alias_152.json')['resolved']}
     packets = []
     for path in ('extraction/reviewed_dairas/adrar_2021_fr.json', 'extraction/reviewed_dairas/oran_1991_fr.json',
-                 'extraction/reviewed_dairas/laghouat_2026_fr.json'):
+                 'extraction/reviewed_dairas/laghouat_2026_fr.json',
+                 'extraction/reviewed_dairas/batna_2026_fr.json', 'extraction/reviewed_dairas/medea_2026_fr.json',
+                 'extraction/reviewed_dairas/tlemcen_2026_fr.json'):
         packets.append((path, read(path)))
     indexes, expected = name_indexes(reference, aliases, packets)
     groups, by_source, issues = [], defaultdict(list), []
@@ -182,6 +184,21 @@ def build(root=ROOT):
             for member in group['members']:
                 if member['binding']:
                     candidates_by_final[member['binding']['final_code']].append((group, member, reconciliation))
+    # Check every reviewed group, not only already reported conflicting codes.
+    # A visual packet seeded by candidates is separate evidence, not independent approval.
+    for path, packet in packets:
+        key = packet['source']['year'], packet['wilaya_code']
+        if key not in by_source:
+            continue  # e.g. the historical Oran 1991 packet
+        if len(packet['groups']) != len(by_source[key]):
+            raise ValueError(f'Machine/visual group count disagreement: {path}')
+        for visual in packet['groups']:
+            page = visual.get('basis', packet['source'])['pdf_page']
+            hits = [g for g in by_source[key] if g['pdf_page'] == page and
+                    norm(g['seat_printed']) == norm(visual['seat_printed'])]
+            if len(hits) != 1 or [(m['binding']['final_code'] if m['binding'] else None, norm(m['name_printed']))
+                                 for m in hits[0]['members']] != [(c['code'], norm(c['name_printed'])) for c in visual['communes']]:
+                raise ValueError(f'Machine cells disagree with stored visual group: {path}/{visual["table_row"]}')
     confirmed = {code for issue in status['issues'] if issue['state'] == 'open' for code in issue['confirmed_codes']}
     confirmed_seats = {c['code']: g['seat_printed'] for _, p in packets
                        for g in p['groups'] for c in g['communes'] if c['code'] in confirmed}
@@ -266,7 +283,7 @@ def render(report):
     for key, count in sorted(c['candidate_statuses'].items()):
         lines.append(f'| `{key}` | {count} |')
     confirmed_count = c['candidate_statuses'].get('visually_documented_conflict_independent_review_pending', 0)
-    lines += ['', f'التعارضات المقروءة بصرياً هي {confirmed_count} من حزمتي أدرار والأغواط، وتظل مراجعتها المستقلة معلقة. '
+    lines += ['', f'التعارضات المقروءة بصرياً هي {confirmed_count} من حزم أدرار والأغواط وباتنة والمدية وتلمسان، وتظل مراجعتها المستقلة معلقة. '
               'بقية الاختلافات **مرشحات تحتاج تدقيقاً بصرياً**، وليست ترقيات آلية إلى تصحيحات JO.', '',
               '## الطريقة', '',
               '- استخراج خلايا ذات عمودين وفق الخطوط المرسومة من PDF باستخدام إصدار مثبت من PyMuPDF؛ '

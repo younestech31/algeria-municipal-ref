@@ -10,6 +10,10 @@ RECIPES = [
     ('data/raw/1991/F1991041.pdf', 21, 4.0, (18, 450, 285, 510), 'evidence/dairas/oran-1991/boutlelis-detail.png'),
     ('data/raw/2021/F2021038.pdf', 8, 1.7, None, 'evidence/dairas/adrar-2021/F2021038-p08.png'),
     ('data/raw/2026/F2026052.pdf', 10, 1.7, None, 'evidence/dairas/laghouat-2026/F2026052-p10.png'),
+    ('data/raw/2026/F2026052.pdf', 11, 1.7, None, 'evidence/dairas/batch-2026/F2026052-p11.png'),
+    ('data/raw/2026/F2026052.pdf', 12, 1.7, None, 'evidence/dairas/batch-2026/F2026052-p12.png'),
+    ('data/raw/2026/F2026052.pdf', 13, 1.7, None, 'evidence/dairas/batch-2026/F2026052-p13.png'),
+    ('data/raw/2026/F2026052.pdf', 14, 1.7, None, 'evidence/dairas/batch-2026/F2026052-p14.png'),
 ]
 
 
