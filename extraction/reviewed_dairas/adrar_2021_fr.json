@@ -1,0 +1,149 @@
+{
+  "schema_version": "1.0",
+  "packet_id": "adrar_2021_fr",
+  "wilaya_code": "01",
+  "scope": "historical_annex_transcription_only",
+  "current_assignment_grade": null,
+  "review_method": "agent_visual_transcription_of_horizontal_table_cells",
+  "independent_review_pending": true,
+  "source": {
+    "kind": "gazette",
+    "language": "fr",
+    "edition": "translation",
+    "year": 2021,
+    "issue": 38,
+    "decree": "21-198",
+    "instrument_date": "2021-05-11",
+    "publication_date": "2021-05-20",
+    "file": "data/raw/2021/F2021038.pdf",
+    "pdf_page": 8,
+    "printed_page": 8,
+    "evidence_image": "evidence/dairas/adrar-2021/F2021038-p08.png",
+    "locator": "wilaya:01/right-column/upper-table"
+  },
+  "continuity_status": "pending_later_amendment_search",
+  "binding_note": "The annex prints names, not these commune codes. The explicit code crosswalk is a reconstruction and needs independent review; no fuzzy or secondary alias automatically establishes a legal identity.",
+  "notes": [
+    "Frozen 2026.1 shifts several communes into the previous table group. Counts and unique coverage do not detect this defect.",
+    "The corrected grouping is directly visible in the horizontal cells, not inferred from seat-first string matching.",
+    "The source is a 2021 annex, not a complete amendment search through 2026."
+  ],
+  "groups": [
+    {
+      "table_row": 1,
+      "seat_printed": "Adrar",
+      "communes": [
+        {
+          "code": "0101",
+          "name_printed": "Adrar",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code"
+        },
+        {
+          "code": "0122",
+          "name_printed": "Bouda",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code"
+        },
+        {
+          "code": "0121",
+          "name_printed": "Ouled Ahmed Timmi",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code"
+        }
+      ]
+    },
+    {
+      "table_row": 2,
+      "seat_printed": "Fenoghil",
+      "communes": [
+        {
+          "code": "0115",
+          "name_printed": "Fenoghil",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code"
+        },
+        {
+          "code": "0102",
+          "name_printed": "Tamast",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code"
+        },
+        {
+          "code": "0114",
+          "name_printed": "Tamantit",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code"
+        }
+      ]
+    },
+    {
+      "table_row": 3,
+      "seat_printed": "Reggane",
+      "communes": [
+        {
+          "code": "0104",
+          "name_printed": "Reggane",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code"
+        },
+        {
+          "code": "0118",
+          "name_printed": "Sali",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code"
+        }
+      ]
+    },
+    {
+      "table_row": 4,
+      "seat_printed": "Aoulef",
+      "communes": [
+        {
+          "code": "0112",
+          "name_printed": "Aoulef",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code"
+        },
+        {
+          "code": "0113",
+          "name_printed": "Timekten",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code"
+        },
+        {
+          "code": "0106",
+          "name_printed": "Tit",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code"
+        },
+        {
+          "code": "0119",
+          "name_printed": "Akabli",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code"
+        }
+      ]
+    },
+    {
+      "table_row": 5,
+      "seat_printed": "Tsabit",
+      "communes": [
+        {
+          "code": "0108",
+          "name_printed": "Tsabit",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code"
+        },
+        {
+          "code": "0126",
+          "name_printed": "Sebaâ",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code"
+        }
+      ]
+    },
+    {
+      "table_row": 6,
+      "seat_printed": "Zaouiet Kounta",
+      "communes": [
+        {
+          "code": "0111",
+          "name_printed": "Zaouiet Kounta",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code"
+        },
+        {
+          "code": "0105",
+          "name_printed": "In Zghmir",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:dz-communes:daira-review:1.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "packet_id",
+    "wilaya_code",
+    "scope",
+    "current_assignment_grade",
+    "review_method",
+    "independent_review_pending",
+    "source",
+    "continuity_status",
+    "binding_note",
+    "notes",
+    "groups"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "packet_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "wilaya_code": {
+      "type": "string",
+      "pattern": "^[0-9]{2}$"
+    },
+    "scope": {
+      "const": "historical_annex_transcription_only"
+    },
+    "current_assignment_grade": {
+      "type": "null"
+    },
+    "review_method": {
+      "const": "agent_visual_transcription_of_horizontal_table_cells"
+    },
+    "independent_review_pending": {
+      "const": true
+    },
+    "continuity_status": {
+      "const": "pending_later_amendment_search"
+    },
+    "binding_note": {
+      "type": "string",
+      "minLength": 1
+    },
+    "notes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "language",
+        "edition",
+        "year",
+        "issue",
+        "decree",
+        "instrument_date",
+        "publication_date",
+        "file",
+        "pdf_page",
+        "printed_page",
+        "evidence_image",
+        "locator"
+      ],
+      "properties": {
+        "kind": {
+          "const": "gazette"
+        },
+        "language": {
+          "const": "fr"
+        },
+        "edition": {
+          "const": "translation"
+        },
+        "year": {
+          "type": "integer",
+          "minimum": 1900
+        },
+        "issue": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "decree": {
+          "type": "string",
+          "minLength": 1
+        },
+        "instrument_date": {
+          "type": "string",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        },
+        "publication_date": {
+          "type": "string",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        },
+        "file": {
+          "type": "string",
+          "pattern": "^data/raw/.+\\.pdf$"
+        },
+        "pdf_page": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "printed_page": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "evidence_image": {
+          "type": "string",
+          "pattern": "^evidence/dairas/.+\\.png$"
+        },
+        "additional_evidence_images": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^evidence/dairas/.+\\.png$"
+          }
+        },
+        "locator": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "groups": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "table_row",
+          "seat_printed",
+          "communes"
+        ],
+        "properties": {
+          "table_row": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "seat_printed": {
+            "type": "string",
+            "minLength": 1
+          },
+          "communes": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "code",
+                "name_printed",
+                "binding_method"
+              ],
+              "properties": {
+                "code": {
+                  "type": "string",
+                  "pattern": "^[0-9]{4}$"
+                },
+                "name_printed": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "binding_method": {
+                  "const": "explicit_visual_crosswalk_not_a_printed_code"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

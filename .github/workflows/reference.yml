@@ -11,6 +11,22 @@ jobs:
       - run: python -m pip install -r requirements-dev.txt
       - run: python tools/build_release.py --check
       - run: python tools/analyze_gazette_differences.py --check
+      - run: python tools/validate_daira_reviews.py --check
+      - run: python tools/audit_daira_cells.py --check
+      # Green CI proves that the critical block remains enforced, not production readiness.
+      - run: python tools/check_release_readiness.py --expect-blocked
       - run: python -m unittest discover -s tests -v
+      - run: cd validation/daira-review && sha256sum -c SHA256SUMS
       - run: cd analysis/gazette-differences && sha256sum -c SHA256SUMS
       - run: cd releases/2026.1 && sha256sum -c SHA256SUMS
+      - run: cd analysis/daira-cell-audit && sha256sum -c SHA256SUMS
+  cell-extraction:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -r requirements-evidence.txt
+      - run: python tools/extract_daira_cells.py --check
+      - run: python tools/render_daira_review_evidence.py --check

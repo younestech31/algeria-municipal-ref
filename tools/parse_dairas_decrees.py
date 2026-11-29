@@ -88,38 +88,34 @@ def merge_multiline_seats(section):
     return seats
 
 def seat_match(section):
+    """Candidate grouping only: an anchor is not a substitute for table-cell review.
+
+    The old start=ptr rule shifted trailing communes into the following group.
+    Start at the actual seat index. Reject missing/ambiguous anchors and uncovered
+    leading communes rather than assigning them silently to a neighbour.
+    """
     communes = section['communes']
-    seats = merge_multiline_seats(section)
+    seats = merge_multiline_seats({'seats': list(section['seats']), 'communes': communes})
     coms_norm = [norm(c) for c in communes]
-    blocks = []
+    blocks, problems = [], []
     ptr = 0
-    problems = []
     for seat in seats:
-        target = norm(seat)
-        idx = None
-        for j in range(ptr, len(communes)):
-            if coms_norm[j] == target:
-                idx = j
-                break
-        if idx is None:
-            problems.append(f"seat '{seat}' بلا مطابقة")
-            blocks.append({'seat': seat, 'start': None, 'match': None})
-        else:
-            blocks.append({'seat': seat, 'start': ptr if ptr <= idx else idx, 'match': idx})
-            ptr = idx + 1
-    dairas = []
-    for k, b in enumerate(blocks):
-        if b['match'] is None:
-            dairas.append({'seat': b['seat'], 'communes': [], 'flag': 'no_match'})
+        hits = [j for j in range(ptr, len(communes)) if coms_norm[j] == norm(seat)]
+        if len(hits) != 1:
+            problems.append(f"seat '{seat}': expected one anchor, found {len(hits)}; table-cell review required")
             continue
-        nxt = None
-        for kk in range(k + 1, len(blocks)):
-            if blocks[kk]['match'] is not None:
-                nxt = blocks[kk]['start']
-                break
-        end = nxt if nxt is not None else len(communes)
-        dairas.append({'seat': b['seat'], 'communes': communes[b['start']:end]})
-    return dairas, problems
+        idx = hits[0]
+        blocks.append({'seat': seat, 'start': idx})
+        ptr = idx + 1
+    if not blocks or blocks[0]['start'] != 0:
+        problems.append('Uncovered leading communes or no seat anchors; table-cell review required')
+    if problems:
+        return [], problems
+    dairas = []
+    for k, block in enumerate(blocks):
+        end = blocks[k + 1]['start'] if k + 1 < len(blocks) else len(communes)
+        dairas.append({'seat': block['seat'], 'communes': communes[block['start']:end]})
+    return dairas, []
 
 def build(dump, pages, columns):
     W = json.load(open(dump))
@@ -134,6 +130,17 @@ def build(dump, pages, columns):
     return out
 
 if __name__ == '__main__':
+    import argparse
+    from pathlib import Path
+    parser = argparse.ArgumentParser(description='Build UNREVIEWED daira candidates; never overwrite release inputs.')
+    parser.add_argument('--output-dir', type=Path, required=True)
+    args = parser.parse_args()
+    root = Path(__file__).resolve().parents[1]
+    output_dir = args.output_dir.resolve()
+    protected = {root / 'extraction', root / 'extraction/reviewed_dairas'}
+    if output_dir in protected or output_dir == root or output_dir.is_relative_to(root / 'releases'):
+        parser.error('Choose a separate candidate directory; historical inputs and releases are protected.')
+    output_dir.mkdir(parents=True, exist_ok=True)
     C_RIGHT = (290, 9999, 300, 400, 400)
     C_LEFT = (0, 290, 0, 120, 140)
     jobs = [
@@ -174,12 +181,19 @@ if __name__ == '__main__':
                 out[code]['count_check'] = mark
         for (ddst, code), note in WARN_OK.items():
             if ddst == dst and code in out:
-                out[code]['problems'] = []
+                # A documented spelling exception does not resolve a missing cell.
                 out[code]['seat_note'] = note
         nd = sum(len(w['dairas']) for w in out.values())
         nc = sum(len(d['communes']) for w in out.values() for d in w['dairas'])
         meta.update({'wilayas_affected': sorted(out), 'n_dairas': nd, 'n_communes': nc})
-        json.dump({'meta': meta, 'wilayas': out}, open(dst, 'w'), ensure_ascii=False, indent=1)
+        meta.update({'status': 'unreviewed_candidate', 'algorithm': 'seat_anchor_start_v2',
+                     'release_eligible': False,
+                     'limitation': 'Seat anchoring does not prove table-cell grouping or legal continuity.'})
+        candidate_path = output_dir / Path(dst).name
+        if candidate_path.exists():
+            raise SystemExit(f'Refusing to overwrite an existing candidate: {candidate_path}')
+        with candidate_path.open('w', encoding='utf-8') as stream:
+            json.dump({'meta': meta, 'wilayas': out}, stream, ensure_ascii=False, indent=1)
         print(f"== {meta['decree']}: ولايات={len(out)} دوائر={nd} بلديات={nc}")
         for code in sorted(out):
             w = out[code]

@@ -1,0 +1,122 @@
+{
+  "schema_version": "1.0",
+  "packet_id": "laghouat_2026_fr",
+  "wilaya_code": "03",
+  "scope": "historical_annex_transcription_only",
+  "current_assignment_grade": null,
+  "review_method": "agent_visual_transcription_of_horizontal_table_cells",
+  "independent_review_pending": true,
+  "source": {
+    "kind": "gazette",
+    "language": "fr",
+    "edition": "translation",
+    "year": 2026,
+    "issue": 52,
+    "decree": "26-253",
+    "instrument_date": "2026-07-15",
+    "publication_date": "2026-07-21",
+    "file": "data/raw/2026/F2026052.pdf",
+    "pdf_page": 10,
+    "printed_page": 10,
+    "evidence_image": "evidence/dairas/laghouat-2026/F2026052-p10.png",
+    "locator": "wilaya:03/left-column/upper-table"
+  },
+  "continuity_status": "pending_later_amendment_search",
+  "binding_note": "The annex prints names, not these commune codes. The explicit code crosswalk is a reconstruction and needs independent review; no fuzzy or secondary alias automatically establishes a legal identity.",
+  "notes": [
+    "Visual transcription of the horizontal cells in the upper-left table only; other tables on the same page have not been visually reviewed in this packet.",
+    "Six published assignments conflict with these cells; a name match and national counts do not establish group boundaries."
+  ],
+  "groups": [
+    {
+      "table_row": 1,
+      "seat_printed": "Laghouat",
+      "communes": [
+        {
+          "code": "0301",
+          "name_printed": "Laghouat",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code"
+        }
+      ]
+    },
+    {
+      "table_row": 2,
+      "seat_printed": "Ksar El Hirane",
+      "communes": [
+        {
+          "code": "0302",
+          "name_printed": "Ksar El Hirane",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code"
+        },
+        {
+          "code": "0303",
+          "name_printed": "Benacer Benchohra",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code"
+        }
+      ]
+    },
+    {
+      "table_row": 3,
+      "seat_printed": "Aïn Madhi",
+      "communes": [
+        {
+          "code": "0307",
+          "name_printed": "Aïn Madhi",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code"
+        },
+        {
+          "code": "0309",
+          "name_printed": "Kheneg",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code"
+        },
+        {
+          "code": "0323",
+          "name_printed": "El Haouita",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code"
+        },
+        {
+          "code": "0308",
+          "name_printed": "Tadjemout",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code"
+        },
+        {
+          "code": "0318",
+          "name_printed": "Tadjrouna",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code"
+        }
+      ]
+    },
+    {
+      "table_row": 4,
+      "seat_printed": "Hassi R’Mel",
+      "communes": [
+        {
+          "code": "0306",
+          "name_printed": "Hassi R'Mel",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code"
+        },
+        {
+          "code": "0305",
+          "name_printed": "Hassi Delaa",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code"
+        }
+      ]
+    },
+    {
+      "table_row": 5,
+      "seat_printed": "Sidi Makhlouf",
+      "communes": [
+        {
+          "code": "0304",
+          "name_printed": "Sidi Makhlouf",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code"
+        },
+        {
+          "code": "0320",
+          "name_printed": "El Assafia",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code"
+        }
+      ]
+    }
+  ]
+}
