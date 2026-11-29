@@ -16,3 +16,6 @@ Thumbs.db
 .idea/
 .vscode/
 *.log
+
+# Reproducible external-review ZIPs: generated deliverables, never source commits.
+review-exports/

@@ -1,0 +1,23 @@
+{
+  "all_indexed_evidence_included": true,
+  "archive": "review-exports/daira-review-0799a7de91af-a4531318cbfb.zip",
+  "archive_bytes": 46938093,
+  "archive_entries": 137,
+  "archive_sha256": "ea81f9e88830f10a06463530b2c4b0ad1d6150050b17257e794eee79fffef2ae",
+  "bundle_id": "a4531318cbfba60c70cd83081dbaee6cf8e4ad1d6e6b8df1ea3d1bb67f20e1e7",
+  "current_promotions": 0,
+  "government_origin_authenticated_by_export": false,
+  "independent_review_completed": false,
+  "indexed_evidence_paths": 110,
+  "indexed_inputs": 50,
+  "production_readiness": "blocked",
+  "queue_id": "0799a7de91af8b1cb466c2db03fc114a693d5d807bdb7266c3b05cde19e8b2f5",
+  "release_eligible": false,
+  "scope": {
+    "active_tasks": 539,
+    "historical_oran_outside_acceptance": 26
+  },
+  "signature_or_independence_attested": false,
+  "status": "prepared_not_delivered_or_reviewed",
+  "uncompressed_bytes": 46916197
+}

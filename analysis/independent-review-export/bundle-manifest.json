@@ -1,0 +1,557 @@
+{
+  "chain_complete": false,
+  "current_promotions": 0,
+  "files": {
+    "LICENSE.md": {
+      "bytes": 2142,
+      "sha256": "ba00ad2c129c22d4fc7ef9eb0b5e1864acccfae55161d29e57b3dd0b53edfd66"
+    },
+    "LICENSES/ODbL-1.0.txt": {
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1"
+    },
+    "START_HERE.md": {
+      "bytes": 5283,
+      "sha256": "e1fc8f41f331f3d39c5d9c15f5a03190eb6d91a50c08b6b3a9f6b78c32884e83"
+    },
+    "data/raw/1985/A1985044.pdf": {
+      "bytes": 1491563,
+      "sha256": "a90f0306f236fea45956377b8eb5944c07f7e3b995db971edaf35fd6bff4bc59"
+    },
+    "data/raw/1985/F1985044.pdf": {
+      "bytes": 1804748,
+      "sha256": "bc9f42cbf3d7bb1fc576383ea8d7194d6ae7a06945003b5ede31581e9a48daf2"
+    },
+    "data/raw/1991/F1991041.pdf": {
+      "bytes": 1033278,
+      "sha256": "5bfe8861f54dea0ada45b6db7c71bd406c9503328171aff7ee2f8a03bf993edf"
+    },
+    "data/raw/1992/F1992007.pdf": {
+      "bytes": 2111988,
+      "sha256": "6a858829f6b8a0fafe13ba12feab0334a8128502e0f1873f5afe7ef93b92f7d3"
+    },
+    "data/raw/1992/F1992008.pdf": {
+      "bytes": 862213,
+      "sha256": "1f69c506b73c49f60e41432f7f6c30c5f8eb36bd408c75fcdb2133877971955d"
+    },
+    "data/raw/2015/F2015029.pdf": {
+      "bytes": 304476,
+      "sha256": "168774c2d8986be7d6d1a45dc39f7bcf6301ffa9307bf11692d2a51e8aac83ee"
+    },
+    "data/raw/2018/F2018072.pdf": {
+      "bytes": 248288,
+      "sha256": "f9882f61df57da25e8a901bccef773d61f94a0a4ad0279ee5ab3be2a0f5e90d7"
+    },
+    "data/raw/2018/jo72_2018_douane.pdf": {
+      "bytes": 193817,
+      "sha256": "4df1d1560fb5405b6e48b8a94b711a6b2ebf1c8eab9b4901a206ec44a0ae2f4c"
+    },
+    "data/raw/2021/A2021038.pdf": {
+      "bytes": 475783,
+      "sha256": "f620dd380a32ca561a8279af1be9f5123235e0fa875517e5a75e94c658ea2d3f"
+    },
+    "data/raw/2021/A2021079.pdf": {
+      "bytes": 421430,
+      "sha256": "288ea0da7013d8c18530a5b03c22a91cb25f40d9fe7ea7c356ecc0fc2b4433da"
+    },
+    "data/raw/2021/F2021038.pdf": {
+      "bytes": 296560,
+      "sha256": "87bb51e23bc027b16155c8682c425c8b26ceaf411f34c2d8ba6c4716b3068e6c"
+    },
+    "data/raw/2021/F2021079.pdf": {
+      "bytes": 262699,
+      "sha256": "7ca010b9856fea63d4bd8c90cadaa088bbe0e9194d1e0f8edb64e507c57a984e"
+    },
+    "data/raw/2025/F2025015.pdf": {
+      "bytes": 170423,
+      "sha256": "bcaac43f5171c2de9c0c084be13014b86faec2a34b303fffd75346399dcd4ce9"
+    },
+    "data/raw/2026/A2026052.pdf": {
+      "bytes": 356001,
+      "sha256": "440f9006de7b633214bfdb74af31a7256bd731b29853a0694ea56d0770077cbf"
+    },
+    "data/raw/2026/A2026058.pdf": {
+      "bytes": 304477,
+      "sha256": "b1f68aa2794b751b8234a8ff5f9c2dfc1479b996dced2620e9b6f254cf6a889c"
+    },
+    "data/raw/2026/F2026052.pdf": {
+      "bytes": 187304,
+      "sha256": "438d83be0a5b82d646a1ba1035f2ec13cbcb6b92e300e08f4887c4f4ee78d268"
+    },
+    "data/raw/2026/F2026058.pdf": {
+      "bytes": 176158,
+      "sha256": "6a1e59f7c0e8396115657c6376dabeb3fa07543ac8a7036ee3003af6a415aad6"
+    },
+    "data/raw/external/algerie-decoupage/sources/jo/1997-08-06_JO051_decret_97-292_grand_alger.pdf": {
+      "bytes": 1088850,
+      "sha256": "5377e92f210a8b47ca68db70fa4ac1eeadc12bddb830e0f2dd0a728846b3d276"
+    },
+    "docs/DAIRA_LEGAL_CONTINUITY.md": {
+      "bytes": 28252,
+      "sha256": "987c6695c1b353612377bffde4095be5abbee3be7ccbd89cb4079e7389adba1c"
+    },
+    "docs/DAIRA_REVIEW_EXPORT.md": {
+      "bytes": 6776,
+      "sha256": "94d228f17563d7dbba09b74e1cf8be252ce452dce9248212cf8fcc3f274aa184"
+    },
+    "docs/DAIRA_REVIEW_HANDOFF.md": {
+      "bytes": 20355,
+      "sha256": "f3b03cab9094b42e3f10162b975c7fc30d3ee12c452ed22838bd30e90e913cc4"
+    },
+    "docs/DAIRA_REVIEW_PLANNING.md": {
+      "bytes": 11984,
+      "sha256": "31fdd3c11555d0a812ed811d2511b2e340c0a2579b3a5d9836d440dbb1b28af3"
+    },
+    "docs/INDEPENDENT_REVIEW_WORKLIST.md": {
+      "bytes": 12515,
+      "sha256": "4abda4490660975a32a1a4cd8c8186473587219ef89ee2a383a81ca51d2e8cf4"
+    },
+    "evidence/dairas/adrar-2021/F2021038-p08.png": {
+      "bytes": 249494,
+      "sha256": "2a2c35ab7709287b1c3ff4d145c73d3fb8c9dfa2e468100dcb431724537b8213"
+    },
+    "evidence/dairas/batch-2026/F2026052-p11.png": {
+      "bytes": 155836,
+      "sha256": "1e700b937a13305b354648ea0756e7f1d082da460c65330d6350716ee55a017a"
+    },
+    "evidence/dairas/batch-2026/F2026052-p12.png": {
+      "bytes": 157436,
+      "sha256": "6c3c61a55b6c075ff42bddfaf53e8f2350237046677f3e276654c503c90d6da0"
+    },
+    "evidence/dairas/batch-2026/F2026052-p13.png": {
+      "bytes": 154302,
+      "sha256": "8f7517543fe9c7a8f8005343d8b033484fcbddcb5ee2ee1a4f8c472318e56d46"
+    },
+    "evidence/dairas/batch-2026/F2026052-p14.png": {
+      "bytes": 144991,
+      "sha256": "97c1de8def1c91b244d9f3d397712b0338162d4bb3e1aacbbb2c91d9467b67ac"
+    },
+    "evidence/dairas/batch-2026/F2026052-p15.png": {
+      "bytes": 155983,
+      "sha256": "6937cc292f9f0b71de5977e7ce3e659e686e8e2000af5e4f917c7534e32647ad"
+    },
+    "evidence/dairas/batch-2026/F2026052-p16.png": {
+      "bytes": 143699,
+      "sha256": "2529abd490684333c0a575823c2ca835f290886e1c0cbff63012b5cbe8896d74"
+    },
+    "evidence/dairas/continuity/F1985044-p14.png": {
+      "bytes": 462244,
+      "sha256": "8ee55203aea0fbc4f3f2531de24f647b87115e423cd9f4189a6d83785121917c"
+    },
+    "evidence/dairas/continuity/F1985044-p23.png": {
+      "bytes": 558162,
+      "sha256": "351f71471a298e81e63c7bd567cf534ad4a2cbf4e3bb00e9d65a1a322c1683ee"
+    },
+    "evidence/dairas/continuity/F1991041-p10.png": {
+      "bytes": 249020,
+      "sha256": "5f984308339ea58c4fe647892eb4665063a457cd0f91eb45b0e286e90a98e89c"
+    },
+    "evidence/dairas/continuity/F1991041-p17.png": {
+      "bytes": 281364,
+      "sha256": "906d82d726f55910db1eba0a5c733d0adb3c87c70bf2e644f78703910f2b5f38"
+    },
+    "evidence/dairas/continuity/F1992007-p01.png": {
+      "bytes": 344314,
+      "sha256": "bed6ace799569828307d2617ceb544c6dfb51bd2ec69a59e6c51b1eb537ae0c3"
+    },
+    "evidence/dairas/continuity/F1992007-p02.png": {
+      "bytes": 501021,
+      "sha256": "8435008a589c3e3d5120be6121e445f4eed1c568d8f0bb51baf5b53e46c154c1"
+    },
+    "evidence/dairas/continuity/F1992008-p01.png": {
+      "bytes": 387928,
+      "sha256": "f71d076e2a614a1c60593caf596e1990aa438acd631fb976cda1cdbe6dcb2f9a"
+    },
+    "evidence/dairas/continuity/F1992008-p02.png": {
+      "bytes": 557425,
+      "sha256": "067b035d60790b363c8dd0cdfe596cca1cf8f6dea8da4f22fd9eb8d49344e9e3"
+    },
+    "evidence/dairas/continuity/F1997051-p01.png": {
+      "bytes": 415648,
+      "sha256": "8c8cda0d02388050a2d8ea7451b59dc39b2f9a5ccc9d9ce0932a6c1f4f9ef888"
+    },
+    "evidence/dairas/continuity/F1997051-p02.png": {
+      "bytes": 437776,
+      "sha256": "8770891aa163a545232de1b8c14e6cb3e4e578877646a08432218f92a715e7ab"
+    },
+    "evidence/dairas/continuity/F1997051-p05.png": {
+      "bytes": 502072,
+      "sha256": "4b4747cb138f40df32bb8483854cde8b4fd54c23908e61cbeba1adc3bd3c8262"
+    },
+    "evidence/dairas/continuity/F2015029-p06.png": {
+      "bytes": 304193,
+      "sha256": "aa3ddf0663211539646d2d81c521f57e34620e8ca101a5ad567adb45c1813b40"
+    },
+    "evidence/dairas/continuity/F2018072-p22.png": {
+      "bytes": 218638,
+      "sha256": "96f755e4a3998b748b9654ac9169aca805c94761bc8e2ac20fe57dcb7ccdcfbc"
+    },
+    "evidence/dairas/continuity/F2018072-p23.png": {
+      "bytes": 246335,
+      "sha256": "e2bf767ac00918fdaff97120e7abf027d338b99fba241796c37416d362ee12d6"
+    },
+    "evidence/dairas/continuity/F2025015-p06.png": {
+      "bytes": 190700,
+      "sha256": "e4887f61ad16ce06b30069eb29903762049a8f476a0d2b9365a4364ed785ad2f"
+    },
+    "evidence/dairas/continuity/F2026058-p16.png": {
+      "bytes": 94446,
+      "sha256": "8b7cea005b882fa4fadb879607b5e1edddb142942e03453f2f44ed71c2b48431"
+    },
+    "evidence/dairas/continuity/F2026058-p22.png": {
+      "bytes": 107040,
+      "sha256": "cafc675afcaddbff78c031fc9d3327727d252f77d5e4e2eb3906efe0e7c81c12"
+    },
+    "evidence/dairas/identity-research/A1985044-p19.png": {
+      "bytes": 321615,
+      "sha256": "1394018b5891c13718e0497e0ac26057a85016e358995457cc4bff4682d3e2ae"
+    },
+    "evidence/dairas/identity-research/A2021038-p10.png": {
+      "bytes": 143309,
+      "sha256": "bbff6e713a196ec53b41be2513221655ab6da2afe63f9e6c9f7baf944ea1a932"
+    },
+    "evidence/dairas/identity-research/A2021038-p11.png": {
+      "bytes": 136289,
+      "sha256": "7dfa3b865b2f436f454eb0b0586a619c95af8645f23a5b422d92c4b3eb52423a"
+    },
+    "evidence/dairas/identity-research/A2021038-p12.png": {
+      "bytes": 206218,
+      "sha256": "e495778fa18ac469db3dda4ddc017655afdc676d95acf33d9ee2e16f8ea46ba5"
+    },
+    "evidence/dairas/identity-research/A2021079-p17.png": {
+      "bytes": 103106,
+      "sha256": "cb5896be6929927e9fd653565fb4506de73f3fc12a5db12c19d207f5762700a6"
+    },
+    "evidence/dairas/identity-research/A2021079-p20.png": {
+      "bytes": 96359,
+      "sha256": "cabb53674b2227023a5053ec0c5637df7e38dbd96093484c9f3cd5245b06d5e7"
+    },
+    "evidence/dairas/identity-research/A2021079-p21.png": {
+      "bytes": 94824,
+      "sha256": "c9bf6837cf4e7e3f5ea0393b0f5f84bf1bcb789fd04114bb043b5dc2bc42dff3"
+    },
+    "evidence/dairas/identity-research/A2021079-p22.png": {
+      "bytes": 82247,
+      "sha256": "53bb6a6f8e48793facad2ae6d225ed81941a91ce97087a90a990541d384ec7aa"
+    },
+    "evidence/dairas/identity-research/A2026052-p14.png": {
+      "bytes": 114389,
+      "sha256": "2387b24f8316280a064945def19bbc456409eb213503e4053e4ccc951c135300"
+    },
+    "evidence/dairas/identity-research/A2026058-p17.png": {
+      "bytes": 95197,
+      "sha256": "5e6d37fb6cf6d7b925bfc0835590f7458c2841f1c0f03963ac09a48e0396410c"
+    },
+    "evidence/dairas/identity-research/F1985044-p13.png": {
+      "bytes": 428164,
+      "sha256": "861dc740402738c1e8fc1d90e8b3b25da7af8a705ce8f7ca4c073ed5ba7c2e4c"
+    },
+    "evidence/dairas/identity-research/F2021038-p09.png": {
+      "bytes": 167986,
+      "sha256": "d02deef047c35414fc2417f1c93a0cde41e4c7fdc26698f70ce1768c3a58b64e"
+    },
+    "evidence/dairas/identity-research/F2021038-p10.png": {
+      "bytes": 181084,
+      "sha256": "75ea61f96935dd5691fbae9616b75aa5aa90fe4b450a1ef6b121343dac3288c5"
+    },
+    "evidence/dairas/identity-research/F2021038-p11.png": {
+      "bytes": 264612,
+      "sha256": "16201cb14344009f6f6b43de5ed316a8e702916c8a5baeb0839599814dcff14d"
+    },
+    "evidence/dairas/identity-research/F2021079-p15.png": {
+      "bytes": 129943,
+      "sha256": "035caf3bd788bce034da6b6a1282a474785aa911d16b6a043760287b60c27843"
+    },
+    "evidence/dairas/identity-research/F2021079-p18.png": {
+      "bytes": 105853,
+      "sha256": "986a027d669580d4a993ba55862a6d6a5ba8d066ac08f7a596eae00559c19e59"
+    },
+    "evidence/dairas/identity-research/F2021079-p19.png": {
+      "bytes": 148237,
+      "sha256": "d06028d527fb90743ecf667598b5e31e8df572db908d92ead1ed507087924844"
+    },
+    "evidence/dairas/identity-research/F2026052-p13.png": {
+      "bytes": 154302,
+      "sha256": "8f7517543fe9c7a8f8005343d8b033484fcbddcb5ee2ee1a4f8c472318e56d46"
+    },
+    "evidence/dairas/identity-research/F2026058-p18.png": {
+      "bytes": 106421,
+      "sha256": "d05c3657cd3356d3d7c9cc235ac3805078fd80f067959961904317cf09edb039"
+    },
+    "evidence/dairas/laghouat-2026/F2026052-p10.png": {
+      "bytes": 157015,
+      "sha256": "40112edb167b5098116fcfe0ef42acdd267ea5853f4be2c8c87aaee15b8ded1a"
+    },
+    "evidence/dairas/oran-1991/F1991041-p03.png": {
+      "bytes": 425401,
+      "sha256": "3f97a8338a8defd1e9e056f85971596b6e7c3273a87914cb0e9fdfcca3023872"
+    },
+    "evidence/dairas/oran-1991/F1991041-p21.png": {
+      "bytes": 244288,
+      "sha256": "7c44a26b5733ed3c66c6a595ce93d156d59db4b1ca59ec7ed7b3269bacf082c7"
+    },
+    "evidence/dairas/oran-1991/boutlelis-detail.png": {
+      "bytes": 21255,
+      "sha256": "f795bb36072636c51b329ab58fef121515e1b2c7a1bc1210928909982c10441f"
+    },
+    "extraction/annexe_1985_fr.json": {
+      "bytes": 292185,
+      "sha256": "6d01e3ae16a9be655fcf60e1dc6105cc6b9f47df1a664663b0217ae58527c38f"
+    },
+    "extraction/annexe_2021_fr.json": {
+      "bytes": 20877,
+      "sha256": "abfb6bca6d6467f30013cb767a91d9264b1e4ef2c58156f2f3b95d98193d4022"
+    },
+    "extraction/annexe_2026_fr.json": {
+      "bytes": 47208,
+      "sha256": "1b7c6a3aa4b72d1477a43f7cffc7ddf62a85a4facda70ea9621b1e6b639c4b45"
+    },
+    "extraction/constantine-illizi-1991-observations.json": {
+      "bytes": 5423,
+      "sha256": "da3248a386c1d5b8b7c566e93c10e8eec3d3de4039927363bbea450ad6160cc4"
+    },
+    "extraction/daira-amendment-observations.json": {
+      "bytes": 7580,
+      "sha256": "d02b3bb3eff02317b8036152a4283491050297f53dfadfac38754fd1b975af88"
+    },
+    "extraction/daira-continuity-research.json": {
+      "bytes": 25366,
+      "sha256": "ecc48909982e14932454d074e9fe0afe25b5298594e04a8d24df3f6304af699c"
+    },
+    "extraction/daira-review-packets.json": {
+      "bytes": 2261,
+      "sha256": "82cb85163533656762d36067f60ebc915a41e42af2f614a90f59666307a0fa25"
+    },
+    "extraction/dairas_2021.json": {
+      "bytes": 11754,
+      "sha256": "b82e359e5f4aeadc46b226202dc6e877c37494f77d21d0d0b7ce75ea6a6d54a6"
+    },
+    "extraction/dairas_2026.json": {
+      "bytes": 21062,
+      "sha256": "9dd42d565e00c77d1fb933ac76cabdf46b4166afb417ed33a922a3c477e7b0be"
+    },
+    "extraction/oran-temporal-comparison.json": {
+      "bytes": 4489,
+      "sha256": "bc2713efe09f73b186574ed71d4f8bc77449f979568fbdf8425f3fe8c313cddc"
+    },
+    "extraction/reviewed_daira_identities.json": {
+      "bytes": 11467,
+      "sha256": "d4c786d1bb44704983266482a642d840023685bae9f18659a8181c6d5f3dc43b"
+    },
+    "extraction/reviewed_dairas/adrar_2021_fr.json": {
+      "bytes": 4485,
+      "sha256": "57b2d65de6b721130819e52065aab2bb4a4a0af298c9dc2e4c37a628857e7b2e"
+    },
+    "extraction/reviewed_dairas/aflou_2026_fr.json": {
+      "bytes": 13253,
+      "sha256": "3a827b16bcc31bd4331c234cab7e817d90bce62caf6129b7775a34360636963e"
+    },
+    "extraction/reviewed_dairas/ain_ouessara_2026_fr.json": {
+      "bytes": 11310,
+      "sha256": "0ae6b9866d9e468f61e103b9288fde0e60ae6b0b4d956327088ddf35ceac179a"
+    },
+    "extraction/reviewed_dairas/barika_2026_fr.json": {
+      "bytes": 9328,
+      "sha256": "d64631617a1b5ee47c7a008a2deaa1b998644c18c3a0b3859fc7eaff91956a14"
+    },
+    "extraction/reviewed_dairas/batna_2026_fr.json": {
+      "bytes": 50983,
+      "sha256": "61003783c4f6856978be4ed93b316dc62a3b4fb86773583a75fa29fe84d88889"
+    },
+    "extraction/reviewed_dairas/bechar_2021_fr.json": {
+      "bytes": 12727,
+      "sha256": "74d61dada69a15fd5465040dd2b285cb9148044b577dc99f7f218e293dec290a"
+    },
+    "extraction/reviewed_dairas/beni_abbes_2021_fr.json": {
+      "bytes": 12993,
+      "sha256": "a3293780a239bcd25209c6837a3c0c1a22a4ef406e33bbed3b2c9aebf5dc33be"
+    },
+    "extraction/reviewed_dairas/bir_el_ater_2026_fr.json": {
+      "bytes": 5734,
+      "sha256": "ba9b8ace9692b262822a4eb16c923441d8c5fee5da281b4066b6d8cfb1cfe8da"
+    },
+    "extraction/reviewed_dairas/biskra_2026_fr.json": {
+      "bytes": 22070,
+      "sha256": "3c6448beea36d6e8fa053f5ec1a39244366543e045d2de1c9db9b174bad8190d"
+    },
+    "extraction/reviewed_dairas/bordj_badji_mokhtar_2021_fr.json": {
+      "bytes": 3819,
+      "sha256": "3f3021da0508580e65af7343c7f4922b98655e294835e3bd1b8233821fc17800"
+    },
+    "extraction/reviewed_dairas/bou_saada_2026_fr.json": {
+      "bytes": 23463,
+      "sha256": "2039f36f597715af3ebd6c94ffc0bcba147bffa25eded71eb7cfbdda7bf9693b"
+    },
+    "extraction/reviewed_dairas/djanet_2021_fr.json": {
+      "bytes": 4871,
+      "sha256": "8e2440afdb08d3d4bca290e44450f1753c65ccdf374ced33fe092dccb779b7ae"
+    },
+    "extraction/reviewed_dairas/djelfa_2026_fr.json": {
+      "bytes": 19619,
+      "sha256": "278c271f6e35c57208011ea740793480e354d0cef6c93950b292f61e81c1c93d"
+    },
+    "extraction/reviewed_dairas/el_abiodh_sidi_cheikh_2026_fr.json": {
+      "bytes": 8553,
+      "sha256": "5e737038c7f5936af7c1c09bc91531e6e698c4f0cecc116f058c235621b7954e"
+    },
+    "extraction/reviewed_dairas/el_aricha_2026_fr.json": {
+      "bytes": 5732,
+      "sha256": "e16fbd989141f842ebb73d2f81b6db32129959a253a65b3e1157f8d0bd59fa85"
+    },
+    "extraction/reviewed_dairas/el_bayadh_2026_fr.json": {
+      "bytes": 15735,
+      "sha256": "b88f7817dab411998255db32a2ccd7f6c7c2e3089c978b079c40f1a4498b34e6"
+    },
+    "extraction/reviewed_dairas/el_kantara_2026_fr.json": {
+      "bytes": 6852,
+      "sha256": "43bba9f2fc16237670912098c1ffa3337d0398a5b2f08b297e6c86bc18b01253"
+    },
+    "extraction/reviewed_dairas/el_meghaier_2021_fr.json": {
+      "bytes": 9073,
+      "sha256": "b4ee1719ced3a92a5650783f7a5bd576c1fbc275524320dcd062291a120d45e7"
+    },
+    "extraction/reviewed_dairas/el_meniaa_2021_fr.json": {
+      "bytes": 4625,
+      "sha256": "487b6cb6ac519001e5812f4e2dd20dac3499c0e8fbe856ddcaa1f9786ecfdea5"
+    },
+    "extraction/reviewed_dairas/el_oued_2021_fr.json": {
+      "bytes": 23230,
+      "sha256": "2e6e9f18aa34ae4907a1f502a75805e724475d450a7759dd3ec7b1418298997e"
+    },
+    "extraction/reviewed_dairas/ghardaia_2021_fr.json": {
+      "bytes": 12524,
+      "sha256": "aa82f62d9ace6fb5def295d08e84b6e807602ed33a761d3d38a88a0c94c13e11"
+    },
+    "extraction/reviewed_dairas/illizi_2021_fr.json": {
+      "bytes": 6331,
+      "sha256": "e608d579453f652c9fe8ee1504071bfa8a7a953449a3f80ef601b167a69dd62e"
+    },
+    "extraction/reviewed_dairas/in_guezzam_2021_fr.json": {
+      "bytes": 4097,
+      "sha256": "83cc84f4617d10ae5f53b7a35bc2044a3cbb6fee75447c748950ad07be1695fe"
+    },
+    "extraction/reviewed_dairas/in_salah_2021_fr.json": {
+      "bytes": 6586,
+      "sha256": "56a0463c2f6db979ca07143e0ec4a9bb204835bddba422f6784ac7df88bccdae"
+    },
+    "extraction/reviewed_dairas/ksar_chellala_2026_fr.json": {
+      "bytes": 7409,
+      "sha256": "5e9674b26572d9baf3897d4177e13ee66255b587e283ce932b244f1c25790181"
+    },
+    "extraction/reviewed_dairas/ksar_el_boukhari_2026_fr.json": {
+      "bytes": 21065,
+      "sha256": "d6edfc23f2c40adc49f6e90e06eb38ef4d1d133fb83c161913234d1719856139"
+    },
+    "extraction/reviewed_dairas/laghouat_2026_fr.json": {
+      "bytes": 3774,
+      "sha256": "0fe3fde9c9191049d88640787d58e35438f36845547d2916390467b0b0e4d528"
+    },
+    "extraction/reviewed_dairas/medea_2026_fr.json": {
+      "bytes": 41663,
+      "sha256": "87b8552884bd8e0fed627f570b9b296b4b4e2e05d33275c93bb9f16e91dfaab5"
+    },
+    "extraction/reviewed_dairas/messaad_2026_fr.json": {
+      "bytes": 9052,
+      "sha256": "18616d0df185dc169a5a87650e5836612f8099800c1081f884cf28e9caa22393"
+    },
+    "extraction/reviewed_dairas/msila_2026_fr.json": {
+      "bytes": 23571,
+      "sha256": "cc7df31e7692febe404c994f663b48923303cfc41972fdee99c57e270cc89f62"
+    },
+    "extraction/reviewed_dairas/oran_1991_fr.json": {
+      "bytes": 6578,
+      "sha256": "69676b0f1905f8fdff1884fc64104cfeb197a18ec1f50473ed12e29e7f1f3f78"
+    },
+    "extraction/reviewed_dairas/ouargla_2021_fr.json": {
+      "bytes": 10442,
+      "sha256": "84e2380893a2d004041a019613fd412df9aef567ada659fc194620d3affb5acb"
+    },
+    "extraction/reviewed_dairas/ouled_djellal_2021_fr.json": {
+      "bytes": 7421,
+      "sha256": "c1a8ca5ecfc2205d6f09b28eb1dad539ffad65f08edeaa92e1fa6e69464ee0c7"
+    },
+    "extraction/reviewed_dairas/tamanrasset_2021_fr.json": {
+      "bytes": 8218,
+      "sha256": "be2e053d2800d4ce9974764435f4a35fa917b04da3c67b955e11b4981bffecdb"
+    },
+    "extraction/reviewed_dairas/tebessa_2026_fr.json": {
+      "bytes": 24848,
+      "sha256": "e4e6b9570a444e7482d2b9669c655b21daeae78d1844bbda6826c301254fdfe1"
+    },
+    "extraction/reviewed_dairas/tiaret_2026_fr.json": {
+      "bytes": 35137,
+      "sha256": "6e08c60f51fd55d554470b59fa4b2f2597f4521cce6eeaa5d9248670621a5f58"
+    },
+    "extraction/reviewed_dairas/timimoun_2021_fr.json": {
+      "bytes": 11326,
+      "sha256": "f136feb03f8c46be675f6571c05509fdd99d067b6977e0001a035204090367a1"
+    },
+    "extraction/reviewed_dairas/tlemcen_2026_fr.json": {
+      "bytes": 48038,
+      "sha256": "d08e04d4d8c231528eacbb0eb18bd5a9d1921430f914adfdd8dc9aaf1c3504f3"
+    },
+    "extraction/reviewed_dairas/touggourt_2021_fr.json": {
+      "bytes": 15199,
+      "sha256": "0a344208e0ca90dfb0a4664bcb9ef3745625ca66910ce1c38ffaedebc8657dab"
+    },
+    "extraction/tlemcen-1991-2025-2026-observations.json": {
+      "bytes": 5998,
+      "sha256": "9bc488eefc1138eff926510cc5ddf182aa8086bad8f3a9d88f3aab501002b58d"
+    },
+    "release-status.json": {
+      "bytes": 9366,
+      "sha256": "6f34231998bdeddcd35d6a5ef874c8d5401b901f6d03129916426e6714c3e31d"
+    },
+    "releases/2026.1/reference.json": {
+      "bytes": 19626753,
+      "sha256": "61b1a10909dcd51134fc1ff0d0389d7854fc5ef8e45f1f1f302f41f55396add7"
+    },
+    "schemas/daira-review-worklist.schema.json": {
+      "bytes": 4285,
+      "sha256": "6f7637792c623d8379c2d06cb9a2d03570385ca6c5e5bc06e030f906fdb8aaea"
+    },
+    "tools/build_daira_review_worklist.py": {
+      "bytes": 15855,
+      "sha256": "b6bae7562f3f13a7c78fd103edceb333d306ea15390bb832f4df3f0eac578488"
+    },
+    "tools/export_daira_review_bundle.py": {
+      "bytes": 15133,
+      "sha256": "ee40971612f9df960c73cef0aaf5d8bba2a2d9292711090fd47d366fe96a63a2"
+    },
+    "tools/verify_daira_review_bundle.py": {
+      "bytes": 9059,
+      "sha256": "1b30225a42b187d6b29c5409d6c4bad427afbedd08259c8be70ed46ff2c8d8f7"
+    },
+    "validation/daira-review/report.json": {
+      "bytes": 564261,
+      "sha256": "10521570a570ab9ae6c977e82c291aed585e1893c6ad27590403630e8a582ae3"
+    },
+    "validation/independent-review-worklist/SHA256SUMS": {
+      "bytes": 262,
+      "sha256": "6d8833e107da510f474ffe2d26f900c20dc965a63a281d788f3630550958df54"
+    },
+    "validation/independent-review-worklist/active-539.blank.csv": {
+      "bytes": 216862,
+      "sha256": "b8014342781d90f4dbf61defac303ef789a1e87b96b7fd5421ed578141a9a7dc"
+    },
+    "validation/independent-review-worklist/historical-oran-26.blank.csv": {
+      "bytes": 10637,
+      "sha256": "ec28bfddc209a3f74e8e74d0c191b8a41724a635b946c5290b9d4565fe24090f"
+    },
+    "validation/independent-review-worklist/worklist.json": {
+      "bytes": 2527924,
+      "sha256": "2155783968d7e4677cb867488c93d0b0b8dcbd66e9e943534b54338f33df46b7"
+    }
+  },
+  "independent_review_completed": false,
+  "kind": "external_review_evidence_not_approval",
+  "production_readiness": "blocked",
+  "queue_id": "0799a7de91af8b1cb466c2db03fc114a693d5d807bdb7266c3b05cde19e8b2f5",
+  "reference_sha256": "61b1a10909dcd51134fc1ff0d0389d7854fc5ef8e45f1f1f302f41f55396add7",
+  "release_eligible": false,
+  "schema_version": "1.0",
+  "scope": {
+    "active_tasks": 539,
+    "historical_oran_outside_acceptance": 26
+  }
+}
