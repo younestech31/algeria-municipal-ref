@@ -197,7 +197,8 @@
                     "method": {
                       "enum": [
                         "source_stage_name_normalized",
-                        "earlier_stage_name_normalized"
+                        "earlier_stage_name_normalized",
+                        "agent_parallel_gazette_identity_bridge_independent_review_pending"
                       ]
                     },
                     "basis": {

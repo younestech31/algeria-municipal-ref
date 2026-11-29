@@ -1,0 +1,252 @@
+{
+  "schema_version": "1.0",
+  "packet_id": "el_abiodh_sidi_cheikh_2026_fr",
+  "wilaya_code": "69",
+  "scope": "historical_annex_transcription_only",
+  "current_assignment_grade": null,
+  "review_method": "agent_visual_transcription_of_horizontal_table_cells",
+  "independent_review_pending": true,
+  "source": {
+    "kind": "gazette",
+    "language": "fr",
+    "edition": "translation",
+    "year": 2026,
+    "issue": 52,
+    "decree": "26-253",
+    "instrument_date": "2026-07-15",
+    "publication_date": "2026-07-21",
+    "file": "data/raw/2026/F2026052.pdf",
+    "pdf_page": 16,
+    "printed_page": 16,
+    "evidence_image": "evidence/dairas/batch-2026/F2026052-p16.png",
+    "locator": "wilaya:69",
+    "additional_evidence_images": []
+  },
+  "continuity_status": "pending_later_amendment_search",
+  "binding_note": "Names, not commune codes, are printed in the daira annex. Codes are reconstructed through unique exact-normalized names in the official municipal-index history; identity_basis preserves the precise source, including earlier stages. No fuzzy or remaining-code elimination; independent review pending.",
+  "notes": [
+    "The geometric candidate snapshot seeded this packet. The agent visually checked every horizontal cell seat and member in the rendered page(s); this is not independent reviewer approval.",
+    "Only the selected source-stage wilaya is covered; neighbouring tables are separate packets. Codes are reconstructed through official indexed names or separately validated explicit bilingual identity bridges, not printed in this daira annex.",
+    "table_row consecutively numbers the packet; basis.locator identifies the source table and local row, including cross-column or cross-page continuations. Whitespace wraps in a seat cell are joined without changing its words."
+  ],
+  "groups": [
+    {
+      "table_row": 1,
+      "seat_printed": "El Abiodh Sidi Cheikh",
+      "basis": {
+        "pdf_page": 16,
+        "printed_page": 16,
+        "evidence_image": "evidence/dairas/batch-2026/F2026052-p16.png",
+        "locator": "table:2026:16:4/row:1"
+      },
+      "communes": [
+        {
+          "code": "6901",
+          "name_printed": "El Abiodh Sidi Cheikh",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code",
+          "identity_basis": {
+            "basis": [
+              {
+                "extraction": "extraction/annexe_2026_fr.json",
+                "file": "data/raw/2026/F2026058.pdf",
+                "issue": 58,
+                "kind": "gazette",
+                "locator": "commune:6901",
+                "page": 25,
+                "page_numbering": "pdf_1_based",
+                "page_scope": "row",
+                "pages": [
+                  25
+                ],
+                "year": 2026
+              }
+            ],
+            "final_code": "6901",
+            "method": "source_stage_name_normalized",
+            "source_code": "6901"
+          }
+        },
+        {
+          "code": "6902",
+          "name_printed": "Aïn El Orak",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code",
+          "identity_basis": {
+            "basis": [
+              {
+                "extraction": "extraction/annexe_2026_fr.json",
+                "file": "data/raw/2026/F2026058.pdf",
+                "issue": 58,
+                "kind": "gazette",
+                "locator": "commune:6902",
+                "page": 25,
+                "page_numbering": "pdf_1_based",
+                "page_scope": "row",
+                "pages": [
+                  25
+                ],
+                "year": 2026
+              }
+            ],
+            "final_code": "6902",
+            "method": "source_stage_name_normalized",
+            "source_code": "6902"
+          }
+        },
+        {
+          "code": "6903",
+          "name_printed": "Arbaouat",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code",
+          "identity_basis": {
+            "basis": [
+              {
+                "extraction": "extraction/annexe_2026_fr.json",
+                "file": "data/raw/2026/F2026058.pdf",
+                "issue": 58,
+                "kind": "gazette",
+                "locator": "commune:6903",
+                "page": 25,
+                "page_numbering": "pdf_1_based",
+                "page_scope": "row",
+                "pages": [
+                  25
+                ],
+                "year": 2026
+              }
+            ],
+            "final_code": "6903",
+            "method": "source_stage_name_normalized",
+            "source_code": "6903"
+          }
+        },
+        {
+          "code": "6906",
+          "name_printed": "El Bnoud",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code",
+          "identity_basis": {
+            "basis": [
+              {
+                "extraction": "extraction/annexe_2026_fr.json",
+                "file": "data/raw/2026/F2026058.pdf",
+                "issue": 58,
+                "kind": "gazette",
+                "locator": "commune:6906",
+                "page": 25,
+                "page_numbering": "pdf_1_based",
+                "page_scope": "row",
+                "pages": [
+                  25
+                ],
+                "year": 2026
+              }
+            ],
+            "final_code": "6906",
+            "method": "source_stage_name_normalized",
+            "source_code": "6906"
+          }
+        }
+      ]
+    },
+    {
+      "table_row": 2,
+      "seat_printed": "Chellala",
+      "basis": {
+        "pdf_page": 16,
+        "printed_page": 16,
+        "evidence_image": "evidence/dairas/batch-2026/F2026052-p16.png",
+        "locator": "table:2026:16:4/row:2"
+      },
+      "communes": [
+        {
+          "code": "6905",
+          "name_printed": "Chellala",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code",
+          "identity_basis": {
+            "basis": [
+              {
+                "extraction": "extraction/annexe_2026_fr.json",
+                "file": "data/raw/2026/F2026058.pdf",
+                "issue": 58,
+                "kind": "gazette",
+                "locator": "commune:6905",
+                "page": 25,
+                "page_numbering": "pdf_1_based",
+                "page_scope": "row",
+                "pages": [
+                  25
+                ],
+                "year": 2026
+              }
+            ],
+            "final_code": "6905",
+            "method": "source_stage_name_normalized",
+            "source_code": "6905"
+          }
+        },
+        {
+          "code": "6907",
+          "name_printed": "El Meharra",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code",
+          "identity_basis": {
+            "basis": [
+              {
+                "extraction": "extraction/annexe_2026_fr.json",
+                "file": "data/raw/2026/F2026058.pdf",
+                "issue": 58,
+                "kind": "gazette",
+                "locator": "commune:6907",
+                "page": 25,
+                "page_numbering": "pdf_1_based",
+                "page_scope": "row",
+                "pages": [
+                  25
+                ],
+                "year": 2026
+              }
+            ],
+            "final_code": "6907",
+            "method": "source_stage_name_normalized",
+            "source_code": "6907"
+          }
+        }
+      ]
+    },
+    {
+      "table_row": 3,
+      "seat_printed": "Boussemghoun",
+      "basis": {
+        "pdf_page": 16,
+        "printed_page": 16,
+        "evidence_image": "evidence/dairas/batch-2026/F2026052-p16.png",
+        "locator": "table:2026:16:4/row:3"
+      },
+      "communes": [
+        {
+          "code": "6904",
+          "name_printed": "Boussemghoun",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code",
+          "identity_basis": {
+            "basis": [
+              {
+                "extraction": "extraction/annexe_2026_fr.json",
+                "file": "data/raw/2026/F2026058.pdf",
+                "issue": 58,
+                "kind": "gazette",
+                "locator": "commune:6904",
+                "page": 25,
+                "page_numbering": "pdf_1_based",
+                "page_scope": "row",
+                "pages": [
+                  25
+                ],
+                "year": 2026
+              }
+            ],
+            "final_code": "6904",
+            "method": "source_stage_name_normalized",
+            "source_code": "6904"
+          }
+        }
+      ]
+    }
+  ]
+}

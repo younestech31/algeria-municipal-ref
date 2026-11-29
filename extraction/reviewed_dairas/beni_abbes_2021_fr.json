@@ -1,0 +1,385 @@
+{
+  "schema_version": "1.0",
+  "packet_id": "beni_abbes_2021_fr",
+  "wilaya_code": "52",
+  "scope": "historical_annex_transcription_only",
+  "current_assignment_grade": null,
+  "review_method": "agent_visual_transcription_of_horizontal_table_cells",
+  "independent_review_pending": true,
+  "source": {
+    "kind": "gazette",
+    "language": "fr",
+    "edition": "translation",
+    "year": 2021,
+    "issue": 38,
+    "decree": "21-198",
+    "instrument_date": "2021-05-11",
+    "publication_date": "2021-05-20",
+    "file": "data/raw/2021/F2021038.pdf",
+    "pdf_page": 10,
+    "printed_page": 10,
+    "evidence_image": "evidence/dairas/identity-research/F2021038-p10.png",
+    "locator": "wilaya:52",
+    "additional_evidence_images": []
+  },
+  "continuity_status": "pending_later_amendment_search",
+  "binding_note": "Names, not commune codes, are printed in the daira annex. Codes are reconstructed through unique exact-normalized names in the official municipal-index history; identity_basis preserves the precise source, including earlier stages. No fuzzy or remaining-code elimination; independent review pending.",
+  "notes": [
+    "The geometric candidate snapshot seeded this packet. The agent visually checked every horizontal cell seat and member in the rendered page(s); this is not independent reviewer approval.",
+    "Only the selected source-stage wilaya is covered; neighbouring tables are separate packets. Codes are reconstructed through official indexed names or separately validated explicit bilingual identity bridges, not printed in this daira annex.",
+    "table_row consecutively numbers the packet; basis.locator identifies the source table and local row, including cross-column or cross-page continuations. Whitespace wraps in a seat cell are joined without changing its words.",
+    "A literal French name differs from the indexed reading. The separately validated bilingual identity record is retained in identity_basis; this is not a fuzzy substitution or independent identity approval."
+  ],
+  "groups": [
+    {
+      "table_row": 1,
+      "seat_printed": "Beni Abbès",
+      "basis": {
+        "pdf_page": 10,
+        "printed_page": 10,
+        "evidence_image": "evidence/dairas/identity-research/F2021038-p10.png",
+        "locator": "table:2021:10:6/row:1"
+      },
+      "communes": [
+        {
+          "code": "5201",
+          "name_printed": "Beni Abbès",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code",
+          "identity_basis": {
+            "basis": [
+              {
+                "extraction": "extraction/annexe_2021_fr.json",
+                "file": "data/raw/2021/F2021079.pdf",
+                "issue": 79,
+                "kind": "gazette",
+                "locator": "commune:5201",
+                "page": 18,
+                "page_numbering": "pdf_1_based",
+                "page_scope": "row",
+                "pages": [
+                  18
+                ],
+                "year": 2021
+              }
+            ],
+            "final_code": "5201",
+            "method": "source_stage_name_normalized",
+            "source_code": "5201"
+          }
+        },
+        {
+          "code": "5210",
+          "name_printed": "Tamter",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code",
+          "identity_basis": {
+            "basis": [
+              {
+                "file": "extraction/reviewed_daira_identities.json",
+                "locator": "code:5210"
+              },
+              {
+                "evidence_image": "evidence/dairas/identity-research/F2021038-p10.png",
+                "file": "data/raw/2021/F2021038.pdf",
+                "locator": "2021:10:6:1",
+                "pdf_page": 10,
+                "printed_page": 10
+              },
+              {
+                "evidence_image": "evidence/dairas/identity-research/A2021038-p11.png",
+                "file": "data/raw/2021/A2021038.pdf",
+                "locator": "wilaya:52/member:تامترت",
+                "pdf_page": 11,
+                "printed_page": 11
+              },
+              {
+                "evidence_image": "evidence/dairas/identity-research/A2021079-p20.png",
+                "file": "data/raw/2021/A2021079.pdf",
+                "locator": "commune:5210",
+                "pdf_page": 20,
+                "printed_page": 20
+              },
+              {
+                "evidence_image": "evidence/dairas/identity-research/F2021079-p18.png",
+                "file": "data/raw/2021/F2021079.pdf",
+                "locator": "commune:5210",
+                "pdf_page": 18,
+                "printed_page": 18
+              }
+            ],
+            "final_code": "5210",
+            "method": "agent_parallel_gazette_identity_bridge_independent_review_pending",
+            "source_code": "5210"
+          }
+        }
+      ]
+    },
+    {
+      "table_row": 2,
+      "seat_printed": "Kerzaz",
+      "basis": {
+        "pdf_page": 10,
+        "printed_page": 10,
+        "evidence_image": "evidence/dairas/identity-research/F2021038-p10.png",
+        "locator": "table:2021:10:6/row:2"
+      },
+      "communes": [
+        {
+          "code": "5208",
+          "name_printed": "Kerzaz",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code",
+          "identity_basis": {
+            "basis": [
+              {
+                "extraction": "extraction/annexe_2021_fr.json",
+                "file": "data/raw/2021/F2021079.pdf",
+                "issue": 79,
+                "kind": "gazette",
+                "locator": "commune:5208",
+                "page": 18,
+                "page_numbering": "pdf_1_based",
+                "page_scope": "row",
+                "pages": [
+                  18
+                ],
+                "year": 2021
+              }
+            ],
+            "final_code": "5208",
+            "method": "source_stage_name_normalized",
+            "source_code": "5208"
+          }
+        },
+        {
+          "code": "5203",
+          "name_printed": "Timoudi",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code",
+          "identity_basis": {
+            "basis": [
+              {
+                "extraction": "extraction/annexe_2021_fr.json",
+                "file": "data/raw/2021/F2021079.pdf",
+                "issue": 79,
+                "kind": "gazette",
+                "locator": "commune:5203",
+                "page": 18,
+                "page_numbering": "pdf_1_based",
+                "page_scope": "row",
+                "pages": [
+                  18
+                ],
+                "year": 2021
+              }
+            ],
+            "final_code": "5203",
+            "method": "source_stage_name_normalized",
+            "source_code": "5203"
+          }
+        }
+      ]
+    },
+    {
+      "table_row": 3,
+      "seat_printed": "Igli",
+      "basis": {
+        "pdf_page": 10,
+        "printed_page": 10,
+        "evidence_image": "evidence/dairas/identity-research/F2021038-p10.png",
+        "locator": "table:2021:10:6/row:3"
+      },
+      "communes": [
+        {
+          "code": "5205",
+          "name_printed": "Igli",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code",
+          "identity_basis": {
+            "basis": [
+              {
+                "extraction": "extraction/annexe_2021_fr.json",
+                "file": "data/raw/2021/F2021079.pdf",
+                "issue": 79,
+                "kind": "gazette",
+                "locator": "commune:5205",
+                "page": 18,
+                "page_numbering": "pdf_1_based",
+                "page_scope": "row",
+                "pages": [
+                  18
+                ],
+                "year": 2021
+              }
+            ],
+            "final_code": "5205",
+            "method": "source_stage_name_normalized",
+            "source_code": "5205"
+          }
+        }
+      ]
+    },
+    {
+      "table_row": 4,
+      "seat_printed": "El Ouata",
+      "basis": {
+        "pdf_page": 10,
+        "printed_page": 10,
+        "evidence_image": "evidence/dairas/identity-research/F2021038-p10.png",
+        "locator": "table:2021:10:6/row:4"
+      },
+      "communes": [
+        {
+          "code": "5207",
+          "name_printed": "El Ouata",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code",
+          "identity_basis": {
+            "basis": [
+              {
+                "extraction": "extraction/annexe_2021_fr.json",
+                "file": "data/raw/2021/F2021079.pdf",
+                "issue": 79,
+                "kind": "gazette",
+                "locator": "commune:5207",
+                "page": 18,
+                "page_numbering": "pdf_1_based",
+                "page_scope": "row",
+                "pages": [
+                  18
+                ],
+                "year": 2021
+              }
+            ],
+            "final_code": "5207",
+            "method": "source_stage_name_normalized",
+            "source_code": "5207"
+          }
+        },
+        {
+          "code": "5204",
+          "name_printed": "Béni Ikhlef",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code",
+          "identity_basis": {
+            "basis": [
+              {
+                "extraction": "extraction/annexe_2021_fr.json",
+                "file": "data/raw/2021/F2021079.pdf",
+                "issue": 79,
+                "kind": "gazette",
+                "locator": "commune:5204",
+                "page": 18,
+                "page_numbering": "pdf_1_based",
+                "page_scope": "row",
+                "pages": [
+                  18
+                ],
+                "year": 2021
+              }
+            ],
+            "final_code": "5204",
+            "method": "source_stage_name_normalized",
+            "source_code": "5204"
+          }
+        }
+      ]
+    },
+    {
+      "table_row": 5,
+      "seat_printed": "Ouled Khodeir",
+      "basis": {
+        "pdf_page": 10,
+        "printed_page": 10,
+        "evidence_image": "evidence/dairas/identity-research/F2021038-p10.png",
+        "locator": "table:2021:10:6/row:5"
+      },
+      "communes": [
+        {
+          "code": "5202",
+          "name_printed": "Ouled Khodeir",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code",
+          "identity_basis": {
+            "basis": [
+              {
+                "extraction": "extraction/annexe_2021_fr.json",
+                "file": "data/raw/2021/F2021079.pdf",
+                "issue": 79,
+                "kind": "gazette",
+                "locator": "commune:5202",
+                "page": 18,
+                "page_numbering": "pdf_1_based",
+                "page_scope": "row",
+                "pages": [
+                  18
+                ],
+                "year": 2021
+              }
+            ],
+            "final_code": "5202",
+            "method": "source_stage_name_normalized",
+            "source_code": "5202"
+          }
+        },
+        {
+          "code": "5209",
+          "name_printed": "Ksabi",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code",
+          "identity_basis": {
+            "basis": [
+              {
+                "extraction": "extraction/annexe_2021_fr.json",
+                "file": "data/raw/2021/F2021079.pdf",
+                "issue": 79,
+                "kind": "gazette",
+                "locator": "commune:5209",
+                "page": 18,
+                "page_numbering": "pdf_1_based",
+                "page_scope": "row",
+                "pages": [
+                  18
+                ],
+                "year": 2021
+              }
+            ],
+            "final_code": "5209",
+            "method": "source_stage_name_normalized",
+            "source_code": "5209"
+          }
+        }
+      ]
+    },
+    {
+      "table_row": 6,
+      "seat_printed": "Tabelbala",
+      "basis": {
+        "pdf_page": 10,
+        "printed_page": 10,
+        "evidence_image": "evidence/dairas/identity-research/F2021038-p10.png",
+        "locator": "table:2021:10:6/row:6"
+      },
+      "communes": [
+        {
+          "code": "5206",
+          "name_printed": "Tabelbala",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code",
+          "identity_basis": {
+            "basis": [
+              {
+                "extraction": "extraction/annexe_2021_fr.json",
+                "file": "data/raw/2021/F2021079.pdf",
+                "issue": 79,
+                "kind": "gazette",
+                "locator": "commune:5206",
+                "page": 18,
+                "page_numbering": "pdf_1_based",
+                "page_scope": "row",
+                "pages": [
+                  18
+                ],
+                "year": 2021
+              }
+            ],
+            "final_code": "5206",
+            "method": "source_stage_name_normalized",
+            "source_code": "5206"
+          }
+        }
+      ]
+    }
+  ]
+}

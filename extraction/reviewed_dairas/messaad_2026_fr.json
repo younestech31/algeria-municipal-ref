@@ -1,0 +1,266 @@
+{
+  "schema_version": "1.0",
+  "packet_id": "messaad_2026_fr",
+  "wilaya_code": "66",
+  "scope": "historical_annex_transcription_only",
+  "current_assignment_grade": null,
+  "review_method": "agent_visual_transcription_of_horizontal_table_cells",
+  "independent_review_pending": true,
+  "source": {
+    "kind": "gazette",
+    "language": "fr",
+    "edition": "translation",
+    "year": 2026,
+    "issue": 52,
+    "decree": "26-253",
+    "instrument_date": "2026-07-15",
+    "publication_date": "2026-07-21",
+    "file": "data/raw/2026/F2026052.pdf",
+    "pdf_page": 15,
+    "printed_page": 15,
+    "evidence_image": "evidence/dairas/batch-2026/F2026052-p15.png",
+    "locator": "wilaya:66",
+    "additional_evidence_images": []
+  },
+  "continuity_status": "pending_later_amendment_search",
+  "binding_note": "Names, not commune codes, are printed in the daira annex. Codes are reconstructed through unique exact-normalized names in the official municipal-index history; identity_basis preserves the precise source, including earlier stages. No fuzzy or remaining-code elimination; independent review pending.",
+  "notes": [
+    "The geometric candidate snapshot seeded this packet. The agent visually checked every horizontal cell seat and member in the rendered page(s); this is not independent reviewer approval.",
+    "Only the selected source-stage wilaya is covered; neighbouring tables are separate packets. Codes are reconstructed through official indexed names or separately validated explicit bilingual identity bridges, not printed in this daira annex.",
+    "table_row consecutively numbers the packet; basis.locator identifies the source table and local row, including cross-column or cross-page continuations. Whitespace wraps in a seat cell are joined without changing its words."
+  ],
+  "groups": [
+    {
+      "table_row": 1,
+      "seat_printed": "Messaad",
+      "basis": {
+        "pdf_page": 15,
+        "printed_page": 15,
+        "evidence_image": "evidence/dairas/batch-2026/F2026052-p15.png",
+        "locator": "table:2026:15:7/row:1"
+      },
+      "communes": [
+        {
+          "code": "6601",
+          "name_printed": "Messaad",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code",
+          "identity_basis": {
+            "basis": [
+              {
+                "extraction": "extraction/annexe_2026_fr.json",
+                "file": "data/raw/2026/F2026058.pdf",
+                "issue": 58,
+                "kind": "gazette",
+                "locator": "commune:6601",
+                "page": 23,
+                "page_numbering": "pdf_1_based",
+                "page_scope": "row",
+                "pages": [
+                  23
+                ],
+                "year": 2026
+              }
+            ],
+            "final_code": "6601",
+            "method": "source_stage_name_normalized",
+            "source_code": "6601"
+          }
+        },
+        {
+          "code": "6602",
+          "name_printed": "Sed Rahal",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code",
+          "identity_basis": {
+            "basis": [
+              {
+                "extraction": "extraction/annexe_2026_fr.json",
+                "file": "data/raw/2026/F2026058.pdf",
+                "issue": 58,
+                "kind": "gazette",
+                "locator": "commune:6602",
+                "page": 23,
+                "page_numbering": "pdf_1_based",
+                "page_scope": "row",
+                "pages": [
+                  23
+                ],
+                "year": 2026
+              }
+            ],
+            "final_code": "6602",
+            "method": "source_stage_name_normalized",
+            "source_code": "6602"
+          }
+        },
+        {
+          "code": "6604",
+          "name_printed": "Guettara",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code",
+          "identity_basis": {
+            "basis": [
+              {
+                "extraction": "extraction/annexe_2026_fr.json",
+                "file": "data/raw/2026/F2026058.pdf",
+                "issue": 58,
+                "kind": "gazette",
+                "locator": "commune:6604",
+                "page": 23,
+                "page_numbering": "pdf_1_based",
+                "page_scope": "row",
+                "pages": [
+                  23
+                ],
+                "year": 2026
+              }
+            ],
+            "final_code": "6604",
+            "method": "source_stage_name_normalized",
+            "source_code": "6604"
+          }
+        },
+        {
+          "code": "6605",
+          "name_printed": "Selmana",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code",
+          "identity_basis": {
+            "basis": [
+              {
+                "extraction": "extraction/annexe_2026_fr.json",
+                "file": "data/raw/2026/F2026058.pdf",
+                "issue": 58,
+                "kind": "gazette",
+                "locator": "commune:6605",
+                "page": 23,
+                "page_numbering": "pdf_1_based",
+                "page_scope": "row",
+                "pages": [
+                  23
+                ],
+                "year": 2026
+              }
+            ],
+            "final_code": "6605",
+            "method": "source_stage_name_normalized",
+            "source_code": "6605"
+          }
+        },
+        {
+          "code": "6607",
+          "name_printed": "Deldoul",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code",
+          "identity_basis": {
+            "basis": [
+              {
+                "extraction": "extraction/annexe_2026_fr.json",
+                "file": "data/raw/2026/F2026058.pdf",
+                "issue": 58,
+                "kind": "gazette",
+                "locator": "commune:6607",
+                "page": 23,
+                "page_numbering": "pdf_1_based",
+                "page_scope": "row",
+                "pages": [
+                  23
+                ],
+                "year": 2026
+              }
+            ],
+            "final_code": "6607",
+            "method": "source_stage_name_normalized",
+            "source_code": "6607"
+          }
+        }
+      ]
+    },
+    {
+      "table_row": 2,
+      "seat_printed": "Faïdh El Botma",
+      "basis": {
+        "pdf_page": 15,
+        "printed_page": 15,
+        "evidence_image": "evidence/dairas/batch-2026/F2026052-p15.png",
+        "locator": "table:2026:15:7/row:2"
+      },
+      "communes": [
+        {
+          "code": "6603",
+          "name_printed": "Faïdh El Botma",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code",
+          "identity_basis": {
+            "basis": [
+              {
+                "extraction": "extraction/annexe_2026_fr.json",
+                "file": "data/raw/2026/F2026058.pdf",
+                "issue": 58,
+                "kind": "gazette",
+                "locator": "commune:6603",
+                "page": 23,
+                "page_numbering": "pdf_1_based",
+                "page_scope": "row",
+                "pages": [
+                  23
+                ],
+                "year": 2026
+              }
+            ],
+            "final_code": "6603",
+            "method": "source_stage_name_normalized",
+            "source_code": "6603"
+          }
+        },
+        {
+          "code": "6606",
+          "name_printed": "Oum Laadham",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code",
+          "identity_basis": {
+            "basis": [
+              {
+                "extraction": "extraction/annexe_2026_fr.json",
+                "file": "data/raw/2026/F2026058.pdf",
+                "issue": 58,
+                "kind": "gazette",
+                "locator": "commune:6606",
+                "page": 23,
+                "page_numbering": "pdf_1_based",
+                "page_scope": "row",
+                "pages": [
+                  23
+                ],
+                "year": 2026
+              }
+            ],
+            "final_code": "6606",
+            "method": "source_stage_name_normalized",
+            "source_code": "6606"
+          }
+        },
+        {
+          "code": "6608",
+          "name_printed": "Amourah",
+          "binding_method": "explicit_visual_crosswalk_not_a_printed_code",
+          "identity_basis": {
+            "basis": [
+              {
+                "extraction": "extraction/annexe_2026_fr.json",
+                "file": "data/raw/2026/F2026058.pdf",
+                "issue": 58,
+                "kind": "gazette",
+                "locator": "commune:6608",
+                "page": 23,
+                "page_numbering": "pdf_1_based",
+                "page_scope": "row",
+                "pages": [
+                  23
+                ],
+                "year": 2026
+              }
+            ],
+            "final_code": "6608",
+            "method": "source_stage_name_normalized",
+            "source_code": "6608"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -9,6 +9,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 from jsonschema import Draft202012Validator
 
@@ -34,14 +35,16 @@ class DairaReviewTests(unittest.TestCase):
         cls.reference = json.loads((ROOT / 'releases/2026.1/reference.json').read_text())
         cls.legacy = json.loads((ROOT / 'extraction/reference_state_v3.json').read_text())
         cls.packets = [json.loads((ROOT / p).read_text()) for p in review.PACKETS]
+        cls.bridges = review.validate_identity_review(json.loads((ROOT / review.IDENTITIES).read_text()),
+                           cls.reference, json.loads((ROOT / 'extraction/candidates/daira_cells_v1.json').read_text()))
 
     def test_packet_schema_and_complete_unique_membership(self):
         schema = json.loads((ROOT / 'schemas/daira-review.schema.json').read_text())
         Draft202012Validator.check_schema(schema)
         for packet in self.packets:
             Draft202012Validator(schema).validate(packet)
-            rows = review.validate_packet(packet, self.reference, self.legacy)
-            expected = {'01': 16, '31': 26, '03': 12, '05': 53, '26': 43, '13': 49, '14': 36, '28': 24, '07': 22}[packet['wilaya_code']]
+            rows = review.validate_packet(packet, self.reference, self.legacy, self.bridges)
+            expected = sum(r['wilaya_code']['value'] == packet['wilaya_code'] for r in self.reference['communes'].values())
             self.assertEqual(len(rows), expected)
             self.assertEqual(len({r['code'] for r in rows}), expected)
             self.assertTrue(all(r['current_assignment_grade'] is None for r in rows))
@@ -53,11 +56,15 @@ class DairaReviewTests(unittest.TestCase):
         expected = {'0102', '0106', '0113', '0114', '0118', '0119', '0121', '0122', '0126',
                     '0303', '0305', '0308', '0309', '0318', '0323'}
         self.assertTrue(expected <= set(issue['confirmed_codes']))
-        self.assertEqual(len(set(issue['confirmed_codes'])), 156)
-        self.assertEqual(issue['confirmed_count'], 156)
-        self.assertEqual(issue['confirmed_by_packet'], {'adrar_2021_fr': 9, 'laghouat_2026_fr': 6,
-                         'batna_2026_fr': 33, 'medea_2026_fr': 28, 'tlemcen_2026_fr': 27, 'tiaret_2026_fr': 22,
-                         'msila_2026_fr': 16, 'biskra_2026_fr': 15})
+        self.assertEqual(len(set(issue['confirmed_codes'])), 283)
+        self.assertEqual(issue['confirmed_count'], 283)
+        self.assertEqual(sum(issue['confirmed_by_packet'].values()), 283)
+        for packet_id, count in {'adrar_2021_fr': 9, 'laghouat_2026_fr': 6, 'batna_2026_fr': 33,
+                                  'medea_2026_fr': 28, 'tlemcen_2026_fr': 27, 'tiaret_2026_fr': 22,
+                                  'msila_2026_fr': 16, 'biskra_2026_fr': 15, 'tebessa_2026_fr': 13,
+                                  'ksar_el_boukhari_2026_fr': 13, 'bou_saada_2026_fr': 12,
+                                  'in_salah_2021_fr': 1}.items():
+            self.assertEqual(issue['confirmed_by_packet'][packet_id], count)
         self.assertEqual(self.reference['communes']['0122']['daira']['value'], 'Fenoghil')
         row = next(r for r in self.report['comparisons'] if r['code'] == '0122')
         self.assertEqual(row['reviewed_seat'], 'Adrar')
@@ -84,7 +91,7 @@ class DairaReviewTests(unittest.TestCase):
         invalid = copy.deepcopy(packet)
         invalid['groups'][5]['basis']['evidence_image'] = 'evidence/dairas/unknown.png'
         with self.assertRaisesRegex(ValueError, 'evidence image'):
-            review.validate_packet(invalid, self.reference, self.legacy)
+            review.validate_packet(invalid, self.reference, self.legacy, self.bridges)
 
     def test_new_crosswalks_use_explicit_official_name_history_not_legacy_daira(self):
         for packet in self.packets:
@@ -97,7 +104,7 @@ class DairaReviewTests(unittest.TestCase):
             invalid = copy.deepcopy(packet)
             invalid['groups'][0]['communes'][0]['identity_basis']['basis'][0]['locator'] = 'fabricated'
             with self.assertRaisesRegex(ValueError, 'Identity basis'):
-                review.validate_packet(invalid, self.reference, self.legacy)
+                review.validate_packet(invalid, self.reference, self.legacy, self.bridges)
         packet = next(p for p in self.packets if p['wilaya_code'] == '26')
         azizia = next(c for g in packet['groups'] for c in g['communes'] if c['code'] == '2636')
         self.assertEqual(azizia['name_printed'], 'El Azizia')
@@ -126,6 +133,60 @@ class DairaReviewTests(unittest.TestCase):
         tiaret = next(p for p in self.packets if p['wilaya_code'] == '14')
         self.assertEqual(tiaret['groups'][0]['basis']['locator'], 'table:2026:12:2/row:1')
         self.assertEqual([c['code'] for c in tiaret['groups'][0]['communes']], ['1401'])
+
+    def test_all_non_null_fields_have_packets_without_clearing_independent_review(self):
+        self.assertEqual(len(self.packets), 39)
+        self.assertEqual(sum(len(p['groups']) for p in self.packets), 219)
+        current = {c for c, r in self.reference['communes'].items() if r['daira'] is not None}
+        compared = [r['code'] for r in self.report['comparisons'] if r['published_seat'] is not None]
+        self.assertEqual(len(compared), 539)
+        self.assertEqual(set(compared), current)
+        self.assertTrue(all(p['independent_review_pending'] for p in self.packets))
+        for packet_id, expected in {
+            'tebessa_2026_fr': (10, 24), 'ksar_el_boukhari_2026_fr': (6, 21),
+            'bou_saada_2026_fr': (8, 23), 'el_oued_2021_fr': (10, 22),
+        }.items():
+            p = next(p for p in self.packets if p['packet_id'] == packet_id)
+            self.assertEqual((len(p['groups']), sum(len(g['communes']) for g in p['groups'])), expected)
+        oued = [r for r in self.report['comparisons'] if r['packet_id'] == 'el_oued_2021_fr']
+        self.assertEqual({r['pdf_page'] for r in oued}, {9, 10})
+        self.assertEqual(next(r for r in oued if r['code'] == '3913')['pdf_page'], 10)
+        tamanrasset = next(p for p in self.packets if p['wilaya_code'] == '11')
+        self.assertEqual(tamanrasset['groups'][-1]['seat_printed'], 'Silet Abalessa')
+        self.assertEqual([c['code'] for c in tamanrasset['groups'][-1]['communes']], ['1102'])
+        self.assertTrue(any('combined' in note for note in tamanrasset['notes']))
+
+    def test_packet_identity_bridge_cannot_self_certify_or_move_to_another_cell(self):
+        packet = next(p for p in self.packets if p['wilaya_code'] == '53')
+        with self.assertRaisesRegex(ValueError, 'separately validated'):
+            review.validate_packet(packet, self.reference, self.legacy)
+        for mutate in (
+            lambda p: p['groups'][0].update(seat_printed='Invented seat'),
+            lambda p: p['groups'][0]['basis'].update(locator='table:2021:10:7/row:2'),
+            lambda p: p['groups'][0]['communes'][1]['identity_basis']['basis'][0].update(locator='fabricated'),
+        ):
+            invalid = copy.deepcopy(packet)
+            mutate(invalid)
+            with self.assertRaises(ValueError):
+                review.validate_packet(invalid, self.reference, self.legacy, self.bridges)
+
+    def test_registry_rejects_duplicate_and_path_traversal_entries(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / 'extraction').mkdir()
+            path = root / review.PACKET_REGISTRY
+            for paths in ([review.PACKETS[0]] * 2, ['../untrusted.json'], []):
+                path.write_text(json.dumps({'schema_version': '1.0', 'packets': paths}))
+                with self.assertRaises(ValueError):
+                    review.load_packet_paths(root)
+
+    def test_registry_build_rejects_missing_coverage_and_duplicate_source_wilaya(self):
+        with patch.object(review, 'load_packet_paths', return_value=review.PACKETS[:-1]):
+            with self.assertRaisesRegex(ValueError, 'cover all non-null'):
+                review.build()
+        with patch.object(review, 'load_packet_paths', return_value=review.PACKETS + (review.PACKETS[0],)):
+            with self.assertRaisesRegex(ValueError, 'Duplicate packet identity'):
+                review.build()
 
     def test_oran_is_historical_only_even_when_memberships_agree(self):
         summary = next(p for p in self.report['packets'] if p['wilaya_code'] == '31')
@@ -192,7 +253,7 @@ class DairaReviewTests(unittest.TestCase):
             invalid = copy.deepcopy(packet)
             mutate(invalid)
             with self.assertRaises(ValueError):
-                review.validate_packet(invalid, self.reference, self.legacy)
+                review.validate_packet(invalid, self.reference, self.legacy, self.bridges)
 
     def test_readiness_gate_blocks_production_but_ci_can_assert_the_block(self):
         result = readiness.assess()
@@ -200,7 +261,7 @@ class DairaReviewTests(unittest.TestCase):
         command = [sys.executable, str(ROOT / 'tools/check_release_readiness.py')]
         production = subprocess.run(command, capture_output=True, text=True, cwd=ROOT)
         self.assertEqual(production.returncode, 2)
-        self.assertEqual(json.loads(production.stdout)['issues'][0]['confirmed_count'], 156)
+        self.assertEqual(json.loads(production.stdout)['issues'][0]['confirmed_count'], 283)
         ci = subprocess.run(command + ['--expect-blocked'], capture_output=True, text=True, cwd=ROOT)
         self.assertEqual(ci.returncode, 0)
         self.assertEqual(json.loads(ci.stdout)['production_readiness'], 'blocked')
@@ -248,7 +309,7 @@ class DairaReviewTests(unittest.TestCase):
             expected, name = line.split('  ')
             self.assertEqual(hashlib.sha256(self.files[name]).hexdigest(), expected)
         rows = list(csv.DictReader(io.StringIO(self.files['comparisons.csv'].decode())))
-        self.assertEqual(len(rows), 281)
+        self.assertEqual(len(rows), 565)
         self.assertTrue(all(r['disclaimer'] == self.reference['disclaimer'] for r in rows))
         self.assertEqual(hashlib.sha256((ROOT / 'releases/2026.1/reference.json').read_bytes()).hexdigest(),
                          self.report['reference_sha256'])

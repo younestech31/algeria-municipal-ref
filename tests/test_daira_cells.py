@@ -38,8 +38,8 @@ class DairaCellTests(unittest.TestCase):
         expected = {c for c, r in self.reference['communes'].items() if r['daira'] is not None}
         self.assertEqual({r['code'] for r in rows}, expected)
         self.assertEqual(Counter(r['status'] for r in rows), {
-            'candidate_matches_published': 256, 'candidate_differs_from_published': 127,
-            'visually_documented_conflict_independent_review_pending': 156})
+            'candidate_matches_published': 256,
+            'visually_documented_conflict_independent_review_pending': 283})
         self.assertEqual(self.report['counts']['active_wilayas'], 38)
         self.assertEqual(len(self.report['wilaya_summary']), 38)
         self.assertEqual(sum(w['assignments'] for w in self.report['wilaya_summary']), 539)
@@ -48,8 +48,8 @@ class DairaCellTests(unittest.TestCase):
         self.assertTrue(all(r['current_grade_promoted'] is False and r['release_eligible'] is False for r in rows))
         self.assertEqual(self.report['production_readiness'], 'blocked')
         self.assertEqual(self.report['counts']['excluded_null_fields'], 1002)
-        self.assertEqual(self.report['counts']['visual_packet_non_null_fields'], 255)
-        self.assertEqual(self.report['counts']['non_null_fields_without_full_visual_packet'], 284)
+        self.assertEqual(self.report['counts']['visual_packet_non_null_fields'], 539)
+        self.assertEqual(self.report['counts']['non_null_fields_without_full_visual_packet'], 0)
         self.assertEqual(self.report['counts']['candidate_identity_bridges'], 6)
 
     def test_snapshot_geometry_tables_counts_and_continuations_are_explicit(self):
@@ -94,10 +94,10 @@ class DairaCellTests(unittest.TestCase):
 
     def test_machine_groups_agree_with_agent_visual_packets_without_calling_it_independent_review(self):
         checked = 0
-        for filename in ('adrar_2021_fr.json', 'laghouat_2026_fr.json',
-                         'batna_2026_fr.json', 'medea_2026_fr.json', 'tlemcen_2026_fr.json',
-                         'tiaret_2026_fr.json', 'msila_2026_fr.json', 'biskra_2026_fr.json'):
-            packet = json.loads((ROOT / 'extraction/reviewed_dairas' / filename).read_text())
+        for path in audit.load_packet_paths(ROOT):
+            packet = json.loads((ROOT / path).read_text())
+            if packet['source']['year'] == 1991:
+                continue
             for group in packet['groups']:
                 for commune in group['communes']:
                     row = next(r for r in self.report['assignments'] if r['code'] == commune['code'])
@@ -105,8 +105,8 @@ class DairaCellTests(unittest.TestCase):
                     self.assertEqual(row['candidate_basis']['pdf_page'], group.get('basis', packet['source'])['pdf_page'])
                     self.assertFalse(row['release_eligible'])
                     checked += 1
-        self.assertEqual(checked, 255)
-        self.assertEqual(sum(r['status'].startswith('visually_documented') for r in self.report['assignments']), 156)
+        self.assertEqual(checked, 539)
+        self.assertEqual(sum(r['status'].startswith('visually_documented') for r in self.report['assignments']), 283)
 
     def test_unresolved_identities_are_not_fuzzy_matched_or_filled_by_elimination(self):
         unresolved = {r['code'] for r in self.report['assignments'] if r['status'] == 'unresolved_identity'}
@@ -161,8 +161,8 @@ class DairaCellTests(unittest.TestCase):
         tamter = next(r for r in self.report['assignments'] if r['code'] == '5210')
         self.assertEqual(tamter['candidate_seat'], 'Beni Abbès')
         self.assertEqual(tamter['published_seat'], 'Kerzaz')
-        # Identity evidence alone must NOT become a fully reviewed wilaya packet/conflict.
-        self.assertEqual(tamter['status'], 'candidate_differs_from_published')
+        # A full Beni Abbes cell packet now separately documents the grouping too.
+        self.assertEqual(tamter['status'], 'visually_documented_conflict_independent_review_pending')
 
     def test_5303_historical_bridge_needs_literal_old_names_and_printed_old_code(self):
         review = json.loads((ROOT / audit.IDENTITIES).read_text())
@@ -179,7 +179,7 @@ class DairaCellTests(unittest.TestCase):
         self.assertEqual(witnesses['historical_index_fr']['printed_page'], 1057)
         row = next(r for r in self.report['assignments'] if r['code'] == '5303')
         self.assertEqual((row['published_seat'], row['candidate_seat']), ('In Ghar', 'In Salah'))
-        self.assertEqual(row['status'], 'candidate_differs_from_published')
+        self.assertEqual(row['status'], 'visually_documented_conflict_independent_review_pending')
         self.assertEqual(len(row['binding_basis']), 7)
         for mutate in (
             lambda r: r.pop('historical_index'),
@@ -193,6 +193,18 @@ class DairaCellTests(unittest.TestCase):
             mutate(next(r for r in invalid['records'] if r['code'] == '5303'))
             with self.assertRaises(ValueError):
                 audit.validate_identity_review(invalid, self.reference, self.snapshot)
+
+    def test_visual_packets_do_not_self_seed_the_six_explicit_identity_bridges(self):
+        packets = [(p, json.loads((ROOT / p).read_text())) for p in audit.load_packet_paths(ROOT)]
+        indexes, _ = audit.name_indexes(self.reference, {}, packets)
+        # Full visual packets carry provenance, but cannot make their own alias proof.
+        for year, wilaya, name in [(2021, '53', 'Fouggaret Ezzaouia'), (2021, '52', 'Tamter'),
+                                   (2026, '17', 'Béni Yaagoub')]:
+            self.assertNotIn(audit.norm(name), indexes[year, wilaya])
+        bridges = audit.validate_identity_review(json.loads((ROOT / audit.IDENTITIES).read_text()),
+                                                self.reference, self.snapshot)
+        audit.add_identity_bridges(indexes, bridges)
+        self.assertIn(audit.norm('Fouggaret Ezzaouia'), indexes[2021, '53'])
 
     def test_bullet_boundaries_wrapped_lines_and_ambiguous_segmentation(self):
         def one(code):
